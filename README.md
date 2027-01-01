@@ -156,3 +156,10 @@ This is an unofficial project, not connected with Microsoft, Asobo Studio or any
 - `STYLE.md`: the writing rules
 
 To rebuild a book (Python 3): `python tools/build.py c172`
+
+## Licence
+
+- **Books, text and notes** (everything outside `tools`): [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may share and change them, also commercially, if you credit "vaisanj, Microsoft Flight Simulator 2024 handbooks", link to this repository and the licence, and say what you changed.
+- **Scripts** in `tools`: [MIT](tools/LICENSE).
+
+The licences do not cover the original manuals and other sources, or the names and trademarks of Microsoft, Asobo Studio and the aircraft makers.
