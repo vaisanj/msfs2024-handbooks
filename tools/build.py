@@ -17,7 +17,8 @@ th{border-bottom:2px solid #000}
 .nav{margin:0 0 .3em;font-size:.8em;text-align:right}
 .basics{font-size:.88em}.basics td{padding-top:.1em;padding-bottom:.1em}.basics h1{margin-bottom:.2em}.basics h2{margin-top:.5em}
 .map{width:78%}
-.c{text-align:center}img{max-width:100%}.title{margin-top:30%;text-align:center;border:0;font-size:2em}'''
+.c{text-align:center}img{max-width:100%}.lic{font-size:.8em;margin-top:2em}.title{margin-top:30%;text-align:center;border:0;font-size:2em}'''
+LIC='By vaisanj, licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0). Source: github.com/vaisanj/msfs2024-handbooks'
 TAGS=set(); VARS={}
 def head(f):
     """Header of the main file: 'tags: a, b' switches on [a] lines, 'var.x: 80' fills {{x}}."""
@@ -90,7 +91,7 @@ def build(name):
         return '\n'.join(o)
     X=lambda t,b,extra='':f'<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en"><head><title>{html.escape(t)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body>\n{b}\n</body></html>'
     F={'style.css':CSS}
-    F['title.xhtml']=X(meta['title'],f'<h1 class="title">{html.escape(meta["title"])}</h1><p class="c">{html.escape(meta["subtitle"])}</p><p class="c">For simulator use only, not for real flying.</p>')
+    F['title.xhtml']=X(meta['title'],f'<h1 class="title">{html.escape(meta["title"])}</h1><p class="c">{html.escape(meta["subtitle"])}</p><p class="c">For simulator use only, not for real flying.</p><p class="c lic">{LIC}</p>')
     F['contents.xhtml']=X('Contents','<h1>Contents</h1><table>'+''.join(f'<tr><td><a href="{i}.xhtml">{html.escape(t)}</a></td></tr>' for i,t,_ in pages)+'</table>')
     for i,t,b in pages:
         nav=[] if i=='basics' else ['<a href="basics.xhtml">Basics</a>']
@@ -101,7 +102,7 @@ def build(name):
     imgs=sorted({l[1:] for p in pages for l in p[2] if l.startswith('!')})
     man=''.join(f'<item id="{d}" href="{d}.xhtml" media-type="application/xhtml+xml"/>' for d in docs)+''.join(f'<item id="{i.split(".")[0]}-img" href="{i}" media-type="image/png"/>' for i in imgs)
     F['content.opf']=f'''<?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>{html.escape(meta["title"])}</dc:title><dc:creator>Flight Simulator 2024 handbooks</dc:creator><dc:language>en</dc:language><dc:identifier id="id">{meta["id"]}</dc:identifier><dc:date>{datetime.date.today()}</dc:date></metadata>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>{html.escape(meta["title"])}</dc:title><dc:creator>Flight Simulator 2024 handbooks</dc:creator><dc:language>en</dc:language><dc:rights>{LIC}</dc:rights><dc:identifier id="id">{meta["id"]}</dc:identifier><dc:date>{datetime.date.today()}</dc:date></metadata>
 <manifest><item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/><item id="css" href="style.css" media-type="text/css"/>{man}</manifest>
 <spine toc="ncx">{"".join(f'<itemref idref="{d}"/>' for d in docs)}</spine></package>'''
     F['toc.ncx']=f'''<?xml version="1.0" encoding="utf-8"?>
