@@ -1,0 +1,168 @@
+title: Bell UH-1H
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-uh1h
+short: UH-1H
+tags: tailrotor, twoblade
+var.pedal: left
+var.climb: 60 kt
+var.auto: 60-80 kt
+var.rrpm: 324 RPM (engine 6,600)
+
+# Basics {basics}
+@speeds
+Climb | 60 kt
+Cruise | 90-120 kt
+**Approach, start** | **80 kt**
+Approach at 300 ft | 60 kt
+Approach at 150-200 ft | 30-40 kt
+**Engine failed: slowest descent** | **55-65 kt**
+Engine failed: longest glide | 80-90 kt
+Pedal when you add power | left
+@end
+## Limits
+@speeds
+**Never exceed** | **124 kt**
+Rotor, normal | 324 RPM
+Engine, normal | 6,600 RPM
+**Rotor, engine off** | **310-340 RPM**
+Low rotor warning | 300-310 RPM
+Gas temperature, normal | 400-610 C
+Maximum weight | 9,500 lb
+@end
+Never push the nose down quickly.
+
+# Power, fuel, weight {power}
+@speeds
+Exhaust gas, continuous | 400-610 C
+Exhaust gas, 30 minutes | 610-625 C
+Exhaust gas, maximum | 760 C
+N1 (gas producer) maximum | 101.5%
+Idle N1 | 68-72%
+Fuel | 204 US gal (1,358 lb)
+Maximum weight | 9,500 lb
+DC voltage, normal | 27-28.5 V
+@end
+Near 120 kt the helicopter can shake and roll left. Lower the collective and slow down.
+
+# Cold start 1: overhead panel {start1}
+Two pilots sit side by side. These names come from a manual for the same aircraft in another simulator.
+1. **MAIN GEN: ON**
+1. **VM selector: ESS BUS**
+1. **STARTER GEN: START**
+1. **BAT: ON**
+1. **INVTR: OFF**
+Next: [centre console](#start2)
+
+# Cold start 2: centre console {start2}
+1. **GOV: AUTO**
+1. **DE-ICE: OFF**
+1. **MAIN FUEL: ON**
+1. **HYD CONT: ON**
+1. **FORCE TRIM: ON**
+1. **CHIP DET: BOTH**
+1. **Collective: fully down**
+1. **Throttle: just below the idle stop**
+Next: [start the engine](#start3)
+
+# Cold start 3: engine {start3}
+1. **Start switch: press and hold**
+1. **Watch the exhaust temperature** || 760 C at most.
+1. **Rotor must turn by 15% N1** || If not, stop the start.
+1. **Release at 40% N1, or after 40 seconds**
+1. **Throttle: past the idle stop** || N1 settles at 68-72%.
+1. **INVTR: MAIN ON**
+1. **Oil pressures: normal**
+1. **STARTER GEN: STBY GEN**
+1. **Throttle: slowly fully open**
+1. **Engine 6,600 RPM, rotor 324 RPM**
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **Nothing happens:** BAT on? STARTER GEN at START?
+- **Turns but does not light:** MAIN FUEL on? Throttle just below the idle stop, not fully closed.
+- **Temperature climbs fast:** close the throttle and keep turning the engine.
+- **Rotor still at 15% N1:** release the switch.
+- Try **Ctrl+E**, the simulator's automatic start.
+
+# Take-off and climb {takeoff}
+1. **6,600 RPM, warning lights out**
+1. **Collective up slowly, left pedal**
+1. **Hover at 3 ft, check the gauges**
+1. **Cyclic gently forward** || At about 18 kt you feel extra lift.
+1. **Climb at 60 kt**
+## Cruise
+1. **90-120 kt** || 80-90 is comfortable at low height.
+1. **Lower the collective to descend** || Never push over.
+New to helicopters? Read [the controls](#h-controls) first.
+
+# Descent and landing {landing}
+1. **Final approach: 80 kt**
+1. **300-350 ft above the ground: 60 kt**
+1. **150-200 ft: 30-40 kt**
+1. **Slow and low: less than 300 ft/min**
+1. **Add collective and left pedal as the speed goes**
+1. **Hover at 3 ft**
+1. **Lower the collective slowly to the ground**
+Between 60 and 20 kt do not drop the collective quickly. The rotor can speed up.
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up. Left pedal**
+1. **Nose slightly down until 60 kt**
+1. **Climb at 60 kt**
+## Engine failure
+The nose swings left.
+1. **Collective: down. Right pedal**
+1. **Speed: 60-80 kt**
+1. **Rotor: 310-340 RPM, never above 340**
+1. **Near the ground: slow down, level, pull the collective**
+## Engine speed not steady
+GOV to EMER, then control the engine yourself with the throttle. Move it slowly.
+
+# Shutdown {shutdown}
+1. **Collective: fully down**
+1. **Throttle: idle for 2 minutes**
+1. **FORCE TRIM: ON**
+1. **STARTER GEN: START**
+1. **Throttle: fully closed** || The idle stop needs a release button.
+1. **MAIN FUEL: OFF**
+1. **INVTR: OFF. Lights: OFF**
+1. **BAT: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Force trim release**
+- **Look left, right and reset view**
+- **Starter**
+## Levers
+- Main lever: collective. Second lever: helicopter throttle. After the start it stays fully open.
+## Watch out
+- Set the hardware throttle closed before a cold start.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Switch names match: they come from another simulator
+- [ ] The start works with pages 1 to 3
+- [ ] Left pedal is needed when power rises
+- [ ] Engine 6,600 gives rotor 324
+- [ ] Red line on the speed gauge at 124
+- [ ] The rotor brake stops the blades (players say it may not)
+- [ ] The low rotor warning sounds
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, switches, start, emergencies:** DCS UH-1H Flight Manual by Eagle Dynamics. It is made for another simulator, but describes the same aircraft.
+- **Simulator behaviour:** player posts. They say the free version does not model vortex ring or the shaking at high speed.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article.
+## Where sources differ
+The same manual gives autorotation speeds of 60-90, 65-77 and 55-65 kt in different places. I use 60-80, and show the slowest-descent and longest-glide values.
+## My own additions
+Using Ctrl+E, the button list, the hardware advice, and keeping the engine turning after a hot start.
+## Not confirmed
+- The US Army manual itself could not be opened.
+- That the simulator aircraft has the same working switches.
+- The red line at high weight or height: the real one is lower there.

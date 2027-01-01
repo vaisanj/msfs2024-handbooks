@@ -1,0 +1,35 @@
+# Gliding: stay up {s-stay}
+## Where air rises
+- **Thermals:** warm air over dry, sunny ground. Look under the flat, dark base of a growing white cloud.
+- **Hills:** wind that blows against a long ridge must go up. Fly along the side that faces the wind.
+- Calm or stable weather has little lift. In the weather settings, choose sun, scattered clouds and some wind.
+## Climb in a thermal
+1. **The variometer goes up: wait two or three seconds** || The variometer shows climb and sink.
+1. **Turn, about 30 to 45 degrees of bank** || Fly near the speed for least sink, a little faster in a steep turn.
+1. **Better on one side? Move the circle to that side**
+1. **Leave when the climb becomes weak**
+## Which speed?
+- **Least sink speed:** you lose height slowest. Use it in rising air.
+- **Best glide speed:** you fly farthest in calm air.
+- **Sinking air or wind against you:** fly faster than best glide.
+- **Wind from behind:** a little slower, but not below the least sink speed.
+This is the **speed to fly** idea: slow in good air, fast in bad air. The MacCready ring or setting on the variometer helps. Set the climb that you expect in the next thermal.
+> Never stretch a glide. If you pull the nose up, you sink faster.
+
+# Gliding: circuit and landing {s-land}
+You have one try. Always keep a landing place inside your glide.
+1. **At about 1,000 ft above the field, stop looking for lift**
+1. **Beside the runway at 700 to 800 ft: wheel down, straps, trim for approach speed**
+1. **Try the air brakes, then close them**
+1. **Turn towards the runway early** || Too high is easy to correct. Too low is not.
+1. **On final: hold the speed with the nose, and the height with the air brakes**
+1. **Aim at a point well inside the field**
+## Use of the air brakes
+- Runway point moves down in the window: you are high. Open them more.
+- Runway point moves up: you are low. Close them.
+- Near the ground keep them steady. Opening them more can drop you.
+## Touchdown
+1. **Level off close to the ground and hold it there**
+1. **Main wheel and tail wheel together**
+1. **Wings level, yoke back, straight ahead until you stop**
+> Be careful with full air brakes at touchdown. In many gliders the last part of the lever also works the wheel brake.

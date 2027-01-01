@@ -1,0 +1,80 @@
+title: Airbus A321LR
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-a321lr
+short: A321LR
+tags: a32x
+var.taxi: 30 kt
+var.std: Pull the pressure knob.
+
+# Basics {basics}
+@speeds
+V1, VR, V2 | from the [tablet](#m-perf)
+Example at 160,000 lb | 153 / 157 / 159 kt
+Flaps 1 after takeoff | at F (example 157)
+Flaps 0 | at S (example 203)
+Below 10,000 ft | 250 kt
+**Final** | **VAPP, from the [MCDU](#m-perf)**
+@end
+## Limits
+@speeds
+**Flaps 1: maximum** | **238 kt**
+**Flaps 1+F: maximum** | **225 kt**
+**Flaps 2: maximum** | **215 kt**
+**Flaps 3: maximum** | **195 kt**
+**Flaps FULL: maximum** | **186 kt**
+**Gear: lower / raise** | **250 / 220 kt**
+**Gear down: maximum** | **280 kt**
+Maximum speed | 350 kt / Mach 0.82
+Maximum height | 39,100 ft
+@end
+Flaps and slats only below 20,000 ft.
+
+# Weights, wind and flaps {power}
+@speeds
+Maximum takeoff weight | 206,132 lb
+Maximum landing weight | 174,606 lb
+Maximum without fuel | 166,669 lb
+Empty, ready to fly | 102,735 lb
+Fuel | 58,296 lb
+Crosswind, takeoff | 35 kt
+Crosswind shown in testing | 38 kt
+Maximum tailwind | 15 kt
+Highest airport | 9,200 ft
+Tyre speed | 195 kt
+@end
+The A321 is long. Lift the nose slowly, or the tail can touch the runway.
+## Automatic landing
+@speeds
+Headwind / crosswind / tailwind | 30 / 15 / 10 kt
+Highest airport | 5,750 ft
+Glide path | 2.5 to 3.25 degrees
+@end
+## Speed example
+At 72,637 kg (160,137 lb), flaps 1+F, 14 C: V1 153, VR 157, V2 159, F 157, S 203, green dot 218 kt, flex 53. A landing example in the manual shows VAPP 133 kt, weight not given.
+
+@include airbus-proc.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine 2 then engine 1 starts with pages 1 to 3
+- [ ] Flaps 1 limit on the speed tape: 238 or 243 kt?
+- [ ] Pulling the pressure knob gives STD
+- [ ] R1 and R2 on INIT page 2 fill in the weights
+- [ ] SEND TO FMGS puts the speeds into the MCDU
+- [ ] CL, FLX and TOGA click in with your throttle
+- [ ] VAPP at your usual landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Procedures, MCDU, FCU, weights and limits:** the official A321 manual for Microsoft Flight Simulator, by iniBuilds (November 2024).
+- **Limits cross-checked:** European type certificate EASA.A.064, issue 63, A321neo models. It gives maximum speed and height.
+## Where sources differ
+- **Flaps 1:** the certificate says 243 kt for the neo, the simulator manual 238. I used the lower one.
+- **Maximum height:** 39,100 ft, or 39,800 ft with a modification. The manual says 39,800. I used the lower one.
+- **Takeoff weight:** the limits table says 93,500 kg, the tablet shows 93,900. I used the table.
+## My own additions
+The notes on flying by hand, the steps for an engine failure, the tail warning, the yoke set-up, the start problem list and some step order.
+## Not confirmed
+- The simulator's own checklist is locked, so I could not compare it.
+- VAPP by weight: the manual's example is the same as in the A320 manual, so treat it with care.
+- Glide speed with both engines out: not found.

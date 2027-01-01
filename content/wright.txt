@@ -1,0 +1,119 @@
+title: Wright Flyer
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-wright
+short: Wright Flyer 1903
+
+# Basics {basics}
+@speeds
+**Flying speed** | **30-35 mph (26-30 kt)**
+Takeoff | catapult or strong wind
+Landing | same speed, very flat
+Engine | 12 hp at 1,150 RPM
+Propellers | 350 RPM
+@end
+## Limits
+@speeds
+**Brakes, flaps, gear** | **none**
+**Throttle** | **none in the real aircraft**
+Empty weight | 605 lb
+Wing span | 40 ft
+Longest flight in 1903 | 59 seconds, 852 ft
+Height | a few feet
+@end
+Stall and maximum speed were never measured well. Not found.
+
+# Know the aircraft {panel}
+Orville and Wilbur Wright flew it on 17 December 1903 at Kitty Hawk in North Carolina. It made four flights on that day. The first one took 12 seconds and covered 120 ft.
+## How the real one was controlled
+- The pilot lies on his stomach on the lower wing.
+- **A lever in the left hand** moves the elevator. The elevator is in front, not at the back.
+- **The hips** move a cradle. It bends the wings to roll, and moves the rudder at the same time.
+- No wheels. It slides on skids and starts from a rail.
+- The engine runs at one speed. You cannot add power.
+## In the simulator
+- Your stick or yoke moves the elevator and the wings.
+- **The rudder follows the wings.** Many players thought that their rudder pedals were broken. They were not.
+- A player advises: turn on automatic rudder in the assistance options.
+
+# Start {start1}
+Choose a flat place. First Flight airport (KFFA) is the right historic place. Players saw strange graphics when the place was not flat.
+1. **Turn the aircraft into the wind**
+1. **Real wind in the simulator: 20 mph or more helps** || The brothers had 27 mph on the famous day.
+1. **Start the engine** || Ctrl+E is normally the automatic start. No other start procedure was found.
+1. **Hands on the controls**
+Next: [takeoff](#takeoff)
+
+# Takeoff {takeoff}
+The simulator gives you a catapult. The real brothers used one only from September 1904.
+1. **Engine running, nose into the wind, wings level**
+1. **Find the small paper note in the cockpit view** || It is the switch for the catapult.
+1. **Click the X on the note** || The catapult throws you forward.
+1. **Elevator: almost in the middle**
+1. **It leaves the rail: a very small pull**
+1. **Level off at once, 5 to 10 ft above the ground**
+> The most common mistake is a big pull. The nose rises, the speed is gone, and you fall.
+
+# Flying {cruise}
+It is not stable. Modern test pilots flew a computer copy of it. Without electronic help they found it hard to fly and very hard to land.
+1. **Move a little. Wait. Move back**
+1. **Look far ahead, not at the ground below**
+1. **Correct early, before you see a big change**
+1. **Hold 30 to 35 mph** || The margin is small. Slower means falling.
+1. **Stay low**
+1. **Turn only a few degrees** || Very wide turns, rudder follows.
+## Nose goes up and down like a wave
+You do too much. Put the stick in the middle and hold it still for one second. Then make one small correction.
+## Your first goals
+- Fly straight for 12 seconds. You are as good as Orville.
+- Fly 59 seconds. You are as good as Wilbur.
+- Then try a wide turn.
+
+# Landing {landing}
+1. **Choose flat ground ahead. Wings level**
+1. **Push a very little: go down slowly**
+1. **3 ft above the ground: pull a very little**
+1. **Let it slide on the skids**
+1. **Engine: off**
+There is no round-out like in a modern aircraft. It is nearly level flight into the ground. Players say that the simulator aircraft survives most crashes.
+
+# Go-around and engine failure {goaround}
+## Go-around
+There is no extra power. If the place is bad, fly level and choose the next one.
+## Engine stops
+1. **Push a little at once**
+1. **Land straight ahead**
+You are only a few feet high, so you have a few seconds.
+
+# Shutdown {shutdown}
+1. **Engine: off** || Your engine-off or mixture key.
+1. **That is all** || In 1903 the wind then turned the aircraft over. It never flew again.
+
+# Yoke set-up {yoke}
+- **Lower sensitivity** for the elevator: 50% or less, if you move up and down all the time.
+- **A joystick is easier than a yoke** here.
+- **Automatic rudder: on**
+- **Engine start and engine stop** on two buttons.
+- **Outside view** on a button. Many people find it easier to fly from outside.
+- VR glasses did not work with this aircraft in 2022.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Catapult: click the X on the note
+- [ ] How does the engine start? ____
+- [ ] Can you change the engine power? yes / no
+- [ ] Is there a speed gauge? mph or knots?
+- [ ] It falls below ____ mph
+- [ ] Automatic rudder makes turns better
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Weight, wind, 30-35 mph, controls:** US National Park Service, Wright Brothers National Memorial.
+- **Engine, propellers, elevator lever, flight distances:** fact page on the Wright Flyer, 1903.
+- **Hard to fly, hard to land:** US report on a flight test with a computer copy of the Flyer.
+- **Catapult, rudder, automatic rudder, graphics, VR:** official forum, 2022.
+## Where sources differ
+- Catapult: the simulator has one, but the real 1903 aircraft had none.
+## My own additions
+- All flying advice, heights, the 20 mph wind tip, and the yoke page.
+## Not confirmed
+- Engine start, power control, stall speed and maximum speed in the simulator. All forum tips are from the 2020 simulator.

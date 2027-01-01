@@ -1,0 +1,150 @@
+title: Bell 47J Ranger
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-bell47j
+short: Bell 47J
+tags: tailrotor, twoblade
+var.pedal: left
+var.climb: 45-50 kt
+var.auto: about 50 kt (a general figure; the real one was not found)
+var.rrpm: the green arc (engine 3,100 RPM)
+
+# Basics {basics}
+@speeds
+Nose up a little, start to climb | 30 kt
+**Climb** | **45-50 kt**
+Cruise | 70 kt true speed
+**Approach** | **50 kt**
+Descent rate | 500 ft/min
+Start of the landing flare | 50 ft
+Autorotation speed | not found
+Pedal when you add power | left
+@end
+## Limits
+@speeds
+Never exceed | not found
+Top speed | 105 mph (91 kt)
+**Engine in flight** | **3,100 RPM**
+Rotor | keep in the green arc
+Maximum weight | 2,850 lb
+Maximum height | 11,000 ft
+@end
+Never push the nose down quickly.
+
+# Engine and governor {power}
+@speeds
+Engine power | 260 hp
+Warm-up | 2,200 RPM
+Flight | 3,100 RPM
+Oil pressure after start | 65 psi
+Oil temperature, minimum | 40 C
+Fuel | 49 US gal
+Range | 224 nautical miles
+@end
+## The governor
+It holds the engine at 3,100 RPM. The real helicopter had none; the makers of the simulator aircraft added it.
+- On the **tablet** (EFB), Settings page, choose **AUTO**: it switches on by itself above 2,400 RPM.
+- Choose **MANUAL** and the switch on the panel works: ON or OFF.
+- With the governor off, you hold 3,100 RPM yourself with the twist throttle.
+For the first flights use AUTO.
+
+# Cold start {start1}
+1. **Do the walkaround**
+1. **Flight controls: check. Cyclic: centred**
+1. **Collective: fully down**
+1. **Mixture: rich. Carburettor heat: cold**
+1. **Battery: ON. Generator: ON**
+1. **Fuel switch: ON**
+1. **Throttle: slightly above idle**
+1. **Ignition switch: BOTH**
+1. **Starter: press** || It is on the collective.
+1. **Engine: idle. Oil pressure: 65 psi**
+1. **Throttle: 2,200 RPM** || Wait for 40 C oil temperature.
+1. **Throttle: 3,100 RPM. Governor on**
+## Magneto test
+At 3,100 RPM turn the ignition switch to L, back to BOTH, to R, back to BOTH. The RPM falls a little each time and returns.
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **Does not fire:** ignition at BOTH, mixture rich, fuel switch ON?
+- **Engine speed does not follow your lever:** bind the lever to **Set Helicopter Throttle Axis** or **Propeller Axis**.
+- **Governor does nothing:** bring the engine above 2,400 RPM first, and check the tablet setting.
+- Try **Ctrl+E**, the simulator's automatic start.
+
+# Take-off and climb {takeoff}
+1. **3,100 RPM, governor on, rotor in the green**
+1. **Collective up slowly, left pedal**
+1. **Hover at 3 to 5 ft**
+1. **Cyclic gently forward**
+1. **30 kt: a little back, let it climb**
+1. **Climb at 45-50 kt**
+## Cruise
+1. **Mixture: rich**
+1. **Carburettor heat: as needed**
+1. **Check temperatures, oil pressure and fuel**
+The tablet can draw a grease mark on the windscreen. It shows the attitude for 60 kt in level flight.
+
+# Descent and landing {landing}
+1. **Carburettor heat: as needed**
+1. **Lower the collective: 500 ft/min**
+1. **Approach at 50 kt, into the wind**
+1. **From about 50 ft: slow down gently**
+1. **Below 30 kt: less than 300 ft/min**
+1. **Add collective and left pedal**
+1. **Hover at 3 to 5 ft, then lower gently**
+On water with floats: same steps, no sideways drift.
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up. Left pedal**
+1. **Nose slightly down until 45 kt**
+1. **Climb at 45-50 kt**
+## Engine failure
+1. **Collective: down at once. Right pedal**
+1. **About 50 kt, rotor in the green**
+1. Continue with [autorotation](#h-danger).
+## Rotor speed falls, engine runs
+Collective down, throttle open. With the governor off this is your job all the time.
+
+# Shutdown {shutdown}
+1. **Collective: fully down. Engine: idle**
+1. **Cyclic: centred**
+1. **Mixture: cut-off**
+1. **Ignition switch: OFF**
+1. **Rotor: slow it by raising the collective** || This is in the simulator's checklist.
+1. **Generator: OFF**
+1. **Battery: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Look left, right and reset view**
+- **Governor on and off**
+## Levers
+- Main lever: collective. Second lever: **Set Helicopter Throttle Axis** or **Propeller Axis**.
+## Watch out
+- With the governor on, leave the throttle lever alone.
+- The tablet can be hidden: click the rivet beside it.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The red line on the speed gauge: please note the number
+- [ ] The green arc on the rotor gauge
+- [ ] The start works with the page above
+- [ ] The governor holds 3,100 RPM
+- [ ] Left pedal is needed (players say very little)
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Nearly everything:** iniBuilds Bell 47J manual V1 and Quick Reference Card 1.0.1, from the official Aircraft Manuals page. They were written for the 2020 simulator; the 2024 aircraft may differ a little.
+- **Top speed:** the same manual, 105 mph.
+- **Rotor direction:** aerospaceweb.org: Bell rotors need left pedal with power.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, an R66 handbook and a flyawaysimulation.com article.
+## Where sources differ
+The manual gives a range of 260 miles in one place and 224 nautical miles in another. This is nearly the same distance. Cruise is 91 mph (79 kt) in the history part and 70 kt in the data list. I use 70.
+## My own additions
+The hover height, collective down before the start, using Ctrl+E, the button list and the floats note.
+## Not confirmed
+- Never-exceed speed, rotor range in numbers, autorotation speed.

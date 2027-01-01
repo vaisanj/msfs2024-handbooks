@@ -1,0 +1,207 @@
+title: Short SC.7 Skyvan
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-skyvan
+short: Skyvan
+
+# Basics {basics}
+@speeds
+Lift the nose, light / heavy | 65 / 90 kt
+Climb | not found
+Cruise | 150 kt
+**Final approach** | **not found**
+@end
+## Limits
+@speeds
+**Flaps 18 (takeoff): maximum** | **128 kt**
+**Flaps 50 (landing): maximum** | **110 kt**
+**Move flaps to landing: below** | **98 kt**
+**Landing gear** | **fixed, no limit**
+Full control movement | 140 kt
+Maximum speed | 173 kt
+Smallest safe speed, one engine | 65 kt
+Stall speed | 60 kt
+Takeoff power | 97%
+Maximum takeoff weight | 12,500 lb
+Maximum height | 20,000 ft
+@end
+An approach speed to try: see [landing](#landing).
+
+# Know this first {power}
+- **Made for short, rough runways.** A box with wings: lots of drag, slow cruise.
+- **Two Garrett engines.** They turn at nearly full speed all the time, also on the ground, so they are loud.
+- **Two kinds of lever for each engine:**
+- **RPM lever:** TAXI or TAKE-OFF. Use TAKE-OFF for every takeoff and landing.
+- **Power lever:** more or less power, and reverse for the ground.
+- **Feather handles:** overhead. Pull one only if that engine has failed.
+- **NTS** is a light and a system that stops a failed engine from dragging too much.
+- **Port** means left. **Starboard** means right.
+@speeds
+Usable fuel | 348 US gal
+Engines | 715 hp each
+Passengers | 18 or 19
+@end
+
+# Where things are {panel}
+- **Ceiling, electrics:** batteries, generators, inverters, Electrical Master, Internal Start Power.
+- **Ceiling, engine start:** Starting Mode, Ignition and Fuel, Master Start for each engine, fuel regulator buttons.
+- **Ceiling, levers:** flying control lock, L.P. fuel cocks, balance cock, feather handles.
+- **Front panel, left side:** booster pumps and hydraulic master.
+- **Far left:** parking brake, steering handle, pitot heat, anti-ice.
+- **Centre:** power levers, RPM levers, flaps, autopilot.
+- **Tablet, left:** doors, map, checklist. Its options page changes between old and modern radios.
+> For the [GPS pages](#n-screens) choose the modern radios. The old set has no GPS.
+
+# Cold start 1: cockpit {start1}
+1. **Parking brake: ON. Doors: closed**
+1. **Control lock: off** || Overhead.
+1. **L.P. fuel cocks: PORT TANK and STBD TANK**
+1. **Balance cock: OFF. Feather handles: fully in**
+1. **Starting Mode: NORMAL**
+1. **Master Start, both: STOP**
+1. **Ignition and Fuel: NORMAL**
+1. **Internal Start Power: 24V NORMAL**
+1. **Electrical Master: FLIGHT INTERNAL**
+1. **Batteries, both: ON. Generators: OFF**
+1. **Voltage: 24 volts** || 22 or more to start.
+1. **Inverters: NORMAL**
+1. **HYD Master: ON**
+1. **RPM levers: TAXI**
+1. **Power levers: half an inch forward**
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+## Engine 1, left
+1. **Booster pump: ON**
+1. **Starting Mode: NORMAL START**
+1. **Engine 1 Master Start: START** || The NTS light goes out.
+1. **At 10%: press the start fuel regulator**
+1. **Watch for heat (EGT) rising**
+1. **NTS light: on again**
+1. **Engine 1 Master Start: RUN**
+1. **RPM and oil pressure: rising**
+## Engine 2, right
+1. **The same steps with the right switches**
+## After both
+1. **Starting Mode: NORMAL**
+1. **Power levers: until RPM is 80%**
+1. **Generators: ON** || About 27.5 volts.
+1. **Booster pumps: ON**
+1. **Radios and transponder: set**
+
+# If an engine will not start {nostart}
+- **Dead panel:** both batteries on, Electrical Master at FLIGHT INTERNAL?
+- **Does not turn:** Starting Mode at NORMAL START? Voltage 22 or more?
+- **Turns, no heat:** booster pump on, fuel cock at its tank, regulator pressed at 10%?
+- **Starts but does not pull:** feather handle fully in?
+- **Yoke does not move:** control lock overhead.
+No heat after about 10 seconds: Master Start to STOP, wait, try again.
+
+# Taxi and takeoff {takeoff}
+1. **RPM levers: TAXI. Parking brake: OFF**
+1. **Test the brakes. Taxi slowly**
+## At the runway
+1. **Trims: takeoff. Flaps: 18 degrees**
+1. **Navigation and landing lights: on**
+1. **Pitot heaters: on**
+1. **RPM levers: TAKE-OFF**
+1. **Power levers: forward to 97%**
+1. **65 kt light, 90 kt heavy: lift the nose**
+1. **Climbing safely: flaps UP**
+The manual gives no climb speed. Keep 100-120 kt, well above the 65 kt you need with one engine.
+## Cruise
+1. **Level at about 150 kt (173 mph)**
+1. **Watch engine temperature and fuel**
+
+# Autopilot {autopilot}
+The panel is in the centre, between the seats.
+@table
+Control | What it does
+Master | on or off
+HDG | follow the heading bug
+CAPTURE | catch an ILS beam, left and right
+TRACK | follow a VOR or the GPS route
+GS | catch the ILS glide path
+ALT | hold the present height
+Turn knob | 15 degrees of bank; middle is level
+Vertical speed | climb or descend
+@end
+1. **Turn knob: middle. Trim, then Master on**
+1. **HDG or TRACK**
+1. **Vertical speed: set a climb or descent**
+1. **At your height: press ALT** || It does not stop there by itself.
+Vertical speed stays active until you press ALT. Watch the speed.
+
+# Landing {landing}
+1. **Below 128 kt: flaps 18**
+1. **Landing lights: on**
+1. **RPM levers: TAKE-OFF**
+1. **Engine bleed switches: ON**
+1. **Below 98 kt: flaps to landing**
+1. **Nose wheel: straight**
+1. **Keep some power until the ground** || It slows very quickly without power.
+1. **Touch down on the main wheels**
+1. **Power levers: ground idle, then reverse if needed**
+1. **Brakes**
+> **Approach speed: not found.** A usual rule is 1.3 times the stall speed: 1.3 x 60 = 78 kt. Try 80-85 kt and note what works.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+No steps were found for either. This is general practice.
+## Go-around
+1. **Power levers: 97%. RPM levers: TAKE-OFF**
+1. **Nose up gently, hold 80 kt or more**
+1. **Flaps: 18, then UP when climbing**
+## One engine fails
+1. **Stay above 65 kt** || Below that you lose direction. Aim for 90 or more.
+1. **Rudder against the turn**
+1. **Good engine: 97%**
+1. **Flaps: 18 or UP**
+1. **Dead engine: pull its feather handle** || Check twice that it is the right one.
+1. **Dead engine: Master Start STOP, booster pump off**
+1. **Cannot climb? Land straight ahead**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Run 3 minutes at taxi power** || Cools the engines.
+1. **Booster pumps: OFF. HYD Master: OFF**
+1. **Master Start, both: STOP**
+1. **Power levers: full reverse while they stop** || Sets the propellers flat for the next start.
+1. **Inverters: OFF. Electrical Master: OFF**
+1. **Generators and batteries: OFF**
+1. **L.P. fuel cocks: OFF**
+1. **Power levers: ground idle**
+
+# Yoke set-up {yoke}
+- **Elevator trim. Flaps up and down**
+- **Autopilot:** the simulator's normal autopilot buttons work: master, altitude hold, NAV1 hold, localizer hold, vertical speed up and down.
+- **Levers:** power, and propeller for the RPM levers.
+- **Reverse:** a separate button, or the low end of the lever.
+
+@include gns530.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 and 2 exactly
+- [ ] The regulator button is needed at 10%
+- [ ] Is the airspeed gauge in knots or mph?
+- [ ] Climb speed that works: ____
+- [ ] Approach speed that works with full flaps: ____
+- [ ] Flap positions marked on the lever: ____
+- [ ] Modern radios can be chosen on the tablet
+- [ ] TRACK follows the GPS plan
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Starting, takeoff, shutdown, cockpit, autopilot, lift-off speeds:** the simulator's own Skyvan manual and quick reference card 1.0.2.
+- **Flap limits, maximum speed, weight, fuel:** EASA type certificate data sheet EASA.IM.A.666, SC.7 Series 3.
+- **GPS pages:** Garmin GNS 530 pilot's guide, 190-00181-00 revision H.
+## Where sources differ
+- **Maximum speed:** the manual says 201 mph (175 kt). The certificate says 173 kt, or 200 on older aircraft with 173 as normal maximum. I used 173.
+- **Weight:** 12,500 lb for Series 3, 13,700 for Series 3A. I used 12,500.
+- **Fuel:** the manual prints 1,922 gallons, which cannot be right. I used 348.
+- **Seats:** 18 in the certificate, 19 in the manual.
+## My own additions
+Flaps 18 for takeoff (the card says "as required"), the 100-120 kt climb and 80-85 kt approach advice, go-around and engine failure steps, problem list, yoke set-up. Cruise and stall speeds are changed from mph to knots.
+## Not confirmed
+- Climb and approach speeds: not found.
+- Engine temperature limits in the simulator: not found.

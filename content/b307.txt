@@ -1,0 +1,181 @@
+title: Boeing 307 Stratoliner
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-b307
+short: 307
+
+# Basics {basics}
+The gauge in this aircraft shows **miles per hour**. Knots are in brackets.
+@speeds
+Tail comes up | 60 mph (52 kt)
+Lift off | 90-100 mph (78-87 kt)
+Hold level until | 120 mph (104 kt)
+Climb | 130-175 mph (113-152 kt)
+Cruise, 19,000 ft | 222 mph (193 kt)
+Approach | 140 mph (122 kt)
+**Final, flaps full** | **100 mph (87 kt)**
+Touch down | 90 mph (78 kt)
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **not found**
+**Landing gear: maximum** | **not found**
+Top speed | about 250 mph (217 kt)
+Take-off power | 35 inches, 2,500 RPM
+Highest useful height | 23,000 ft
+Maximum weight | 57,000 lb
+@end
+Read the speed in mph.
+
+# Know this first {power}
+The Stratoliner was the first airliner with a pressurised cabin. Only ten were built. It has four engines and a tail wheel.
+@speeds
+Engines | four, 1,100 hp each
+Weight empty | 30,000 lb
+Maximum weight | 57,000 lb
+Fuel | 1,812 US gallons, six tanks
+@end
+## Power settings
+@table
+When | Inches | RPM
+Take-off | 35 | 2,500
+Climb | 30 | 2,250
+Cruise | 23 | 1,850-2,000
+@end
+**Inches** is the engine pressure, set with the throttles. **RPM** is set with the propeller levers.
+More power: propeller levers first, then throttles. Less power: throttles first.
+> The yokes hide switches. Click the bracket of a yoke to hide it.
+
+# Before the start {start1}
+1. **Parking brake: on**
+1. **GROUND / FLIGHT switch: GROUND** || Brings a power cart outside. The engines need it.
+1. **Gear switch: down, three green lights**
+1. **Navigation and beacon lights: on**
+1. **Flap switch: off. Flaps up**
+1. **Propeller levers: full forward (maximum RPM)**
+1. **Tank levers: MAINS**
+1. **Mixture: rich**
+1. **Carburettor heat: cold**
+1. **Pitot heat: on. Inverters: on**
+1. **Trims: neutral**
+Next: [start the engines](#start2)
+
+# Start the engines {start2}
+Each engine the same way.
+1. **Boost pump: on**
+1. **Primer: on**
+1. **Starter: on, count to five**
+1. **Magnetos: BOTH** || On the upper panel. The engine fires.
+1. **Boost and primer: off**
+1. **Repeat for the other three**
+## After
+1. **GROUND / FLIGHT switch: FLIGHT** || The power cart goes away.
+1. **SERVICES and FUEL TRUCK switches: off** || They only show people and a truck outside.
+1. **Generators: on**
+1. **Let the engines warm up** || Look at oil temperature and pressure.
+1. **Avionics switch: on** || A small switch shows or hides the modern GPS.
+1. **Magneto check at 1,500 RPM** || The drop must be 100 RPM or less.
+1. **Flaps: test, then up**
+## If an engine will not start
+- GROUND selected? Mixture rich? Tank lever on MAINS? Magnetos on BOTH?
+- Boost pump and primer on before the starter?
+Next: [take-off](#takeoff)
+
+# Taxi and take-off {takeoff}
+1. **Tail wheel: UNLOCKED** || Turn with brakes and outer engines.
+1. **Parking brake off. Go slowly** || The tail wheel swings. Small corrections.
+## At the runway
+1. **Roll straight, then LOCK the tail wheel**
+1. **Tanks MAINS, mixture rich, propellers full forward**
+1. **Boost pumps: on**
+1. **Flaps: as required**
+## Go
+1. **Throttles: smoothly to 35 inches, 2,500 RPM**
+1. **Keep straight with the rudder**
+1. **60 mph: the tail comes up**
+1. **90-100 mph: lift off gently**
+1. **Hold it level to 120 mph**
+1. **Gear UP**
+1. **Flaps UP**
+1. **Power: 30 inches, 2,250 RPM**
+1. **Climb at up to 175 mph** || About 1,200 ft per minute.
+1. **Boost pumps: off**
+## Cruise
+1. **23 inches, 1,850-2,000 RPM**
+1. **Change tanks now and then** || Keep both sides equal.
+
+# Autopilot {autopilot}
+An old **Sperry** gyro pilot. It holds direction and attitude. It does **not** know your height, and it does not follow a route.
+1. **Trim for level flight first**
+1. **Set the knobs to match** || Heading, bank and pitch.
+1. **Gyro pilot: on** || Bank 30 degrees at most.
+1. **Turn with the heading knob**
+1. **Small height changes: pitch knob**
+Use it in calm air only. Switch it off before the approach.
+The **CAGE** knob locks the gyro. It must be free in flight.
+
+# Landing {landing}
+1. **Power back early, slow to 140 mph**
+1. **Tanks MAINS, mixture rich**
+1. **Propellers: full forward**
+1. **Boost pumps: on**
+1. **Gear DOWN, three green lights**
+1. **Tail wheel: LOCKED**
+1. **Flaps: in steps, then FULL**
+1. **Final: 100 mph**
+1. **Over the runway: power off slowly**
+1. **Touch down at about 90 mph, main wheels first**
+1. **Keep straight with the rudder until you are slow**
+1. **Brake gently** || Hard braking can tip it on its nose.
+Not good? [Go around](#goaround)
+
+# Go-around {goaround}
+The manual has no go-around page. These steps are my own.
+1. **Propellers full forward, throttles to 35 inches**
+1. **Nose level, let the speed grow**
+1. **Climbing: gear UP**
+1. **Above 120 mph: flaps up in steps**
+## An engine stops
+1. **Rudder: keep straight**
+1. **Right engine? Check the gauges twice**
+1. **Its FEATHER button: press** || Turns the blades into the wind, so there is less drag.
+1. **More power on the others**
+Safe speed with one engine out: **not found**. Keep well above 120 mph.
+> Never open the fuel dump valves with flaps down.
+
+# Shutdown {shutdown}
+The order is my own.
+1. **Off the runway: flaps UP, boost pumps off**
+1. **Tail wheel: UNLOCKED**
+1. **Parking brake: on**
+1. **Avionics: off**
+1. **Mixture: cut off, all four**
+1. **Magnetos: off when the propellers stop**
+1. **Generators, lights, inverters: off**
+
+# Yoke set-up {yoke}
+- **Pitch trim**
+- **Gear, flaps one step**
+- **Tail wheel lock** - very useful here
+- **Throttle, propeller, mixture:** one lever each for all four engines
+- **Brakes, left and right:** on pedals if you have them
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The speed gauge shows mph
+- [ ] Engines start with the five-second count
+- [ ] Flaps for take-off in the aircraft's checklist: ____
+- [ ] A speed limit near the flap or gear switch: ____ mph
+- [ ] FEATHER buttons work
+- [ ] The shutdown order works
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Almost everything:** the official "Boeing B307 Stratoliner" manual for Microsoft Flight Simulator, by Aeroplane Heaven.
+## Where sources differ
+- **Climb speed:** the manual's text says about 175 mph, its checklist 130-170 mph. I show 130-175.
+## My own additions
+Knots, calculated from mph (1 mph = 0.87 kt) and rounded. The order for power changes, go-around, engine failure and shutdown steps, taxi and braking advice, the no-start list, flaps up after take-off and the yoke set-up.
+## Not confirmed
+- Flap and gear limit speeds: not found.
+- Flaps for take-off: the manual says only "as required".
+- Engine-out speed: not found.

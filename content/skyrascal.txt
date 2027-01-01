@@ -1,0 +1,119 @@
+title: Powrachute Sky Rascal
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-skyrascal
+short: Sky Rascal
+
+# Basics {basics}
+@speeds
+**Take-off** | **25 kt**
+Cruise | 22-26 kt
+Landing | the same speed
+Climb | up to 500 ft/min
+Sink, engine off | 600 ft/min
+Take-off run | 25-300 ft
+Landing run | 10-100 ft
+@end
+## Limits
+@speeds
+**Never exceed** | **35 kt**
+Stall | none while the wing is full of air
+Maximum weight | 772 lb
+Fuel | 5 US gal
+Maximum height | 10,000 ft
+Usual height over ground | 1,000 ft
+@end
+You cannot choose the speed. It is always nearly the same.
+
+# How it flies {power}
+A small cart hangs under a parachute wing. A 50 hp engine pushes it from behind.
+## Two controls only
+- **Throttle: height.** More power climbs. Less power sinks.
+- **Feet: direction.** Each foot pulls one side of the wing. Left foot turns left.
+There is no lever for the nose. Pulling the yoke is not how you climb.
+## Be patient
+The cart swings under the wing like a pendulum. Every change takes some seconds. Make one change, then wait.
+## Wind
+Your speed is about 25 kt. Against a 20 kt wind you almost stand still. Fly in calm air, in the morning or evening.
+
+# Start {start1}
+1. **Into the wind, a flat open field**
+1. **Nobody and nothing behind you**
+1. **Battery: ON**
+1. **Avionics: ON**
+1. **Both magnetos: ON**
+1. **Primer: as needed** || A few pushes when cold.
+1. **Throttle: 10%**
+1. **Starter: ON until it runs**
+1. **RPM and oil temperature: check**
+Next: [take-off](#takeoff)
+## If it does not start
+- Both magnetos on? More primer? Throttle only a little open?
+
+# Take-off and climb {takeoff}
+1. **Straight into the wind**
+1. **Throttle: full**
+1. **The wing rises above you** || It lifts from the ground behind and comes over your head.
+1. **Wing straight above: keep full power**
+1. **About 25 kt: it lifts off by itself**
+1. **Do not turn until well above the trees**
+1. **At your height: reduce power until it stays level**
+> If the wing hangs to one side, close the throttle and start again.
+
+# Flying and turning {flying}
+1. **Turn: press one foot gently**
+1. **Let go before you reach the new direction** || The swing finishes the turn.
+1. **You sink in a turn: add a little power**
+Gentle turns only. Avoid big, fast throttle changes: the cart swings forward and back.
+
+# Landing {landing}
+1. **Turn into the wind, far from the field**
+1. **Reduce power a little: sink slowly**
+1. **Aim with small foot pressure**
+1. **Too low? Add power early, then wait**
+1. **Just above the ground: a little power** || This softens the touch.
+1. **Touch down straight**
+1. **Throttle: idle. Magnetos: OFF** || The wing falls down behind you.
+Not good? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go around
+1. **Throttle: full, smoothly**
+1. **Keep straight**
+1. **Climb, come back and try again**
+## Engine failure
+Do not worry: it is already a parachute. It sinks about 600 ft/min.
+1. **Turn into the wind**
+1. **Choose the field almost below you**
+1. **Just above the ground: press both feet together** || This slows the sink for a moment.
+
+# Shutdown {shutdown}
+1. **Throttle: idle**
+1. **Both magnetos: OFF**
+1. **Avionics: OFF**
+1. **Battery: OFF**
+
+# Yoke set-up {yoke}
+- **Throttle axis:** one lever
+- **Pedals:** steering in the air. Test if the yoke also turns it.
+- **Front wheel:** has its own stick in the cockpit.
+- **Front brake**
+Make the pedals less sensitive if it swings a lot.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Do the pedals or the yoke turn it in the air?
+- [ ] Does the wing rise by itself with full power?
+- [ ] Do both pedals together slow the landing? (Rudder pedals may not allow it)
+- [ ] The weight shown on the tablet (players report an error)
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All numbers, start, take-off, shutdown:** BlueMesh Sky Rascal user manual for Microsoft Flight Simulator, from the official Aircraft Manuals page.
+- **Behaviour:** player posts on the official forum.
+## Where sources differ
+The manual gives two heights: a usual ceiling of 1,000 ft over the ground and a service ceiling of 10,000 ft. Both are shown. The engine is called 54 hp and 50 hp.
+## My own additions
+General powered-parachute technique is from me, not from the manual: throttle for height, turns, the swing, wind advice, landing, both feet before touchdown, go-around and engine failure.
+## Not confirmed
+- Exactly which hardware controls steer it.

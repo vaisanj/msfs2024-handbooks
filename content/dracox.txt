@@ -1,0 +1,183 @@
+title: Draco X
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dracox
+short: Draco X
+tags: tail, flaps, ap, pump, g3xap, extnav, turbine, stick
+var.glide: not found; keep well above 43 kt
+
+# Basics {basics}
+@speeds
+Lift off | 36 kt
+Normal cruise | 156 kt
+**Approach** | **48 kt**
+Best climb speed | not found
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **70 kt**
+Landing gear | fixed, no limit
+Never exceed | 178 kt
+Stall, flaps up | 43 kt
+Stall, full flaps | 32 kt
+Maximum weight | 4,000 lb
+Engine limits | see green arcs
+@end
+From the simulator aircraft's own manual.
+
+# The aircraft, power and fuel {power}
+A very powerful four-seat bush plane with a turbine engine and a tail wheel. The real one was still being designed when the simulator version was made.
+@speeds
+Engine | PT6A-140 turbine, 867 hp
+Propeller | 5 blades, constant speed
+Empty weight | 2,500 lb
+Wing tanks | 2 x 60 US gal
+Leg tanks | 2 x 10.5 US gal
+Flaps | 0, 11, 22, 33, 44 degrees
+Service ceiling | about 31,000 ft
+Best climb | up to 3,500 ft/min
+Range | about 550 nautical miles
+@end
+- Slats on the front of the wing are fixed. There is nothing to set.
+- Fuel runs by itself from the wing tanks to the tanks in the landing gear legs.
+- A turbine answers slowly, then pulls hard. Move the power lever smoothly.
+> The ceiling needs oxygen. The aircraft has an oxygen system in the cockpit.
+
+# Where things are {panel}
+The manual shows places only in pictures. These are the names to look for.
+## Levers
+@table
+Lever | Positions
+Throttle (power) | Power forward, Beta behind idle
+Propeller | Feather back, Increase forward
+Condition (fuel) | Cutoff, Low, High
+@end
+**Beta** means the propeller blades turn flat or backwards. It slows the aircraft on the ground.
+**Feather** means the blades point into the wind and stop pulling.
+## Switches
+- Master battery, avionics master, engine generator
+- Left and right fuel pumps, engine auto-ignition, engine starter
+- Pitot heat and windshield de-ice
+- Beacon and strobe, taxi, landing and nose lights
+- Parking brake, fuel selector
+- Door seal: one button inflates, one deflates
+## Screens
+Two G3X Touch screens, a small G5 standby screen, a GTN 650 navigator and a GMC 507 autopilot panel.
+## Stick
+Autopilot disconnect and trim.
+
+# Cold start 1: power on {start1}
+The manual has no written start list. It sends you to the checklist in the simulator's tablet (EFB). **If this page and the tablet differ, follow the tablet.** The order here is the usual order for this family of engines.
+1. **Parking brake: set**
+1. **Doors: closed**
+1. **Power lever: idle, not in Beta**
+1. **Condition lever: CUTOFF**
+1. **Propeller lever: as the tablet says**
+1. **Starter, ignition, generator and avionics master: off**
+1. **Master battery: on**
+1. **Fuel selector: on**
+1. **Beacon: on**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Left and right fuel pumps: on**
+1. **Look around: propeller clear**
+1. **Auto-ignition: on**
+1. **Starter: on** || The engine speed (NG) begins to rise.
+1. **When NG is steady and rising: condition lever LOW** || The NG number to wait for was not found. Too early means a very hot start.
+1. **Watch the engine temperature (ITT)** || Near the red line, or no rise in NG: condition lever back to CUTOFF.
+1. **Engine steady at idle: starter off**
+1. **Oil pressure: green**
+1. **Generator: on**
+1. **Avionics master: on**
+1. **Propeller lever: forward (Increase)**
+1. **Door seal: inflate**
+Next: [on the ground](#tail) - Problem? [Will not start](#nostart)
+
+# If it will not start {nostart}
+- **Starter does nothing:** master battery on? Battery voltage good?
+- **NG rises, no fire:** both fuel pumps on, fuel selector on, ignition on, condition lever at LOW?
+- **Fires but stays slow:** condition lever to CUTOFF, wait, then try again with the starter.
+- **Runs, but does not pull:** propeller lever still in Feather?
+- **Hardware:** a lever on your desk can pull the cockpit lever back to CUTOFF.
+## Last resort
+Ctrl+E is normally the simulator's automatic engine start.
+
+@include sport-tail.txt
+
+# Takeoff and climb {takeoff}
+## Before takeoff
+1. **Controls: free and correct. Trim: takeoff position**
+1. **Flaps: 11 or 22** || My choice. The manual gives no takeoff setting.
+1. **Propeller lever: fully forward**
+1. **Condition lever: HIGH if the tablet asks for it**
+1. **Selected altitude and altimeter: set**
+## Takeoff
+1. **Hold the yoke back**
+1. **Power lever: forward slowly** || Do not go past the red lines for torque and temperature. Much right pedal is needed.
+1. **36 kt: lift off**
+1. **Lower the nose and let the speed build**
+1. **Flaps: up before 70 kt** || The speed rises very quickly. Reduce power if you need time.
+> Full power at once can lift the nose or swing the aircraft. Use half power for the first flights.
+
+# Descent and landing {landing}
+1. **Power lever: back early** || It is a fast aircraft with a very low flap limit.
+1. **Below 70 kt: flaps in steps**
+1. **Propeller lever: forward**
+1. **Final: 48 kt with full flaps**
+1. **Keep some power until you are over the runway** || The propeller makes much drag at idle.
+1. **Touch down with the yoke coming back**
+1. **On the ground only: power lever into Beta** || Be gentle. Brake lightly.
+Flaps-up stall is 43 kt, so never fly near 48 kt without flaps.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power lever: forward smoothly** || Hold the nose down and use right pedal.
+1. **Flaps: to 22**
+1. **Climb, staying below 70 kt until the flaps are up**
+## Engine failure
+1. **Lower the nose at once**
+1. **Propeller lever: Feather** || Much less drag.
+1. **Low down: land ahead, with small turns**
+1. **High up: choose a place, check fuel selector and both pumps**
+1. **Restart: condition lever CUTOFF, then start as on the ground**
+1. **No restart: condition lever CUTOFF and battery off before touchdown**
+The best glide speed was not found. With flaps up, stay well above 43 kt.
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Power lever: idle. Condition lever: LOW** || Wait about one minute so the engine can cool.
+1. **Door seal: deflate**
+1. **Avionics master: off**
+1. **Generator: off**
+1. **Propeller lever: Feather**
+1. **Condition lever: CUTOFF**
+1. **Ignition and fuel pumps: off**
+1. **Lights: off**
+1. **Master battery: off**
+
+@include sport-yoke.txt
+@include g3x.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] NG value for moving the condition lever to LOW
+- [ ] Propeller lever position for the start
+- [ ] Red lines for torque and ITT
+- [ ] Takeoff flap setting in the tablet
+- [ ] A good climb speed and glide speed
+- [ ] Flap warning above 70 kt?
+- [ ] Does Beta work only on the ground?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, weights, engine, fuel, flaps, names of switches:** Draco X manual for the simulator, version 3, by Got Friends, on flightsimulator.com.
+- **Screen pages:** Garmin G3X Touch Pilot's Guide, 190-02472-00 revision G.
+## Where sources differ
+- The manual's history text expects a cruise of 160 kt and a top speed near 200 kt. Its speed list gives 156 kt cruise and 178 kt never exceed. The list is used.
+## My own additions
+- The start, shutdown and engine-failure order, which is usual for this engine family. The one-minute cooling, takeoff flaps, and the half-power advice.
+@include sport-add.txt
+## Not confirmed
+- Engine torque, temperature and NG limits. Climb and glide speeds. Takeoff flap setting. The official start order.

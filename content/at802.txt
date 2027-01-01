@@ -1,0 +1,200 @@
+title: Air Tractor AT-802
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-at802
+short: AT-802
+
+# Basics {basics}
+@speeds
+Lift off | not found
+**Final, flaps down, empty** | **about 81 kt**
+**Final, flaps down, full** | **about 103 kt**
+Spraying and water drop | 110-130 kt
+Never slower in a turn than | 100 kt
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **123 kt**
+**Wheels, land version** | **fixed**
+Rough air, full control movement | 145 kt
+Maximum, above 12,500 lb | 145 kt
+Maximum, below 12,500 lb | 197 kt
+Stall full, flaps up / down | 91 / 79 kt
+Maximum weight | 16,000 lb
+Water or chemical | 8,800 lb
+@end
+"About": calculated. [Engine limits](#power)
+
+# Engine and weights {power}
+Three engine types are approved. Look at the red marks on your gauges; the lowest limits are:
+@table
+Engine | Torque, ft-lb | Temperature
+PT6A-67AG takeoff | 4,170 | 800 C
+PT6A-65AG takeoff | 4,000 | 820 C
+PT6A-67F takeoff | 4,400 | 870 C
+All, after 5 minutes | 3,770 | 800 C
+@end
+@speeds
+Temperature during start | 1,000 C, 5 sec
+Engine speed Ng | 104%
+Propeller | 1,700 RPM
+Usable fuel, by version | 250-374 US gal
+Flaps | 0 to 30 degrees
+@end
+## Stall speed by weight, flaps down
+@table
+Weight, lb | Stall | Final speed
+16,000 | 79 kt | 103 kt
+13,000 | 71 kt | 93 kt
+10,000 | 62 kt | 81 kt
+@end
+Only the first line of stall speed is from Air Tractor. The rest is calculated from it. Final speed is 1.3 times the stall speed.
+
+# Know this first {know}
+- **Small wheel at the tail.** It wants to turn round on the ground. Keep it straight with quick, small rudder moves.
+- **Tail wheel lock:** locked for takeoff and landing, unlocked to turn.
+- **Full, it is another aircraft:** slow to climb, and it stalls 17 kt sooner than at 10,000 lb.
+- **Steep turns are the danger.** Players report sudden stalls and spins below 80 kt. Turn wide, with speed.
+- **You sit high and alone.** One lever for power, one for the propeller, one for the fuel.
+- **Key Z** in the simulator shows the commands for spraying and dropping.
+
+# Cold start {start1}
+The switch names come from the maker's training course for other Air Tractors.
+1. **Parking brake: set**
+1. **Power lever: idle**
+1. **Propeller lever: FEATHER**
+1. **Start control (condition) lever: CUT-OFF**
+1. **Battery: ON** || It empties quickly. Do not wait long.
+1. **Fuel valve: ON**
+1. **Fuel boost pump: ON**
+1. **Start switch: hold**
+1. **Ng 12%: ignition ON**
+1. **Ng about 15%: start control to GROUND IDLE**
+1. **Temperature rises within 10 seconds** || Limit 1,000 C.
+1. **Ng 58-60%: start switch and ignition OFF**
+1. **Generator: ON**
+1. **Propeller lever: forward**
+1. **Avionics switch: ON** || Near the GPS. It needs the generator on.
+
+# Problems starting {nostart}
+- **No heat after 10 seconds:** start control CUT-OFF, stop the starter. Wait 30 seconds and try again. After that wait 5 minutes.
+- **Turns slowly:** battery weak. Players often see well under 24 volts at loading. Use ground power, or **Ctrl + E**.
+- **Screens dark in a career fire mission:** a known fault. Players say **Ctrl + X** helps.
+- **Turns badly on the ground:** unlock the tail wheel. Some players report this as a fault.
+
+# Takeoff and climb {takeoff}
+1. **Start control: FLIGHT** || The fast idle position.
+1. **Propeller lever: fully forward**
+1. **Flaps: 10 degrees when heavy**
+1. **Trim: takeoff position**
+1. **Line up straight. Tail wheel: LOCKED**
+1. **Yoke back, power up slowly** || Right rudder; the nose wants to go left.
+1. **Torque and temperature: below red**
+1. **Let the tail rise by itself**
+1. **Heavy: lift off only above about 95 kt**
+1. **Stay low until 110 kt, then climb**
+1. **Flaps: UP, slowly** || Above 100 kt when heavy.
+1. **After 5 minutes: 3,770 ft-lb or less**
+
+# Spraying and dropping {drop}
+1. **Look at the field or fire from above first** || Wires, trees, hills, way out.
+1. **Speed: 110 kt** || Career missions ask for this. Real pilots often spray at 130 or more.
+1. **Arm the system. Choose how much**
+1. **Straight and level over the target: press the button**
+1. **After a drop: push gently, the nose rises**
+1. **Power up, climb straight ahead first**
+1. **Above 110 kt: turn, 30 degrees or less**
+## In career missions
+- Empty the tank completely, or the drop may not count.
+- Do not stop too early and do not fly extra passes: time counts.
+- Spray and drop buttons can be mixed up with others. Check the bindings.
+> **Engine failure or no climb? Drop everything at once.** It is the best safety tool you have.
+
+# Landing {landing}
+1. **Below 123 kt: flaps 10, then 20, then 30**
+1. **The nose rises with flaps: trim it down**
+1. **Propeller lever: fully forward**
+1. **Tail wheel: LOCKED**
+1. **Final: 81 kt empty, 103 kt full** || See [the table](#power).
+1. **Keep a little power until near the ground**
+1. **Idle, hold it level, touch on the main wheels**
+1. **Yoke slowly back as it slows**
+1. **Steer with small rudder moves. Brakes gently**
+1. **Reverse only on the ground**
+Tail wheel: unlock only when slow, to turn off.
+Not working out? [Go around](#goaround)
+
+# On water {water}
+Only for the version with floats (Fire Boss).
+> **Wheels UP for water.** Wheels down on water turns the aircraft over.
+## Filling the tank
+1. **Gear: UP. Look and check**
+1. **Long water, into the wind**
+1. **Flaps 20. Final as for your weight**
+1. **Touch gently, power idle for a moment**
+1. **Power up: skim at about 60 kt**
+1. **Scoops: down**
+1. **Watch the water amount. Scoops: up**
+1. **Full power, lift off gently above 80 kt**
+## Help
+- Fill only half at first. A full tank may be too heavy to lift off.
+- Players report crashes during filling even at 60 kt. If so, try less water.
+## Landing to stay
+The same, but power idle and yoke back until it stops.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power: full, smoothly. Right rudder**
+1. **Nose only a little up, about 7 degrees**
+1. **Flaps: 20, then slowly up above 100 kt**
+1. **Heavy: drop the load**
+## Engine stops
+1. **Nose down at once**
+1. **Drop the load**
+1. **Propeller lever: FEATHER** || Less drag, longer glide.
+1. **100 kt when heavy, 85-90 when empty**
+1. **Land ahead, into the wind. Flaps late**
+1. **Before you touch: fuel valve OFF, battery OFF**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Power: idle for one minute**
+1. **Avionics: OFF**
+1. **Propeller lever: FEATHER**
+1. **Start control: CUT-OFF**
+1. **Boost pump, generator, lights: OFF**
+1. **Fuel valve: OFF. Battery: OFF**
+
+# Yoke set-up {yoke}
+- **Action button: spray or drop** - on the hand that does not hold the power lever
+- **Tail wheel lock**
+- **Flaps up and down. Elevator trim**
+- **Scoops up and down, gear** for the float version
+- **Levers:** power, propeller, condition
+- **Rudder pedals** or a twist axis: needed for this aircraft
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine starts when following the list exactly
+- [ ] Names of the fuel lever positions: ____
+- [ ] Red marks: torque ____, temperature ____
+- [ ] Is the speed gauge in knots or mph?
+- [ ] Lift-off speed empty ____ and full ____
+- [ ] Final speeds from the table feel right
+- [ ] Tail wheel lock works
+- [ ] Float version: scoops work at about 60 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, engines, weights:** EASA type certificate data sheet EASA.IM.A.274, AT-802. Corrected speeds, changed from mph where needed.
+- **Stall speeds 91 and 79 kt:** Air Tractor's published figures.
+- **Start, tail wheel, go-around, shutdown:** Air Tractor pilot training course for the AT-402, 502 and 602. Those are smaller models.
+- **Missions, battery, faults, filling at 60 kt:** the official simulator forum, players' posts.
+## Where sources differ
+- **Maximum when heavy:** 145 or 147 kt by serial number. I used 145.
+- **Speed while spraying:** 110 kt in missions, 130 in real life.
+## My own additions
+Stall and final speeds below 16,000 lb, all lift-off and turn speeds, 100 and 85-90 kt glide, water steps, flaps in steps, yoke set-up.
+## Not confirmed
+- Which engine the simulator's aircraft has.
+- Lift-off, climb and best glide speeds of the AT-802: not found.
+- Real start steps of the AT-802 itself: not found.

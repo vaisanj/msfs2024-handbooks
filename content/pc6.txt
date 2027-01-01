@@ -1,0 +1,197 @@
+title: Pilatus PC-6 B2 Porter
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-pc6
+short: PC-6 Porter
+tags: tail, flaps, turbine, stick
+
+# Basics {basics}
+@speeds
+Lift off | 45-50 kt
+Climb after takeoff | 69 kt
+Normal climb, flaps up | 77-80 kt
+Approach, flaps up | 70 kt
+**Final, full flaps** | **60-68 kt**
+Go-around | 65 kt
+Best glide, engine failed | 70-75 kt
+@end
+## Limits
+@speeds
+**Flaps: maximum speed** | **82 kt**
+Landing gear | fixed, no limit
+Cruise, up to 5,000 ft | 115 kt
+Highest normal speed | 118 kt
+Stall, flaps up | 58 kt
+Stall, full flaps | 52 kt
+Engine temperature, takeoff | 725 C
+Engine temperature, climb | 695 C
+Torque, takeoff | 47.3 psi
+@end
+From guides to other PC-6 versions. See [Sources](#sources).
+
+# Engine and limits {power}
+A single turbine engine (PT6A) in front of a big, simple aircraft. It is famous for short mountain runways.
+@speeds
+Engine speed (NG), maximum | 101.5%
+Propeller speed, maximum | 2,000 RPM
+ITT at idle | below 660 C
+ITT at start, 2 seconds only | 1,090 C
+Starter, longest use | 30 seconds
+Rest before the next try | 1 minute
+Usable fuel | 170 US gal (1,145 lb)
+Crosswind | 15 kt
+@end
+**ITT** is the temperature inside the engine. **Torque** shows how hard it pulls. Stop at whichever limit you reach first.
+## Cruise speed limit with height
+@table
+Height | Maximum
+up to 5,000 ft | 115 kt
+up to 8,000 ft | 110 kt
+up to 12,000 ft | 105 kt
+up to 16,000 ft | 100 kt
+@end
+## Flaps
+Up, TO (28 degrees), LD (38 degrees).
+
+# The levers {panel}
+@table
+Lever | Positions
+Power | forward: power; idle detent; behind it: beta and reverse
+Propeller | forward: fine; back: feather
+Idle control | CUT-OFF, LOW IDLE, HIGH IDLE
+@end
+**Beta** turns the propeller blades flat. It works as a strong brake. Use it below 100 kt only.
+**Feather** turns the blades edge-on, so they stop pulling.
+**Tailwheel lever:** STEER for taxi, LOCK for takeoff and landing.
+> The simulator has a version with a Garmin G950 and one with round gauges. Switch places differ. In the tablet (EFB) checklist, the eye icon shows each switch.
+
+# Cold start 1: power on {start1}
+The steps follow a guide to another maker's PC-6, so check them against the tablet.
+1. **Doors: closed. Control lock: removed**
+1. **Parking brake: set**
+1. **Power lever: idle detent**
+1. **Idle control lever: CUT-OFF**
+1. **Propeller lever: feather** || In cold weather, below about +10 C, fully forward.
+1. **Starter, ignition, generator, fuel pump, avionics, landing lights: off**
+1. **Battery: on**
+1. **Fuel valve: open** || Check that there is fuel in the tanks.
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Auxiliary fuel pump: on**
+1. **Look around: propeller clear**
+1. **Starter: on** || Oil pressure must rise.
+1. **Ignition: on**
+1. **NG at 12% or more: idle control lever to LOW IDLE**
+1. **Watch ITT** || Going towards 1,090 C? Idle control lever back to CUT-OFF at once.
+1. **NG at 46% or more: starter off, ignition off**
+1. **Oil pressure: green**
+Next: [after start](#start3) - Problem? [Will not start](#nostart)
+
+# Cold start 3: after start {start3}
+1. **Propeller lever: fully forward**
+1. **Generator: on** || About 28 volts.
+1. **NG: above 51%**
+1. **Avionics: on**
+1. **Navigation lights and beacon: on**
+1. **Altimeter: set**
+Next: [on the ground](#tail), then [checks](#taxi)
+
+# If it will not start {nostart}
+- **Starter does nothing:** battery on? Voltage good?
+- **NG rises, no fire:** fuel valve open, pump on, ignition on, idle control lever at LOW IDLE, fuel in the tanks?
+- **Very hot start:** lever to CUT-OFF. Let the starter run a little, then wait one minute.
+- **Too slow:** was the lever moved before 12%?
+- Players reported in early versions that a cold start failed or the fuel was zero. Updates fixed part of this. Check the fuel amount in the tablet.
+> With one other PC-6 add-on, Ctrl+E gives a hot start. If you use Ctrl+E as a last resort, watch the temperature.
+
+@include sport-tail.txt
+
+# Checks before takeoff {taxi}
+1. **Tailwheel: STEER while you taxi** || The wheel turns 25 degrees to each side. Your view to the right is poor, so weave.
+1. **Speed on the ground: control it with a little beta**
+## At the runway
+1. **Tail trim: green mark. Roll trim: 0**
+1. **Rudder trim: 7 degrees right**
+1. **Flaps: TO (28)**
+1. **Auxiliary fuel pump: on**
+1. **Propeller lever: forward**
+1. **Idle control lever: HIGH IDLE**
+1. **Tailwheel: LOCK** || Roll straight a little first. Some players could not find this lever in early versions.
+
+# Takeoff and climb {takeoff}
+1. **Power lever: forward smoothly** || Up to 47.3 psi torque or 725 C. Use right pedal.
+1. **Lift the tail only a little**
+1. **45-50 kt: it lifts off**
+1. **Climb at 69 kt**
+1. **Flaps: up at a safe height** || Before 82 kt.
+1. **Climb at 77-80 kt** || Below 695 C.
+1. **Auxiliary fuel pump: off**
+For the steepest climb, hold 56 kt with flaps at TO. This is close to the stall, so use it only when needed.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Auxiliary fuel pump: on**
+1. **Ignition: on. Idle control lever: HIGH IDLE**
+1. **Circuit: 100 kt, then slow down** || About 10 psi torque near the runway.
+1. **Below 82 kt: flaps TO**
+1. **Tailwheel: LOCK. Lights: on. Propeller: forward**
+1. **Final: flaps LD, 68 kt at first** || Experienced pilots use 60 kt with 10-12 psi torque.
+1. **Keep the power on until just above the runway**
+1. **Three-point landing. Yoke fully back**
+1. **On the ground: beta, then reverse if needed** || Reverse for no more than 1 minute.
+## Steep descent
+70 kt, flaps TO or LD, and a little beta. No more than 2,000 ft/min down. Add power early to stop the descent.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Yoke: ready to push** || With the trim set for landing, full power lifts the nose strongly.
+1. **Power lever: forward, not all at once**
+1. **Trim: nose down**
+1. **Flaps: TO. Climb at 65 kt**
+1. **Flaps: up at a safe height**
+## Engine failure
+1. **Lower the nose at once. Glide at 70-75 kt**
+1. **Propeller lever: feather**
+1. **Low down: land ahead, with small turns**
+1. **High up: choose a place. Fuel valve open, pump on**
+1. **Restart: lever CUT-OFF, then as on the ground**
+1. **Landing without the engine: flaps LD, 70 kt, slower only near the ground**
+
+# Shutdown {shutdown}
+1. **After the runway: trim green, LOW IDLE, tailwheel STEER, flaps up, ignition off**
+1. **Parking brake: set**
+1. **Wait at idle for 1 minute**
+1. **Avionics: off**
+1. **Generator: off** || Always before feather.
+1. **Propeller lever: feather**
+1. **Idle control lever: CUT-OFF**
+1. **Below 5% NG: fuel pump off**
+1. **Lights and battery: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Cold start works with this order
+- [ ] Names and places of the switches in your version (G950 or round gauges)
+- [ ] Flap positions: 28 and 38?
+- [ ] Is there a tailwheel lock lever?
+- [ ] Torque gauge: psi or ft-lb? Where is the red line?
+- [ ] Flap warning near 82 kt?
+- [ ] Lifts off at 45-50 kt, lands well from 65 kt
+- [ ] Beta and reverse work with your lever
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Start, checks, shutdown, engine limits, stall and climb speeds:** user guide for the Milviz PC-6, an add-on for the 2020 simulator.
+- **Lift off, flap limit, circuit speeds, cruise limits, fuel, crosswind, beta descent:** a Pilatus Porter guide for the 2024 simulator by FlightSimGames, shared on the official forum.
+- **Simulator problems:** player posts and release notes on the official forum.
+> Neither guide is for exactly the aircraft that comes with the simulator. They are for the same real type.
+## Where sources differ
+- **Final approach:** 68 kt in the first guide, 60 kt in the second. Both are shown.
+- **Stall:** 58 kt flaps up and 52 kt full flaps at 2,800 kg in the first; 53 and 46 kt at 5,700 lb on the airspeed indicator in the second. The higher ones are used.
+- **Temperature limit:** 725 C for takeoff in the first, 750 C in the second. The lower is used.
+- **Best glide:** 75 kt and 70 kt.
+## My own additions
+@include sport-add.txt
+## Not confirmed
+- Never-exceed speed. Switch places in the simulator's own PC-6. Whether its limits match these guides.

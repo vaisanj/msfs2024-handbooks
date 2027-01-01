@@ -1,0 +1,242 @@
+title: Boeing C-17 Globemaster III
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c17
+short: C-17
+
+# Basics {basics}
+@speeds
+V1, VR, V2 | not found
+Takeoff nose position | 12 degrees up
+Takeoff flaps | 1/2
+Descent | 310 kt / Mach 0.74
+Fast descent | 320 kt / Mach 0.80
+Below 10,000 ft | 250 kt
+**Final** | **not found, see [speeds](#power)**
+Landing flaps | 3/4 or FULL
+@end
+## Limits
+@speeds
+**Flaps: maximum speed** | **not found**
+**Gear: maximum speed** | **not found**
+Landing lights out: maximum | 250 kt
+Maximum height | 45,000 ft
+Full thrust (MAX) | 5 minutes
+@end
+For descent use the lower of the two speeds.
+
+# Weights, speeds and flying feel {power}
+@speeds
+Maximum takeoff weight | 585,000 lb
+Maximum landing weight, full flaps | 502,100 lb
+Cargo | 170,900 lb
+Fuel, with the extra tank | 245,226 lb
+Low fuel warning | 16,000 lb
+Takeoff run, 585,000 lb | 8,200 ft
+Takeoff run, 395,000 lb | 3,000 ft
+Landing distance | 3,500 ft
+@end
+## How to get speeds
+The flight computer's performance pages do not work yet. The manual says there are no public tables. So this book gives **no** takeoff or landing speeds.
+Your help is the computer: in normal mode it will not let the wing stall. Watch the limits on the speed tape and the flight path mark on the HUD, the glass in front of you.
+## It feels different
+- The flaps blow engine air downward. With much flap, **thrust controls how fast you go down** and **the nose controls the speed**. This is the reverse of most jets.
+- After you let go of the yoke, the aeroplane keeps its attitude. It trims itself.
+- On the speed tape, **higher numbers are lower down**.
+
+# Cold start 1: power on {start1}
+1. **Walk around: engine covers, pitot covers and wheel pins off**
+1. **Parking brake: on**
+1. **Gear handle: DOWN. Engine ignition: OFF**
+1. **ENG SHUT OFF 1 to 4: OFF**
+1. **BATT: ON**
+1. **DC X TIE, AC X TIE and EMERG PWR: AUTO. XFER BUSES: NORM**
+1. **L and R AV BUS: AUTO**
+1. **EXT PWR: on, if available**
+1. **Fire and smoke detection: test**
+1. **EMERG lights: ARM**
+1. **IRU 1, 2, 3, 4: all ON** || The screens stay dark without all four.
+1. **Master caution: reset** || The WAP display shows messages.
+Next: [prepare the cockpit](#start2)
+
+# Cold start 2: prepare {start2}
+1. **HUD, mission computer and screens: on**
+1. **OBIGGS left and right: on** || Protects the fuel tanks.
+1. **Trim air, compartment air flow, windshield defog: on**
+1. **Anti-ice: off. Probe heat: off for now**
+1. **No smoking and seat belts: on**
+1. **Anti-skid: ARM**
+1. **Flight control panel: EFCS** || The normal, computer mode.
+1. **[Flight plan](#msn): fill in**
+1. **Load: on the tablet, or the laptop downstairs** || Check weight and balance.
+## APU, the small engine for power and air
+1. **Fuel pumps of tank 3: ON**
+1. **APU: START, wait for more than 95%**
+1. **APU bleed: on. APU generator: on**
+1. **HYD 2 and HYD 3 AUX pumps: on** || More than 3,000 psi.
+Next: [start the engines](#start3)
+
+# Cold start 3: engines {start3}
+Order: 1, 4, 2, 3.
+1. **NAV lights: on. Anti-collision: on**
+1. **Ignition: A&B** || A is for engines 1 and 2, B for 3 and 4.
+1. **Throttles: IDLE**
+1. **Shutoff valve 1: ON**
+1. **Engine 1: START, watch N2 rise**
+1. **Do the same for 4, then 2 and 3**
+## After start
+1. **APU bleed: off. Engine bleeds: all four on**
+1. **Left and right PACK: on** || Air conditioning.
+1. **HYD pumps PRI, SEC, AUX: on, all four systems**
+1. **HYD XFER pump: AUTO**
+1. **APU generator and APU: off. Ground power: off**
+1. **Thrust rating: MAX** || Buttons by the standby engine screen.
+1. **Flaps: full out and in, then 1/2**
+1. **Trims: rudder 0, aileron 0**
+1. **Altimeters: set. Doors: closed**
+Engine will not start? Check the APU bleed, the shutoff valve, and ignition A&B.
+Next: [taxi and takeoff](#takeoff)
+
+# Taxi, takeoff and climb {takeoff}
+1. **Taxi lights: extend, then on** || Two switches.
+1. **Parking brake: off**
+1. **Taxi: 40% N1 at most, few brakes**
+## At the runway
+1. **Flaps: 1/2. Trims: check**
+1. **Probe heat: on. Fuel boost pumps: on**
+1. **Landing lights: extend, then on. Strobe: on**
+## Takeoff
+1. **Hold the brakes**
+1. **Thrust: 1.15 EPR, wait until steady** || EPR is a pressure number that shows thrust.
+1. **Brakes off, thrust to MAX** || Cyan mark on the engine screen.
+1. **Lift the nose to 12 degrees** || No official speed found. Lift gently and let it fly off.
+1. **Climbing: gear UP, lights out**
+1. **Speed growing: flaps up in steps, then UP/RET**
+1. **Landing lights: off and in, before 250 kt**
+1. **After 5 minutes at most: thrust to MCT** || The climb setting.
+1. **[Autopilot](#ap): as you like**
+1. **Transition altitude: standard pressure**
+At 18,000 ft the speed window changes to Mach by itself.
+
+# Descent and landing {landing}
+## On the way down
+1. **Ignition: A&B. Seat belt signs: on**
+1. **Speed: the lower of 310 kt and Mach 0.74**
+1. **Passing 10,000 ft: 250 kt**
+1. **Landing lights: extend below 250 kt, then on**
+1. **Altimeters: local pressure. Thrust rating: MAX**
+## Approach
+1. **ILS: see [autopilot](#ap)**
+1. **Flaps: out in steps** || 0/EXT, 1/2, 3/4, FULL.
+1. **Gear: DOWN, check the lights**
+1. **Spoiler switch: ARM**
+1. **Thrust controls the path, nose controls the speed**
+## Landing
+1. **Normal, flaps 3/4 or FULL** || Flight path mark at 1 to 1.5 degrees down. About 240 ft per minute at touchdown.
+1. **Short field, flaps FULL** || 1.5 to 2 degrees down, about 360 ft per minute. Do not raise the nose much.
+1. **All four reversers**
+1. **70 kt: reverse idle**
+1. **Brake by foot** || There is no autobrake.
+Not working out? [Go around](#goaround)
+
+# Go-around and problems {goaround}
+The simulator manual has no page for this. These are my own general steps.
+## Go-around
+1. **Thrust: MAX**
+1. **Nose up, stop going down**
+1. **Flaps: FULL or 3/4 to 1/2**
+1. **Climbing: gear UP**
+1. **Speed growing: flaps up in steps**
+## One engine fails on takeoff
+The simulator does not make failures itself.
+1. **Early: throttles idle, reverse, brakes**
+1. **In the air: stay straight with the rudder, keep the speed**
+> The four fire handles stop the fuel. You **cannot** undo this. You must restart the flight.
+Glide speed and engine-out speeds: not found.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **Flaps: UP/RET. Spoilers: off**
+1. **Lights: as needed. Probe heat: off**
+1. **Engines near idle for 5 minutes** || 1.05 EPR or less.
+1. **HYD pumps of systems 1 and 4: off**
+1. **APU: START. APU generator: on**
+1. **Fuel pumps 1 and 4: off**
+## At the stand
+1. **Parking brake: on**
+1. **ENG SHUT OFF 1 to 4: OFF**
+1. **Anti-ice: off. HYD pumps: off**
+1. **Lights and signs: off**
+1. **IRU 1 to 4: off. OBIGGS: off**
+1. **EMERG lights: off. XFER buses: off**
+1. **APU and APU generator: off**
+1. **BATT: OFF**
+
+# Flight plan (MSN) {msn}
+The mission computer has two screens and one keyboard for each pilot. Green words on a page do **not** work.
+1. **Turn both screens on** || Knob in the upper right corner.
+1. **Type a letter: see which screen takes it** || FWD AFT changes the screen.
+1. **FLT PLN key: departure and arrival airports**
+1. **DEP ARR key: runway and SID** || SID means departure route.
+1. **DEP ARR: arrival runway, approach and STAR** || STAR means arrival route.
+1. **EXEC**
+1. **MSN key: read the list, close gaps, add points**
+1. **EXEC**
+Autopilot **LNAV** then follows the route.
+- **Direct to a point:** the D-> key.
+- **PROG:** progress of the flight.
+- SimBrief plans are said to work. The tablet and this computer may not be joined yet.
+
+# Autopilot (AFCS) {ap}
+The buttons have **no lights**. Read the mode boxes on the PFD or HUD.
+> After turning a knob, **push it**. The new number works only after the push.
+1. **AP: on** || Needed for all modes.
+1. **ATS: on** || Automatic throttle.
+1. **Speed: turn, push, SPEED HOLD**
+1. **Heading: turn, push, HDG HOLD**
+1. **Or LNAV, with the NAV source at MSN**
+1. **Height: turn, push, ALT HOLD** || It climbs or descends by itself.
+1. **Your own climb rate: SPLIT AXIS**
+VNAV did not work in the first version.
+## ILS
+1. **Runway and approach: in the flight plan, no gaps** || Without this it will not work.
+1. **ILS frequency: on NAV1** || Side panel: NAV, FREQ knob, XFER.
+1. **LNAV to the approach**
+1. **Just before the runway line: APPR** || 30 degrees or less.
+1. **PFD shows APPR, then GLIDESLOPE**
+1. **Watch the speed yourself**
+
+# Yoke set-up {yoke}
+The real aeroplane has a stick. Use small movements.
+- **Autopilot disconnect**
+- **Autothrottle disconnect**
+- **Gear up / down**
+- **Flaps one step** - UP/RET, 0/EXT, 1/2, 3/4, FULL
+- **Spoilers:** only in or out
+- **Throttle:** one lever for all four, or four
+- **Reverse:** "Toggle reverse thrust". It works only on the ground.
+- **Wheel brakes**
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Speed when it lifts off, and weight: ____ kt, ____ lb
+- [ ] A good final speed with FULL flaps, and weight: ____ kt, ____ lb
+- [ ] Red mark on the speed tape with flaps 1/2, 3/4, FULL
+- [ ] Gear speed limit on a cockpit sign: ____ kt
+- [ ] Engines start in the order 1, 4, 2, 3
+- [ ] Knobs need a push after turning
+- [ ] VNAV and performance pages: working after updates?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Everything:** the official C-17 manual for Microsoft Flight Simulator 2024, by Miltech Simulations (November 2024), with its checklists. It describes the first version. Updates may have changed things.
+- The US Air Force's public C-17 procedures book could not be opened.
+## Where sources differ
+- **Maximum without fuel:** the manual says 282,500 lb. With 170,900 lb of cargo this cannot be right. It looks like the empty weight, so I left it out.
+- **Fuel:** the tanks add up to 245,226 lb. I used that.
+- **Before shutdown:** the list says EMERG PWR on. I left this step out because it looks like a mistake.
+## My own additions
+The go-around, engine failure steps, flap retraction advice, start problem line and yoke set-up.
+## Not confirmed
+- Takeoff, final and stall speeds: not found.
+- Flap, gear and maximum speeds: not found.
+- Glide speed: not found.

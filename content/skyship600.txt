@@ -1,0 +1,173 @@
+title: Airship Industries Skyship 600
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-skyship600
+short: Skyship 600
+
+# Basics {basics}
+@speeds
+Cruise | 30-40 kt
+Best distance | 40 kt
+Turns work well | 15-30 kt
+Lift off: manifold pressure | 15-20, thrust 90 degrees up
+Climb away: manifold pressure | 20-30, thrust 45 degrees up
+**Landing** | **as slow as possible, into the wind**
+@end
+## Limits
+@speeds
+**Top speed** | **50 kt**
+Engine speed at top speed | 5,000 RPM
+Engine speed at 30 kt | 3,000 RPM
+**Full power** | **only in an emergency**
+Engines | 2 x 255 hp
+Fuel | 180 US gallons
+Length | 194 ft (59 m)
+@end
+Numbers for manifold pressure come from a player.
+
+# How an airship works {panel}
+It is a soft bag full of helium. Helium is lighter than air and carries nearly all the weight. It does not stall. But it is big, slow, and the wind pushes it.
+## Four things to control
+- **Yoke forward and back:** nose down and up. Works only with speed.
+- **Yoke left and right:** the rudder, not a roll. In the simulator it uses the **rudder axis**.
+- **Engines:** two propellers in rings. You can turn the rings up or down. This is called **vectored thrust**. 90 degrees up lifts you like a helicopter. 0 degrees pushes you forward.
+- **Ballonets:** two air bags inside the helium bag, one in front and one behind. Air is heavier than helium. Less air in front means the nose goes up.
+## The golden rule
+Move a control. **Wait.** Release it earlier than you think. The ship answers after some seconds and then does not want to stop.
+
+# Air valves and dampers {valves}
+## Four air valve levers, at the left
+@table
+Lever | Meaning
+Up | closed
+Middle | AUTO
+Down | open: air goes out
+@end
+- **Front valve open:** the nose rises.
+- **Rear valve open:** the tail rises.
+- Open a valve for a short time. Then back to AUTO.
+## Overhead panel
+- **Dampers: AUTO**
+- **Ballonet fans: ON** for takeoff, slow flight and landing. They blow air into the bags. In fast flight the air from the propellers does it.
+> A player saw that all gauges for the air bags went to zero when one valve was opened. So do not trust the gauges too much.
+
+# Before you fly {load}
+Do this in the tablet, before the flight.
+1. **Centre of gravity: about 45%**
+1. **Load: heavy, not empty** || A light ship climbs away and does not come down.
+1. **Fuel: half is enough for a long flight**
+1. **Wind: less than 10 kt for the first flights**
+## Where to start
+Start at a **runway with engines on**. That is the easy way. At a parking place the ship stands on a mast truck with engines off. Players saw it flip over or fly away there.
+
+# Start the engines {start1}
+Only when the engines are off. This order comes from a player.
+1. **Overhead: master battery ON**
+1. **Both generators: ON**
+1. **Ignition PORT and STBD: ON** || Port means left, starboard (STBD) means right.
+1. **Both fuel pumps: ON. Fuel valves: open**
+1. **Throttles: idle**
+1. **Thrust: 90 degrees up** || Stops the ship from rolling over.
+1. **External power switch: START**
+1. **Start master: PORT. Start switch: to the left**
+1. **Left engine gauges: must move**
+1. **Start master: STBD. Start switch: to the right**
+1. **Right engine gauges: must move**
+1. **Start master: ISOL**
+1. **Dampers: AUTO. Air valves: AUTO. Ballonet fans: ON**
+1. **Lights: on**
+Ctrl+E is normally the automatic start. One player uses it all the time.
+
+# Leave the mast {mast}
+1. **Engines running, thrust 90 degrees up**
+1. **Open the ATC window**
+1. **Ground services: release the mast** || This choice is not in the checklist.
+After the landing you cannot connect to the mast again.
+
+# Takeoff {takeoff}
+1. **Nose into the wind**
+1. **Ballonet fans: ON. Thrust: 90 degrees up**
+1. **Trim: if the nose falls, trim up a lot** || A player needed about +45%.
+1. **Both throttles: manifold pressure 15 to 20**
+1. **It rises. Hold the nose level**
+1. **100 ft: thrust to 45 degrees up**
+1. **Manifold pressure 20 to 30**
+1. **20 to 40 kt: thrust slowly to 0 degrees**
+1. **Climb with the nose a little up**
+If the ship swings: less power, hands still, wait.
+
+# Cruise {cruise}
+1. **30 to 40 kt, thrust 0 degrees**
+1. **Height: about 1,000 to 1,500 ft above the ground**
+1. **Ballonet fans: OFF above about 30 kt, if you like**
+1. **Nose heavy or tail heavy: front or rear valve for a short time**
+1. **Turns: begin long before. Release the yoke before the nose is right**
+Flying into the wind you may nearly stand still. Look at the wind before you choose a direction.
+> A flight that starts in the air begins badly: everything in AUTO, trim at -140%, wheel up. You fall at once. Trim up and add power with thrust up. Better: start on a runway.
+
+# Landing {landing}
+The hardest part. Plan many attempts.
+1. **Land into the wind. Always**
+1. **3 miles before: slow to 20 to 25 kt**
+1. **Ballonet fans: ON. Dampers and valves: AUTO**
+1. **Go down slowly with the nose a little low**
+1. **100 ft: nose level, less power**
+1. **Thrust: turn it up, to 90 degrees**
+1. **Now the throttles control your height** || More power: slower down.
+1. **Touch with the wheel at walking speed**
+1. **Hold it on the ground: little power, thrust 90 degrees up or as needed**
+Too fast or too high? Go around. It costs nothing.
+Reverse thrust did not work for players.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **More power with thrust up**
+1. **20 kt: thrust to 45 degrees, then 0**
+## One engine stops
+You still float. Steer against the turn and fly slowly to an open field.
+## Both engines stop
+1. **Stay calm: you are a free balloon**
+1. **Front and rear valves: keep the ship level**
+1. **Heavy ship: it goes down by itself. Yoke back before the ground**
+## The ship climbs and does not stop
+Nose down with speed, or turn the thrust down and add power. Next time load more weight.
+
+# Shutdown {shutdown}
+1. **On the ground, throttles idle**
+1. **Ignition PORT and STBD: OFF**
+1. **Both fuel pumps: OFF** || The engines stop after a few seconds.
+1. **Lights and generators: OFF**
+1. **Master battery: OFF**
+
+# Yoke set-up {yoke}
+- **Yoke forward and back:** elevator axis.
+- **Yoke left and right:** you must assign it to the **rudder axis**. Make a special profile for this ship.
+- **Two throttles**
+- **Thrust up and thrust down** on two buttons. Look for "thrust vector" in the controls. For one player only the "horizontal" commands worked, not the "vertical" ones.
+- **Trim up and down**
+- **Lower sensitivity** if the ship swings all the time.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Yoke left and right turns the ship
+- [ ] Which thrust commands work: horizontal or vertical?
+- [ ] Trim needed in cruise: ____
+- [ ] Ballonet gauges show real values
+- [ ] Mast release in the ATC window
+- [ ] Cold start works at a parking place
+- [ ] Wheel stays above the ground
+- [ ] Best weight in the tablet: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, engine speed, fuel, size, how the air bags work:** Wikipedia, with numbers from the type papers.
+- **Start, shutdown, power, 45% balance:** a player's list in the official forum, November 2024.
+- **Valves, trim, mast, faults:** other players in the official forum, 2024 and 2025.
+- No official manual was found. Players have asked for one.
+## Where sources differ
+- Propeller rings: some players say "horizontal" commands, others "vertical".
+- Trim: one player calls it useless, another needs +45%.
+- Starting cold: possible for some, a crash for others. It changed with an update in 2025.
+## My own additions
+- The landing method, heights for cruise, wind advice, one or no engine, and the way to stop a climb.
+## Not confirmed
+- Speed for landing, weight limits, highest wind, and if the reported faults are repaired now.

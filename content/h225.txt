@@ -1,0 +1,205 @@
+title: Airbus H225 Super Puma
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-h225
+short: H225
+tags: tailrotor
+var.pedal: right
+var.climb: about 70-80 kt (my suggestion; the real figure was not found)
+var.auto: about 60 kt (a general figure; the real one was not found)
+var.rrpm: 100-103.8%, engines on
+
+# Basics {basics}
+@speeds
+Best climb speed | not found
+Cruise | 141 kt
+Fastest level speed | 149 kt
+Autorotation speed | not found
+Autopilot basic mode | above 50 kt
+Autopilot upper modes | above 30 kt
+Pedal when you add power | right
+@end
+## Limits
+@speeds
+**Never exceed, below 5,000 ft** | **175 kt**
+Above 5,000 ft | less 3 kt per 1,000 ft
+**Never exceed, engines off** | **150 kt**
+Doors open | 150 kt
+Landing light out | 110 kt
+**Landing gear** | **no lower limit**
+Taxi / braking | 40 / 35 kt
+**Rotor, engines on** | **92.9-103.8%**
+**Rotor, engines off** | **83-109.5%**
+@end
+Above 100 kt with engines off: rotor 92.9% or more.
+
+# Power, fuel, weight {power}
+One gauge, the **FLI**, shows the limit you reach first. Its scale goes from 0 to 10. Keep it out of the red.
+@speeds
+Torque, take-off, 5 min, below 45 kt | 100%
+Torque, hover, continuous | 85.4%
+Torque, above 60 kt, continuous | 82.7%
+Torque, one engine, 30 sec / 2 min | 78.4 / 71.9%
+Gas temperature, take-off | 801 C
+Gas temperature, continuous | 754 C
+Gas temperature, start | 780 C; 840 for 2 sec
+Maximum weight | 24,251 lb
+Minimum weight | 15,873 lb
+Fuel | 5,525 lb
+Maximum height (density altitude) | 24,000 ft
+Take-off and landing | up to 7,400 ft
+@end
+Cruise: set the FLI 0.7 below the continuous limit.
+Engine anti-ice: on below +5 C. Flight in known icing is not allowed in the simulator's guide.
+
+# Cold start 1: prepare {start1}
+Players reported trouble when the flight is loaded cold and dark. If the controls do not answer, load it with the engines running.
+1. **Parking brake: ON**
+1. **Overhead cut-out handles: in**
+1. **Ventilation, heating: OFF**
+1. **Engine control switches: STOP, pins removed**
+1. **Engine back-up switches: normal, guards closed**
+1. **Fuel shut-off levers: forward**
+1. **Rotor brake lever: forward** || Released.
+1. **Landing gear lever: DOWN**
+1. **Pitot and windshield heat: OFF**
+Next: [first engine](#start2)
+
+# Cold start 2: first engine {start2}
+1. **Battery switches: ON** || Check 25 volts.
+1. **Warning panel: test**
+1. **Cyclic: centred. Collective: down**
+1. **Doors: closed**
+1. **All booster pumps: ON**
+1. **First engine: FLT** || Below 10 C use IDLE first. The switch itself starts the engine.
+1. **Watch temperature, oil and rotor**
+1. **Screens (MFDs) and AHRS: ON**
+1. **A.PUMP and EMERG SUPPLY HTG: ON**
+Next: [second engine](#start3)
+
+# Cold start 3: second engine {start3}
+1. **Second engine: IDLE**
+1. **Temperatures and pressures: check**
+1. **Second engine: FLT** || Oil must be above 10 C.
+1. **NR ILS: OFF**
+1. **Pitot and windshield heat: ON as needed**
+1. **Avionics, radios, altimeter: set**
+1. **AP2, then AP1: ON** || Basic stabilisation. Keep it on.
+1. **Doors, ground crew, chocks: clear**
+1. **Collective lock: OFF before you move the collective**
+Next: [taxi and take-off](#takeoff)
+
+# Problems starting {nostart}
+- **Engine does not turn:** fuel shut-off lever forward? Booster pumps on? Cut-out handles in?
+- **Collective will not move:** the collective lock is on, or a hardware axis fights the cockpit.
+- **Strong wind:** above 30 kt use the high-wind start with the rotor brake. Above 40 kt do not start.
+- **Start gets too hot:** it stops by itself at 900 C.
+- Try **Ctrl+E**, or start the flight with the engines running.
+
+# Taxi, take-off and climb {takeoff}
+1. **Parking brake: OFF. Nose wheel: UNLOCK**
+1. **Taxi below 40 kt** || Brake only below 35 kt.
+1. **Lined up: nose wheel LOCK**
+1. **Fuel transfer: OFF**
+1. **Collective up slowly, right pedal**
+1. **Hover: read the FLI, check the warnings**
+1. **Cyclic gently forward**
+1. **Climbing: landing gear UP**
+1. **Above 60 kt: power to continuous** || Torque 82.7% or less.
+## Cruise
+1. **FLI 0.7 below the continuous limit**
+1. **Check the fuel every 30 minutes**
+
+# Autopilot {autopilot}
+The helicopter has a four-axis autopilot. AP1 and AP2 give basic stability. The upper modes are on the Flight Control Panel.
+@table
+Knob or key | Push | Turn
+IAS | hold speed | choose speed
+HDG | hold heading | choose heading
+VS | hold vertical speed | choose it
+ALT.A | go to the chosen height | choose height
+ALT | hold this height | -
+CR.HT | hold height over ground | choose it
+@end
+- The **Go Around** button is on the collective.
+- A button on the cyclic disconnects the upper modes.
+- Players have reported that upper modes did not work. Test them high up first.
+
+# Descent and landing {landing}
+## Before landing
+1. **Landing gear: DOWN, 3 green**
+1. **Fuel transfer: OFF**
+1. **Parking brake: as needed** || Off for a running landing.
+## Approach
+1. **Into the wind, slow down early** || It is heavy. It needs space.
+1. **Light warns: gear not down below 60 kt**
+1. **Below 30 kt: less than 300 ft/min**
+1. **Add collective, right pedal ready**
+1. **Hover at 3 to 5 ft, then lower gently**
+1. **After landing: nose wheel UNLOCK to taxi**
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up to take-off power. Right pedal**
+1. **Nose slightly down, gain speed**
+1. **Climbing: landing gear UP**
+## One engine fails
+The FLI has a blue line: this is the power the other engine can give.
+1. **Lower the collective to stay inside the limits**
+1. **Gain or keep speed, about 70-80 kt**
+1. **Land with a shallow approach**
+## Both engines fail
+Collective down at once. Rotor 83-109.5%. Gear down. See [autorotation](#h-danger).
+## Crash landing
+The overhead cut-out handles stop both engines and most electrics. Use them only on or near the ground.
+
+# Shutdown {shutdown}
+1. **Parking brake: ON**
+1. **Cyclic and pedals: centre. Collective lock: ON**
+1. **AP1 and AP2: OFF**
+1. **A.PUMP and EMERG SUPPLY HTG: OFF**
+1. **Avionics, transponder, radar: OFF**
+1. **Booster pumps: OFF**
+1. **Landing light, heating, anti-ice: OFF**
+1. **Engine switches: IDLE for 1 second, then STOP**
+1. **Rotor below 45%: rotor brake**
+1. **Lights: OFF**
+1. **N1 below 5%: battery switches OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Landing gear**
+- **Autopilot disconnect**
+- **Rotor trim** and **trim release**
+- **Look left, right and reset view**
+## Levers
+- Main lever: collective. You need no throttle lever: the engine switches do the work.
+## Watch out
+- Remove all aeroplane throttle bindings. They can disturb the engine switches.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The cold start works with pages 1 to 3
+- [ ] The collective lock can be released
+- [ ] Right pedal is needed (players say the pedals do little)
+- [ ] Upper autopilot modes work
+- [ ] Rotor trim works
+- [ ] A good climb speed: try 70-80 kt and note the climb rate
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Almost everything:** Hype Performance Group H225 User Guide 1.0 for Microsoft Flight Simulator, from the official Aircraft Manuals page.
+- **Cross-check of limits:** EASA type certificate data sheet R.002, issue 18.
+- **Rotor direction:** aerospaceweb.org: French helicopters turn clockwise, so right pedal with power.
+- **Simulator behaviour:** player posts on the official forum.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article.
+## Where sources differ
+The guide calls the last engine switch position both STOP and OFF. I use STOP. The guide gives 11,160 kg as maximum take-off weight on one page and 11,000 kg as the limit on another. I use 11,000 kg (24,251 lb).
+## My own additions
+70-80 kt for climb and one-engine flight, the one-engine steps, landing gear down after a double failure, using Ctrl+E, the button list and the hardware advice.
+## Not confirmed
+- Best climb speed and autorotation speed.
+- The exact never-exceed speed when heavy.

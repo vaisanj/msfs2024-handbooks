@@ -1,0 +1,206 @@
+title: De Havilland Canada CL-415
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-cl415
+short: CL-415
+
+# Basics {basics}
+@speeds
+Take flaps up after takeoff | 100-110 kt
+Steep / fast climb | 110 / 135 kt
+Cruise | 165-175 kt
+**Approach, land or water** | **110 kt**
+Filling water on the lake | 75 kt
+Lift off after filling | 85 kt
+Dropping water | 110 kt
+@end
+## Limits
+@speeds
+**Flaps 10 and 15: maximum** | **138 kt**
+**Flaps 25: maximum** | **119 kt**
+**Landing gear: maximum** | **129 kt**
+**Water doors open: maximum** | **129 kt**
+**Probes down on water: maximum** | **90 kt**
+Maximum speed | 187 kt
+Smallest safe speed, one engine | 84 kt
+Stall speed | 68 kt
+Takeoff torque / after takeoff | 100 / 90%
+Maximum height | 20,000 ft
+@end
+
+# Engine power and weights {power}
+@table
+Phase | Torque | ITT
+Start | - | 950 C, 5 sec
+Takeoff | 100% | 800 C
+After takeoff | 90% | 800 C
+Cruise, tested | 82% | -
+@end
+- **NP** is propeller speed. Maximum 1,210. Do not stay between 500 and 780.
+- **NH** is engine core speed. Maximum 102.7%.
+- The simulator's torque gauge turns yellow above 97% and red above 122%. Stay at 100% or less: players report engine damage.
+@speeds
+Takeoff weight, land | 43,800 lb
+Weight after filling | 47,100 lb
+Water load, about | 13,000 lb
+Highest lake for filling | 8,000 ft
+Highest runway | 10,000 ft
+@end
+Real limit: do not fly in ice. There is **no autopilot**.
+
+# Where things are {panel}
+- **Gear handle**, with a switch beside it: **LAND** or **SEA**. It chooses which gear warning you get. Set it to where you will land.
+- **Probes switch:** lowers the two small pipes that fill the tanks. Two **DN** lights mean down.
+- **Water panel:** how much water is in the tanks, and the doors.
+- **Doors selector:** 1, 2 or 4 doors in one drop.
+- **Arm switch:** ARMED or STBY. The drop button works only when ARMED.
+- **Drop button:** on the yoke.
+- **Condition levers:** FUEL CUTOFF, START/FEATHER, then flight positions.
+
+# Cold start 1: prepare {start1}
+1. **Parking brake: set**
+1. **Batteries: on**
+1. **Power levers: idle**
+1. **Condition levers: FUEL CUTOFF**
+1. **Gear handle: down on land**
+1. **Fuel pumps: on. Low pressure lights go out**
+1. **Ignition: NORM**
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+1. **Start switch: first engine**
+1. **NH 10%: condition lever to START/FEATHER** || Use the mouse if your lever cannot stop there.
+1. **Watch ITT** || Limit 950 C for 5 seconds.
+1. **NH about 46%: the starter stops itself**
+1. **NH about 78%: normal idle**
+1. **Second engine: the same**
+1. **Condition levers: forward** || The propellers now pull.
+1. **Radios, lights, trims: set**
+Keep the **fuel pumps on**. Players report that the engine stops without them.
+## It does not start
+- **NH stays below 10%:** weak battery. Try ground power, or start with engines running.
+- **Low pressure light stays on:** switch that fuel pump off and on.
+- **Propellers do not feather at start:** a known fault. It is not your mistake.
+
+# Takeoff from land {takeoff}
+1. **LAND/SEA switch: LAND**
+1. **Condition levers: fully forward**
+1. **Flaps: 15** || 10 for a long runway.
+1. **Trim: takeoff position**
+1. **Power: 100% torque, smoothly**
+1. **Hold the nose down at first, steer with the nose wheel, then the rudder**
+1. **About 80-85 kt: lift the nose gently**
+1. **Climbing: gear UP**
+1. **100-110 kt: flaps up**
+1. **90% torque or less. Climb at 135-150 kt**
+## Cruise
+1. **82% torque: about 175 kt at 8,500 ft**
+1. **Trim. Fly by hand**
+> In the simulator it may be slower than the real one. Players report this often.
+
+# Landing on a runway {landing}
+1. **LAND/SEA switch: LAND**
+1. **Below 138 kt: flaps 10, then 15**
+1. **Below 129 kt: gear DOWN, and check the lights**
+1. **Below 119 kt: flaps 25**
+1. **Approach: 110 kt, then a little slower near the ground**
+1. **Power slowly to idle. Main wheels first**
+1. **Reverse if needed, then gentle brakes**
+## On water
+1. **LAND/SEA switch: SEA. Gear: UP**
+1. **Flaps 15 or 25, approach 100-110 kt**
+1. **From 20 ft: power idle, raise the nose a little**
+1. **Touch at 70-80 kt. Hold the yoke back until it stops**
+The water must be at least 1.8 m deep.
+Not working out? [Go around](#goaround)
+
+# Filling water on a lake {water}
+> **Gear UP. Switch at SEA.** Wheels down on water turns the aircraft over.
+1. **Choose a long lake, into the wind** || Real total: 1,350 m, with 410 m and 12 seconds on the water.
+1. **Fly over once and look for boats and hills**
+1. **Flaps 15. Approach at 110 kt**
+1. **Probes: down, just before you touch** || Two DN lights.
+1. **Touch gently at 70-80 kt**
+1. **At once: power to 80% torque** || Hold 75 kt, skimming on the water.
+1. **Watch the water amount**
+1. **Nearly full: probes UP**
+1. **Power 90-100%**
+1. **85 kt: lift off gently**
+1. **Flaps up at 100-110 kt**
+## If it will not lift off
+- Fill only to 60%.
+- Probes really up? They drag a lot.
+- Trim a little nose up. Use flaps 15.
+- Not over 100% torque for long.
+
+# Dropping water {drop}
+1. **Arm switch: ARMED**
+1. **Doors: 4 for one big drop, 1 or 2 for a longer line**
+1. **Flaps 15, 110 kt**
+1. **Fly 100-150 ft above the trees**
+1. **Press the drop button just before the fire**
+1. **Push the yoke forward a little** || The aircraft becomes much lighter and rises.
+1. **Power up, climb away, turn gently**
+1. **Arm switch: STBY**
+Plan your way out before the drop: downhill or over the lake.
+> Water doors: 129 kt at most.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power: 100% torque**
+1. **Nose up gently, 95 kt or more**
+1. **Flaps: to 10 or 15, then up at 100-110 kt**
+1. **Gear: UP**
+## One engine fails
+1. **Drop the water at once** || Or use the emergency dump lever, right of the power levers.
+1. **Rudder against the turn**
+1. **Good engine: 100% torque**
+1. **Never below 84 kt. Aim for 110**
+1. **Gear UP, flaps up slowly**
+1. **Dead engine: condition lever to FUEL CUTOFF** || The propeller should turn edge-on by itself.
+1. **Still cannot climb? Land on the lake, gear UP**
+
+# Shutdown {shutdown}
+Exact steps for the simulator were not found. This is the usual order.
+1. **Parking brake: set**
+1. **Power levers: idle for a minute**
+1. **Condition levers: START/FEATHER, then FUEL CUTOFF**
+1. **Fuel pumps: off. Ignition: off**
+1. **Lights and radios: off**
+1. **Batteries: off**
+
+# Yoke set-up {yoke}
+- **Probes up and down**
+- **Water drop**
+- **Flaps up and down. Gear up and down**
+- **Elevator trim** - there is no autopilot
+- **Levers:** power, condition. Check that the condition lever can reach START/FEATHER.
+- **Reverse:** a separate button
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 and 2 exactly
+- [ ] NH reaches 10% on batteries
+- [ ] Name and place of the probes switch: ____
+- [ ] Below which speed the probes can go down: ____
+- [ ] 110 kt approach with flaps 15 works on water
+- [ ] Lifts off full at 85 kt
+- [ ] Drop button works only when ARMED
+- [ ] Gear warning follows the LAND/SEA switch
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits:** EASA type certificate data sheet EASA.IM.A.643, CL-415.
+- **Flying, filling, dropping, start figures:** FlightGlobal test flights, "The superscooper" (2009) and "Fighting fit" (1995).
+- **Gauge colours, water panel:** the simulator's own instrument files.
+- **Start steps, switch positions, tips for filling:** the official simulator forum, players' posts. The least certain part.
+## Where sources differ
+- **Takeoff flaps:** 10 in 1995, 15 in 2009. I used 15.
+- **Approach:** 110 kt in the tests, about 100 with flaps 25 from players.
+- **Filling speed:** 75 kt in the tests. Players quote real pilots saying 80 or more, and say the simulator's action button lowers the probes only at about 60.
+- **Probes limit:** 90 kt, or 80 on older aircraft.
+- **Maximum speed:** 187 kt now, 190 in 1995.
+## My own additions
+Lift-off speed on land (80-85 kt is the water figure), go-around and engine failure order, shutdown, ground power advice, push after the drop, yoke set-up.
+## Not confirmed
+- Shutdown steps and lift-off speed on land: not found.
+- Flaps 40 limit: not found, so it is not used here.

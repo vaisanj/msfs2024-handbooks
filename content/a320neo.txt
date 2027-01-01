@@ -1,0 +1,88 @@
+title: Airbus A320neo
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-a320neo
+short: A320neo
+tags: a32x
+var.taxi: 20 kt
+var.std: The simulator manual says press the pressure knob. Nothing happens? Pull it.
+
+# Basics {basics}
+@speeds
+V1, VR, V2 | from the [tablet](#m-perf)
+Example at 144,000 lb | 144 / 144 / 147 kt
+Flaps 1 after takeoff | at F (example 149)
+Flaps 0 | at S (example 193)
+Below 10,000 ft | 250 kt
+**Final** | **VAPP, from the [MCDU](#m-perf)**
+@end
+## Limits
+@speeds
+**Flaps 1: maximum** | **230 kt**
+**Flaps 1+F: maximum** | **215 kt**
+**Flaps 2: maximum** | **200 kt**
+**Flaps 3: maximum** | **185 kt**
+**Flaps FULL: maximum** | **177 kt**
+**Gear: lower / raise** | **250 / 220 kt**
+**Gear down: maximum** | **280 kt**
+Maximum speed | 350 kt / Mach 0.82
+Maximum height | 39,100 ft
+@end
+Flaps and slats only below 20,000 ft.
+
+# Weights, wind and flaps {power}
+@speeds
+Maximum takeoff weight | 175,197 lb
+Maximum landing weight | 146,068 lb
+Maximum without fuel | 138,470 lb
+Empty, ready to fly | 93,697 lb
+Fuel | 42,000 lb
+Crosswind, takeoff | 35 kt
+Crosswind shown in testing | 38 kt
+Maximum tailwind | 15 kt
+Highest airport | 9,200 ft
+Tyre speed | 195 kt
+@end
+## Automatic landing
+@speeds
+Headwind / crosswind / tailwind | 30 / 15 / 10 kt
+Highest airport | 5,750 ft
+Glide path | 2.5 to 3.25 degrees
+@end
+## Flap lever
+@table
+Lever | Slats | Flaps
+1 in the air | 18 | 0
+1+F on the ground | 18 | 10
+2 | 22 | 15
+3 | 22 | 20
+FULL | 27 | 40
+@end
+Slats are the moving front edge of the wing. With 1+F the flaps come in by themselves at 210 kt.
+## Speed example
+At 65,400 kg (144,182 lb), flaps 1+F, 8 C: V1 144, VR 144, V2 147, F 149, S 193, green dot 215 kt, flex 53. Another landing example in the manual shows VAPP 133 kt with flaps FULL, weight not given.
+
+@include airbus-proc.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine 2 then engine 1 starts with pages 1 to 3
+- [ ] Standard pressure: does the knob need a press or a pull?
+- [ ] SEND TO FMGS puts the speeds into the MCDU
+- [ ] CL, FLX and TOGA click in with your throttle
+- [ ] LVR CLB appears after takeoff
+- [ ] Both autopilots stay on in APPR
+- [ ] VAPP at your usual landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Procedures, MCDU, FCU, weights and limits:** the official A320 manual and quick card for Microsoft Flight Simulator, by iniBuilds (May 2024). Written for the 2020 version, so details may have changed.
+- **Limits cross-checked:** European type certificate EASA.A.064, issue 63, model A320-251N. It agrees on all flap and gear speeds and gives maximum speed and height.
+## Where sources differ
+- **Standard pressure:** this manual says press. The A321, A330 and Beluga manuals by the same maker say pull.
+- **Maximum height:** 39,100 ft, or 39,800 ft with a modification. I used the lower one.
+## My own additions
+The notes on flying by hand, the steps for an engine failure, the yoke set-up, the start problem list and some step order.
+## Not confirmed
+- The simulator's own checklist is locked, so I could not compare it.
+- VAPP by weight: only examples found.
+- Glide speed with both engines out: not found.

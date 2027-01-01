@@ -1,0 +1,203 @@
+title: Cessna 172 Skyhawk (classic)
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c172classic
+short: C172 classic
+var.kapmin: 70
+var.kapmax: 140
+
+# Basics {basics}
+@speeds
+Lift the nose | 55 kt
+Climb after takeoff | 70-80 kt
+Normal climb, flaps up | 75-85 kt
+Best climb rate (sea level) | 74 kt
+Approach, flaps up | 65-75 kt
+**Approach, full flaps** | **60-70 kt**
+Go-around, flaps 20 | 60 kt
+Best glide, engine failed | 68 kt
+@end
+## Limits
+@speeds
+**Flaps 10: maximum** | **110 kt**
+**Flaps 20 and 30: maximum** | **85 kt**
+Landing gear | fixed, no limit
+Rough air / full control movement | 105 kt
+Smooth air only above | 129 kt
+Never exceed | 163 kt
+Stall, flaps up | 48 kt
+Stall, full flaps | 40 kt
+@end
+Indicated airspeed, 2,550 lb. Real-aircraft figures (172S).
+
+# Power and fuel {power}
+This is the Skyhawk with round dials. It flies like the G1000 version.
+@speeds
+Takeoff and climb | full throttle
+Full throttle, standing still | 2,300-2,400 RPM
+Maximum engine speed | 2,700 RPM
+Cruise range | 2,100-2,700 RPM
+Oil pressure limits | 20-115 psi
+Oil temperature, maximum | 245 F
+Crosswind shown in testing | 15 kt
+@end
+## Cruise at standard temperature
+@table
+Height | RPM | True speed | Fuel per hour
+2,000 ft | 2,400 | 110 kt | 9.0 gal
+4,000 ft | 2,500 | 115 kt | 9.5 gal
+6,000 ft | 2,500 | 114 kt | 9.0 gal
+@end
+## Mixture (red knob)
+- Full rich for takeoff and climb below 3,000 ft.
+- Higher, at full throttle: pull it back slowly until RPM is highest.
+- Cruise: lean it. Full rich again before landing.
+There is no carburettor heat: this engine is fuel injected.
+
+# Cold start 1: power on {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Control lock: remove**
+1. **Parking brake: set**
+1. **Lights and equipment: off. AVIONICS MASTER: off** || Avionics must be off while the engine starts.
+1. **Fuel selector: BOTH. Fuel shutoff: pushed in** || Floor, between the seats.
+1. **Throttle: open 1/4 inch**
+1. **Mixture: fully out**
+1. **MASTER switch: on, both halves** || Red switch, lower left.
+1. **Beacon light: on**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+## Cold engine: give it fuel first
+1. **FUEL PUMP: on**
+1. **Mixture: fully in for 3 to 5 seconds, then fully out** || Watch for fuel flow.
+1. **FUEL PUMP: off**
+A warm engine does not need this.
+## Start
+1. **Look around: propeller clear**
+1. **Key: START, release when it fires**
+1. **Mixture: smoothly in as it fires**
+1. **Oil pressure: rising to green** || If not, pull the mixture out.
+1. **Navigation lights: on if needed**
+1. **AVIONICS MASTER: on**
+1. **Flaps: up**
+1. **Altimeter: set**
+1. **Direction gyro: set to the compass** || It drifts. Check it every 15 minutes.
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+# If it will not start {nostart}
+## Propeller does not turn
+- MASTER on? Battery flat?
+- Is a switch on your hardware holding the key at OFF?
+## Turns, but does not fire
+- Fuel selector BOTH, shutoff in, fuel in the tanks?
+- Repeat the fuel pump step.
+## Flooded (too much fuel)
+1. **Fuel pump off, mixture fully out**
+1. **Throttle half to fully open**
+1. **Key: START**
+1. **When it fires: mixture in, throttle quickly back**
+## Last resort
+Ctrl+E is normally the simulator's automatic engine start.
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+## At the runway, parking brake set
+1. **Controls: free and correct**
+1. **Mixture: rich. Fuel: BOTH**
+1. **Throttle: 1,800 RPM**
+1. **Key: R, BOTH, L, BOTH** || Each drop 150 RPM or less, no more than 50 between them.
+1. **Suction gauge: green** || It drives the gyro instruments.
+1. **Throttle: idle check, then 1,000 RPM or less**
+1. **Trim: takeoff mark. Flaps: up or 10**
+1. **Radios, GPS, transponder: set**
+1. **Landing and strobe lights: on**
+1. **Autopilot: off. Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full** || Use right rudder to stay straight.
+1. **55 kt: lift the nose gently**
+1. **Climb at 70-80 kt**
+1. **Flaps: up, if used** || At a safe height, above 60 kt.
+1. **Climb at 75-85 kt, full throttle**
+1. **Above 3,000 ft: lean the mixture**
+1. **Trim**
+Autopilot: not below 800 ft. See [autopilot](#k-ap).
+## Short runway
+Flaps 10. Brakes on, full throttle, brakes off. Climb at 56 kt until clear of obstacles.
+
+# Descent and landing {landing}
+1. **Altimeter and direction gyro: set. Fuel: BOTH**
+1. **Reduce power. Mixture: richer as you descend**
+1. **Before landing: mixture full rich, landing light on**
+## Approach
+1. **Below 110 kt: flaps 10**
+1. **Below 85 kt: flaps 20, then 30**
+1. **Final: 65 kt** || Allowed range with full flaps is 60-70 kt.
+1. **Autopilot: off by 200 ft**
+1. **Throttle: idle as you touch down**
+1. **Main wheels first, then lower the nose gently**
+A flaps-up landing is flown at 65-75 kt. Short runway: 61 kt with flaps 30.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full**
+1. **Flaps: 20 straight away**
+1. **Climb at 60 kt**
+1. **Flaps 10 once clear, then up above 65 kt**
+## Engine failure after takeoff
+1. **Nose down at once: 70 kt, or 65 kt with flaps**
+1. **Land ahead, with only small turns**
+## Engine failure higher up
+1. **Best glide: 68 kt**
+1. **Choose a landing place**
+1. **Fuel: BOTH, shutoff in. Fuel pump on. Mixture rich. Key at BOTH**
+1. **Propeller stopped? Key to START**
+Landing without power: 70 kt flaps up, 65 kt with flaps.
+
+# Shutdown {shutdown}
+1. **Flaps: up. Parking brake: set**
+1. **Lights and equipment: off. Autopilot: off**
+1. **AVIONICS MASTER: off**
+1. **Mixture: fully out** || The engine stops.
+1. **Key: OFF**
+1. **MASTER: off**
+1. **Fuel selector: LEFT or RIGHT** || Remember BOTH before the next start.
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Elevator trim up and down** - most used.
+- **Flaps up and down, one step**
+- **Autopilot disconnect**
+- **Brakes**, if your pedals have none
+- **Look left, right and reset view**
+## Levers, if you have them
+- Black: throttle. Red: mixture. There is no propeller lever.
+## Watch out
+Match hardware to the cockpit before a cold start: mixture back, throttle nearly closed, switches off.
+
+@include gns530.txt
+
+@include kap140.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engine starts when following the cold start pages
+- [ ] GPS is a GNS 530 (and maybe a small GNS 430)
+- [ ] Autopilot is a KAP 140 with a height knob
+- [ ] Flap positions: UP, 10, 20, 30
+- [ ] Speed gauge: white ends at 85, green at 129, red at 163
+- [ ] Direction gyro: does it drift?
+- [ ] Lifts off well at 55 kt
+- [ ] Stable final at 65 kt with full flaps
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, start steps, checks, cruise figures, autopilot:** Cessna 172S handbook for the aircraft with round dials, 2004, with the KAP 140 supplement.
+- **GPS pages:** shared GNS 530 chapter.
+- **Equipment in the simulator:** player posts and flyawaysimulation.com.
+## My own additions
+- 65 kt final target, right rudder, gyro check every 15 minutes, "500" climb example, light order, button list.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Exact GPS and autopilot model, and places of the switches.

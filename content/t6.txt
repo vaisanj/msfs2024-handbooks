@@ -1,0 +1,185 @@
+title: North American T-6 Texan
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-t6
+short: T-6 Texan
+
+# Basics {basics}
+@speeds
+Takeoff | about 80 mph (70 kt)
+Climb | 110 mph (96 kt)
+Enter the circuit | 130 mph (113 kt)
+Turn to final | 110 mph (96 kt)
+**Final approach** | **100 mph (87 kt)**
+Touchdown, three wheels | about 65 mph (56 kt)
+Best glide, gear and flaps up | 100 mph (87 kt)
+@end
+## Limits
+@speeds
+**Landing gear: maximum** | **150 mph (130 kt)**
+**Full flaps: maximum** | **125 mph (109 kt)**
+Never exceed | 240 mph (209 kt)
+Takeoff power, 5 minutes | 36 inches, 2,250 RPM
+Without time limit | 32.5 inches, 2,200 RPM
+Oil temperature: maximum | 95 C
+Stall, flaps up, 5,500 lb | 75 mph (65 kt)
+Stall, gear and flaps down | 63 mph (55 kt)
+@end
+Real T-6G, 1953. Engine at idle for the stall speeds.
+
+# Know the aircraft {power}
+The T-6 taught fighter pilots to fly. It is honest, but on the ground it can swing around if you sleep. The simulator has the version from the Reno Air Races package. I use the real T-6G manual here.
+## Power
+@table
+Use | Manifold pressure | RPM
+Takeoff, 5 minutes at most | 36 inches | 2,250
+Climb in training | 30 inches | 2,000
+Cruise | 17.5-26 inches | 1,600-2,000
+@end
+Less power: throttle first, then propeller. More power: propeller first, then throttle.
+> Players reported that the mixture works only as on or off in the simulator. If you make it lean, the engine can stop. Leave it rich.
+## Engine gauges
+@speeds
+Oil pressure, normal / minimum | 70-90 / 50 psi
+Oil temperature, normal | 60-80 C
+Fuel pressure, normal | 3-4 psi
+Hydraulic pressure, normal | 900-1,150 psi
+@end
+
+# Cockpit {panel}
+- **Left side:** throttle, propeller and mixture levers, fuel selector, landing gear and flap handles, trim wheels.
+- **Floor, left and right of the seat:** the fuel gauges.
+- **Starter:** a foot pedal in the real aircraft. Find the switch with the tooltips.
+- **Canopy:** players could not open it in the simulator.
+The left-side places are from general knowledge of this type. Turn on the cockpit tooltips and check.
+
+# Cold start {start1}
+1. **Parking brake: set. Gear handle: down**
+1. **Controls: free and correct**
+1. **Battery and generator: on**
+1. **Fuel selector: fullest tank** || The simulator's list asks for this.
+1. **Carburettor air: cold**
+1. **Throttle: open about half an inch**
+1. **Mixture: rich**
+1. **Propeller lever: fully back** || This is special. Most aircraft start with it forward.
+1. **Primer: 3 or 4 strokes, or on for 3 to 4 seconds**
+1. **Propeller area: clear**
+1. **Starter: on. After two turns: ignition BOTH** || In the simulator, set BOTH first if it does not fire.
+1. **It runs: 500 to 600 RPM**
+1. **Oil pressure: 40 psi within 30 seconds** || If not, stop the engine.
+1. **Then propeller lever: fully forward**
+1. **Warm up at 1,200 to 1,400 RPM** || The simulator's list waits for about one minute.
+
+# It will not start {nostart}
+- Ignition on BOTH? Battery on?
+- Mixture fully rich? Look at the lever in the cockpit too.
+- Fuel selector on a tank with fuel? A player's engine stopped within minutes for no clear reason. Check the tank first.
+- Hot engine: no primer.
+- Ctrl+E is normally the simulator's automatic start.
+
+# Taxi and checks {taxi}
+1. **Taxi slowly in an S line. Yoke fully back** || The tail wheel then steers with the pedals.
+1. **Sharp turn: slow down, yoke fully forward, one brake**
+## At the runway, into the wind, brakes on, yoke back
+1. **1,600 RPM: propeller lever back and forward** || About 200 RPM drop.
+1. **2,000 RPM: test both magnetos** || No more than 100 RPM drop.
+1. **Idle: about 450 RPM**
+1. **Fuel: fullest tank. Mixture: rich. Propeller: forward**
+1. **Flaps: up** || Normal for takeoff.
+1. **Trim: elevator about neutral, rudder a little right**
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+1. **Line up, roll a little, tail wheel straight**
+1. **Throttle: smoothly to full, about 36 inches**
+1. **Right rudder to stay straight**
+1. **Let the tail rise only a little**
+1. **It flies off at about 80 mph**
+1. **Gear: up** || About 15 seconds.
+1. **Throttle to 30 inches, then propeller to 2,000 RPM**
+1. **Climb at 110 mph**
+## Short runway
+1. **Flaps: about 20 degrees**
+1. **Brakes on, full power, brakes off**
+1. **Lift off at 65 to 75 mph, gear up at once**
+1. **Climb at 80 mph. At 90 mph flaps up slowly**
+
+# Cruise and slow flight {cruise}
+1. **About 26 inches, 1,900 to 2,000 RPM**
+1. **Change the fuel tank from time to time**
+## Stall
+A wing drops, sometimes fast. The warning is a soft, heavy feeling in the controls.
+1. **Yoke forward quickly but not roughly**
+1. **Throttle: smoothly open**
+1. **Hold straight with the rudder**
+1. **Level the wings when the stall has ended**
+Practise above 4,000 ft. In a turn of 45 degrees it already stalls at 89 mph.
+
+# Approach and landing {landing}
+1. **Enter at 800 ft and 130 mph. Fuel: fullest tank**
+1. **Gear: down below 150 mph. Check that it is locked**
+1. **Mixture: rich**
+1. **120 mph: propeller 2,000 RPM**
+1. **Base turn: 110 mph**
+1. **Flaps as you like, below 125 mph** || Crosswind: few or none.
+1. **Final: throttle closed, 100 mph**
+1. **Raise the nose smoothly to the three-point attitude**
+1. **Touch down at about 65 mph, three wheels**
+1. **Yoke: fully back. Feet quick** || The maker warns of a sudden swing, often to the right.
+1. **Brake late and gently**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to 30 inches, 2,000 RPM**
+1. **Gear: up**
+1. **At 90 mph and above 200 ft: flaps up slowly. Trim**
+## Engine fails after takeoff
+1. **Nose down at once**
+1. **Gear: up. Fuel: off**
+1. **Land straight ahead. Never turn back**
+## Higher up
+1. **100 mph, gear and flaps up**
+1. **Fuel: other tank. Mixture: rich. Ignition: BOTH**
+1. **Propeller: forward. Carburettor air: hot if ice is possible**
+1. **No start: propeller fully back** || You glide farther.
+1. **Field sure: flaps, 75 mph. Gear down only on a good field**
+You sink about 900 ft per minute and go nearly 10 ft forward for each foot down.
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **About 1,450 RPM, propeller lever fully back, wait one minute**
+1. **Mixture: fully off (IDLE CUT-OFF)**
+1. **Engine stops: throttle closed, ignition OFF**
+1. **Radio and all electrical switches: off**
+1. **Battery: off. Fuel: off**
+
+# Yoke set-up {yoke}
+- **Throttle, propeller and mixture levers.** If your mixture lever stops the engine in flight, remove it and use a button.
+- **Rudder pedals with left and right brakes**
+- **Elevator and rudder trim**
+- **Gear, flaps**
+- **Starter and primer:** use the mouse.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: mph or knots?
+- [ ] Propeller lever back for the start works
+- [ ] How the starter works: ____
+- [ ] Leaning the mixture stops the engine
+- [ ] Fuel gauges on the floor
+- [ ] Takeoff near 80 mph
+- [ ] Stall near 75 and 63 mph
+- [ ] Gear takes about 15 seconds
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Nearly all numbers and steps:** US Air Force flight handbook AN 01-60FFA-1 for the **T-6G**, August 1953.
+- **Simulator list:** checklist file of the T-6 Reno on this computer. It gives the quarter-open throttle, 3 to 4 seconds of primer, one minute of running, and the fullest tank.
+- **Mixture, fuel gauges, canopy:** posts on the official forum.
+## Where sources differ
+- Throttle for the start: half an inch in the real manual, one quarter open in the simulator's list.
+- Final: 100 mph in the circuit drawing of the manual. For practice with full flaps it uses 90.
+- The simulator's T-6 is a racing model. Its speeds can be different from the T-6G.
+## My own additions
+- The taildragger page, the left-side cockpit places, the yoke page and the "will not start" page.
+## Not confirmed
+- The exact model of the simulator aircraft, its limits, and its switch places.

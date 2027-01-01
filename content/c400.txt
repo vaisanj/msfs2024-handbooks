@@ -1,0 +1,187 @@
+title: Cessna 400 Corvalis TT
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c400
+short: Cessna 400 Corvalis TT
+tags: keysframe, flaps, ap, pump, mix, thrpropmix, stick
+var.glide: 108 kt (96 kt when light, 2,700 lb)
+var.apmin: 95 (my own choice)
+var.apmax: 180 (my own choice)
+var.climb: 110
+var.climbpower: full power or a little less
+var.gapower: Full power, flaps T/O, 82-90 kt
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps T/O | 75 kt
+Steepest climb, sea level | 82 kt
+**Best climb rate** | **110 kt**
+Approach, flaps T/O | 90-95 kt
+**Approach, flaps LANDING** | **85-90 kt**
+Go-around, flaps T/O | 82-90 kt
+Best glide, engine failed | 108 kt
+@end
+## Limits
+@speeds
+**Flaps T/O: maximum** | **127 kt**
+**Flaps LANDING: maximum** | **117 kt**
+Landing gear | fixed, no limit
+Full control movement | 158 kt
+Smooth air only above | 181 kt
+Never exceed | 230 kt
+Stall, flaps up / LANDING | 72 / 59 kt
+Crosswind shown in testing | 23 kt
+@end
+Indicated airspeed, 3,600 lb, below 12,000 ft.
+
+# Power and fuel {power}
+A very fast aircraft with fixed wheels. The 310 hp engine has turbochargers and keeps its power high up.
+@speeds
+Takeoff | full throttle, 2,600 RPM
+**Maximum manifold pressure** | **35.5 in**
+Highest cruise power | 85%
+Oil pressure, normal | 30-60 psi
+Oil temperature, takeoff | 100 F or more
+Cylinder temperature, maximum | 460 F
+TIT, maximum | 1,750 F
+Usable fuel | 102 US gal
+**Largest left-right difference** | **10 US gal**
+Maximum weight, takeoff | 3,600 lb
+Maximum weight, landing | 3,420 lb
+@end
+Manifold pressure is set with the throttle. **TIT** is the gas temperature before the turbocharger. Lean too much and it goes too high.
+## Order of the levers
+- **More power:** mixture, then propeller, then throttle.
+- **Less power:** throttle, then propeller. Lean the mixture last.
+## High up
+- Limits become lower above 12,000 ft. At 25,000 ft, never exceed is only 174 kt.
+- Do not use flaps above 14,000 ft.
+- Above 18,000 ft: VAPOR SUPPRESSION on, at least 15 in and 2,200 RPM.
+- The cabin has no pressure. The real aircraft carries oxygen.
+## Fuel tanks
+Left or right, never both. **Switch VAPOR SUPPRESSION on before you change tanks**, and off when the engine runs well.
+
+# Cold start {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Parking brake: set**
+1. **Fuel selector: left or right** || Between the front seats.
+1. **Avionics master: off. Crosstie switch: off**
+1. **Mixture: fully forward. Propeller: fully forward**
+1. **VAPOR SUPPRESSION: off**
+1. **Left and right battery switches: on**
+1. **Beacon light: on**
+1. **Throttle: open about 1 inch**
+1. **Primer switch: push for 5 seconds** || Warm engine: 3 seconds.
+1. **Throttle: close, then open 1/4 inch or less**
+1. **Look around: propeller clear**
+1. **Ignition: START, release when it runs**
+1. **Throttle: 900-1,000 RPM**
+1. **Oil pressure: 30-60 psi within 30 seconds** || If not, stop the engine.
+1. **Left and right alternators: on**
+1. **Avionics master: on**
+1. **Altimeters, radios and flight plan: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+## Hot engine
+Mixture fully back, throttle closed. VAPOR SUPPRESSION on for 30 to 60 seconds, then off. Now mixture forward, primer 3 seconds, and start.
+
+# Taxi and checks before takeoff {taxi}
+1. **Flaps: T/O, then up** || Tests the flaps.
+1. **Parking brake: off. Test the brakes**
+## At the runway, parking brake set
+1. **Controls: free and correct. Trim: takeoff**
+1. **Fuel selector: fuller tank**
+1. **Oil temperature: 100 F or more**
+1. **Throttle: 1,700 RPM**
+1. **Ignition: L, then R, then both** || Each drop 25 to 150 RPM.
+1. **Propeller lever: back and forward 2 or 3 times**
+1. **Throttle: idle, then about 1,000 RPM**
+1. **Flaps: T/O** || 12 degrees.
+1. **Speed brakes: down**
+1. **BACKUP FUEL PUMP: armed**
+1. **Doors: closed. Autopilot: off**
+1. **Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Mixture: fully forward**
+1. **Throttle: slowly to full, 2,600 RPM** || Watch the manifold pressure: 35.5 inches at most.
+1. **75 kt: lift the nose**
+1. **Speed up to 110 kt**
+1. **400 ft above the ground and 95 kt or more: flaps up**
+1. **Climb at 110 kt** || 115 kt or more cools better and you see more.
+1. **Mixture: stay rich above 85% power**
+## Level
+1. **Throttle, then propeller: 85% power or less**
+1. **BACKUP FUEL PUMP: off**
+1. **Mixture: lean slowly, TIT below 1,750 F**
+1. **Every now and then: change tanks** || Keep the difference below 10 gallons.
+
+# Descent and landing {landing}
+Start down early. This aircraft does not slow down easily.
+1. **Altimeter: set**
+1. **Reduce power slowly. Mixture: as needed**
+1. **Need to go down fast? Speed brakes up, 2,400 RPM, about 25 inches, 165 kt**
+## Approach
+1. **Speed brakes: down**
+1. **Mixture: fully forward. Fuel selector: fuller tank**
+1. **BACKUP FUEL PUMP: off**
+1. **Below 127 kt: flaps T/O, then 90-95 kt**
+1. **Propeller: fully forward**
+1. **Autopilot: off**
+1. **Below 117 kt: flaps LANDING**
+1. **Final: 85-90 kt**
+1. **Throttle: slowly to idle. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full, 2,600 RPM**
+1. **Speed brakes: down**
+1. **Flaps: T/O**
+1. **82 kt, then 90 kt**
+1. **BACKUP FUEL PUMP: armed**
+1. **400 ft above the ground and 95 kt or more: flaps up**
+@include sport-engfail.txt
+After takeoff with flaps T/O, 95 kt was quoted from the real manual.
+
+# Shutdown {shutdown}
+1. **After landing: flaps up, speed brakes down**
+1. **Parking brake: set**
+1. **Throttle: 900 RPM for 5 minutes** || Cools the turbochargers. Taxi time counts.
+1. **Avionics master: off. Equipment: off**
+1. **Mixture: fully back** || The engine stops.
+1. **Battery and alternator switches: off**
+1. **Ignition: OFF. Lights: off**
+
+@include sport-yoke.txt
+Speed brakes also deserve a button.
+
+@include g1000.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engine starts when following the cold start page
+- [ ] Primer, VAPOR SUPPRESSION and BACKUP FUEL PUMP switches work
+- [ ] Speed brakes fitted?
+- [ ] Full throttle stays at 35.5 inches or less
+- [ ] Flap positions: UP, T/O (12), LANDING (40)
+- [ ] Speed tape: white ends at 117, green at 181, red at 230
+- [ ] Autopilot keys beside the right screen
+- [ ] Lifts off well at 75 kt
+- [ ] Stable final at 85-90 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits and glide:** Columbia 400 flight manual (the same aircraft under its first name), seen on a manual website. Manoeuvring, flap and cruise limits, weights and fuel also match the European type certificate for the LC41-550FG.
+- **Start, checks, power rules, crosswind and other steps:** handbook for a **simulator model** of the Cessna 400 (X-Plane). It follows the real manual closely, but it is not official.
+- **Autopilot keys:** Garmin G1000 guide for the Cessna 350/400.
+- **95 kt after an engine failure:** seen only as a quote from the real manual in an accident file.
+## Where sources differ
+- **Go-around:** the steps say 82 kt, the speed table says 90 kt with flaps T/O.
+## My own additions
+- "Every now and then: change tanks", autopilot speed range, and the exact moment for flaps on the approach.
+## Not confirmed
+- That the simulator uses exactly these speeds and has every switch named here.
+- Cruise speed and fuel use: the tables could not be read, so they are left out.
+- Players report several faults in this aircraft.

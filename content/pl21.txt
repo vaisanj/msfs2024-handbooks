@@ -1,0 +1,120 @@
+# Screens and panels {g-screens}
+- **PFD**, outer screens: speed, attitude, altitude, compass.
+- **MFD**, centre screens: engine gauges, map, messages.
+- **DCP**, panel above the PFD: altimeter, map range, guidance source.
+- **CCP**, lower panel: what the MFD shows.
+- **FGP**, the autopilot panel.
+- **FMS**, the keypad computer: flight plan, radios, speeds.
+## The FMS keypad
+What you type appears on the bottom line, the **scratchpad**. Then press the key beside the line where it belongs.
+- **Left keys** are called L1-L6 in this book, **right keys** R1-R6.
+- Changes wait as **MOD** until you press **EXEC**.
+- **CLR DEL** clears typing. Press it, then a line key, to delete that line.
+- **NEXT / PREV** turns pages.
+Tasks: [flight plan](#g-fpl) - [speeds](#g-perf) - [radios](#g-com) - [autopilot](#g-ap) - [approach](#g-ils)
+
+# FMS: flight plan {g-fpl}
+## Position first
+1. **POS INIT page** || The FMS asks for it after power-up.
+1. **R4** || Copies the GPS position. COMPLETED appears.
+## Route
+1. **FPLN key**
+1. **Type the departure airport, press the key beside ORIGIN**
+1. **Type the destination, press the key beside DEST**
+1. **DEP ARR key: choose runway and departure**
+1. **FPLN page 2: waypoints go in on the right** || For an airway: type it on the left first, then its exit on the right.
+1. **EXEC**
+1. **LEGS key: check every point and height**
+Add the arrival and approach after the route, also with DEP ARR.
+## Gaps
+A row of boxes is a break in the route. Press the key beside the next waypoint to copy it, then press the key beside the boxes, then EXEC.
+
+# FMS: direct-to and holds {g-dto}
+1. **LEGS key**
+1. **Press the left key beside the waypoint** || It copies to the scratchpad.
+1. **Press L2** || The line you are flying to now.
+1. **EXEC**
+Or press **DIR** and choose from the list, then EXEC. DIR also has **NEAREST APTS**.
+## Hold
+1. **IDX, then HOLD**
+1. **Copy the waypoint, press L6**
+1. **Check course and turn direction, EXEC**
+1. **To leave: LEGS, EXIT HOLD**
+
+# FMS: takeoff and landing speeds {g-perf}
+The FMS works out the speeds, but only from what you type in.
+## Weights
+1. **PERF key, PERF INIT**
+1. **Passengers, cargo and cruise height** || Count the pilots as passengers.
+1. **Check GWT against the simulator's weight page**
+## Takeoff speeds
+1. **PERF, TAKEOFF** || The departure runway must be chosen first.
+1. **Type wind, temperature (OAT) and pressure (QNH)**
+1. **NEXT: flaps 15**
+1. **SEND** || V1, VR and V2 appear in magenta on the PFD.
+## Landing speeds
+1. **PERF, APPROACH** || The arrival runway must be chosen first.
+1. **Type wind, temperature and pressure**
+1. **NEXT, then SEND** || VREF, and VAPP = VREF + 7.
+Windy? Add half the headwind plus the gusts to VAPP, 15 kt at most.
+
+# FMS: radios and altimeter {g-com}
+1. **TUN key**
+1. **Type the frequency** || Shorthand works: 2485 for 124.850.
+1. **Press the key beside COM1** || The old one moves to RECALL.
+1. **Transponder: type four digits, press the key beside ATC1**
+1. **TCAS MODE: TA/RA before takeoff** || This turns the transponder on.
+7000 is the usual visual-flight code in Europe, 1200 in the USA.
+## Altimeter
+1. **BARO knob on the panel above the PFD** || Press it for standard, 1013 / 29.92.
+For hPa: PFD MENU, CONFIG, PRESSURE.
+
+# Autopilot: the idea {g-ap}
+Choose one mode for **direction** and one for **height**. The strip at the top of the PFD shows what is active and what is waiting.
+@table
+Key | What it does
+AP | autopilot on or off
+YD | yaw damper; comes on with AP
+HDG | follow the selected heading
+NAV | follow the FMS, or the radio shown
+APPR | fly an approach, including descent
+ALT | hold height
+VS | climb or descend at a set rate
+FLC | climb or descend at a set speed
+VNAV | obey the heights in the plan
+@end
+## Limits
+- On from 300 ft after takeoff. Off by 200 ft on approach.
+- Yaw damper off before touchdown.
+- There is **no automatic thrust**. You set the power.
+
+# Autopilot: climb, cruise, descend {g-apuse}
+## Climb
+1. **ALT knob: target height** || Always do this first.
+1. **HDG or NAV**
+1. **FLC, SPEED knob: 240 kt** || Changes to Mach 0.64 by itself near 30,000 ft.
+1. **AP: from about 200 kt**
+## Descent
+Start roughly 3 miles out for every 1,000 ft to lose.
+1. **ALT knob: new lower height**
+1. **VS: about 5 times your ground speed** || At 450 kt: -2,250.
+1. **Reduce thrust**
+1. **250 kt or less by 10,000 ft. 260 is the limit below 8,000 ft**
+## With VNAV
+1. **Arrival heights are in LEGS**
+1. **ALT knob: the lowest cleared height**
+1. **VNAV on** || PATH appears as waiting, then active at the green TOD mark.
+1. **Reduce thrust when it starts down**
+
+# Flying an approach {g-ils}
+1. **Choose it with DEP ARR, then EXEC** || Well before you arrive. Changing it late causes trouble.
+1. **ILS: check the frequency** || IDX, NEXT, ARR DATA. It must match NAV1 on the TUN page.
+1. **Minimums: REFS on the panel above the PFD, BARO**
+1. **200 kt or less, flaps 15**
+1. **ILS: switch the source to LOC1 with the NAV button above the PFD** || GPS approach: stay on FMS1.
+1. **Steer with HDG to join, press APPR**
+1. **Gear down, flaps 35, slow to VAPP** || At most 160 kt by the final approach point.
+1. **GS or GP active: adjust thrust to hold speed**
+1. **Autopilot and yaw damper off by 200 ft**
+## Missed approach
+See [go-around](#goaround). Then source back to FMS1 and press NAV to follow the plan.

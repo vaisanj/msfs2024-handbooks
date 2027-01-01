@@ -1,0 +1,158 @@
+title: Curtiss JN-4 Jenny
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-jn4
+short: JN-4 Jenny
+tags: tail
+
+# Basics {basics}
+@speeds
+Takeoff | full throttle, by feel
+Climb | level flight first, then gentle
+Cruise | 55-65 mph (48-56 kt)
+Cruise engine speed | 1,100 RPM
+Approach engine speed | 1,000-1,100 RPM
+**Touch the ground** | **about 40 mph (35 kt)**
+Stall | about 35 mph (30 kt)
+@end
+## Limits
+@speeds
+Top speed, level | 75 mph (65 kt)
+Highest altitude | 6,000 ft
+Highest weight | 1,920 lb
+Fuel | 20 US gallons
+Distance | 135 miles
+**Brakes** | **none**
+**Flaps and gear lever** | **none**
+@end
+Best climb, glide and never-exceed speeds were not found.
+
+# Know the aircraft {panel}
+An American training aircraft of the First World War. Two wings, two open seats, and a weak engine. You sit in the **rear seat**. It climbs only 200 to 250 ft per minute.
+## There is no speed gauge in the cockpit
+A phone stands behind the stick. It has a radio page and a compass page. **The compass page shows your speed.** Click the small holder on the right side of the cockpit to hide or show the phone.
+## What is where
+- **Engine side:** throttle, mixture and choke lever, fuel cut-off ring, fuel valve.
+- **Ignition:** one magneto lever and two small switches, left and right. The maker calls the switches "breakers".
+- **Rear panel:** engine speed, oil pressure, cooling water temperature, and an altitude ring.
+- **Front panel:** fuel gauge.
+
+# Cold start 1: before you begin {start1}
+1. **Engine covers: on**
+1. **Stick and pedals: move freely**
+1. **Fuel valve: OPEN**
+1. **Fuel cut-off ring: IN**
+1. **Magneto lever: forward**
+1. **Both magneto switches: IN**
+1. **Mixture and choke lever: fully OUT**
+1. **Throttle: open a very little** || The simulator's manual says about half an inch.
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Nobody near the propeller**
+1. **Click the propeller** || The helper throws it by hand. Repeat if it does not start.
+1. **Oil pressure: must rise**
+1. **Let it run slowly and get warm**
+1. **Mixture and choke lever: push in slowly if the engine runs badly** || My advice. The manual gives no step for this.
+1. **Panel light: as you like**
+
+# It will not start {nostart}
+- Go through the six controls on [the page before](#start1) once more. One wrong position is enough to stop it.
+- Is a throttle or mixture lever on your desk moving the cockpit lever?
+- Throttle too far open? Close it nearly all the way.
+- Is there fuel? See the gauge in the front cockpit.
+- A player reported that the engine is off when a flight starts in the air. Start on the ground.
+- Ctrl+E is normally the automatic start.
+
+# Taxi {taxi}
+1. **Throttle: a little forward, then back at once**
+1. **Steer with the rudder** || The real aircraft was pushed by hand. The makers added steering for you.
+1. **Go very slowly** || No brakes. Only the tail skid slows you down.
+1. **Turn left and right to see ahead**
+1. **Stop far before other aircraft: throttle closed, stick back**
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+Always into the wind.
+1. **Stick: a little back**
+1. **Throttle: slowly forward to full**
+1. **Right rudder: it wants to go left**
+1. **Let it run. It flies when it is ready**
+1. **Stay low and nearly level until it is fast** || The old pilots did this. If the engine stopped, they had speed to land.
+1. **Then climb gently**
+1. **First turn: not below 800 ft in the old rules**
+Never pull the nose high. The engine is weak and the aircraft stalls easily.
+
+# Flying {cruise}
+1. **1,100 RPM, 500 to 1,000 ft**
+1. **Small, soft movements**
+1. **Turn with rudder and stick together** || Only the stick is not enough here.
+1. **Shallow turns. Nose down a little before a turn in the climb**
+1. **Look at oil pressure and water temperature often**
+1. **Keep a field in reach** || The real engine stopped often.
+## If it stalls
+Stick forward at once, then gentle rudder against the turn. It needs a lot of height to recover. So never fly slowly near the ground.
+## Trim
+There is no trim wheel in the sources. A player found a built-in trim of about 5% nose up. Set your trim keys once in level flight.
+
+# Landing {landing}
+1. **Look at the wind. Land into it**
+1. **Make a curved approach** || You see the field beside the nose.
+1. **1,000 to 1,100 RPM**
+1. **Nose down. Keep 50 to 55 mph** || My estimate: 1.5 x stall speed.
+1. **Too high? Make small S-turns**
+1. **Over the edge of the field: throttle idle**
+1. **Level off just above the ground**
+1. **Wait. Stick slowly back, touch at about 40 mph**
+1. **On the ground: stick fully back** || The tail skid is your brake.
+1. **Straight with the rudder until you stop**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Full throttle, early** || It climbs very slowly.
+1. **Level flight first, then a gentle climb**
+## Engine stops
+1. **Nose down at once**
+1. **50 to 55 mph on the phone** || My estimate.
+1. **Choose a field into the wind, straight ahead if you are low**
+1. **No steep turns**
+1. **Fuel ring OUT, magneto lever back before you land**
+
+# Shutdown {shutdown}
+1. **Throttle: idle**
+1. **Fuel cut-off ring: OUT**
+1. **Fuel valve: CLOSED**
+1. **Magneto lever: back**
+1. **Both magneto switches: OUT**
+1. **Propeller: must stand still**
+1. **Panel light: off**
+
+# Yoke set-up {yoke}
+- **Throttle lever:** your most important lever. Use the first part carefully.
+- **Rudder pedals.** Without pedals, twist your stick, or turn on the rudder help in the assistance options.
+- **Do not use a mixture lever** until you have started once with the mouse.
+- **A view button** for the phone with the speed.
+- **Camera left and right** to look around the nose.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Phone shows the speed: mph or knots?
+- [ ] Start works with these positions
+- [ ] Mixture and choke lever after the start: ____
+- [ ] Speed when it flies by itself: ____
+- [ ] Stall near 35 mph
+- [ ] Good glide speed: ____
+- [ ] It falls into turns by itself (a player said so)
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **The simulator's own JN-4 guide:** controls, start, taxi, takeoff, cruise, landing, shutdown, weight, fuel, altitude, no brakes.
+- **"How to fly the Jenny", old flying instructions on airminded.net:** right rudder, speed before height, first turn at 800 ft, S-turns.
+- **Plane & Pilot magazine:** top speed 75, cruise 65, stall 35 mph, climb 250 ft per minute.
+- **EAA museum:** landing about 40 mph, climb 200 ft per minute, hard to recover from a stall.
+- **Official forum:** engine off in the air, built-in trim.
+## Where sources differ
+- Cruise: 55 mph in the simulator guide, 65 mph in the magazine.
+## My own additions
+- Approach and glide speed of 50 to 55 mph, the taildragger page, the yoke page, stall recovery words.
+## Not confirmed
+- Lift-off, climb, glide and never-exceed speeds. Limits for oil and water.

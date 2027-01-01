@@ -1,0 +1,153 @@
+title: Cessna T207
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c207
+short: Cessna T207
+tags: flaps, ap, pump, mix, thrpropmix
+var.glide: not found; about 80 kt is a safe start
+
+# Basics {basics}
+@speeds
+Lift the nose | not found
+Climb | not found
+Cruise, 75% power | 143 kt true
+Cruise, 65% power | 138 kt true
+**Approach, full flaps** | **not found; try about 75 kt**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps to 10: maximum** | **140 kt**
+**Flaps 10 to 30: maximum** | **105 kt**
+Landing gear | fixed, no limit
+Full control movement | 130 kt
+Smooth air only above | 148 kt
+Never exceed | 182 kt
+Stall, full flaps | 58 kt
+Maximum weight | 3,800 lb
+@end
+75 kt is my estimate: 1.3 times the stall speed. Limits: T207A, 1979 and later.
+
+# The aircraft, power and fuel {power}
+A long single-engine Cessna for seven or eight people or freight. The T means that the engine has a turbocharger, which keeps its power at height.
+@speeds
+Engine | Continental TSIO-520, 300 hp
+Empty weight | 2,172 lb
+Usable fuel, standard | 2 x 29 US gal
+Usable fuel, long range | 2 x 38.5 US gal
+Fuel use, 75% power | 15.8 US gal an hour
+Fuel use, 65% power | 13.7 US gal an hour
+Climb | 810 ft/min
+Takeoff roll | 1,100 ft
+Landing roll | 765 ft
+@end
+- Throttle, propeller and mixture controls.
+- **Fuel selector: Left or Right.** There is no Both position. Change tanks during the flight.
+- An electric (auxiliary) fuel pump helps the engine pump.
+> Turbocharged engine: move the throttle slowly and watch the manifold pressure. Do not pass the red line. T207A limits: 36.5 inches at 2,700 RPM for 5 minutes, then 35 inches at 2,600 RPM.
+
+# Cold start {start1}
+No start list for this aircraft was found. The order is the usual one for a fuel-injected Continental. The checklist in the simulator's tablet (EFB) decides.
+1. **Parking brake: set**
+1. **Seats and doors: closed and locked**
+1. **Fuel selector: fuller tank**
+1. **Avionics and autopilot: off**
+1. **Propeller: fully forward**
+1. **Throttle: open a little**
+1. **Mixture: fully forward**
+1. **Master switch: on**
+1. **Fuel pump: on until fuel flow shows, then off** || This puts fuel in the engine.
+1. **Look around: propeller clear**
+1. **Key: START until it fires**
+1. **Throttle: about 1,000 RPM. Oil pressure: rising**
+1. **Avionics: on. Altimeter: set**
+Next: [taxi](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi and checks before takeoff {taxi}
+It has a nose wheel. Players say that it slides on the ground, so go slowly in turns.
+1. **Parking brake: off. Walking pace**
+## At the runway, brakes on
+1. **Controls: free and correct**
+1. **Magnetos: try each one, then both**
+1. **Propeller: back and forward once, then forward**
+1. **Mixture: forward. Fuel: fuller tank**
+1. **Flaps: 10**
+1. **Trim: takeoff position**
+1. **Autopilot: off**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: slowly to takeoff power** || Stop at the red line of the manifold pressure gauge.
+1. **Lift the nose gently and let it fly off** || The speed was not found. Expect it a little above the stall: 65-70 kt.
+1. **Stay level until about 80 kt, then climb** || My own cautious figure.
+1. **Flaps: up at a safe height**
+1. **Climb faster when you are clear of obstacles: 90-100 kt** || Cools the engine. My own figure.
+1. **Throttle, then propeller: back a little**
+1. **Level: cruise power, then lean the mixture**
+
+# Descent and landing {landing}
+1. **Start down early** || Reduce power slowly: a turbo engine should cool gently.
+1. **Altimeter: set. Fuel: fuller tank**
+1. **Mixture: forward**
+1. **Below 140 kt: flaps 10. Below 105 kt: more flaps, in steps**
+1. **Propeller: forward**
+1. **Final: about 75 kt with full flaps** || My estimate. With less flap, fly faster.
+1. **Autopilot: off before landing**
+1. **Hold the nose up well. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to takeoff power**
+1. **Push the nose down firmly** || With full flaps and landing trim it wants to rise and slow down.
+1. **Flaps: part of the way up at once, the rest later**
+1. **Trim nose down. Climb at about 80 kt**
+> An accident report article on a real T207 describes a go-around that ended in a turn with full flaps still down. Fly straight, reduce flaps, then climb.
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Avionics and lights: off**
+1. **Throttle: idle for a few minutes** || Lets the turbocharger cool.
+1. **Mixture: fully back** || The engine stops.
+1. **Key: OFF**
+1. **Master switch: off**
+1. **Fuel selector: leave on one tank**
+
+@include sport-yoke.txt
+
+# Radio, GPS and autopilot {radios}
+Players list a GNS 530 in the simulator.
+1. **Direct-to button (D with an arrow)**
+1. **Right knob: choose letters** || Small ring changes a letter, large ring moves on.
+1. **ENT twice** || The line appears on the map.
+1. **CDI button: GPS or VLOC** || GPS for the map route, VLOC for a radio beacon or ILS.
+> Players report that the autopilot rolls left and right in heading and navigation mode. If this happens, turn it off and fly by hand. Small heading changes may help.
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] End of the white arc (flap limit): 105 kt?
+- [ ] Red line (never exceed): 182 kt?
+- [ ] Red line of the manifold pressure: 36.5 inches?
+- [ ] Fuel selector: Left and Right only?
+- [ ] Autopilot: does it roll left and right?
+- [ ] Good climb speed: ____
+- [ ] Is 75 kt a good final speed?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Stall, weights, cruise, fuel use, climb, distances:** Plane & Pilot, 1981 Cessna 207 with a 300 hp turbo engine.
+- **Speed and engine limits:** flying411.com, T207A page, which quotes FAA data sheet A16CE. I could not open the data sheet itself.
+- **Fuel system and tank sizes:** AOPA aircraft fact sheet, Cessna 207.
+- **Go-around accident:** AOPA, "Go-around went badly wrong", May 2025.
+- **Equipment and simulator problems:** player posts on the official forum. The aircraft is by Carenado, first made for the 2020 simulator.
+## Where sources differ
+- **Cruise:** 143 kt at 75% (Plane & Pilot), 130 kt low and 150 kt high (AOPA).
+- **Flap limit past 10:** 105 kt from 1979, 100 kt in 1977-78, 96 kt before 1976.
+- **Engine:** TSIO-520-G, -H or -M, and 300 or 310 hp at takeoff, in different lists.
+- **Total fuel:** 61 to 84 US gal, depending on the tanks.
+## My own additions
+- The start order, all speeds marked as mine (75, 80, 65-70, 90-100 kt), flaps 10 for takeoff, turbo cooling advice, and the GNS 530 help, which is from general knowledge.
+@include sport-add.txt
+## Not confirmed
+- **Rotation, climb, approach and glide speeds.** Which model year the simulator has, the official start list, which tanks the simulator has.

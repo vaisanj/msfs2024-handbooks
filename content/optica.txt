@@ -1,0 +1,179 @@
+title: AeroElvira Optica
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-optica
+short: Optica
+tags: flaps, ap, pump, mix, thrmix
+var.glide: 70 kt
+
+# Basics {basics}
+@speeds
+Lift the nose | 55 kt
+Steepest climb | 58 kt
+Best climb rate | 65 kt
+Normal cruise | 100 kt
+**Approach** | **52 kt**
+Best glide, engine failed | 70 kt
+@end
+## Limits
+@speeds
+**Flaps 10: maximum** | **110 kt**
+**Flaps 20 to 50: maximum** | **90 kt**
+Landing gear | fixed, no limit
+Never exceed | 140 kt
+Stall, flaps up | 43 kt
+Stall, full flaps | 38 kt
+Maximum weight | 2,899 lb
+Maximum engine speed | 2,700 RPM
+@end
+From the simulator aircraft's own manual.
+
+# The aircraft, power and fuel {power}
+A three-seat observation aircraft. The cabin is a glass ball in front, and the engine turns a fan inside a ring behind you. It is made for flying slowly and looking down.
+@speeds
+Engine | Lycoming IO-540, 260 hp
+Propeller | 5-blade fan, fixed
+Empty weight | 2,090 lb
+Fuel | 2 x 34 US gal
+Flaps | 0, 10, 20, 30, 40, 50 degrees
+@end
+- There is a throttle and a mixture lever. There is no propeller lever.
+- The engine is fuel injected, so there is no carburettor heat.
+## Balance weights
+@table
+Who is on board | Weights to load
+Pilot alone | nose weights, up to 42 lb
+Pilot and two passengers | tail weights, up to 21 lb on each side
+@end
+Set them in the simulator's tablet (EFB). Do this in career flights too. Lights on the magneto panel show which weights are loaded.
+> Never load nose weights with three people, or tail weights when alone.
+
+# Where things are {panel}
+The manual names these items. It shows their places only in pictures.
+## Main panel
+- **Master battery** and **master generator** switches
+- **Starter** button and **fuel pump** switch
+- Pitot heat; navigation, strobe, landing, taxi and panel lights
+- External power button: brings a power unit when parked
+- Round gauges for flight and engine
+- GNS 530 navigator, KT 76C transponder, KAP 140 autopilot
+## Around the seat
+- **Throttle**, **mixture**, **parking brake** handle
+- **Fuel shutoff valve** and **fuel selector** knob
+- **Flap** switch and position indicator
+- Trim wheels for up-down and for roll
+## Separate panel
+- **Magneto** switch: Off, Right, Left, Both, Start
+- Weight lights and compass
+> **Do not pull the fuel dump handle.** It empties both tanks.
+
+# Cold start 1: power on {start1}
+The manual has no written start list. It sends you to the checklist in the simulator's tablet. **If this page and the tablet differ, follow the tablet.**
+1. **Parking brake: set**
+1. **Balance weights: correct for the people on board**
+1. **Fuel shutoff valve: open**
+1. **Fuel selector: on a tank with fuel**
+1. **Throttle: open a little**
+1. **Mixture: fully back (lean)**
+1. **Master battery: on**
+1. **Strobe lights: on**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Fuel pump: on**
+1. **Mixture: forward for a few seconds, then back** || This puts fuel in the cold engine. Skip it if the engine is warm.
+1. **Look around: fan clear**
+1. **Magneto switch: Both, then start** || Use Start on this switch or the starter button, as the tablet shows.
+1. **When it fires: mixture smoothly forward**
+1. **Throttle: low engine speed**
+1. **Oil pressure: rising**
+1. **Master generator: on** || The low-voltage light goes out.
+1. **Radios: on. Altimeter: set**
+Next: [taxi](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi and checks before takeoff {taxi}
+The Optica has a nose wheel, so you see well and it steers easily.
+1. **Parking brake: off. Taxi light: on**
+1. **Taxi at walking pace**
+## At the runway, parking brake set
+1. **Controls: free and correct**
+1. **Magnetos: try Right and Left, then back to Both** || The engine should run a little slower, but smoothly.
+1. **Mixture: forward. Fuel pump: on**
+1. **Trim: takeoff position**
+1. **Flaps: 10** || My choice. The manual gives no takeoff setting.
+1. **Landing light: on**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full**
+1. **55 kt: lift the nose gently**
+1. **Climb at 65 kt** || 58 kt only to clear obstacles.
+1. **Flaps: up at a safe height**
+1. **Fuel pump: off at a safe height**
+1. **Cruise: about 100 kt**
+## Slow observation flight
+Stay well above the stall: 43 kt with flaps up. Keep turns gentle and fly high enough to recover. With 10 degrees of flap, slow flight is steadier.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel: fuller tank**
+1. **Fuel pump: on. Mixture: forward**
+1. **Below 110 kt: flaps 10**
+1. **Below 90 kt: flaps 20 and more, in steps**
+1. **Final: 52 kt with full flaps** || Fly a little faster with less flap.
+1. **Autopilot: off before landing**
+1. **Throttle: idle near the ground**
+1. **Main wheels first, then the nose wheel**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full**
+1. **Flaps: to 20, then up in steps**
+1. **Climb at 58-65 kt**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Landing and taxi lights: off. Fuel pump: off**
+1. **Radios: off**
+1. **Throttle: idle**
+1. **Mixture: fully back** || The engine stops.
+1. **Magneto switch: Off**
+1. **Strobe lights: off**
+1. **Master generator and battery: off**
+
+@include sport-yoke.txt
+
+# Radios and autopilot {radios}
+The GNS 530 is a radio and GPS map in one. This is only a short help.
+## GNS 530
+1. **Direct-to button (D with an arrow)** || Opens the place window.
+1. **Right knob: choose letters** || Small ring changes a letter, large ring moves on.
+1. **ENT twice** || The line appears on the map.
+1. **CDI button: GPS or VLOC** || GPS for the map route, VLOC for a radio beacon or ILS.
+## KAP 140 autopilot
+1. **Fly steadily and trim first**
+1. **AP: on**
+1. **HDG: follow the heading bug. NAV: follow the route**
+1. **ALT: hold height**
+Turn it off with the red disconnect button. It does not move the throttle.
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] Which control turns the starter: button or magneto switch?
+- [ ] Takeoff flap setting in the tablet
+- [ ] Does the fuel selector have a Both position?
+- [ ] Weight lights agree with the load in the tablet
+- [ ] Climbs at 65 kt and lands well from 52 kt
+- [ ] GNS 530 and autopilot buttons work as described
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, weights, engine, fuel, flaps, names of switches:** Optica manual for the simulator, version 3, by Got Friends, on flightsimulator.com.
+## Where sources differ
+- No differences found. Only one source gave speeds.
+## My own additions
+- Start, check and shutdown order, based on other Lycoming injected engines. Flaps 10 for takeoff. The radio and autopilot page, which is from general knowledge and not from a manual.
+@include sport-add.txt
+## Not confirmed
+- The official start order, oil limits, takeoff flaps, fuel selector positions, crosswind limit, autopilot limits.

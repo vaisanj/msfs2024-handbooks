@@ -1,0 +1,151 @@
+title: CubCrafters XCub
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-xcub
+short: XCub
+tags: tail, flaps, ap, pump, mix, g3xap, thrpropmix, stick
+var.glide: not found; about 64 kt is a safe start
+
+# Basics {basics}
+@speeds
+Lift off | 43 kt
+Steepest climb | 51 kt
+Best climb rate | 64 kt
+Normal cruise | 128 kt true
+**Final, full flaps** | **48 kt**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **70 kt**
+Landing gear | fixed, no limit
+Full control movement | 86 kt
+Smooth air only above | 117 kt
+Never exceed | 142 kt
+Stall, flaps up | 41 kt
+Stall, full flaps | 40 kt
+Crosswind | 11 kt
+Maximum weight | 2,300 lb
+@end
+Real aircraft, 180 hp version (CC19-180).
+
+# The aircraft, power and fuel {power}
+A modern bush plane with a tail wheel and two seats, one behind the other.
+@speeds
+Engine | Lycoming O-360, 180 hp
+Maximum engine speed | 2,700 RPM
+Cruise setting | 25 inches, 2,500 RPM
+Usable fuel | 46 US gal
+Flaps | 0, 16, 33, 46 degrees
+Maximum height | 14,000 ft
+@end
+- Three controls: throttle, propeller and mixture.
+- **Fuel selector:** Left, Right or Off. There is no Both position. Change tanks during the flight, for example every 30 minutes.
+- **Electric fuel pump:** on for takeoff and landing.
+> The flaps move the nose up strongly if you use them at high speed. Pilots prefer to wait for 61 kt (70 mph) or less.
+
+# Where things are {panel}
+From flight reports on the real aircraft:
+- **Fuel selector:** left side of the cockpit
+- **Flap handle:** up by the left wing, near the roof. Three notches.
+- **Trim:** rocker switch on top of the stick
+- **Fuel gauges:** clear tubes on both sides, where the wings join the cabin
+- **Screens:** two Garmin G3X Touch displays
+- **Autopilot:** Garmin GFC 500
+- Small standby instrument for speed, height and attitude
+The simulator has versions with normal wheels, floats and skis.
+
+# Cold start {start1}
+The order follows a player's working cold start. Compare it with the tablet (EFB) checklist.
+1. **Parking brake: set**
+1. **Fuel selector: Left or Right, the fuller tank**
+1. **Propeller: fully forward**
+1. **Mixture: fully forward**
+1. **Battery and alternator: on**
+1. **Fuel pump: on**
+1. **Prime: throttle fully forward, then back to idle**
+1. **Mixture: fully back**
+1. **Look around: propeller clear**
+1. **Key: hold at START with the mouse**
+1. **As it turns and fires: mixture forward**
+1. **Throttle: about 1,000 RPM. Oil pressure: rising**
+1. **Avionics and lights: on. Altimeter: set**
+Next: [on the ground](#tail) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Checks before takeoff {taxi}
+Players say that this aircraft tips onto its nose easily. Be very gentle with the brakes.
+## At the runway, brakes on, yoke back
+1. **Controls: free and correct**
+1. **Magnetos: try each one, then both**
+1. **Propeller: back and forward once** || Engine speed falls, then returns.
+1. **Mixture: forward. Propeller: forward**
+1. **Fuel: fuller tank. Fuel pump: on**
+1. **Trim: takeoff position. Flaps: up or first notch**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full**
+1. **The tail comes up by itself at about 17 kt**
+1. **43 kt: lift off with the tail low**
+1. **Climb at 56-64 kt**
+1. **Flaps: up, before 70 kt**
+1. **Fuel pump: off at a safe height**
+1. **Cruise: throttle 25 inches, propeller 2,500 RPM** || Then lean the mixture slowly.
+> In the simulator, players see less than 2,700 RPM until about 70 kt. This seems to be normal for it.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel: fuller tank. Fuel pump: on**
+1. **Mixture: forward**
+1. **Slow to 61 kt: flaps, one notch at a time**
+1. **Propeller: forward**
+1. **Final: 48 kt with full flaps** || Use 55 kt for your first landings.
+1. **Autopilot: off before landing**
+1. **Close the throttle near the ground. Ease the yoke back**
+1. **Keep straight with the pedals until you stop**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Propeller and mixture: forward**
+1. **Flaps: reduce one notch at a time**
+1. **Climb at 51-64 kt**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Fuel pump and landing lights: off**
+1. **Avionics: off**
+1. **Throttle: idle**
+1. **Mixture: fully back** || The engine stops.
+1. **Key: OFF**
+1. **Alternator and battery: off**
+
+@include sport-yoke.txt
+@include g3x.txt
+
+# Please check in the simulator {check}
+- [ ] The cold start works as written
+- [ ] Fuel selector: Left, Right, Off, and no Both?
+- [ ] Autopilot panel under or beside the screens?
+- [ ] Flap notches: 16, 33, 46
+- [ ] Flap warning above 70 kt?
+- [ ] Yellow arc starts near 117 kt or near 135 kt?
+- [ ] Trim moves the right way. An early error was fixed.
+- [ ] Lands well from 48-55 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, engine, weight, fuel, flaps:** European type certificate data sheet EASA.IM.A.638, issue 3, model CC19-180.
+- **Climb, stall, lift-off, approach, cruise, cockpit places:** AOPA Pilot, "Introducing the XCub", July 2016. Speeds in mph were changed to knots.
+- **Cold start, avionics, simulator problems:** player posts on the official forum.
+- **Screen pages:** Garmin G3X Touch Pilot's Guide, 190-02472-00 revision G.
+## Where sources differ
+- **Smooth-air speed:** 117 kt in the data sheet, 135 kt in the magazine. The lower is used.
+- **Never exceed:** 142 and 145 kt. The lower is used.
+- **Flaps:** 73 and 70 kt. The lower is used.
+## My own additions
+- Changing tanks every 30 minutes, 55 kt for first landings, and 64 kt as a start for the glide.
+@include sport-add.txt
+## Not confirmed
+- Best glide speed, oil limits, takeoff flap setting, autopilot limits, places of switches in the simulator.

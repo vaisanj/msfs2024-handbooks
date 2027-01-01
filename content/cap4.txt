@@ -1,0 +1,122 @@
+title: CAP-4 Paulistinha
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-cap4
+short: CAP-4
+
+# Basics {basics}
+@speeds
+Lift the nose | not found
+Climb | not found, try 60 mph (52 kt)
+Cruise | 87 mph (76 kt)
+**Approach** | **not found, try 60 mph (52 kt)**
+Landing | on three wheels, as slow as possible
+@end
+## Limits
+@speeds
+Top speed, level | 96 mph (84 kt)
+Never exceed | not found
+Stall | not found: measure it
+Flaps | not listed in the sources
+Landing gear | fixed, no limit
+Maximum weight | 1,190 lb
+Maximum height | 13,000 ft
+@end
+60 mph comes from a later, heavier sister type.
+
+# The aircraft {power}
+A light Brazilian trainer from the 1940s with two seats and a tailwheel. Wood propeller with fixed blades.
+@speeds
+Engine | Franklin 4AC, 65 hp
+Climb rate | 610 ft/min
+Range | 310 miles (270 nautical)
+Fuel | 15 US gal
+Empty weight | 705 lb
+@end
+## Measure the stall speed
+1. **Climb to 3,000 ft above the ground**
+1. **Throttle idle, hold the height**
+1. **Note the speed when the nose drops**
+1. **Nose down, then power**
+Your approach speed is this number x 1.3.
+
+# Start {start1}
+No checklist for this aircraft was found. Use the one inside the simulator. For a simple aircraft like this, the general order is:
+1. **Do the walkaround: covers, chocks, ropes off**
+1. **Brakes: hold or set**
+1. **Fuel: ON**
+1. **Carburettor heat: cold**
+1. **Mixture, if it has one: rich**
+1. **Throttle: a little open**
+1. **Magnetos: BOTH**
+1. **Start the engine** || It may have no electric starter. Look for a hand-start click spot at the propeller.
+1. **Oil pressure: must rise**
+1. **Let it warm up**
+If it does not start, press **Ctrl+E**, the simulator's automatic start.
+Next: [take-off](#takeoff)
+
+# Taxi, take-off and climb {takeoff}
+## Taxi
+The nose blocks your view. Turn a little left and right to see ahead. Keep the yoke back.
+## Take-off
+1. **Into the wind, tailwheel straight**
+1. **Throttle: slowly full. Right foot ready**
+1. **The tail gets light: ease the yoke forward** || The tail comes up.
+1. **It feels light: gentle back pressure**
+1. **Climb at about 60 mph**
+1. **Safe height: a little less power**
+Keep your feet moving all the time.
+
+# Descent and landing {landing}
+1. **Carburettor heat: on before you reduce power**
+1. **Approach at about 60 mph**
+1. **Into the wind, throttle idle when sure of the field**
+1. **Level off just above the ground**
+1. **Keep pulling slowly until it sits down** || All three wheels together.
+1. **Yoke fully back. Steer with your feet** || Stay awake: a tailwheel aircraft can spin round on the ground.
+1. **Brake only gently**
+Not good? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go around
+1. **Throttle: full. Right foot**
+1. **Carburettor heat: cold**
+1. **Hold it level until 60 mph, then climb**
+## Engine failure
+1. **Nose down at once: about 60 mph**
+1. **Choose a field ahead, into the wind**
+1. **Fuel on? Magnetos BOTH? Carburettor heat on**
+1. **Land as slowly as you can**
+
+# Shutdown {shutdown}
+1. **Brakes: set**
+1. **Throttle: idle for a minute**
+1. **Mixture cut-off, or magnetos OFF**
+1. **Fuel: OFF**
+1. **Chocks, if the simulator offers them**
+
+# Yoke set-up {yoke}
+- **Throttle axis**, **rudder**, **both brakes**
+- **Elevator trim**
+- **Look left and right**, and a higher seat position
+Make the rudder a little less sensitive in the centre.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The start steps in the simulator's checklist: please write them down
+- [ ] Is there an electric starter?
+- [ ] The stall speed you measured
+- [ ] Coloured marks or a red line on the speed gauge
+- [ ] Is the gauge in mph, km/h or knots?
+- [ ] Are there flaps, mixture and carburettor heat?
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **What it is, engine, cruise, top speed, climb, range, height:** the official Local Legend 20 page.
+- **Weights and fuel:** Wikipedia, CAP-4 Paulistinha.
+- **60 mph:** unofficial study cards (brainscape.com) for the later NE-56 Paulistinha, which has a stronger engine and is heavier. They say climb at 60 mph.
+## My own additions
+The start, taxi, take-off, landing, engine failure and shutdown steps are general advice for a light tailwheel aircraft. Using 60 mph for the approach is also mine.
+## Not confirmed
+- All real take-off, climb, approach and stall speeds, and the never-exceed speed.
+- Every cockpit detail.

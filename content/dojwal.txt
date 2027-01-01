@@ -1,0 +1,157 @@
+title: Dornier Do J Wal
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dojwal
+short: Do J Wal
+
+# Basics {basics}
+@speeds
+Pull the yoke at takeoff | 50 kt (93 km/h)
+Climb | 70-75 kt (130-139 km/h)
+Cruise | 70-81 kt (130-150 km/h)
+Descent | 65 kt (120 km/h)
+**Approach** | **60 kt (111 km/h)**
+Touchdown | below 60 kt, throttles idle
+@end
+## Limits
+@speeds
+**Flaps** | **there are none**
+Landing gear | none, water only
+Maximum, Cabina | 94 kt (174 km/h)
+Maximum, N25 | 92 kt (170 km/h)
+Maximum, Plus Ultra | 90 kt (167 km/h)
+Stall | not found
+Water temperature | below 97 C
+Oil temperature | below 105 C
+Oil pressure | 35-50 psi
+@end
+
+# Versions and power {power}
+One engine pulls and one pushes, on top of the wing. If one stops, the aircraft still flies straight.
+- **Engine 1:** front. **Engine 2:** rear.
+@table
+ | Cabina | Plus Ultra | N25
+Use | Passengers | Long range | North Pole
+Engines | 390 hp | 444 hp | 355 hp
+Fuel, litres | 1,450 | 2,000 or 4,000 | 2,000
+Max height, ft | 10,170 | 14,764 | 12,139
+Battery | yes | no | no
+@end
+## Power for the Cabina
+@table
+ | RPM
+Climb | 1,900
+Cruise | 1,750
+Descent | 1,400
+@end
+A flight of about 200 nautical miles takes about 2 hours and uses about a third of the fuel.
+## Engine cooling
+The engines are cooled by water. Each has a radiator gauge on the panel. Keep it below 97 C.
+
+# Unusual controls {panel}
+- **Two starters:** small cranks on the panel. Hold for 3 seconds. Hide the yoke to reach them (click on it).
+- **Three fuel valves:** one main shut-off, one left (front engine), one right (rear engine).
+- **Trim lever:** beside the throttles.
+- **Buoys:** two switches between the seats put out or bring back a buoy.
+- **Netzausschalter (Cabina):** emergency switch under a cover. It cuts fuel and electricity. Keep the cover closed, with the button pushed in.
+- **Radio compass (Cabina):** set it to MAN and turn the knob for your course, or to VOR to follow a radio station. VOR needs the battery and radio master on.
+- **No lights in the N25 and Plus Ultra:** their gauges glow in the dark. ALT+L gives you a flashlight.
+## The real way to start
+Walk to the left side of the engines on the wing. Open the crank cover and turn the crank slowly clockwise until the engine runs. In real life a mechanic did this by hand.
+
+# Cold start {start1}
+## Before
+1. **Battery: on** || Cabina only.
+1. **Fuel: at least half full** || The manual's advice for its training flight.
+1. **Yoke: hidden**
+## Rear engine first
+1. **Main fuel shut-off: open**
+1. **Right fuel valve: open**
+1. **Mixture, engine 2: fully open**
+1. **Starter 2: hold 3 seconds**
+1. **Oil pressure: above 35 psi**
+## Front engine
+1. **Left fuel valve: open**
+1. **Mixture, engine 1: fully open**
+1. **Starter 1: hold 3 seconds**
+1. **Oil pressure: above 35 psi**
+## It will not start
+- Close the main fuel shut-off and open it again. The manual says this can be needed after an automatic shutdown.
+- Cabina: check the Netzausschalter. Players had trouble with it until an update in late 2025.
+- Ctrl+E starts front, then rear. Sometimes you must do it twice.
+
+# Takeoff from the water {takeoff}
+The boat moves as soon as an engine runs. Keep clear water ahead.
+1. **Turn into the wind, with a long clear run**
+1. **Trim: neutral. Altimeter: set**
+1. **Throttles: both to full**
+1. **Above 50 kt (93 km/h): pull the yoke gently**
+1. **It stays on the water? Move the yoke back and forward** || A small wave helps it to lift off. A heavy boat needs more patience.
+1. **Let the speed rise, then climb at 70-75 kt**
+1. **Power: about 1,900 RPM**
+1. **Climb 300-500 ft per minute** || Not more.
+1. **Water and oil temperature: check**
+General help: [on the water](#water).
+## Cruise
+About 1,750 RPM and 70-81 kt.
+
+# Landing on the water {landing}
+1. **Power: about 1,400 RPM**
+1. **Descend 300-500 ft per minute at 65 kt (120 km/h)** || Stay below 70 kt.
+1. **Altimeter: set**
+1. **Turn into the wind, clear water ahead**
+1. **Final: 60 kt (111 km/h)**
+1. **Just above the water: throttles to idle**
+1. **Pull the nose up slightly and let it settle**
+1. **Yoke back while it slows down**
+1. **Buoy out, or engines off**
+> Without flaps the path is flat. Start your descent early.
+
+# Go-around and engine failure {goaround}
+The manual has no list. These steps are my own.
+## Go-around
+1. **Throttles: full**
+1. **Level until 70 kt, then climb gently**
+## One engine fails
+1. **No strong turn to one side, because both engines are in the middle**
+1. **Other engine: full**
+1. **Hold 65-70 kt** || It may not climb. Losing height slowly is better than losing speed.
+1. **Land on the nearest water**
+1. **Check its fuel valve first** || Left valve is the front engine, right valve is the rear one.
+
+# Shutdown {shutdown}
+1. **Throttles: idle**
+1. **Left and right fuel valves: closed**
+1. **Main fuel shut-off: closed**
+1. **Both mixtures: closed**
+1. **Radio master, then battery: off** || Cabina only.
+Automatic: Shift+Ctrl+E.
+
+# Yoke set-up {yoke}
+- **Two throttles**, or one lever for both.
+- **Trim up and down**
+- **Rudder:** also steers on the water.
+- **Mixture:** fully forward before the start.
+- No flaps, gear, brakes or propeller levers.
+@include boats.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start with the panel cranks
+- [ ] Netzausschalter: engines run with the cover closed
+- [ ] Lifts off a little above 50 kt
+- [ ] Steady at 60 kt on approach
+- [ ] Speed gauge in km/h
+- [ ] Stall speed: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Almost everything:** the simulator's own Do J Wal manual, second version (2023), from flightsimulator.com. Speeds and RPM come from its training flight in the Cabina.
+- **Electrical fault and its repair:** official forum, and update notes of December 2025.
+- The aircraft was rebuilt for 2024 on 30 September 2026, with new water handling. The manual is older.
+## Where sources differ
+- The manual lists the same climb and cruise speeds (70-75 and 70-81 kt) but a data table cruise of 73 kt. Both fit.
+- The real aircraft had no battery. The simulator's Cabina has one.
+## My own additions
+Go-around, engine failure, and water technique pages.
+## Not confirmed
+- Stall speed, and separate speeds for Plus Ultra and N25.

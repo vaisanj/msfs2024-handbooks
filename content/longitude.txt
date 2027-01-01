@@ -1,0 +1,240 @@
+title: Cessna Citation Longitude
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-longitude
+short: Longitude
+var.apmin: your landing speed (VREF)
+var.apmax: 325
+var.aplow: Not below 400 ft after take-off, 1,000 ft en route, or 160 ft on an approach.
+var.climb: your climb speed
+var.climbpower: the throttles at CLB
+var.gapower: TO/GA button, throttles TO
+
+# Basics {basics}
+@speeds
+V1, lift the nose (VR), V2 | from the [PERF page](#perf)
+Example: V1 / VR / V2 | 107 / 113 / 125 kt
+Nose up at VR | 10 degrees
+Flaps up after take-off | V2 + 20 kt
+Below 10,000 ft | 250 kt
+**Final, at least** | **VREF**
+Go-around, flaps up | VAPP + 10 kt
+@end
+## Limits
+@speeds
+**Flaps 1: maximum** | **250 kt**
+**Flaps 2: maximum** | **230 kt**
+**Flaps FULL: maximum** | **180 kt**
+**Landing gear: maximum** | **230 kt**
+Flaps and gear, highest | 18,000 ft
+Maximum at sea level | 290 kt
+Maximum 8,000-29,375 ft | 325 kt
+Maximum above that | Mach 0.84
+Maximum height | 45,000 ft
+@end
+Indicated airspeed. Speeds change with weight.
+
+# Weights and engine {power}
+@speeds
+Maximum on the ramp | 39,700 lb
+Maximum take-off weight | 39,500 lb
+Maximum landing weight | 33,500 lb
+Maximum without fuel | 26,800 lb
+Fuel difference left / right | 500 lb
+Highest airport | 14,000 ft
+Air pressure for a start | 32 PSI or more
+Maximum tailwind for a start | 16 kt
+Heat (ITT) during start | 650 C
+Heat at take-off power | 955 C, 5 minutes
+Heat at climb power | 950 C
+@end
+## The throttles
+Computers control the engines. Push to a stop and they do the rest.
+- **TO:** take-off, go-around.
+- **CLB:** the whole climb.
+- **CRU:** cruise.
+This aircraft also has an [autothrottle](#athr).
+
+# Cold start 1: power on {start1}
+Start at a parking stand and do the walkaround.
+1. **STBY PWR: hold at TEST for 10 seconds, then ON** || Look for the green light.
+1. **EMER LTS: ARM**
+1. **Landing gear handle: DOWN**
+1. **Both BATT: ON** || Check the volts.
+1. **EXT PWR: ON** || Only if AVAIL is lit.
+1. **Parking brake: set**
+1. **Messages on the screen: read them**
+## Start the small engine (APU)
+1. **APU knob: ON** || Green numbers appear within 10 seconds.
+1. **APU knob: START** || Wait for 98-100%.
+1. **APU BLEED: NORM**
+1. **APU GEN: ON**
+1. **EXT PWR: off**
+Next: [prepare and start](#start2)
+
+# Cold start 2: prepare and start {start2}
+## Prepare
+1. **Flight plan** || See [touchscreens](#g-fpl).
+1. **Weight, fuel, take-off speeds** || See [PERF page](#perf).
+1. **Trims: set for take-off**
+1. **Landing height (LDG ELEV): set**
+1. **Autopilot: on, then off** || Tests the disconnect. First flight of the day.
+## Engines, one at a time
+1. **Throttles: IDLE**
+1. **ENGINE RUN/STOP: RUN**
+1. **Air pressure: 32 PSI or more**
+1. **ENGINE STARTER: push**
+1. **Watch the gauges** || Heat must stay under 650 C. Less than 30 seconds.
+1. **Repeat for the other engine**
+Next: [before taxi](#start3)
+
+# Cold start 3: before taxi {start3}
+1. **Controls: free and correct**
+1. **Speedbrakes: test, then in**
+1. **Flaps: as on the take-off page**
+1. **Altimeters: set and compare**
+1. **Engine ice protection: as needed**
+1. **Messages: read them**
+## If an engine will not start
+- **Pressure under 32 PSI?** APU BLEED must be NORM. Wait a few minutes after the APU starts.
+- **RUN/STOP** must show RUN before you push the STARTER.
+- **Hardware throttles:** both fully at idle.
+Next: [take-off](#takeoff)
+
+# Speeds: the PERF page {perf}
+The computer works out your speeds.
+1. **MFD touch controller, Home: PERF**
+1. **Weight and fuel: check** || Correct them if they are wrong.
+1. **Takeoff Data: runway, wind, temperature, flaps**
+1. **Read V1, VR, V2 and the runway needed**
+1. **Accept them, so they show on the speed tape**
+Before landing do the same with **Landing Data**. It gives VREF and VAPP.
+## No speeds?
+Use the **angle of attack** gauge on the flight screen. It appears with gear and flaps down. Hold **0.66** on the approach.
+## Example
+In a pilot report the speeds were V1 107, VR 113, V2 125 kt. Your weight is different, so use your own.
+
+# Autothrottle {athr}
+The autothrottle moves the levers to hold a speed.
+1. **AT button, back of the throttle levers** || Press to arm. Press again to stop it.
+1. **SPD knob: FMS or MAN** || FMS: the computer chooses. MAN: you turn the knob.
+1. **Button on the front of the handles: off at once**
+## Words on the screen
+@table
+Word | What it does
+TO | take-off power
+HOLD | levers are left alone until 400 ft
+CLIMB | climb power
+DESC | idle, going down
+SPD | holds the speed
+RETARD | to idle near the ground
+MAX SPD, MIN SPD | protects you from too fast or too slow
+@end
+Arm it only when you are cleared for take-off. Never while taxiing.
+
+# Taxi and take-off {takeoff}
+1. **Parking brake off. Test the brakes**
+1. **Reverse: open and close once** || Green DEPLOY must go out.
+## At the runway
+1. **Flaps and trims: set. Speedbrakes: in**
+1. **Speeds: on the speed tape**
+1. **SPD knob: FMS**
+1. **PITOT/STATIC: NORM** || Ice weather: ON for 15 seconds first.
+1. **Lights: on**
+1. **TO/GA button: push. Autothrottle: arm**
+## Go
+1. **Throttles: TO** || Green HOLD appears.
+1. **VR: nose 10 degrees up**
+1. **Climbing: gear UP**
+1. **V2 + 20: flaps UP**
+1. **Above 400 ft: autopilot may go on**
+1. **Throttles: CLB**
+1. **Transition height: altimeter to standard**
+1. **Before 35,000 ft: APU off**
+## Cruise
+1. **Throttles: CRU**
+
+# Descent and landing {landing}
+## On the way down
+1. **Landing height (LDG ELEV): check**
+1. **Landing speeds: PERF, Landing Data**
+1. **Minimums: set**
+1. **Altimeters: local setting**
+## Approach
+1. **Below 250 kt: flaps 1**
+1. **Below 230 kt: flaps 2**
+1. **Below 230 kt: gear DOWN, three green**
+1. **Below 180 kt: flaps FULL**
+1. **Speedbrakes: in**
+1. **Slow to VREF plus a little** || Never below VREF.
+1. **Autopilot: off by 160 ft**
+## Landing
+1. **50 ft: RETARD appears, throttles IDLE**
+1. **Raise the nose slightly, touch down** || Do not float. It likes to.
+1. **Nose wheel down: brakes**
+1. **Reverse: open** || Back to idle by 45 kt.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **TO/GA button: push. Throttles: TO** || The autopilot goes off.
+1. **Nose: 7.5 degrees up**
+1. **Flaps: 2**
+1. **Speed: VAPP or more**
+1. **Climbing: gear UP**
+1. **VAPP + 10: flaps UP**
+1. **SPD knob: FMS**
+## One engine fails on take-off
+1. **Before V1: throttles IDLE, brakes, reverse** || Stop.
+1. **After V1: keep going** || Rudder to stay straight.
+1. **Hold V2, gear UP**
+Glide speed with both engines out: **not found**.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **Reverse: closed**
+1. **Flaps: UP**
+1. **WING and STAB ice protection: OFF**
+1. **Lights: as needed**
+## At the stand
+1. **Throttles: IDLE**
+1. **Parking brake: set**
+1. **Engine ice protection: OFF**
+1. **Both ENGINE RUN/STOP: STOP**
+1. **EMER LTS: OFF. STBY PWR: OFF**
+1. **APU knob: OFF**
+1. **Lights: off**
+1. **Both BATT: OFF**
+
+# Yoke set-up {yoke}
+- **Pitch trim**
+- **Autopilot disconnect**
+- **TO/GA** - the event "Auto throttle to GA"
+- **Autothrottle arm / disconnect**
+- **Gear, flaps one step, speedbrakes**
+- **Reverse thrust**
+- **Throttle:** one or two levers. Learn where CLB sits on your lever.
+
+@include g3000.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Start follows page 2, with RUN first and then STARTER
+- [ ] Autopilot keys have the names shown in [Autopilot](#g-ap)
+- [ ] TO/GA button works in the cockpit
+- [ ] Speeds from PERF appear on the speed tape
+- [ ] CLB and CRU stops work with your throttle
+- [ ] VREF at a normal landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, steps, autothrottle, screens:** the official Cessna Model 700 Operator's Guide for Microsoft Flight Simulator. It was written for the 2020 version, so some details may have changed.
+- **Screens:** the guide says Garmin G5000. The simulator's own files use the same touchscreen software as the G3000, with a part made for the Longitude. So the touchscreen chapter here is the shared G3000 one.
+- **Speed example, start time, floating:** a pilot report on the real Longitude (Business and Commercial Aviation, March 2021).
+## Where sources differ
+- The guide calls the stop position of the RUN/STOP button both OFF and STOP. I use STOP.
+## My own additions
+The no-start list, the engine failure steps, the 250 kt rule below 10,000 ft, the yoke set-up and the steps on the PERF page after "Takeoff Data".
+## Not confirmed
+- A table of V1, VR, V2 and VREF: only the computer gives them.
+- Lowest and highest autopilot speeds: not in the guide. I show VREF and the normal speed limit.
+- Glide speed and one-engine climb speed: not found.

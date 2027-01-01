@@ -1,0 +1,179 @@
+title: Beechcraft Model 17 Staggerwing
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-staggerwing
+short: Staggerwing D17S
+tags: tail, flaps, gear, mix, thrpropmix, pump
+
+# Basics {basics}
+@speeds
+Tail up | about 30 kt
+Gear up | at 80 kt or less
+Climb | 110 kt
+Gear down, then flaps | 90 kt
+**Final approach** | **80 kt**
+Final in gusts | 85 kt
+Touch the runway | about 62 kt
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **115 mph (100 kt)**
+Level flight | 211 mph (183 kt)
+Never exceed | 240 mph (209 kt)
+Takeoff power, 1 minute | 36.5 inches, 2,300 RPM
+Without time limit | 34.5 inches, 2,200 RPM
+Highest weight | 4,250 lb
+Stall | 60 mph (52 kt)
+@end
+No gear limit and no glide speed were found.
+
+# Know the aircraft {power}
+A fast biplane from the 1930s. The lower wing is in front of the upper wing. One round engine of 450 horsepower, wheels that go up, and a tail wheel. It was a private jet of its time.
+It has no autopilot. It has one navigation radio and no GPS.
+## Power
+@table
+Use | Manifold pressure | RPM
+Takeoff, 1 minute | 36.5 inches | 2,300
+Climb | 30 inches | 2,000
+Cruise, 4,500 ft | 26 inches | 1,900
+Final approach | about 20 inches | -
+@end
+In cruise it uses about 25 US gallons per hour.
+> Keep some power on final. With the engine at idle it sinks very fast at low speed, and pulling does not stop it.
+
+# Fuel: two valves {fuel}
+Five tanks and two valves. This is the most confusing part of the aircraft.
+## Upper valve
+@table
+Position | Fuel comes from
+OFF | nothing, the engine stops
+Main | centre tank in the body
+L.U. | left upper wing
+Lower Valve | the tank chosen on the lower valve
+@end
+## Lower valve
+It works only when the upper valve is on "Lower Valve".
+@table
+Position | Fuel comes from
+OFF | nothing
+R.U. | right upper wing
+L.L. | left lower wing
+L.R. | right lower wing
+@end
+- **Takeoff and landing: upper valve on Main.** Always.
+- In cruise use the upper wings first, then the lower wings. Keep Main for the landing.
+- Main has only 29 US gallons in the aircraft of the magazine pilot.
+
+# Cold start 1: before you begin {start1}
+1. **Parking brake: set**
+1. **Gear switch: DOWN. Flaps: up**
+1. **Fuel, upper valve: Main**
+1. **Mixture: rich**
+1. **Propeller: fully forward**
+1. **Throttle: open a little**
+1. **Carburettor heat: cold**
+1. **Battery (master): on**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Wobble pump: move it until there is fuel pressure** || A hand pump on the right side of the cockpit.
+1. **Primer: a few strokes**
+1. **Starter: press**
+1. **Propeller turns: magnetos BOTH**
+1. **Throttle: about 600 RPM, then 1,000**
+1. **Oil pressure: must rise**
+1. **Generator and radio: on**
+A reviewer says: throttle, mixture or propeller in the wrong place, and it does not start. The simulator's own checklist can show you each control.
+@include sport-nostart.txt
+
+# Taxi and checks {taxi}
+1. **You see nothing ahead. Turn left and right a little to look**
+1. **Tail wheel: unlocked for turns**
+## Before takeoff
+1. **About 1,700 RPM: test magnetos and propeller**
+1. **Fuel: Main**
+1. **Mixture: rich. Propeller: forward**
+1. **Trim: neutral. Controls: free**
+1. **Lined up: tail wheel locked**
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+1. **Throttle: slowly forward**
+1. **Fast, small work with the pedals**
+1. **About 30 kt: yoke forward a little, tail up**
+1. **Hold the tail a little low. It flies off by itself**
+1. **Climbing: gear up at 80 kt or less** || It needs about 8 seconds. Green light down, red light up.
+1. **30 inches, 2,000 RPM**
+1. **Climb at 110 kt**
+The real aircraft needs about 900 ft of runway.
+> Some players rolled to the right and crashed after takeoff. Likely reasons: too slow, or another device moves the controls. One player suspected the autopilot panel on his desk. Unplug it for a test.
+
+# Cruise {cruise}
+1. **26 inches, 1,900 RPM**
+1. **Mixture: lean**
+1. **Trim up-down, then rudder trim** || No autopilot, so trim well.
+1. **Fuel: change to the wing tanks**
+1. **Ice: carburettor heat and pitot heat on**
+The trim wheel in the cockpit turned the wrong way in 2025. Watch the aircraft, not the wheel.
+
+# Approach and landing {landing}
+1. **Fuel: Main. Mixture: rich**
+1. **Slow down early. Level at circuit height**
+1. **90 kt: gear down. Wait 8 seconds. Green light?**
+1. **Then flaps** || The aircraft gets heavy and slow in roll.
+1. **Propeller: forward**
+1. **Final: 80 kt with about 20 inches**
+1. **Near the ground: power slowly back, nose up slowly**
+1. **Land on the main wheels at about 62 kt**
+1. **Yoke a little forward to hold it down**
+1. **The tail comes down: yoke back, feet busy**
+## After landing
+1. **Stop, then flaps up, tail wheel unlocked**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Full power, propeller forward**
+1. **Hold 80 kt**
+1. **Climbing: gear up, flaps up in small steps**
+## Engine stops
+1. **Nose down at once. Hold 90 to 100 kt** || My estimate. No glide speed was found.
+1. **Fuel: change the tank. Wobble pump**
+1. **Mixture: rich. Magnetos: BOTH**
+1. **No restart: land ahead. Hold 90 kt, because it sinks fast**
+## Gear does not move
+There is a hand crank on the left side of the real cockpit.
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Radio and lights: off**
+1. **Mixture: out**
+1. **Magnetos: OFF**
+1. **Fuel, upper valve: OFF**
+1. **Master: off**
+@include sport-yoke.txt
+@include ownspeeds.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: mph or knots? ____
+- [ ] Two fuel valves work as in the tables
+- [ ] Wobble pump and primer work
+- [ ] Tail wheel lock: is there one?
+- [ ] My glide speed: ____
+- [ ] Trim wheel direction
+- [ ] Stall speed with and without flaps: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits and power:** US aircraft specification A-649, model D17S.
+- **Flying speeds, start, gear, fuel rules:** AOPA Pilot article by Dave Hirschman on flying a D17S.
+- **Stall speed:** Plane & Pilot magazine.
+- **Two fuel valves, trim wheel, roll problem:** official forum.
+- **No autopilot, radios, start:** Stormbirds review of the simulator aircraft, 2022.
+## Where sources differ
+- The speed for touching down (62 kt) is above the printed stall speed (52 kt). That is normal for a landing on the main wheels.
+- Fuel tanks: the specification lists 29 and 49 gallons in the body and 24 in a lower wing. The simulator has four wing tanks and one main tank.
+## My own additions
+- The estimate of 90 to 100 kt without engine. Run-up RPM. Order of the simple steps in start and shutdown.
+@include sport-add.txt
+## Not confirmed
+- Glide speed, gear limit, run-up numbers, oil and temperature limits. No real flight manual was found free of charge.

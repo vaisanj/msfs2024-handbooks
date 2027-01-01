@@ -1,0 +1,187 @@
+title: Focke-Wulf Fw 200 Condor
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-fw200
+short: Fw 200
+
+# Basics {basics}
+@speeds
+Lift-off | not found
+Climb | not found
+Cruise, true speed | 335 km/h (181 kt)
+Approach | not found
+**Landing (calculated)** | **146 km/h (79 kt)**
+@end
+## Limits
+@speeds
+**Flaps: maximum speed** | **not found**
+**Landing gear: maximum speed** | **not found**
+Never exceed | not found
+Top speed, true | 380 km/h (210 kt)
+Stall, flaps up, heavy (calculated) | 146 km/h (79 kt)
+Stall, flaps down (calculated) | 127 km/h (69 kt)
+Highest flight level | 20,000 ft
+Fuel, all tanks | 8,060 litres
+@end
+"Calculated" means from a website's formula for the early Fw 200, not from a manual. The gauge is in km/h.
+
+# The aircraft and its numbers {power}
+An airliner from 1937 with four engines, long thin wings and a range of about 2,200 miles. The speed, height and climb gauges are metric.
+## Reading the gauges
+- **Speed:** km/h. 200 on the gauge is 108 kt.
+- **Height:** two gauges, 0-1,000 m and 0-10,000 m. 1,000 m is 3,281 ft.
+- **Climb:** metres per second. 1 is about 200 ft per minute.
+- **Engine pressure:** ata. 1.0 is about normal air pressure at sea level.
+## Power
+Players on the official forum use:
+- **Takeoff:** full throttle, propellers fully forward.
+- **Cruise:** 1,800 RPM and 0.7-0.8 ata. They report about 190 kt true speed.
+The RPM for each part of the flight is in the simulator's checklist.
+## Weight matters
+A reviewer found it slow to lift off when full, and quick when light. It is sensitive when you pull the nose up. Pull gently.
+
+# Unusual system: thirteen tanks {panel}
+Each engine has three tanks of its own, and you change between them. One engine cannot use another engine's tanks.
+@table
+When | Use these tanks
+Start engines and taxi | Fuselage
+Takeoff | **Start** (small)
+Cruise, first | Fuselage
+Cruise, next | Travel
+Cruise, last | Fuselage tank 5
+Landing | **Start**
+Taxi in | Fuselage
+@end
+- **Start tanks:** 260 litres each. They empty quickly.
+- **Travel tanks:** 380 litres each.
+- **Fuselage tanks:** five, 1,100 litres each. 50 litres in each cannot be used.
+- **Fuselage tank 5** is the only one that can feed all engines. It is normally closed.
+## Where
+- **Fuel valves:** right wall, behind the copilot's seat.
+- **Pumps for the start and travel tanks:** left of the copilot's seat.
+- **Left and right fuel selectors:** centre console. A player uses the middle position in cruise and the top one for the start tanks.
+- **Amber light at a fuel gauge:** that tank is low. Change tank.
+
+# Cold start {start1}
+The manual gives no written list and tells you to use the **checklist in the simulator**. This page shows where things are. The order is mine.
+## Left of the copilot's seat
+1. **Master battery: on**
+1. **Alternators 1 and 2: on**
+## Fuel
+1. **Fuselage tank valves 1 to 4: open** || Right wall. Tank 5 stays closed.
+1. **Fuselage pumps: on** || Same panel.
+1. **Main fuel valves 1 to 4: open** || Centre console.
+## Each engine
+1. **Mixture: as the checklist says. Propeller: forward**
+1. **Throttle: unlocked and slightly open** || Each throttle has a small lock lever that holds it at idle.
+1. **Its magneto: on**
+1. **Engine start selector: number of the engine** || Centre console. A light comes on.
+1. **Starter cover: open, then use the starter clutch** || The same one starts all engines.
+1. **Oil pressure: rising. Next engine**
+1. **After all four: start selector off**
+Stuck? Ctrl+E starts the engines for you.
+
+# Taxi and takeoff {takeoff}
+1. **Radios: on** || The avionics master is at the radio operator's desk, at the back of the cockpit.
+1. **Taxi slowly** || It has a tailwheel. Use rudder, brakes and the outer engines to turn.
+## Before takeoff
+1. **Fuel: change to the START tanks, their pumps on**
+1. **Flaps: takeoff** || Yellow lights.
+1. **Trim: set**
+1. **Propellers: forward**
+1. **Pitot heat: on** || The light goes **off** when the heat is on.
+## Takeoff
+1. **Throttles: smoothly to full**
+1. **Keep straight with the rudder**
+1. **Let the tail rise, then pull very gently** || Lift-off speed not found. Let it fly off when it is ready.
+1. **Climbing: gear up** || Red lights move, then no lights.
+1. **Faster: flaps up** || Red lights.
+1. **Reduce power**
+1. **Cruise height: change to the fuselage tanks**
+
+# Flaps, gear and autopilot {lights}
+@table
+Light | Gear | Flaps
+None | Up | -
+Red | Moving | Up
+Yellow | - | Takeoff
+Green | Down | Landing
+@end
+> Red has two meanings. For the gear it means "moving". For the flaps it means "up".
+## Autopilot, on the main panel
+1. **Trim the aircraft level first**
+1. **Autopilot master: on**
+1. **Heading hold: on** || Set the heading with the lever.
+1. **Altitude hold: on** || First press the "current altitude" knob, or set a height.
+1. **Vertical speed hold** || The wheel beside it sets the climb or descent.
+1. **GPS hold** || Follows the route.
+## Modern help
+A tablet with a map: switch it on with its power knob. A second knob changes between information and GPS.
+
+# Landing {landing}
+1. **Fuel: change to the START tanks, their pumps on**
+1. **Slow down early, before you move gear or flaps** || No speed limits were found.
+1. **Gear: down, green lights**
+1. **Flaps: takeoff (yellow), then landing (green)**
+1. **Propellers: forward**
+1. **Final: about 165 km/h (89 kt)** || My own figure: 1.3 x the calculated stall speed.
+1. **Cross the runway edge near 146 km/h (79 kt)**
+1. **Throttles: idle. Hold the nose up, then touch down gently**
+1. **Yoke back, brake gently**
+1. **Taxi: fuselage tanks**
+Heavy? Be faster. [Measure your own speed](#ownspeeds).
+
+# Go-around and engine failure {goaround}
+The manual has no list for these. This is general advice.
+## Go-around
+1. **Throttles: full. Propellers: forward**
+1. **Level until the speed rises**
+1. **Flaps: takeoff. Gear: up when climbing**
+## An engine stops
+1. **Rudder: keep it straight**
+1. **Is the tank empty?** || This is the most likely reason. Change tank and check its pump.
+1. **Other engines: more power**
+1. **Really failed: throttle and mixture closed, main fuel valve closed**
+1. **Fire: use the extinguisher for that engine**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Throttles: idle. Mixtures: closed**
+1. **Magnetos 1 to 4: off**
+1. **Fuel pumps: off. Main fuel valves: closed**
+1. **Radios and lights: off**
+1. **Alternators, then master battery: off**
+This is the general order. The simulator's checklist goes first.
+
+# Yoke set-up {yoke}
+- **Throttles:** four levers, or one for all.
+- **Gear and flaps** - flaps have three positions: up, takeoff, landing.
+- **Elevator and rudder trim**
+- **Propellers:** one lever for all.
+- **Brakes, left and right**
+- **Autopilot on/off**
+- Save a camera view of the right wall and of the left side of the copilot's seat. You need both to change tanks.
+@include ownspeeds.txt
+
+# Please check in the simulator {check}
+I could not test these. Please copy numbers from the checklist.
+- [ ] Lift-off speed: ____ km/h
+- [ ] Climb speed and RPM: ____
+- [ ] Approach speed: ____ km/h
+- [ ] Is 165 km/h on final comfortable?
+- [ ] Order of the start steps
+- [ ] Fuel selector positions: top, middle, bottom
+- [ ] Flap and gear colours on the outside speed gauge: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Fuel system, controls, lights, autopilot:** the simulator's own Fw 200 manual (2024), from flightsimulator.com. It contains no flying speeds.
+- **Cruise and top speed:** a review on stormbirds.blog (August 2024).
+- **Calculated speeds:** aircraftinvestigation.info, for the early Fw 200 at 14,032 kg (stall), and at a landing weight of 11,466 kg.
+- **Power settings:** players on the official forum.
+## Where sources differ
+- The manual's history page gives a cruise of 208 mph (181 kt) and a top speed of 233 mph (202 kt).
+- The manual's fuel table says 2,129 gallons for 8,060 litres. The tanks add up to this number of litres if fuselage, travel and start tanks are all full.
+## My own additions
+The order of the start steps, the final approach speed, go-around, engine failure, shutdown and yoke pages.
+## Not confirmed
+- All speed limits, lift-off, climb and approach speeds. An update in December 2025 corrected the coloured ranges on the outside speed gauge, so look there.

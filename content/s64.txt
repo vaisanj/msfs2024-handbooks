@@ -1,0 +1,130 @@
+title: Erickson S-64F Air Crane
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-s64
+short: S-64F
+tags: tailrotor
+var.pedal: left
+var.climb: about 60-70 kt (my suggestion; the real figure was not found)
+var.auto: about 60 kt (a general figure; the real one was not found)
+var.rrpm: 100-104%, engines on
+
+# Basics {basics}
+@speeds
+Best climb speed | not found
+Cruise speed | not found
+Approach speed | not found
+Autorotation speed | not found
+Pedal when you add power | left
+@end
+## Limits
+@speeds
+**Never exceed, 47,000 lb** | **104 kt**
+Landing gear | fixed, no limit
+**Rotor, engines on** | **100-104% (185-193 RPM)**
+**Rotor, engines off** | **95-110% (176-204 RPM)**
+Maximum weight | 47,000 lb
+Maximum height | 16,000 ft
+@end
+Day flying only, with two pilots, in the real aircraft.
+
+# Power, fuel, weight {power}
+@speeds
+Engine power, 5 minutes | 2 x 4,800 hp
+Engine power, continuous | 2 x 4,430 hp
+Gas temperature (T5), 5 min | 720 C
+Gas temperature in the start | 525 C for 2 sec
+N1 maximum | 104.2%
+N2 maximum | 105%
+Front tank | 454 US gal
+Rear tank | 454 US gal
+Centre tank | 448 US gal
+Maximum weight | 47,000 lb
+@end
+N1 is the speed of the first part of the turbine. N2 is the part that drives the rotor.
+An APU, a small extra engine, gives power on the ground.
+
+# Before the flight {start1}
+The real start procedure could not be found in any free source. I do not want to guess the switches.
+## The easy way
+1. **Load the flight on a runway with the engines running**
+## From cold
+1. **Open the simulator's checklist and follow it**
+1. **Or press Ctrl+E for the automatic start**
+1. **Watch T5** || Above 525 C only for 2 seconds.
+1. **Move the N1 levers slowly** || Players say they are very sensitive.
+1. **Wait until the rotor is at 100%** || Players report a slow rotor and a collective that does not answer after the start.
+Please write the working steps down, so this book can include them.
+
+# Take-off and climb {takeoff}
+1. **Sit in a front seat** || Players say the rear-facing seat reverses the controls.
+1. **Rotor 100-104%**
+1. **Collective up slowly, left pedal**
+1. **Hover at about 10 ft, check T5 and N1**
+1. **Cyclic gently forward**
+1. **Gain speed, climb at about 60-70 kt**
+1. **Never faster than 104 kt** || This is slow for its size. Watch the gauge in every descent.
+
+# Descent and landing {landing}
+1. **Lower the collective early** || Do not push the nose down: 104 kt comes quickly.
+1. **Turn into the wind, slow to about 60-70 kt**
+1. **Slow down steadily** || It is heavy.
+1. **Below 30 kt: less than 300 ft/min**
+1. **Add collective, left pedal ready**
+1. **Hover at about 10 ft**
+1. **Lower gently to the ground, collective down**
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up. Left pedal**
+1. **Nose slightly down, gain speed**
+1. **Climb at about 60-70 kt**
+## One engine fails
+1. **Lower the collective to keep the rotor at 100%**
+1. **Keep your speed**
+1. **Choose a runway and land while rolling**
+## Both engines fail
+1. **Collective: down at once. Right pedal**
+1. **Rotor: 95-110%**
+1. Continue with [autorotation](#h-danger).
+
+# Shutdown {shutdown}
+The real order was not found. In general:
+1. **Collective: fully down. Parking brake: set**
+1. **Engines to ground idle for about 2 minutes**
+1. **Engines: stop**
+1. **Rotor slow: rotor brake, if it works**
+1. **Lights, avionics, battery: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Rotor trim** and **trim release**
+- **Look left, right and reset view**
+- **Brakes**
+## Levers
+- Main lever: collective. Leave the engine levers to the mouse.
+## Watch out
+- Aeroplane throttle bindings can move the engine levers. Remove them.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The steps of the simulator's start checklist: please write them down
+- [ ] The speeds it uses for climb and approach
+- [ ] Left pedal is needed when power rises
+- [ ] Red line on the speed gauge at about 104
+- [ ] The water system and hook: players say they do not work in free flight
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All limits:** EASA type certificate data sheet IM.R.003, issue 6, model S-64F.
+- **Rotor direction:** aerospaceweb.org: Sikorsky rotors need left pedal with power.
+- **Simulator behaviour:** player posts on the official forum.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article.
+## My own additions
+60-70 kt for climb and approach, the 10 ft hover height, the one-engine steps, the general shutdown order, using Ctrl+E, the button list and the hardware advice.
+## Not confirmed
+- Climb, cruise, approach and autorotation speeds.
+- The start and shutdown procedures. The army manuals of the similar CH-54 are only for sale.

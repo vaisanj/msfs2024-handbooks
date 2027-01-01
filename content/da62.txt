@@ -1,0 +1,210 @@
+title: Diamond DA62
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-da62
+short: Diamond DA62
+tags: keysframe, flaps, gear, ap, thr, stick
+var.apmin: 90 (my own choice)
+var.apmax: 160 (my own choice)
+var.climb: 96
+var.climbpower: 95% load
+var.gapower: Full power, flaps T/O, 91 kt
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps T/O | 78 kt
+Climb, flaps T/O | 86 kt
+Normal climb, flaps up | 96 kt
+Approach, flaps T/O | 91 kt
+**Approach, full flaps (LDG)** | **89 kt**
+Go-around, flaps T/O | 91 kt
+**One engine (blue line)** | **89 kt**
+**One engine: never below** | **76 kt**
+@end
+## Limits
+@speeds
+**Gear: moving down / up** | **205 / 162 kt**
+**Flaps T/O: maximum** | **136 kt**
+**Flaps LDG: maximum** | **119 kt**
+Full control movement | 141 kt
+Smooth air only above | 162 kt
+Never exceed | 205 kt
+Stall, flaps up / LDG | 73 / 69 kt
+Crosswind, tested | 25 kt
+@end
+Indicated airspeed, 5,071 lb. Real-aircraft figures.
+
+# Lighter aircraft {light}
+Use the slower speeds at 4,407 lb or less.
+@table
+Speed | 4,407 lb or less | heavier
+Lift the nose, flaps T/O | 76 kt | 78 kt
+Climb, flaps T/O | 83 kt | 86 kt
+Normal climb, flaps up | 93 kt | 96 kt
+Final, flaps LDG | 84 kt | 89 kt
+One engine (blue line) | 87 kt | 89 kt
+@end
+
+# Power and fuel {power}
+Two diesel engines that burn jet fuel. **One lever for each engine.** Computers (ECU A and ECU B) control the propeller and the mixture.
+@speeds
+Takeoff | 100% load, about 2,300 RPM
+More than 95% load | 5 minutes at most
+Climb | 95% load
+Cruise | 75% load
+Cold engine | 50% load at most
+Usable fuel, main tanks | 50 US gal
+Usable fuel, extra tanks | 36.4 US gal
+Highest altitude | 20,000 ft
+@end
+## Fuel
+- Each engine uses its own wing. The selector has ON, OFF and X-FEED (use the other wing).
+- **AUX PUMPS** move fuel from the extra tanks to the main tanks. Switch them off when the extra tanks are empty.
+- **FUEL PUMPS:** on for takeoff and landing, and above 10,000 ft if an engine has trouble.
+
+# Cold start 1: power on {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Parking brake: set**
+1. **AUX PUMPS and FUEL PUMPS: off**
+1. **Fuel selectors: both ON**
+1. **Power levers: IDLE**
+1. **Alternate air and alternate static: closed**
+1. **Gear selector: down. Emergency gear handle: pushed in**
+1. **ENGINE MASTERS, AVIONIC MASTER, pitot heat: off**
+1. **Alternators: on. VOTER switches: AUTO**
+1. **Flaps: up**
+1. **ELECTRIC MASTER: on**
+1. **Doors: closed**
+1. **Right screen: press ENT, then show the ENGINE page**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+Left engine first.
+1. **Strobe lights: on**
+1. **Look around: propeller clear**
+1. **ENGINE MASTER: on**
+1. **Wait until the glow message goes away**
+1. **Start button: press**
+1. **Oil pressure: out of the red within 3 seconds** || If not, ENGINE MASTER off.
+1. **Idle: about 710 RPM**
+1. **The same for the right engine**
+1. **Fuel selectors: X-FEED for a short test, then ON**
+1. **AVIONIC MASTER: on**
+1. **Altimeters: set**
+1. **Flight plan and radios** || See [flight plan](#g-fpl) and [radios](#g-com).
+> Players reported a fault after Sim Update 6: both start buttons started the left engine. Check which propeller turns.
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+## This aircraft
+- ENGINE MASTER on? VOTER at AUTO? Fuel selector ON?
+- Right engine does not start? See the note on the start page.
+- Some players say that the engines stop with FUEL PUMPS off. If so, leave them on.
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+## At the runway, parking brake set
+1. **Doors: no door message**
+1. **Trim: T/O. Flaps: T/O. Fuel selectors: ON**
+1. **Controls: free and correct**
+1. **All temperatures: green** || Up to 50% power to warm up.
+1. **VOTER switches: A, AUTO, B, AUTO**
+1. **Power IDLE. ECU TEST buttons: press and hold** || The propellers speed up and slow down. Release when the ECU messages are off.
+1. **FUEL PUMPS: on**
+1. **Landing light: on. Autopilot: off**
+1. **On the runway: power MAX for 10 seconds, brakes on** || 2,250-2,300 RPM, load above 90%.
+
+# Takeoff and climb {takeoff}
+1. **Power levers: MAX**
+1. **78 kt: lift the nose** || 76 kt when light.
+1. **Climbing: gear up** || Below 162 kt.
+1. **Climb at 86 kt with flaps T/O**
+1. **At a safe height: flaps up**
+1. **Power: 95% load**
+1. **Climb at 96 kt**
+1. **FUEL PUMPS: off. Landing light: off**
+1. **Level: 75% load. Trim**
+
+# Descent and landing {landing}
+1. **Altimeter: set**
+1. **Fuel selectors: ON. FUEL PUMPS: on**
+1. **Reduce power early** || Below 162 kt unless the air is smooth.
+## Approach
+1. **Gear: down** || Three green lights.
+1. **Below 136 kt: flaps T/O**
+1. **Below 119 kt: flaps LDG**
+1. **Final: 89 kt** || 84 kt when light. With flaps T/O: 91 kt.
+1. **Autopilot: off by 200 ft**
+1. **Gear: three greens again**
+1. **Power: IDLE. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around {goaround}
+1. **Power: MAX**
+1. **Flaps: T/O. Keep at least 91 kt**
+1. **Climbing: gear up**
+1. **Flaps: up**
+1. **At a safe height: 95% load**
+## Gear does not come down
+1. **162 kt or less. Gear selector: down**
+1. **Emergency gear handle: pull** || The gear falls down.
+1. **No three greens? Slow to 110 kt and swing the nose gently left and right**
+
+# One engine fails {oneengine}
+## On the runway
+Both levers back, brake.
+## In the air
+1. **Keep straight with rudder. Speed first** || Below 76 kt you can lose control. Then reduce power and lower the nose.
+1. **Good engine: up to MAX**
+1. **Speed: 89 kt (blue line) or more**
+1. **Gear: up. Flaps: up**
+1. **Failed engine: lever back to check that it is the right one**
+1. **Failed engine: ENGINE MASTER off** || The propeller should turn edge-on by itself.
+1. **At a safe height: its alternator, fuel pump and fuel selector off**
+## Try this first, if you have height
+VOTER: A, B, then AUTO. Fuel selector: X-FEED. Alternate air: open.
+## Both engines
+Choose a landing place. Final 91 kt with flaps T/O, 89 kt with flaps LDG. Best glide speed: not found.
+
+# Shutdown {shutdown}
+1. **Flaps: up. FUEL PUMPS: off. Pitot heat: off**
+1. **Parking brake: set**
+1. **Power: 10% load or less for 1 minute** || Cools the turbochargers.
+1. **AVIONIC MASTER: off**
+1. **Lights and equipment: off, except strobe**
+1. **Both ENGINE MASTERS: off** || The engines stop.
+1. **Strobe lights: off**
+1. **Engine gauges gone: ELECTRIC MASTER off**
+
+@include sport-yoke.txt
+
+@include g1000.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engines start when following the cold start pages
+- [ ] Right start button starts the right engine
+- [ ] Engines keep running with FUEL PUMPS off
+- [ ] ECU TEST: do the propellers speed up and slow down?
+- [ ] Speed tape: white ends at 119, green at 162, red at 205, blue mark near 89
+- [ ] Lifts off well at 78 kt with flaps T/O
+- [ ] Stable final at 84-89 kt with flaps LDG
+- [ ] Gear goes down at 205 kt or less without a warning
+- [ ] Autopilot buttons are on the right screen's frame
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, start steps, checks, one-engine steps, gear:** Diamond Flight Training checklist for the DA62 with G1000 NXi, edition 1.4, 2021. It is not the official flight manual, which could not be downloaded.
+- **Fuel, highest altitude, limits cross-check:** European type certificate data sheet for the DA62.
+- **5-minute limit, crosswind:** FlightGlobal flight test, 2015.
+- **Autopilot key position:** Garmin G1000 guide for the DA62.
+- **Fuel pumps above 10,000 ft:** the same Diamond checklist.
+- **Simulator faults:** player posts on the official forum.
+## Where sources differ
+- FlightGlobal flew with about 75 kt lift-off and 85 kt final; the checklist speeds are used here.
+- The European sheet lists calibrated speeds (for example 201 instead of 205 kt). This book uses the indicated ones.
+## My own additions
+- 75% cruise (also in a DA62 owner's checklist), autopilot speeds 90-160 kt, "reduce power early", order of some steps, button list.
+## Not confirmed
+- Best glide speed with no engines: not found. Real autopilot speed limits: not found.
+- That the simulator uses exactly these speeds.

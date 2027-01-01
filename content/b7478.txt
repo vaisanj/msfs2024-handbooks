@@ -1,0 +1,247 @@
+title: Boeing 747-8I and 747-8F
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-b7478
+short: 747-8
+tags: b747, b748
+var.apon: Above 50 ft
+var.landflap: FLAPS 30
+var.autobrake: 3
+
+# Basics {basics}
+@speeds
+V1, lift the nose (VR), V2 | from the [CDU](#g-perf)
+Typical V2, 617,000 lb | 158 kt (flaps 10)
+Autopilot on | above 50 ft
+Climb power set | 1,500 ft
+Below 10,000 ft | 250 kt
+Approach, flaps 5 | 220 kt
+Approach, flaps 20 | 180 kt
+**Final** | **VREF + 5**
+VREF at 617,000 lb | 144 kt (flaps 30)
+@end
+## Limits
+@speeds
+**Flaps 1 / 5** | **285 / 265 kt**
+**Flaps 10 / 20** | **245 / 235 kt**
+**Flaps 25 / 30** | **210 / 185 kt**
+**Landing gear** | **270 kt**
+Maximum | 365 kt / Mach 0.90
+Maximum take-off weight | 975,000 lb
+Maximum without fuel | 651,000 lb
+@end
+Speeds change with weight.
+
+# Speeds by weight {power}
+These tables are the simulator's own, read from its flight computer. Use them to check the CDU.
+## Take-off, full power, dry, near sea level
+@table
+Weight, lb | Flaps 10: V1 / VR / V2 | Flaps 20
+970,000 | 164 / 180 / 194 | 153 / 166 / 179
+882,000 | 156 / 170 / 186 | 145 / 157 / 172
+794,000 | 146 / 159 / 178 | 136 / 147 / 164
+706,000 | 136 / 148 / 168 | 125 / 137 / 155
+617,000 | 123 / 136 / 158 | 114 / 125 / 146
+529,000 | 109 / 122 / 146 | 99 / 112 / 135
+@end
+## Landing speed, VREF
+@table
+Weight, lb | Flaps 25 | Flaps 30
+793,664 | 167 | 164
+705,479 | 158 | 155
+617,294 | 147 | 144
+573,202 | 141 | 139
+529,109 | 136 | 133
+485,017 | 130 | 127
+@end
+## Flaps up after take-off
+Follow the flap marks on the speed tape. At 617,000 lb they are near 155 kt for flaps 20, 168 for 10, 184 for 5, 204 for 1 and 224 kt for up.
+
+# 747-8I or 747-8F? {variants}
+The **8I** (Intercontinental) carries passengers. The **8F** (Freighter) carries cargo. The cockpit and the steps in this book are the same.
+- **Fuel:** the 8F has no tank in the tail. On the 8I, switch on the **STAB** pumps only if that tank has fuel.
+- **Weight:** the freighter often flies heavier. Never reuse speeds from another flight.
+- **Limits:** the numbers in this book come from the 8I's computer. I could not confirm separate 8F limits.
+
+# Cold start 1: power on {start1}
+Start at a gate. In the walkaround remove engine covers, pitot covers and chocks. With a cover left on, an engine turns at about 10% N1 but never lights.
+## Overhead panel
+1. **BATTERY: on**
+1. **STANDBY POWER: AUTO**
+1. **Hydraulic DEMAND pumps: all OFF**
+1. **EXT PWR 1 and 2: on** || Only if they show AVAIL.
+1. **IRS selectors, all three: NAV** || Starts the position units.
+1. **EMER LIGHTS: guard closed**
+1. **Wipers: off**
+1. **Yaw dampers: on**
+1. **NAV and LOGO lights: on**
+## Lower panel
+1. **Parking brake: set**
+1. **Load fuel and payload in the tablet (EFB)** || The TAB key opens it.
+Next: [fill in the computer](#start2)
+
+# Cold start 2: computer and panel {start2}
+1. **Position and route** || See [route](#g-fpl).
+1. **Weights, power, speeds** || See [take-off page](#g-perf).
+1. **Speed window: V2**
+1. **Heading window: runway heading**
+1. **Height window: first height**
+1. **Flight directors: on**
+1. **Altimeters: local pressure**
+## Start the small engine (APU)
+1. **Main tank fuel pumps: on** || Centre and STAB pumps only if those tanks have fuel.
+1. **APU: START, then let go** || It gives power and air for the big engines.
+1. **When AVAIL shows: APU GEN 1 and 2 on**
+1. **TRIM AIR and RECIRC fans: on**
+1. **Isolation valves: open. APU BLEED: on**
+Next: [start the engines](#start3)
+
+# Cold start 3: four engines {start3}
+## Before
+1. **SEAT BELTS: on**
+1. **EXT PWR: off**
+1. **Engine and wing anti-ice: AUTO**
+1. **Window heat: on**
+1. **BEACON: BOTH**
+1. **PACKS: off** || All air goes to the starters.
+1. **Hydraulic DEMAND pumps: AUTO**
+1. **Push back** || Parking brake off first.
+## Start: order 4, 1, 2, 3
+1. **FUEL CONTROL 4: RUN**
+1. **START 4: pull** || Watch N2 rise. AUTOSTART changes to RUNNING.
+1. **Then the same for 1, 2 and 3**
+## After
+1. **Parking brake: set**
+1. **PACKS: on**
+1. **APU: off**
+1. **Transponder: TA ONLY**
+1. **Flaps: as on the take-off page**
+1. **Trim: as on the take-off page**
+1. **Messages on the screen: read them**
+FUEL TANK/ENG appears? OVERRIDE pumps 2 and 3 off, CROSSFEED 1 and 4 off.
+Next: [take-off](#takeoff)
+
+# If an engine will not start {nostart}
+- **Engine covers** still on? N1 stops near 10%.
+- **APU BLEED** off, or **isolation valves** closed?
+- **PACKS** still on?
+- **Fuel pumps** off for that tank?
+- **Hardware throttles:** pull them fully back.
+
+# Taxi and take-off {takeoff}
+1. **Taxi lights on. Test the brakes early** || The aircraft is heavy. Turn slowly.
+1. **Controls: move fully and check**
+## At the runway
+1. **V1, VR, V2: on the speed tape**
+1. **Speed window: V2. Height: set**
+1. **Transponder: TA/RA**
+1. **Speed brake: DOWN**
+1. **Autobrake: RTO** || It brakes hard if you stop the take-off.
+1. **Flaps and trim: as planned**
+1. **Landing and strobe lights: on**
+1. **LNAV and VNAV: white. A/T ARM: on**
+## Go
+1. **Throttles: about 30% N1, wait** || Let all four settle.
+1. **Push towards the green line, press TO/GA** || Before 50 kt.
+1. **80 kt: HOLD appears** || Normal.
+1. **VR: raise the nose smoothly**
+1. **Climbing: gear UP**
+1. **Above 50 ft: autopilot may go on**
+1. **Flaps up in steps** || At the marks on the speed tape.
+1. **1,500 ft: climb power sets itself**
+1. **Autobrake: OFF**
+1. **10,000 ft: landing lights off, then above 250 kt**
+1. **Transition height: altimeter to STD** || The number turns amber to remind you.
+
+# Descent and landing {landing}
+## Before going down
+1. **Landing page and minimums** || See [ILS](#g-ils).
+1. **Autobrake: 3**
+1. **About 10 miles before T/D: lower height in the window**
+1. **SEAT BELTS: on**
+## Approach
+1. **10,000 ft: landing lights on, 250 kt or less**
+1. **Local altimeter setting**
+1. **220 kt: flaps 1, then 5**
+1. **180 kt: flaps 10, then 20**
+1. **APP: arm** || When heading towards the final course.
+1. **Glide slope near: gear DOWN**
+1. **Flaps 30** || Or 25.
+1. **Speed: VREF + 5**
+1. **Speed brake: ARMED**
+## Landing
+1. **Autopilot off, autothrottle off** || Or let it [land by itself](#g-ils).
+1. **Near the ground: throttles idle, small flare**
+1. **Wheels down: reverse**
+1. **60 kt: reverse to idle**
+1. **Hold the brakes** || This releases the autobrake.
+Not stable? [Go around](#goaround)
+
+# Go-around {goaround}
+1. **TO/GA: press** || The throttles move up.
+1. **Flaps: 20**
+1. **Raise the nose to the guidance bars**
+1. **Climbing: gear UP**
+1. **Above 400 ft: LNAV**
+1. **Flaps up in steps** || At the marks on the speed tape.
+1. **Height window: missed approach height**
+The steps come from the 747-400 reference in the simulator's manuals. The 747-8 manual does not list them.
+## An engine fails on take-off
+1. **Before V1: throttles idle, stop** || RTO braking helps.
+1. **After V1: continue** || Rudder keeps it straight. Three engines are enough.
+1. **Hold V2, gear UP, climb straight**
+
+# After landing and shutdown {shutdown}
+## Clear of the runway
+1. **Landing and strobe lights: off**
+1. **Autobrake: OFF**
+1. **Flaps: UP. Speed brake: DOWN**
+1. **Autopilot, A/T ARM, flight directors: off**
+1. **APU: START. Then APU GEN 1 and 2 on**
+## At the gate
+1. **Parking brake: set**
+1. **All FUEL CONTROL: CUTOFF**
+1. **BEACON: off**
+1. **SEAT BELTS: off**
+1. **Fuel pumps: off**
+## Leave it cold
+1. **Hydraulic DEMAND pumps: off**
+1. **IRS: off. EMER LIGHTS: off**
+1. **PACKS: off**
+1. **APU, then STANDBY POWER: off**
+1. **BATTERY: off**
+
+# Yoke set-up {yoke}
+- **Pitch trim**
+- **Autopilot OFF** - a separate key from autopilot ON. Press twice to silence the warning.
+- **TO/GA** - the event "Auto throttle to GA"
+- **Autothrottle disconnect**
+- **Gear, flaps one step, speed brake**
+- **Reverse thrust**
+- **Throttle:** one lever for all four engines is easiest.
+
+@include boeingfmc.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Flap limits on the speed tape match [Basics](#basics), flaps 5 first
+- [ ] Gear limit on the placard: ____ kt
+- [ ] 8F: maximum weights in the tablet: ____ lb
+- [ ] Engine start order 4, 1, 2, 3 works
+- [ ] FLAPS 20 appears on the landing page, or only 25 and 30
+- [ ] Autoland shows LAND 3
+- [ ] TO/GA in the air starts a go-around
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Steps, computer pages, approach:** the official "747-8i and 8F Tutorial Flight, Instructions and Reference" for Microsoft Flight Simulator.
+- **Speed tables, flap and gear limits, weights:** the simulator's own 747-8 flight computer files, installed on the computer.
+- **Go-around and the last shutdown steps:** the reference part of the official 747-400 manuals for the simulator.
+## Where sources differ
+- **Flaps 5 limit:** the tutorial says 240 kt, the computer files say 265 kt. I show 265. Use 240 if you want to be safe.
+- **Landing flaps:** the tutorial names 20, 25 and 30. The computer files hold speeds for 25 and 30.
+## My own additions
+The no-start list, the engine failure steps, the yoke set-up, the "500 ft" rule, the 30 degree advice and the 250 kt rule below 10,000 ft.
+## Not confirmed
+- Separate weight and speed limits for the 747-8F.
+- Maximum landing weight: not found.
+- The manual's tip to press OFF twice is for the key. The yoke button may act differently.

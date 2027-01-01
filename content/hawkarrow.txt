@@ -1,0 +1,151 @@
+title: CGS Hawk Arrow II
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-hawkarrow
+short: Hawk Arrow II
+tags: flaps, choke, thr, stick
+var.glide: not found; stay above 45 kt
+
+# Basics {basics}
+@speeds
+Lift off | not found
+Climb | not found
+Cruise | 48-70 kt
+**Approach** | **not found**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps: maximum speed** | **not found**
+Landing gear | fixed, no limit
+Never exceed | 95 kt
+Stall | 30-35 kt
+Maximum weight | 600 lb
+Engine speed at full power | 5,800 RPM
+@end
+See [Takeoff](#takeoff) and [Landing](#landing) for a safe way to fly without the missing speeds.
+
+# The aircraft, power and fuel {power}
+A very light two-seat aircraft. The propeller is behind you, so the view in front is wide open.
+@speeds
+Engine | Rotax 912 ULS, 100 hp
+Propeller | 3 blades, fixed
+Empty weight | 310 lb
+Fuel | 2 x 5 US gal
+Fuel use in cruise | 15-20 litres (4-5 US gal) an hour
+Range | 170 miles (about 148 nautical miles)
+Service ceiling | 12,500 ft
+Climb | 600-1,200 ft/min
+@end
+- One lever works the throttle. The choke is beside it, for cold starts.
+- It is very light. Wind moves it easily. Choose calm weather for the first flights.
+- With only 10 US gallons, plan for about two hours at most.
+> Empty weight and maximum weight leave only 290 lb for people and fuel. Check the load in the simulator.
+
+# Where things are {panel}
+The manual shows a picture with these names.
+## Panel
+- Flap switch with two positions
+- Radio, transponder, and one G3X Touch screen
+- **Master** switch, **starter** button
+- **Ignition left** and **ignition right** switches
+- **Prime** switch
+- Radio switch and transponder (XPDR) switch
+- Navigation lights, strobe, and wig-wag (flashing landing light)
+- Circuit breakers
+## Around the seat
+- **Stick**, with trim buttons
+- **Throttle and choke** levers
+- **Left and right brake** lever
+
+# Cold start {start1}
+This follows the order in the simulator aircraft's manual.
+1. **Parking brake: on**
+1. **Master (battery): on**
+1. **Strobe and navigation lights: on**
+1. **Both ignitions: on** || The manual calls them magnetos.
+1. **Cold engine: choke on, short press on prime** || My addition. The manual does not say when to use them.
+1. **Throttle: about 10%**
+1. **Look around: propeller clear** || It is behind you.
+1. **Starter: press until it runs**
+1. **Throttle: set 2,000-2,100 RPM** || The manual gives about 40% throttle.
+1. **Oil pressure: check**
+1. **Choke: off when it runs smoothly**
+1. **Radio and transponder switches: on**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi {taxi}
+The real Hawk comes with a nose wheel or a tail wheel. Look at yours first.
+- **Nose wheel:** taxi slowly and steer with the pedals.
+- **Tail wheel:** hold the stick back, use small pedal movements, and keep straight until you have stopped.
+1. **Parking brake: off**
+1. **Walking pace. Brake gently**
+1. **In wind: go even slower**
+
+# Takeoff and climb {takeoff}
+## Before takeoff
+1. **Parking brake: on**
+1. **Controls: free and correct**
+1. **Throttle: idle**
+1. **Flaps: 10**
+1. **Choke: off. Engine gauges: green**
+1. **Parking brake: off**
+## Takeoff
+1. **Throttle: full**
+1. **Hold light back pressure and let it fly off by itself** || No lift-off speed is published.
+1. **Stay low until the speed is above 45 kt, then climb** || 45 kt is my figure: 1.3 times the highest stall speed.
+1. **Above 300 ft: flaps up**
+If it does not climb well, check the load. Players reported a weak climb when it is heavy.
+
+# Descent and landing {landing}
+1. **Throttle: back. Slow down early**
+1. **Flaps: only at low speed** || The flap limit was not found. Stay inside the white arc on the airspeed display, if there is one.
+1. **Final: about 45 kt** || My estimate: 1.3 times 35 kt. It is not from a handbook.
+1. **Keep a little power until close to the ground** || A light aircraft slows very fast when you close the throttle.
+1. **Ease the stick back just above the runway**
+1. **Touch down gently, then throttle idle**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full** || The engine is high and behind you, so the nose may drop. Hold it.
+1. **Climb above 45 kt**
+1. **Flaps: up above 300 ft**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+This order is from the aircraft's manual.
+1. **Parking brake: on**
+1. **Throttle: idle**
+1. **Landing, strobe and navigation lights: off**
+1. **Radio and transponder: off**
+1. **Both ignitions: off** || The engine stops.
+1. **Master (battery): off**
+
+@include sport-yoke.txt
+@include g3x.txt
+
+# Please check in the simulator {check}
+- [ ] Nose wheel or tail wheel?
+- [ ] Engine starts with this order
+- [ ] Is the choke needed?
+- [ ] Lift-off speed you see: ____
+- [ ] Speed that gives a good climb: ____
+- [ ] End of the white arc (flap limit): ____
+- [ ] Is 45 kt a good approach speed?
+- [ ] Radio: on the screen or on the separate box?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Cruise, stall, never exceed, weights, engine, start, takeoff and shutdown lists:** Hawk Arrow II user manual for the simulator, by BlueMesh, 2024, on flightsimulator.com.
+- **Weak climb when heavy:** a player on the official forum.
+- **Screen pages:** Garmin G3X Touch Pilot's Guide, 190-02472-00 revision G.
+## Where sources differ
+- The manual gives a cruise of up to 80 mph (70 kt) and a stall of 35 mph (30 kt) in one place, and 48-70 kt and 30-35 kt in another. They fit together.
+- The manual writes the fuel as 2 x 5 US gallons and 19 litres. 19 litres is one tank.
+## My own additions
+- The 45 kt figure, the two-hour limit, the use of choke and primer, and the calm-weather advice.
+@include sport-add.txt
+## Not confirmed
+- Lift-off, climb, approach and glide speeds. Flap speed limit. Crosswind limit. Oil limits.

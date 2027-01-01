@@ -1,0 +1,103 @@
+title: Volocopter VoloCity
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-volocity
+short: VoloCity
+
+# Basics {basics}
+@speeds
+Cruise | 100 km/h (54 kt)
+Climb, seen by a player | about 690 ft/min
+Descent, seen by a player | about 690 ft/min
+Flying time, from a player | 21 minutes
+Approach speed | not found
+@end
+## Limits
+@speeds
+**Fastest** | **110 km/h (59 kt)**
+Range | 35 km (19 nautical miles)
+Maximum weight | 900 kg (1,984 lb)
+Landing gear | fixed, no limit
+Emergency glide | none
+@end
+No manual for this simulator aircraft was found.
+
+# What is known {power}
+Electric air taxi for two. 18 small rotors sit on a ring above the cabin. A computer controls them. There is no wing and no tail rotor.
+- Little is public, so this book is short.
+- **Most simulator notes here are from players.** Many are from the 2020 version.
+- The company's numbers were calculated in 2019, before test flights.
+- Without power it falls. The blades have a fixed angle, so there is no autorotation.
+## Battery
+- It empties even with unlimited fuel switched on.
+- To charge: open the tablet (EFB), Aircraft Management. If that fails, leave the flight and load it again.
+
+# Before the flight {start1}
+Early versions had many start problems: dark screens from a cold start and faults on parking stands. Simulator update 6 repaired several, also the automatic start.
+1. **Load the flight on a runway or helipad**
+1. **Throttle lever: middle**
+1. **Do not touch the two red overhead switches** || A player says they stop the motors, also in flight.
+1. **From cold: press Ctrl+E** || The automatic start.
+1. **Screens on, battery full**
+Next: [take-off](#takeoff)
+
+# Take-off and flight {takeoff}
+Test the controls low and slow first. The exact effect of each one is not confirmed.
+1. **Throttle up gently: it climbs**
+1. **At a few metres: throttle back to the middle** || It should hold the height.
+1. **Yoke forward: it flies forward** || Keep pushing. It slows down when you let go.
+1. **Turn with the pedals or the yoke**
+1. **Stay below 59 kt** || A player lost control after flying faster.
+It reacts slowly and can swing. Move a little, then wait.
+## Position Hold
+A screen button holds your place. No key command is known.
+
+# Landing {landing}
+1. **Turn back early: at half battery**
+1. **Yoke to the middle: slow down well before the place**
+1. **Stop over the place, a few metres high**
+1. **Position Hold: on, if it works**
+1. **Throttle a little down: sink slowly**
+1. **Use the outside view to see the ground** || You see little straight down.
+1. **On the ground: throttle fully down**
+Not good? [Try again](#goaround)
+
+# Go-around and low battery {goaround}
+## Try again
+1. **Throttle up, climb a little**
+1. **Yoke forward, fly away and come back**
+## Low battery
+Land at once on the nearest flat place.
+
+# After the flight {shutdown}
+1. **Throttle fully down**
+1. **Wait until the rotors stop**
+1. **Use the simulator's automatic stop** || The shutdown steps were not found.
+
+# Yoke set-up {yoke}
+## Bind these
+- **Throttle axis**, **yoke** and **pedals**
+- **Elevator trim:** players asked for it, and it does not work with every control
+## Watch out
+- Use a separate profile with a small dead zone.
+
+# Please check in the simulator {check}
+I could not test these. This book needs your notes more than the others.
+- [ ] What does the throttle middle do?
+- [ ] Does the yoke turn it or slide it?
+- [ ] What are the two red overhead switches called?
+- [ ] Where is Position Hold?
+- [ ] The cold start steps, if any work
+- [ ] The fastest safe speed
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speed, range, weight:** Volocopter design specifications, August 2019 ("not yet tested in flight"). Cruise speed: Wikipedia.
+- **Behaviour in the simulator:** player posts on the official forum, 2021 to 2025, and notes of Sim Update 6 quoted there.
+## Where sources differ
+A newer company sheet, which I could only see in a search result, gives about 1,000 kg, 20 km range, 100 km/h fastest and 90 km/h cruise.
+A player reports a maximum height of 2,500 ft in the specifications. Wikipedia says 6,500 ft. I use neither.
+## My own additions
+The take-off and landing steps, turning back at half battery, and the hardware advice.
+## Not confirmed
+- Nearly all cockpit details, the start, the stop, and how each control works.

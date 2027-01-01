@@ -1,0 +1,185 @@
+title: Cessna 185F Skywagon
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c185
+short: Cessna 185F Skywagon
+tags: flaps, pump, mix, thrpropmix, tail
+
+# Basics {basics}
+@speeds
+Climb after takeoff | 87 kt
+Steepest climb, flaps up | 75 kt
+Normal climb | 96-104 kt
+Approach, flaps up | 74-83 kt
+**Approach, flaps down** | **65-74 kt**
+Go-around, flaps 20 | 70 kt
+Glide, flaps up | 78 kt
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **96 kt**
+Landing gear | fixed, no limit
+Full control movement | 117 kt
+Smooth air only above | 148 kt
+Never exceed | 182 kt
+Stall, flaps up / 40 | 56 / 49 kt
+@end
+Real-aircraft figures at 3,350 lb, changed from mph to knots.
+
+# Power and fuel {power}
+A strong bush aircraft with a tailwheel, a 300 hp engine and a propeller lever. The real manual uses **miles per hour**. If your speed gauge shows mph, use this table.
+@table
+What | Knots | mph
+Climb after takeoff | 87 | 100
+Approach, flaps down | 65-74 | 75-85
+Flap limit | 96 | 110
+Never exceed | 182 | 210
+@end
+## Engine
+@speeds
+Takeoff, 5 minutes at most | full throttle, 2,850 RPM
+Longest full-power climb | 2,700 RPM
+Normal climb | 25 in, 2,550 RPM
+Cruise | 15-25 in, 2,200-2,550 RPM
+Oil pressure, normal | 30-60 psi
+Oil temperature, maximum | 240 F
+Cylinder temperature, maximum | 460 F
+Maximum weight | 3,350 lb
+@end
+## Cruise at 2,400 RPM
+@table
+Height | Manifold pressure | True speed | Fuel per hour
+2,500 ft | 24 in | 133 kt | 14.2 gal
+5,000 ft | 24 in | 137 kt | 14.6 gal
+7,500 ft | 22 in | 136 kt | 13.5 gal
+@end
+Manifold pressure is set with the throttle.
+## Cowl flaps
+Small doors that cool the engine. Open on the ground and for a steep climb. Closed for descent and landing.
+
+# Cold start {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Fuel shutoff: on** || If there is also a tank selector: BOTH.
+1. **Brakes: set**
+1. **Radios and equipment: off**
+1. **Cowl flaps: open**
+1. **Tailwheel lock: unlocked**
+1. **Master switch: on**
+1. **Mixture: fully forward (rich)**
+1. **Propeller: fully forward (high RPM)**
+1. **Throttle: closed**
+1. **Auxiliary fuel pump: on**
+1. **Throttle: open until fuel flow is 8-10 gal/h, then close** || This is the priming.
+1. **Auxiliary fuel pump: off**
+1. **Look around: propeller clear**
+1. **Ignition: START. Open the throttle slowly**
+1. **Engine runs: release the key. Throttle: idle**
+1. **Oil pressure: rising within 30 seconds** || 60 seconds when very cold.
+1. **Radios: on. Altimeter: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+## Too much fuel
+Pump off, mixture fully back, throttle open. Starter for up to 15 seconds. When it fires: mixture forward, throttle back.
+## Hot engine
+Mixture forward, throttle open 1 1/2 inches, pump on until the fuel flow shows 8-10 gal/h, pump off, then start. If it starts to die, switch the pump on for a moment.
+
+# Taxi and checks before takeoff {taxi}
+1. **Brakes off. Tailwheel lock: unlocked** || Unlocked, it steers up to 24 degrees each way.
+1. **Taxi slowly** || See [tailwheel handling](#tail).
+## At the runway, parking brake set
+1. **Throttle: 1,700 RPM**
+1. **Magnetos: R, BOTH, L, BOTH** || Each drop 150 RPM or less, no more than 50 between them.
+1. **Propeller lever: back and forward**
+1. **Throttle: idle**
+1. **Trim: takeoff. Controls: free and correct**
+1. **Cowl flaps: open. Flaps: 0 to 20**
+1. **Mixture: rich** || Lean it at airfields above 5,000 ft.
+1. **Brakes: off. Roll forward a little to straighten the tailwheel**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full, 2,850 RPM**
+1. **Keep straight with the pedals**
+1. **Hold the tail a little low and let it fly off** || The manual gives no lift-off speed.
+1. **Climb at 87 kt**
+1. **Obstacles cleared: flaps up**
+1. **Within 5 minutes: 25 inches, then 2,550 RPM**
+1. **Climb at 96-104 kt**
+1. **Level: cruise power, cowl flaps as needed, lean the mixture**
+1. **Trim**
+## Short runway
+Flaps 20, hold the brakes for full power. Climb at 56 kt until clear of obstacles. This is close to the stall, so practise high up first.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Mixture: richer as you descend**
+1. **Cowl flaps: closed**
+## Approach
+1. **Fuel: on, or BOTH. Mixture: rich**
+1. **Propeller: fully forward**
+1. **74-83 kt with flaps up**
+1. **Below 96 kt: flaps in steps to 40**
+1. **Final: 65-74 kt** || 68 kt for a short field.
+1. **Trim carefully** || Without nose-up trim you may not get the tail low enough for three points.
+1. **Throttle: idle. Hold off, then touch down on three wheels**
+1. **Yoke: fully back. Keep straight with the pedals**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full, 2,850 RPM**
+1. **Flaps: 20**
+1. **Speed: 70 kt**
+1. **Flaps: up slowly**
+1. **Cowl flaps: open**
+## Engine failure after takeoff
+1. **Lower the nose at once: 74 kt**
+1. **Land ahead, with only small turns**
+1. **Mixture: back. Fuel: off. Ignition: off**
+1. **Flaps: 40 if you can. Master switch: off**
+## Engine failure higher up
+1. **Speed: 78 kt**
+1. **Fuel: on, or BOTH. Mixture: rich**
+1. **Throttle: open 1 inch**
+1. **Auxiliary fuel pump: on until 4-6 gal/h, then off**
+1. **Ignition: BOTH, or START if the propeller has stopped**
+1. **No restart: land at 78 kt flaps up, 70 kt flaps down**
+
+@include sport-tail.txt
+
+# Shutdown {shutdown}
+1. **After landing: flaps up, cowl flaps open, tailwheel unlocked**
+1. **Parking brake: set**
+1. **Radios and equipment: off**
+1. **Mixture: fully back** || The engine stops.
+1. **Ignition: OFF**
+1. **Master switch: off**
+
+@include sport-yoke.txt
+Cowl flaps also deserve a button. There is no autopilot, so elevator trim matters most.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: knots or mph?
+- [ ] Speed gauge: white ends at 96 kt (110 mph), red at 182 kt (210 mph)
+- [ ] Engine starts when following the cold start page
+- [ ] Fuel: one on/off knob, or also a tank selector?
+- [ ] Tailwheel lock: is there one, and where?
+- [ ] Cowl flap lever works
+- [ ] Flap positions: 0, 10, 20, 30, 40
+- [ ] Stable final at about 70 kt with full flaps
+- [ ] No autopilot
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All speeds, limits, power settings, start and emergency steps:** Cessna Skywagon 185 owner's manual, model A185F, about 1975. A scan read by computer, so a small reading error is possible.
+- **No autopilot:** player posts on the official forum.
+## Where sources differ
+- No second full manual was compared.
+## My own additions
+- The change from mph to knots, rounded.
+- "Throttle idle" after the engine check, and the general taildragger page.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Limits and stall speeds are corrected (calibrated) speeds. The gauge can show a few knots different.
+- Lift-off speed and highest crosswind: not found.
+- Floats, skis and amphibious versions are not covered.

@@ -1,0 +1,244 @@
+title: ATR 42-600 and 72-600
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-atr
+short: ATR
+
+# Basics {basics}
+@speeds
+Takeoff: V1, VR, V2 | from the tablet or FMS
+Climb, ATR 42 / 72 | 160 / 170 kt
+Cruise at 24,000 ft, ATR 72 | 183 kt
+Start of the approach | 160 kt
+**Landing flaps, ATR 42 / 72** | **35 / 30**
+**Final approach** | **VAPP from the FMS**
+@end
+## Limits
+@speeds
+**Flaps 15: maximum** | **185 kt**
+**Flaps 30, ATR 72: maximum** | **150 kt**
+**Flaps 25 and 35, ATR 42** | **not found**
+**Gear: put down / put up below** | **170 / 160 kt**
+Gear down: maximum | 185 kt
+Full control movement | 175 kt
+Rough air | 180 kt
+Maximum speed | 250 kt
+Crosswind | 35 kt
+@end
+Flap and gear limits are for the ATR 72. [Weights](#power)
+
+# Weights and the two aircraft {power}
+One book for both. They fly in the same way. Differences:
+@table
+Item | ATR 42-600 | ATR 72-600
+Takeoff weight, kg | 18,600 | 22,000-23,000
+Landing weight, kg | 18,300 | 21,850-22,350
+Without fuel, kg | 16,700-17,000 | 20,000-21,000
+Takeoff flaps | 15 | 15
+Landing flaps | 25, then 35 | 30
+Climb speed | 160 kt | 170 kt
+@end
+In pounds: 18,600 kg is 41,000 lb, 23,000 kg is 50,700 lb.
+Fuel, ATR 42: 4,500 kg.
+## The speed marks
+The crew sets marks (bugs) on the speed tape for each weight.
+- **White mark:** slowest safe speed with flaps up. Do not raise the flaps below it.
+- **Red mark:** the same, but in ice. It is higher.
+- **V1, VR, V2:** decide, lift the nose, climb after an engine failure.
+- **VAPP:** final approach. Smallest landing speed plus a third of the headwind, or all the gusts. Never add more than 15 kt.
+Example from the training book: smallest landing speed 95 kt, and wind added to that.
+
+# The levers and the yellow words {levers}
+- **Power levers (PL):** GI is ground idle. FI is flight idle. The **notch** is the normal place from takeoff to cruise. The computer then sets the power.
+- **Condition levers (CL):** FUEL SO (shut off), FTR (feather), AUTO.
+- **PWR MGT:** a turning switch: TO, MCT, CLB, CRZ. It tells the computer which power you want.
+- **Gust lock:** locks the controls on the ground. Yoke and power levers cannot move fully.
+- **Hotel mode:** the right engine runs, but its propeller is held by a brake (PROP BRK). It gives electricity and air at the gate.
+- **Two LO PITCH lights:** the propellers are flat. Only then use reverse.
+> In flight never pull the power levers below FI.
+
+# Cold start 1: power {start1}
+1. **Batteries: ON**
+1. **External power: ON, if available** || Order it on the tablet or from the ground crew.
+1. **Parking brake: set**
+1. **Power levers: GI**
+1. **Condition levers: FUEL SO**
+1. **Gust lock: ON**
+1. **Flaps lever: same as the flaps**
+1. **Gear lever: DOWN, three green**
+1. **Fuel quantity: check. Fuel pumps: ON**
+1. **Lights: navigation and beacon ON**
+1. **Flight plan: load it into the FMS** || See [FMS](#screens).
+Next: [right engine](#start2)
+
+# Cold start 2: right engine {start2}
+Two ways. **With propeller brake** is the real way at a gate. If it gives trouble, leave the brake off.
+1. **HYD AUX PUMP: press. Wait for the brake READY light**
+1. **PROP BRK: ON** || Leave it off for the simple way.
+1. **ENG START selector: A+B**
+1. **START 2: press**
+1. **NH 10%: condition lever 2 to FTR**
+1. **Temperature rises within 10 seconds** || Limit 950 C for 5 seconds.
+1. **NH 45%: the starter stops itself**
+1. **NH and temperature: steady**
+## When ready to leave
+1. **People and stairs away from the right propeller**
+1. **READY light on: PROP BRK OFF**
+1. **Condition lever 2: AUTO** || The propeller speeds up.
+1. **ACW generator 2: on**
+Next: [left engine](#start3)
+
+# Cold start 3: left engine {start3}
+1. **External power: off and away**
+1. **ENG START selector: A+B**
+1. **START 1: press**
+1. **NH 10%: condition lever 1 to FTR**
+1. **Temperature and NH: steady**
+1. **Condition lever 1: AUTO**
+1. **ENG START selector: OFF/START ABORT position**
+1. **Flaps: 15**
+1. **Anti-ice: as needed**
+1. **Radios, altimeter, trims: set**
+## If it does not start
+- **No rise in temperature in 10 seconds:** condition lever FUEL SO, wait, try again.
+- **Condition lever stays at shut off:** a known problem with lever bindings. Use the mouse.
+- **Brake light does not go out:** HYD AUX PUMP again, condition lever at FTR.
+- **Engine running but propeller stopped:** the propeller brake is still on.
+
+# Takeoff and climb {takeoff}
+1. **Taxi slowly with GI and a little power**
+1. **T/O CONFIG TEST: press**
+1. **Flaps 15. Trims in the green. PWR MGT: TO**
+1. **Gust lock: RELEASED. Move the yoke fully once**
+1. **Lights, pitot and window heat: on**
+## Go
+1. **Power levers: into the notch**
+1. **Steer with the nose wheel to 70 kt, then the rudder**
+1. **V1: no more stopping. VR: lift the nose slowly**
+1. **Climbing: gear UP, below 160 kt**
+1. **Yaw damper: ON**
+1. **Autopilot: after you are steady**
+## At the chosen height, 400 ft or more
+1. **PWR MGT: CLB. Power levers stay in the notch**
+1. **Speed: 160 kt (42) or 170 kt (72)**
+1. **Above the white mark: flaps 0**
+1. **Bleed air: on, if it was off**
+## Cruise
+1. **PWR MGT: CRZ**
+1. **Usual: 10,000-18,000 ft, about 270 kt true speed** || Heavy and at 24,000 ft about 262.
+
+# FMS and screens {screens}
+- **Five screens:** speed and attitude outside, map inside, engines in the middle.
+- **FMS keyboard**, between the seats: route, weights, speeds.
+## Flight plan
+1. **FMS: INIT page. Position and flight number**
+1. **Route: start, destination, runway, departure**
+1. **Weights and fuel: type them** || The speeds come from these.
+1. **Read V1, VR, V2. Set the speed marks**
+1. **Map: step through the route**
+The plan from the simulator's planner can be loaded instead.
+## Autopilot panel
+@table
+Button | What it does
+HDG | follow the heading bug
+NAV | follow the FMS route or a VOR
+IAS | climb or descend at a set speed
+VS | climb or descend at a set rate
+ALT | hold the height
+VNAV | follow the heights of the plan
+APP | fly an ILS
+@end
+In a climb use **IAS** at 160 or 170 kt. Set the target height first. Autopilot off by 160 ft on an ILS.
+> Players report that route following can be jumpy, and that after a second flight without reloading the autopilot display can be missing. Reload the aircraft between flights.
+
+# Descent and landing {landing}
+1. **Before going down: weight into the FMS, read VAPP**
+1. **Go down with IAS or VS. Stay below 250 kt**
+1. **Slow to 160 kt**
+1. **Flaps 15**
+1. **Below 170 kt: gear DOWN, three green**
+1. **PWR MGT: TO**
+1. **ATR 72: below 150 kt, flaps 30**
+1. **ATR 42: flaps 25, then flaps 35**
+1. **Slow to VAPP. Stable by 1,000 ft**
+1. **Autopilot and yaw damper: off**
+1. **20 ft: power levers to FI, nose up a little**
+1. **Main wheels down: GI**
+1. **Two LO PITCH lights: reverse if needed**
+1. **By 40 kt: GI. Brakes**
+## After landing
+Flaps 0, gust lock ON, lights as needed, anti-ice off.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **GO-AROUND buttons on the power levers**
+1. **Power levers: fully into the ramp past the notch**
+1. **Flaps one step up** || 42: 25. 72: 15.
+1. **Nose up 8 degrees**
+1. **Climbing: gear UP**
+1. **Climb at VAPP + 5 kt or more**
+1. **10-15 kt faster: flaps 15, above the white mark: flaps 0**
+1. **Power back to the notch, PWR MGT CLB**
+## One engine fails before V1
+1. **Power levers GI, brakes, reverse, stop**
+## One engine fails after V1
+The exact list was not found. General practice:
+1. **Straight ahead with the rudder**
+1. **VR: lift the nose slowly. Climb at V2**
+1. **Gear: UP**
+1. **The dead propeller feathers by itself** || Check that it stops.
+1. **400 ft or higher: level off, gain speed**
+1. **White mark: flaps 0. Climb at the white mark + 10 kt** || In ice: flaps 15 and white mark.
+1. **Dead engine: condition lever FTR, then FUEL SO**
+
+# Shutdown {shutdown}
+1. **Left engine, 1 minute at GI: condition lever 1 to FTR**
+1. **After 20 seconds: FUEL SO**
+1. **Parking brake: set**
+1. **Condition lever 2: FTR**
+## Keep hotel mode
+1. **Propeller below 20%, READY light: PROP BRK ON**
+## Or stop everything
+1. **Condition lever 2: FUEL SO**
+1. **Beacon and other lights: off**
+1. **Avionics and fuel pumps: off**
+1. **External power: off**
+1. **Batteries: OFF**
+1. **Gust lock: ON**
+
+# Yoke set-up {yoke}
+- **Flaps one step up and down. Gear up and down**
+- **Elevator trim**
+- **Autopilot disconnect**
+- **Go-around button (TO/GA)**
+- **Lever:** power. The notch has no feel on your lever, so look at the screen.
+- **Condition levers:** use the mouse for the start
+- **Reverse:** a separate button
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Right engine starts with the propeller brake on
+- [ ] Left engine starts the same way
+- [ ] Where you read V1, VR, V2 and VAPP: ____
+- [ ] ATR 42 flap limits on the speed tape: 25 ____ 35 ____
+- [ ] Flaps: 0, 15, 30 (72) and 0, 15, 25, 35 (42)
+- [ ] IAS button holds 160 or 170 kt
+- [ ] FMS: names of the pages
+- [ ] Yaw damper moves the rudder trim by itself
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All steps, climb, approach, go-around, lever use:** ATR flight crew training manual, normal procedures, June 2009. It is for the older ATR 42/72-200 to -500, not the -600. The -600 has new screens.
+- **Weights, fuel:** EASA type certificate data sheet EASA.A.084 issue 14.
+- **Flap, gear, rough air, crosswind and start temperature limits:** two sets of student learning cards for the ATR 72 on Brainscape. They agree, but they are not official.
+- **Cruise figures, 170 kt climb, faults:** the official simulator forum, including posts by real ATR pilots.
+## Where sources differ
+- **Landing flaps, ATR 42:** older aircraft use 30, the -500 uses 25 and then 35. The ATR 42-600 is an ATR 42-500 in the certificate, so I used that.
+- **Cruise:** 250 or 270 kt true speed.
+## My own additions
+Simple start without propeller brake, the FMS and autopilot pages, engine failure order, problem list, pounds, yoke set-up.
+## Not confirmed
+- Takeoff and landing speeds by weight: not found, they come from the tablet or FMS.
+- ATR 42 limits for flaps 25 and 35: not found.
+- Engine failure steps for the -600: not found.
+- Button names on the -600 panels: not checked.

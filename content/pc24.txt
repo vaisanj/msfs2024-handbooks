@@ -1,0 +1,203 @@
+title: Pilatus PC-24
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-pc24
+short: PC-24
+
+# Basics {basics}
+@speeds
+V1 / VR / V2, 14,400 lb | 90 / 99 / 102 kt
+Flaps up after take-off | 127 kt (example)
+Climb | 200 kt, then Mach 0.59
+Below 10,000 ft | 250 kt
+Cruise | Mach 0.70-0.72
+One engine, climb | 170 kt (example)
+**Final (VAPP), 14,500 lb** | **105 kt**
+Over the runway (VREF) | 95 kt
+@end
+## Limits
+@speeds
+**Flaps 8 and 15: maximum** | **200 kt**
+**Flaps 33: maximum** | **175 kt**
+**Gear down: maximum** | **250 kt**
+**Gear up again: maximum** | **200 kt**
+Maximum | 290 kt / Mach 0.74
+Maximum height | 45,000 ft
+Maximum take-off weight | 18,300 lb
+Maximum landing weight | 16,900 lb
+@end
+Speeds change with weight.
+
+# Weights, engines, speeds {power}
+The maximum weights depend on the build number of the real aircraft:
+@table
+Aircraft | Take-off | Landing | Without fuel
+Early | 17,650 lb | 16,250 lb | 13,450 lb
+Most (131-500) | 18,300 lb | 16,900 lb | 14,220 lb
+New (501 and up) | 18,740 lb | 17,340 lb | 14,660 lb
+@end
+Fuel you can use: **5,964 lb**. Engines: two, 3,420 lb thrust each.
+## Real speeds from a test flight
+@table
+Flight | Weight | Speeds
+Take-off, flaps 15 | 14,400 lb | V1 90, VR 99, V2 102
+Landing, flaps 33 | 14,500 lb | VAPP 105, VREF 95
+Landing, flaps 33 | 13,500 lb | VAPP 102, VREF 92
+@end
+Heavier? Faster. The tests stalled at 78 kt with flaps 33 and 81 kt with flaps 15, at 16,000 lb.
+## Know this
+- **Autothrottle:** yes.
+- **Reverse:** none. Wheel brakes and spoilers stop it.
+- **Short and rough runways:** it is made for them.
+- **Small engine:** there is no separate APU. The right engine can run quietly on the ground for power and air.
+
+# Cold start 1: power on {start1}
+I found **no official start checklist** for this simulator. These steps come from a pilot report and a simulator guide. Open the aircraft's own checklist on the lower screen and trust it first.
+1. **Parking brake: set**
+1. **Batteries: on**
+1. **External power: on, if you have it** || It saves the batteries.
+1. **Displays: wait until they are ready**
+1. **Gear handle: down, three green**
+1. **Flight plan, weight, fuel** || See [avionics](#avionics).
+1. **Beacon: on**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+The test pilot started the **right** engine first.
+1. **Throttles: IDLE**
+1. **Right engine knob (STOP / RUN), overhead: RUN** || The knob points straight up.
+1. **Right start button, overhead: push**
+1. **Watch the gauges** || Speed, heat and oil pressure rise. Computers do the work.
+1. **When steady: the same for the left engine**
+1. **External power: off**
+## After
+1. **Generators: check that both give power**
+1. **Flaps: 15**
+1. **Trim: about 2 degrees nose up** || Used in the test flight. Look at the green range.
+1. **Controls: free and correct**
+1. **Messages: read them**
+## If an engine will not start
+- Fuel on board? Knob at RUN before you push start?
+- Batteries weak? Use external power.
+- Hardware throttles: fully at idle.
+Next: [take-off](#takeoff)
+
+# Taxi and take-off {takeoff}
+1. **Parking brake off. Test the brakes**
+## At the runway
+1. **Flaps 15, trim set, airbrakes in**
+1. **Speeds: on the speed tape, or write them down**
+1. **Height and heading: set on the autopilot panel**
+1. **Lights: on. Transponder: on**
+## Go
+1. **Throttles: take-off. Autothrottle: on if you use it** || About 97% N1 in the test flight.
+1. **VR: pull firmly** || The nose is heavy at first, then light.
+1. **Climbing: gear UP** || Below 200 kt.
+1. **Speed up: flaps UP** || 127 kt in the test flight.
+1. **Autopilot: on when steady**
+1. **200 kt for the climb**
+1. **Up high: Mach 0.59-0.60**
+1. **Transition height: altimeter to standard**
+## Cruise
+Mach 0.70 to 0.72. The best fuel use is near the top, 45,000 ft.
+
+# The screens and the autopilot {avionics}
+The cockpit is Honeywell, with two flight screens, two middle screens and a touch controller. Pilatus calls it **ACE**.
+## Flight plan
+1. **Middle screen: flight plan window**
+1. **Departure and arrival airport**
+1. **Runway, departure, route points**
+1. **Arrival and approach**
+1. **Read every point. Remove gaps**
+A plan made in the simulator's planner may already be loaded.
+## Autopilot
+1. **Height: set the target first**
+1. **Heading: HDG, or NAV to follow the plan**
+1. **FLC climbs at a set speed. VS climbs at a set rate**
+1. **AP: on**
+1. **APR: the ILS or GPS approach, with descent**
+Look at the top of the flight screen. **Green is active, white is waiting.**
+## Speed source: important
+A player reports that the computer's own climb speed (FMS) stays at **145 kt** in this simulator. High up that is too slow and the aircraft can **stall**.
+1. **Speed source: MAN, not FMS**
+1. **Set 170 kt with flaps up, 200 kt above 2,500 ft**
+1. **Above 35,000 ft: Mach 0.60, cruise Mach 0.70**
+
+# Descent and landing {landing}
+1. **Start down early** || About 3 miles for each 1,000 ft.
+1. **Altimeter: local setting. Minimums: set**
+1. **10,000 ft: 250 kt or less**
+1. **Airbrakes if you are too high**
+## Approach
+1. **Below 200 kt: flaps 8, then 15**
+1. **Below 200 kt: gear DOWN, three green** || The limit is 250.
+1. **Below 175 kt: flaps 33**
+1. **Airbrakes: in**
+1. **Slow to VREF + 10**
+1. **Autopilot: off when you see the runway**
+## Landing
+1. **Over the runway edge: VREF, throttles IDLE**
+1. **Raise the nose slightly, touch down**
+1. **Spoilers open by themselves** || Look for it.
+1. **Nose wheel down: brake firmly**
+There is no reverse. Every extra knot makes the landing longer.
+Not good? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+I found no checklist for these. The steps are my own, with speeds from the test flight.
+## Go-around
+1. **TO/GA: push. Throttles: take-off**
+1. **Nose up to the guidance bars**
+1. **Flaps: 15**
+1. **Climbing: gear UP**
+1. **Above about 127 kt: flaps UP**
+## One engine fails on take-off
+1. **Before V1: throttles IDLE, brakes**
+1. **After V1: continue** || Rudder keeps it straight.
+1. **Hold V2, gear UP**
+1. **Later: flaps UP, 170 kt**
+
+# Shutdown {shutdown}
+I found no checklist. The order is my own.
+1. **Off the runway: flaps UP, airbrakes in, lights off**
+1. **Parking brake: set. Throttles: IDLE**
+1. **Left engine knob: STOP**
+1. **Right engine knob: STOP**
+1. **Beacon and other lights: off**
+1. **Batteries: off**
+
+# Yoke set-up {yoke}
+- **Pitch trim**
+- **Autopilot disconnect**
+- **TO/GA** - the event "Auto throttle to GA"
+- **Autothrottle arm / disconnect**
+- **Gear, flaps one step** - 0, 8, 15, 33
+- **Airbrakes**
+- **Brakes:** you need them, there is no reverse
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The aircraft's own checklist: start order and switch names
+- [ ] Maximum weights in the tablet: ____ lb
+- [ ] Flap steps 8, 15, 33
+- [ ] Does the FMS climb speed still stay at 145 kt?
+- [ ] VREF shown before landing: ____ kt at ____ lb
+- [ ] Names of the autopilot keys
+- [ ] Shutdown order works
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All limits and weights:** European type certificate EASA.A.594, issue 8 (2023).
+- **Real speeds, engine start, landing:** a flight report by Business and Commercial Aviation (2018) in the real PC-24.
+- **Climb speeds and the speed source problem:** a player's post on the official Microsoft Flight Simulator forum (December 2024). It may be fixed now.
+- **General order, no reverse:** a PC-24 guide by Fly Away Simulation.
+- **Honeywell screens:** the simulator has a Honeywell touchscreen package (Epic 2). I did not find a manual for it.
+## Where sources differ
+- **V2:** the forum post says 96 kt, the flight report 102 kt. I use the report.
+- **Mach in the climb:** 0.59 in the report, 0.60 in the post.
+- Limits in the certificate are a corrected airspeed (KEAS). Low down it is almost the same as the gauge.
+## My own additions
+Go-around, engine failure and shutdown steps, the 250 kt rule below 10,000 ft, the no-start list, the flap and gear order and the yoke set-up. Of the autopilot keys only the general idea is sure.
+## Not confirmed
+- An official checklist for start and shutdown: not found.
+- Speeds at other weights: use the aircraft's own page.
+- Which weight version the simulator uses. I show the middle one.

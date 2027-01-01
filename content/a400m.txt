@@ -1,0 +1,250 @@
+title: Airbus A400M Atlas
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-a400m
+short: A400M
+
+# Basics {basics}
+@speeds
+V1, VR, V2 | from the [MFD](#perf)
+Takeoff example, flaps 1 | 126 / 126 / 134 kt
+Flaps up after takeoff | by F1, F2 and green dot
+Below 10,000 ft | 250 kt
+**Final** | **VAPP, from the [MFD](#perf)**
+Example at 216,700 lb | 139 kt
+@end
+## Limits
+@speeds
+**Flaps 1: maximum** | **235 kt**
+**Flaps 2: maximum** | **220 kt**
+**Flaps 3: maximum** | **200 kt**
+**Flaps 4: maximum** | **180 kt**
+**Flaps FULL: maximum** | **165 kt**
+**Gear: maximum** | **not found**
+Maximum speed | 300 kt / Mach 0.72
+Maximum height | 35,000 ft
+@end
+VAPP changes with weight.
+
+# Weights and engines {power}
+@speeds
+Maximum takeoff weight | 303,135 lb
+Maximum landing weight | 267,861 lb
+Maximum without fuel | 241,626 lb
+Empty, ready to fly | 198,401 lb
+Fuel | 110,215 lb
+Load | 43,226 lb
+Maximum tailwind | 10 kt
+Highest airport | 8,500 ft
+Cruise speed (true) | 422 kt
+@end
+True speed is speed through the air. The speed tape shows less when you are high.
+## Engines
+Four turboprops of 11,000 hp, each with eight big blades. Computers control engine and propeller together. You only move the thrust levers.
+- **FEATHER:** blades edge-on to the wind, for starting.
+- **RUN:** normal work.
+## Speeds on the MFD
+- **V1:** last speed to stop. **VR:** lift the nose. **V2:** safe climb speed.
+- **F1, F2, F3, F4:** lowest good speed for that flap step.
+- **Green dot:** best speed with flaps up.
+- Example at 98.3 tonnes (216,700 lb): green dot 207, F1 171, F2 167, F3 167, F4 153, VREF 133, VAPP 139 kt.
+
+# Cold start 1: power on {start1}
+The simulator's own checklist is in the top menu. The blue eye beside a line shows you the switch.
+1. **Parking brake: on**
+1. **BAT 1, BAT 2 and ESS: on**
+1. **External power: on, if you asked for it on the tablet**
+1. **APU MASTER: on, then START** || The APU is a small engine that gives power and air.
+1. **APU BLEED: on**
+1. **GADIRS: on** || They find the position. Do not move.
+1. **Lights: as needed**
+1. **Emergency exit lights: ARM**
+1. **Seat belts: on**
+1. **Fuel pumps: on**
+Next: [prepare the flight](#start2)
+
+# Cold start 2: prepare {start2}
+1. **Tablet: load cargo and fuel**
+1. **MFD: type the [flight plan](#mfd)**
+1. **MFD: type the [weights, get the speeds](#perf)**
+1. **Altimeter: local pressure**
+1. **Cargo door closed** || See [cargo door](#cargo).
+1. **Covers and gear pins: removed**
+1. **Fuel quantity: check**
+1. **BEACON: on**
+Next: [start the engines](#start3)
+
+# Cold start 3: engines {start3}
+Order: 1, 2, 3, 4.
+1. **Engine start selector: IGN START**
+1. **ENG MASTER 1: FEATHER**
+1. **Wait for AVAIL on the engine screen**
+1. **ENG MASTER 1: RUN**
+1. **Repeat for 2, 3 and 4**
+## After start
+1. **Engine start selector: NORM**
+1. **APU BLEED: off, then APU: off**
+1. **Anti-ice: as needed**
+1. **Autobrake: HI/RTO**
+1. **Ground spoilers: ARM**
+1. **Yaw trim: reset**
+1. **Flaps: as on the MFD**
+1. **T.O & TAXI lights and RUNWAY TURNOFF: on**
+## Engine will not start?
+- Is the **APU** running and its **BLEED** on?
+- Are the **fuel pumps** on?
+Next: [taxi and takeoff](#takeoff)
+
+# Taxi, takeoff and climb {takeoff}
+The quick card is short here. Steps marked * are my own.
+1. **Parking brake: off, test the brakes** || *
+1. **Move all controls, watch the screen**
+1. **STROBE and LANDING lights: on**
+1. **Packs 1 and 2: as needed** || Packs are the air conditioning.
+## Takeoff
+1. **Thrust up a little, wait until all four agree** || *
+1. **Thrust levers: takeoff position (TOGA)** || *
+1. **VR: lift the nose smoothly, follow the bars** || *
+1. **Climbing: gear UP**
+1. **Autopilot: on** || *
+1. **At the height on the MFD: thrust to climb** || * The MFD calls it THR RED.
+1. **Flaps: one step at a time, then 0**
+1. **Ground spoilers: disarm**
+1. **T.O & TAXI and RUNWAY TURNOFF: off**
+1. **Transition altitude: standard pressure** || *
+In the manual's example the flaps were at 1 for takeoff.
+
+# Descent and landing {landing}
+Steps marked * are my own.
+## On the way down
+1. **MFD, APPR page: weather and minimum height**
+1. **Altimeter: local pressure**
+1. **Engine start selector: as needed** || For heavy rain or ice.
+1. **Below 10,000 ft: 250 kt, landing lights on** || *
+## Approach
+1. **LS button: on, for an ILS** || * It shows the ILS scales.
+1. **Flaps: 1, 2, 3, 4, then FULL** || Each step only below its limit in [Basics](#basics).
+1. **Gear: DOWN, check the lights**
+1. **Ground spoilers: ARM**
+1. **Autobrake: set**
+1. **Slow to VAPP**
+Gear speed limit not found. Be careful: below 200 kt is my own choice, not a limit.
+## Landing
+1. **Thrust: idle just above the runway** || *
+1. **Raise the nose slightly, touch down** || *
+1. **Reverse, then brakes** || *
+Not working out? [Go around](#goaround)
+
+# Go-around and problems {goaround}
+The simulator manual has no page for this. These are general steps, not from Airbus.
+## Go-around
+1. **Thrust: TOGA**
+1. **Nose up, follow the bars**
+1. **Flaps: one step up**
+1. **Climbing: gear UP**
+1. **Flaps up in steps as the speed grows**
+## One engine fails on takeoff
+1. **Before V1: thrust idle, reverse, stop**
+1. **After V1: keep going, rudder to stay straight**
+1. **Climb at V2 or a little more, gear UP**
+1. **Follow the steps on the ECAM screen**
+Glide speed with no engines: not found.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **STROBE and LANDING lights: off**
+1. **Ground spoilers: disarm**
+1. **Flaps: 0**
+1. **APU: start**
+## At the stand
+1. **Parking brake: on**
+1. **APU BLEED: on**
+1. **ENG MASTERS: off**
+1. **Seat belts: off**
+1. **Fuel pumps: off**
+1. **Beacon: off**
+## Leaving the aeroplane
+1. **Emergency exit lights: off**
+1. **Other lights: off**
+1. **GADIRS: off**
+1. **APU BLEED off, APU off, external power off**
+1. **BAT 1, BAT 2 and ESS: off**
+
+# Flight plan on the MFD {mfd}
+Each pilot has a big screen (MFD) and a keyboard with a cursor, the **KCCU**. Click on the screen with your mouse.
+> Type with the **KCCU keys in the cockpit**. Your own keyboard would move the aeroplane's controls.
+1. **KCCU: INIT page**
+1. **SimBrief user: INIT REQUEST** || Put your SimBrief number in the tablet settings first.
+1. **No SimBrief: fill in FROM, TO and cruise level** || ENT confirms. ESC cancels.
+1. **IRS button: check all are ready, then RETURN**
+1. **DEPARTURE button: runway, SID, transition** || SID means departure route.
+1. **TMPY F-PLN** || Look, then insert it.
+1. **Click the destination, then ARRIVAL** || Choose runway, approach and STAR, the arrival route.
+1. **NAVAIDS button: check the radio beacons**
+## Change the route in flight
+- Click a waypoint for a menu: insert the next point, airways, hold, arrival.
+- To fly straight to a point: click it and choose **FROM P.POS DIR TO**. Or use the DIR key.
+Next: [weights and speeds](#perf)
+
+# Weights and speeds on the MFD {perf}
+## Before takeoff
+1. **Tablet, Payload page: press APPLY LOAD** || Then read ZFW, its balance point and fuel.
+1. **MFD, FUEL & LOAD: type ZFW, ZFWCG and BLOCK** || ZFW is the weight without fuel.
+1. **KCCU: PERF key**
+1. **T.O page: flaps and temperature**
+1. **T.O PERF COMPUTATION** || It fills in V1, VR, V2 and the trim.
+1. **Set the pitch trim to that number**
+## Before landing
+1. **PERF key, APPR page**
+1. **Wind, temperature and pressure (QNH)**
+1. **Minimum: BARO or RADIO**
+1. **Flaps 4 or FULL**
+1. **Read VAPP** || Your speed on final.
+Weights are in tonnes. 1 tonne is 2,205 lb.
+
+# Cargo door and other systems {cargo}
+## Open the cargo door
+It needs pressure in the **blue** hydraulic system.
+1. **Back part of the overhead panel: BLUE ELEC pump** || Lift the guard, press it on.
+1. **Tablet, Ground page: Main Cargo Door**
+1. **When the door stops: pump off again**
+"Insufficient Blue Hydraulic Pressure" means that the pump is off.
+## Good to know
+- **HUD:** the glass in front of you shows flight numbers.
+- **Electronic checklist:** use the small joystick and buttons on the centre console.
+- **Tablet, Panel State:** puts the aeroplane in cold and dark, or ready for takeoff.
+- **Tablet, options:** set up your throttle stops here. Reset hot brakes here too.
+- **FCU, the autopilot panel:** the quick guide does not explain it. On other Airbus types you push a knob to follow the computer and pull it to choose yourself. Check this here.
+
+# Yoke set-up {yoke}
+The real aeroplane has a side stick. Use small movements with a yoke.
+- **Autopilot disconnect**
+- **Autothrust disconnect**
+- **Gear up / down**
+- **Flaps one step** - 0, 1, 2, 3, 4, FULL
+- **Spoilers:** arm
+- **Throttle with reverse:** one lever for all four. Set it up in the tablet options.
+- **Parking brake, wheel brakes, nose wheel steering**
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] All engines start: FEATHER, AVAIL, RUN
+- [ ] Gear speed limit on a cockpit sign: ____ kt
+- [ ] FCU knobs: push for computer, pull for you
+- [ ] Names of the thrust lever stops: ____
+- [ ] T.O PERF COMPUTATION fills in the speeds
+- [ ] Cargo door opens with the blue pump on
+- [ ] VAPP at your usual landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Start, shutdown, checklists, MFD, weights and flap limits:** the official A400M manual and quick card for Microsoft Flight Simulator, by iniBuilds (November 2024). They are short.
+- **Cross-checked:** European type certificate EASA.A.169, issue 07. It agrees on all weights and gives maximum speed, maximum height, tailwind and highest airport.
+## Where sources differ
+The menu of the older simulator shows 42,651 ft as maximum height. The manual and the certificate say 35,000 ft. I used 35,000.
+## My own additions
+Steps marked *, 250 kt below 10,000 ft (the usual rule), the go-around, engine failure steps, V speed meanings, the start problem list and the yoke set-up.
+## Not confirmed
+- Gear speed limit: not in the sources I opened.
+- Takeoff weight of the speed example: the page shows only the landing weight, 98.3 tonnes. Takeoff weight would be a little more.
+- FCU and thrust lever stops: not explained in the manual.
+- The simulator's own checklist is locked, so I could not compare it.

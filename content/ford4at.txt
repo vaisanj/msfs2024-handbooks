@@ -1,0 +1,170 @@
+title: Ford 4-AT Trimotor
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-ford4at
+short: Trimotor
+
+# Basics {basics}
+@speeds
+Tail comes up | 25-30 mph (22-26 kt)
+Lift-off | 65-80 mph (56-70 kt)
+Climb | 70-80 mph (61-70 kt)
+Cruise | 110-115 mph (96-100 kt)
+**Approach** | **68-75 mph (59-65 kt)**
+Landing | 55-65 mph (48-56 kt)
+@end
+## Limits
+@speeds
+**Flaps** | **there are none**
+Landing gear | fixed, no limit
+Maximum level speed | 132 mph (115 kt)
+Never exceed | not found
+Stall | 57 mph (50 kt)
+Maximum weight | 10,130 lb
+Empty weight | 6,500 lb
+Highest flight level | 16,000 ft
+Range | 560 miles
+@end
+The manual gives its speeds in mph.
+
+# The aircraft {power}
+Built by a car maker, and it shows: the steering wheels come from the Ford Model T, and the starters are buttons on the floor. Three Wright J-6-9 Whirlwind engines, 300 horsepower each. Versions: wheels, skis and floats.
+## Power
+- Takeoff: full throttle. Climb rate about 900 ft per minute.
+- The manual gives no cruise RPM. One player flies at about 90 kt with 1,600 RPM at 5,000-6,000 ft.
+- Lean the mixture above 5,000 ft. Full rich again for landing.
+## Three choices of panel
+A small knob left of the clock changes the panel.
+- **Standard:** old gauges with VOR, ADF and simple radios. It has no knob to set the altimeter pressure.
+- **Alternate:** with the Sperry Gyro-Pilot.
+- **Modern:** GNS 530, GNS 430, an autopilot and transponder.
+## Where the engine gauges are
+The centre engine is on the panel. The gauges of the two side engines are outside, on the engine struts. Look out of the window.
+
+# Unusual controls {panel}
+## The big brake lever
+There are no toe brakes. A tall lever stands in the middle of the floor.
+- Pull it **left** to brake the left wheel, and **right** for the right wheel.
+- **Click the shaft** for the parking brake.
+- Your normal brake keys also work.
+## Fuel valves on the wall behind the pilots
+- **Left and right tanks:** OFF, ENGINE ON, ENGINE OFF and EQUALIZER (joins the tanks).
+- **Centre tank:** the reserve. Only ON or OFF. It feeds the other two.
+- **Two emergency fuel cut-offs:** one on the back wall, and a red one by the pilot's left foot for the centre engine only.
+## Sperry Gyro-Pilot
+It holds a heading and a nose position. It does **not** hold height by itself.
+1. **Fly level and trimmed first**
+1. **Attitude gauge: uncaged**
+1. **Rudder knob: put the heading you want at the white mark**
+1. **Switch on** || A green light shows.
+1. **Elevator knob: clockwise to climb, the other way to descend**
+For a big turn, add 10-15 degrees with the aileron knob. Small turns need only the rudder knob. Never use it in rough air.
+
+# Cold start {start1}
+Players say this start needs exact timing. Ctrl+E is the easy way.
+## Before
+1. **Parking brake: set**
+1. **Mixtures: full rich** || Three red levers, moved up.
+1. **Fuel tanks: on** || Wall behind you.
+1. **Battery: on. Generator: off**
+1. **Master ignition: on** || It stays on for the whole flight.
+## Each engine, left one first
+1. **Primer: point the yellow selector at the engine**
+1. **Primer: unlock, 4 strokes, lock** || Left of the panel.
+1. **Throttle: open slightly**
+1. **Starter button on the floor: push down**
+1. **Wait 10 seconds** || The starter is a heavy wheel gaining speed.
+1. **Solenoid switch for this engine: on** || The propeller begins to turn.
+1. **Magneto: BOTH** || The engine should fire.
+## After all three
+1. **Generator: on**
+1. **Oil pressure and temperature: check**
+
+# If an engine will not start {nostart}
+- Set the view so that you can see the propeller, the floor button and the switches together.
+- One player waits for the floor button to pop up, switches the solenoid on at once, then counts **4 seconds** before he sets the magneto to BOTH.
+- Mixture lever on your hardware fully forward?
+- Too much priming? Players report that another try may not clear it. Restart the flight.
+- Still nothing? Use Ctrl+E.
+
+# Taxi and takeoff {takeoff}
+## Taxi
+The centre engine alone is enough. To turn left: a little more power on the right engine, some left rudder, and the big lever left.
+## Checks
+1. **Parking brake: set. Mixtures: full rich**
+1. **Each engine: 1,500 RPM**
+1. **Magneto to one side, then back to BOTH** || RPM falls by about 75-100, no more.
+1. **Altimeter: set. Gyros: set and uncaged**
+## Takeoff
+1. **Parking brake: off. Trim: set**
+1. **Throttles: together, smoothly to full**
+1. **Rudder: keep it straight** || The tailwheel turns freely and does not help you.
+1. **25-30 mph: the tail comes up** || Be ready. Hold it level.
+1. **65-80 mph (56-70 kt): gently lift off**
+1. **Stay level until the speed rises**
+1. **Climb at 70-80 mph (61-70 kt)**
+
+# Landing {landing}
+1. **Autopilot: off. Altimeter: set**
+1. **Mixtures: full rich**
+1. **Approach: 68-75 mph (59-65 kt)** || There are no flaps, so plan a long, flat approach.
+1. **Runway edge: 55-65 mph (48-56 kt)** || Below 57 you are near the stall. I prefer 65.
+1. **Keep a little power until the wheels touch** || Without power it slows very quickly.
+1. **Main wheels first, tail high**
+1. **Let the tail come down by itself, yoke back**
+1. **Brake gently with the big lever**
+Real pilots also land it on the main wheels first, because a hard three-point landing can damage the tail.
+
+# Go-around and engine failure {goaround}
+The manual has no list for these. The steps are my own.
+## Go-around
+1. **Throttles: full, mixtures rich**
+1. **Hold level until 70 mph (61 kt)**
+1. **Climb at 70-80 mph**
+## A side engine fails
+1. **Push the rudder hard towards the good side engine** || There is no rudder trim. Real pilots need both feet.
+1. **Other engines: full**
+1. **Keep at least 70 mph (61 kt). Turn gently**
+1. **Failed engine: throttle closed, fuel off**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Mixtures: cut off** || The engines stop.
+1. **Fuel selectors: off**
+1. **Magnetos: off. Master ignition: off**
+1. **Radios: off**
+1. **Battery: off**
+1. **Doors: open** || Two switches on the left of the pedestal: passengers, and luggage in the wings.
+
+# Yoke set-up {yoke}
+- **Throttles:** three levers if you have them. They steer the aircraft on the ground.
+- **Mixture:** fully forward before you start.
+- **Brakes, left and right:** much easier than the big lever.
+- **Elevator trim**
+- **Rudder**
+- No flaps, gear or propeller levers.
+- **Look left and right:** for the side engine gauges.
+**On floats:** turn into the wind, yoke back, full power. When the floats skim on the water, ease the yoke to neutral and let it lift off by itself. This is my own general advice.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Time between solenoid and magneto that works: ____ seconds
+- [ ] Brake keys work left and right
+- [ ] Speed gauge in mph
+- [ ] Lifts off at 65-80 mph
+- [ ] Steady at 70-75 mph on approach
+- [ ] Cruise RPM for 100 kt: ____
+- [ ] Panel knob changes the panel
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, weights, steps, controls:** the simulator's own Tri-Motor manual (2023), from flightsimulator.com.
+- **Start timing, 1,600 RPM cruise:** players on the official forum.
+- **Landing style, both feet on the rudder:** AOPA Pilot articles from 2002 and 2010, about real aircraft.
+- The aircraft was rebuilt for 2024 on 18 August 2026. The flight model changed, and the manual is older.
+## Where sources differ
+- Climb: the manual's text says 110-115 mph, its checklist says 70-80. The first is also its cruise speed, so I used the checklist.
+- Stall: 57 mph in the manual, 64 mph for EAA's real aircraft, which has bigger engines. The manual also lists a touchdown at 45 mph, below its own stall speed. I left that out.
+## My own additions
+Go-around and engine failure steps, the 65 mph advice, and knots converted from mph.
+## Not confirmed
+- Never exceed speed and cruise power.

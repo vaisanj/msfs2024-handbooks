@@ -1,0 +1,200 @@
+title: Diamond DA40 NG
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-da40ng
+short: Diamond DA40 NG
+tags: keysframe, flaps, ap, thr, stick
+var.glide: 88 kt
+var.apmin: 80 (my own choice)
+var.apmax: 130 (my own choice)
+var.climb: 88
+var.climbpower: 92% load
+var.gapower: Full power, flaps T/O, 72 kt
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps T/O | 67 kt
+Climb, flaps T/O | 72 kt
+Normal climb, flaps up | 88 kt
+Approach, flaps T/O | 78 kt
+**Approach, full flaps (LDG)** | **77 kt**
+Go-around, flaps T/O | 72 kt
+Best glide, engine failed | 88 kt
+@end
+## Limits
+@speeds
+**Flaps T/O: maximum** | **110 kt**
+**Flaps LDG: maximum** | **98 kt**
+Landing gear | fixed, no limit
+Full control movement | 113 kt
+Smooth air only above | 130 kt
+Never exceed | 172 kt
+Stall, flaps up | 66 kt
+Stall, flaps LDG | 60 kt
+@end
+Indicated airspeed, heavy (2,822 lb or more). Real-aircraft figures.
+
+# Lighter aircraft {light}
+Use the slower speeds when you fly light.
+@table
+Weight | Lift nose | First climb | Final, LDG
+2,072 lb | 56 kt | 62 kt | 66 kt
+2,205 lb | 58 kt | 65 kt | 68 kt
+2,425 lb | 61 kt | 67 kt | 72 kt
+2,646 lb | 65 kt | 70 kt | 76 kt
+2,822 lb | 67 kt | 72 kt | 77 kt
+@end
+
+# Power and fuel {power}
+A diesel engine that burns jet fuel. **One lever only.** Computers (ECU A and ECU B) control the propeller and the fuel mixture. No mixture, no propeller lever, no magnetos.
+@speeds
+Takeoff | 100% load, 2,300 RPM, 5 minutes
+Climb and highest cruise | 92% load, 2,100 RPM
+Recommended cruise | 75% load
+Oil temperature, normal | 50-135 C
+Coolant for full power | 60 C or more, 105 C maximum
+Gearbox for full power | 35 C or more, 120 C maximum
+Usable fuel, long-range tanks | 2 x 19.5 US gal
+Usable fuel, standard tanks | 2 x 14 US gal
+Crosswind shown in testing | 25 kt
+@end
+## Cruise at standard temperature
+@table
+Height | Load | True speed | Fuel per hour
+4,000 ft | 75% | 127 kt | 6.6 gal
+6,000 ft | 75% | 129 kt | 6.6 gal
+8,000 ft | 75% | 131 kt | 6.6 gal
+8,000 ft | 92% | 143 kt | 8.3 gal
+@end
+## Fuel transfer
+The engine uses only the **main tank (left)**. Fuel in the **auxiliary tank (right)** must be pumped over.
+1. **Fuel transfer switch: ON** || About 1 gallon each minute. It stops by itself when the main tank is full.
+1. **Fuel transfer switch: OFF when done**
+Keep the difference between the tanks under 9 gal.
+
+# Cold start 1: power on {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Doors and canopy: closed**
+1. **Parking brake: set**
+1. **Power lever: IDLE**
+1. **Alternate air and alternate static: closed**
+1. **VOTER switch: AUTO** || It chooses between the two engine computers.
+1. **Fuel pumps: OFF. Fuel valve: NORMAL**
+1. **AVIONIC MASTER: off**
+1. **ELECTRIC MASTER: on**
+1. **Right screen: wait, then press ENT** || The engine gauges appear after this.
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Strobe lights: on**
+1. **ENGINE MASTER: on**
+1. **Wait for the GLOW ON message to go away** || Only a cold engine shows it.
+1. **Look around: propeller clear**
+1. **START KEY: turn and hold, release when it runs** || Up to 10 seconds. Wait 60 seconds before you try again.
+1. **Oil pressure: out of the red within 3 seconds** || If not, ENGINE MASTER off.
+1. **Idle: about 710 RPM**
+1. **AVIONIC MASTER: on**
+1. **Autopilot self-test: wait for the tone**
+1. **Altimeters: set**
+1. **Flight plan and radios** || See [flight plan](#g-fpl) and [radios](#g-com).
+Until the engine is warm, use no more than 50% power.
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+## This aircraft
+- ENGINE MASTER on? VOTER at AUTO?
+- Did you wait until GLOW ON went away?
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes** || Do not ride the brakes; they get hot.
+## At the runway, parking brake set
+1. **Canopy and rear door: locked** || No DOOR OPEN message.
+1. **Trim: T/O. Flaps: T/O**
+1. **Controls: free and correct**
+1. **All temperatures: green**
+1. **Power IDLE, fuel pumps OFF, VOTER AUTO**
+1. **ECU TEST button: press and hold** || RPM goes above 1,900, drops and returns, two times. Both ECU FAIL messages must go off. Then release.
+1. **VOTER: ECU A, AUTO, ECU B, AUTO** || The engine keeps running.
+1. **Power: MAX for 10 seconds** || 2,200-2,300 RPM and 88-100% load. Then IDLE.
+1. **Fuel pumps: ON**
+1. **Autopilot: off. Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Power lever: MAX**
+1. **67 kt: lift the nose** || Slower when light: see [lighter aircraft](#light).
+1. **Climb at 72 kt with flaps T/O**
+1. **At a safe height: fuel pumps OFF**
+1. **Power: 92% load** || Full power for no longer than 5 minutes.
+1. **Flaps: up, then climb at 88 kt**
+1. **Trim**
+Oil or coolant in yellow? Climb 5 kt faster with 10% less power.
+
+# Descent and landing {landing}
+1. **Altimeter: set**
+1. **Power: reduce**
+1. **Fuel: enough in the main (left) tank**
+## Approach
+1. **Fuel pumps: ON**
+1. **Below 110 kt: flaps T/O**
+1. **Below 98 kt: flaps LDG**
+1. **Final: 77 kt** || Lighter: 66-76 kt, see [lighter aircraft](#light). Too fast makes it float for a long time.
+1. **Autopilot: off by 200 ft**
+1. **Power: IDLE. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power: MAX**
+1. **72 kt**
+1. **Flaps: T/O**
+1. **At a safe height: 88 kt, flaps up**
+## Engine problem just after takeoff
+1. **Nose down at once. Keep the speed**
+1. **Power MAX, fuel pumps ON, VOTER AUTO**
+1. **Still no power: land ahead. Do not turn back**
+## Engine problem higher up
+1. **88 kt** || About 1.6 miles for each 1,000 ft.
+1. **Power: MAX**
+1. **VOTER: try ECU A, then ECU B**
+1. **Fuel in the main tank? Transfer pump on**
+## Landing without power
+83 kt flaps up, 78 kt flaps T/O, 77 kt flaps LDG.
+
+# Shutdown {shutdown}
+1. **Flaps: up. Fuel pumps: OFF**
+1. **Parking brake: set**
+1. **Power: 10% load or less for 1 minute** || Cools the turbocharger.
+1. **AVIONIC MASTER: off**
+1. **Lights and equipment: off**
+1. **ENGINE MASTER: off** || The engine stops.
+1. **Strobe lights: off**
+1. **Engine gauges gone: ELECTRIC MASTER off**
+Do not stop the engine with the fuel valve.
+
+@include sport-yoke.txt
+
+@include g1000.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engine starts when following the cold start pages
+- [ ] GLOW ON message appears
+- [ ] ECU TEST button: does RPM go up and down?
+- [ ] Speed tape: white ends at 98, green at 130, red at 172
+- [ ] Lifts off well at 67 kt with flaps T/O
+- [ ] Fuel transfer moves fuel from right to left
+- [ ] Which tanks: 2 x 14 or 2 x 19.5 gal?
+- [ ] Autopilot buttons are on the right screen's frame
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All speeds, limits, start steps, checks, cruise figures:** Diamond DA 40 NG flight manual 6.01.15-E, revision 3, July 2014.
+- **G1000 chapters:** shared text from Garmin guides.
+## Where sources differ
+- Landing weight limit: 2,681 lb for standard aircraft, 2,822 lb with a later change.
+## My own additions
+- Autopilot speeds 80-130 kt, "land ahead" wording, order of the last switches, button list.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Real autopilot speed limits. Position of the autopilot keys (assumed on the screen frame).
+- Exact places of the switches.

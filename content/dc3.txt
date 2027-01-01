@@ -1,0 +1,257 @@
+title: Douglas DC-3 and C-47D Skytrain
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dc3
+short: DC-3 / C-47D
+
+# Basics {basics}
+@speeds
+Lift off | 85-90 mph (74-78 kt)
+Climb, first power reduction | 120 mph (104 kt)
+Beside the runway, base | 120 mph (104 kt)
+**Final approach** | **85-95 mph (74-83 kt)**
+Go-around, best climb | 120 mph (104 kt)
+One engine: climb | 102-108 mph (89-94 kt)
+@end
+## Limits
+@speeds
+**Flaps full: maximum** | **112 mph (97 kt)**
+**Flaps 1/4: maximum** | **120 mph (104 kt)**
+**Landing gear: maximum** | **160 mph (139 kt)**
+Level flight, 26,000 lb | 204 mph (177 kt)
+Never exceed, 26,000 lb | 255 mph (221 kt)
+One engine: lowest safe speed | 97 mph (84 kt)
+Takeoff power | 46 inches, 2,700 RPM
+Cylinder heads: maximum | 260 C
+Stall, flaps up / full | 77 / 67 mph
+@end
+The same speeds are used for both aircraft.
+
+# DC-3 or C-47D? {which}
+One family, one book. The simulator manuals of both give the same speeds.
+@table
+Point | DC-3 | C-47D
+In the simulator | standard aircraft | separate aircraft
+Modern GPS and autopilot | yes, by a knob | not in the paratroop versions
+Cold and quick start switches | CD and QS | read the tooltips
+Engine start | ignition BOTH before the starter | ignition BOTH after 15 blades
+Extra | passengers | paratroops, cargo, external battery cart
+@end
+On the DC-3 a knob under the manifold pressure gauge changes between the old Sperry autopilot and the modern GPS set.
+## Jump switch of the C-47D
+It is on the left panel above the window, under a red cover. Fly level at 800 ft. Lift the cover. Over the drop zone click the switch. It works once in a flight.
+
+# Know the aircraft {power}
+Two engines of 1,200 horsepower, a tail wheel, and a lot of wing. It flies slowly and kindly. On the ground it needs your full attention.
+## Power
+@table
+Use | Manifold pressure | RPM
+Takeoff | 46 inches | 2,700
+Climb | 42 inches | 2,550
+Cruise, low | 24-28 inches | 1,700-2,000
+Cruise, normal | 28-32 inches | 2,000-2,250
+@end
+- **Mixture:** AUTO RICH for start, takeoff, climb and landing. AUTO LEAN for cruise at 32 inches or less.
+- **Less power:** throttle first, then propeller. More power: the other way round.
+- **Cowl flaps** cool the engines: OPEN on the ground, TRAIL in flight, CLOSED when high or cold.
+## Gauges
+@speeds
+Oil pressure, normal | 75-90 psi
+Oil temperature, normal | 60-75 C
+Fuel pressure, normal | 16-18 psi
+Hydraulic pressure, normal | 675-925 psi
+Cylinder heads, level flight | 232 C or less
+@end
+## Fuel
+Main tanks: 202 US gallons each. Rear (auxiliary) tanks: 200 each. Start, take off and land on the main tanks. Left selector on LEFT MAIN, right selector on RIGHT MAIN.
+
+# Gear and flap levers {levers}
+These work in an old way. Learn them on the ground.
+## Landing gear
+Three things: the gear lever, a safety latch on the floor, and a green and a red light.
+**Gear up**
+1. **Latch on the floor: release, then fully up**
+1. **Gear lever: UP**
+1. **Gear is up: lever to NEUTRAL** || Red light stays on.
+**Gear down**, below 160 mph
+1. **Latch: fully up**
+1. **Gear lever: pull out, then DOWN**
+1. **Gear is down: lever to NEUTRAL** || Green light.
+1. **Latch: down and locked**
+> Never lock the latch before the lever is in NEUTRAL. If the order went wrong: latch vertical, lever UP, lever NEUTRAL, then begin again.
+## Flaps
+Hold the lever at DOWN or UP until the flaps are where you want. Then let it go back to NEUTRAL. The gauge is left on the main panel.
+
+# Cold start 1: before you begin {start1}
+> Ctrl+E starts everything for you. But the makers warn: then the special switches for mixture, ignition and fuel do not work normally for the rest of the flight.
+1. **Parking brake: on. Tail wheel: locked**
+1. **Gear latch: down and locked. Gear lever: NEUTRAL. Flaps: up**
+1. **Hydraulic pump selector: LEFT ENGINE**
+1. **Cowl flaps: OPEN**
+1. **Carburettor air: COLD**
+1. **Fuel selectors: LEFT MAIN and RIGHT MAIN. Crossfeed: OFF**
+1. **Propellers: fully forward**
+1. **Throttles: open a little, 5 to 10%**
+1. **Mixtures: AUTO RICH**
+1. **Automatic pilot, de-icers, pitot heaters: OFF**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+Start the right engine first.
+1. **Battery: ON. Or battery cart (ground power): ON, with battery OFF**
+1. **Inverter: on, if fitted**
+1. **Fuel booster pumps: ON**
+1. **Master ignition switch: ON**
+## DC-3
+1. **Right primer: on for 4 to 5 seconds, then off**
+1. **Right ignition: BOTH**
+1. **Right starter (energise): on. Wait 4 to 5 seconds**
+1. **Right MESH: on. Wait 3 seconds, about 15 blades**
+1. **Right primer: on again** || The engine fires.
+## C-47D
+1. **Right ignition: OFF**
+1. **Right primer: on. Right starter: on**
+1. **Right MESH: on. Count about 15 blades**
+1. **Right ignition: BOTH** || The engine fires.
+## Both
+1. **Starter, mesh and primer: off**
+1. **Oil pressure: must rise**
+1. **The same for the left engine**
+1. **Battery: ON. Ground power: OFF. Booster pumps: OFF**
+Next: [after start](#start3)
+
+# Cold start 3: after start {start3}
+1. **Below 1,000 RPM until all gauges are normal**
+1. **Hydraulic pressure: 675 to 925 psi**
+1. **Radios, clock, altimeter: set**
+1. **Gyros: set and uncaged** || "Caged" means locked. They must be free.
+1. **Door closed, ladder in**
+1. **Controls: free**
+Next: [taxi and checks](#taxi)
+
+# It will not start {nostart}
+- Did you use Ctrl+E before? Use the CD switch (DC-3) or start the flight again.
+- Throttle a little open? This is necessary in this simulation.
+- Mixture lever on your hardware at the back? It must be forward here.
+- Did you wait long enough between the starter and MESH?
+- Booster pumps, master ignition, fuel selectors?
+- Does not fire after two attempts: start the other engine first.
+
+# Taxi and checks {taxi}
+1. **Tail wheel: unlocked. Parking brake: off**
+1. **Taxi slowly. Steer with the throttles more than with the brakes**
+1. **Long straight part: tail wheel locked**
+## Run-up
+1. **Parking brake: on. Tail wheel: locked**
+1. **Mixtures: AUTO RICH. Propellers: back and forward once**
+1. **Test the magnetos at about 30 inches**
+## Before the runway
+1. **Cowl flaps: TRAIL. Propellers: fully forward**
+1. **Booster pumps: on**
+1. **Trim: neutral. Flaps: up, or 1/4 for a short runway**
+1. **Lined up: tail wheel locked, parking brake off**
+> A player moved the centre of gravity to 11-12% in the tablet. He found the aircraft much easier on the runway.
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+1. **Throttles: forward over 5 seconds, to 46 inches**
+1. **Keep straight with the rudder** || Help with more power on one side, if needed.
+1. **The tail comes up by itself. Help a little with the yoke**
+1. **85 to 90 mph: pull gently**
+1. **Gear: up** || See [levers](#levers).
+1. **Stay in a shallow climb until 110 to 120 mph**
+1. **120 mph: climb power, 42 inches, then 2,550 RPM**
+1. **Above 1,000 ft: booster pumps off, one at a time**
+1. **Cowl flaps: TRAIL or CLOSED**
+
+# Cruise {cruise}
+1. **28 to 32 inches, 2,000 to 2,250 RPM**
+1. **Mixtures: AUTO LEAN**
+1. **Fuel: change to the rear tanks if you like**
+1. **Trim for level flight**
+Above 10,000 ft switch the booster pumps on.
+## Sperry autopilot
+It holds direction and pitch. It does not fly a route.
+1. **Trim the aircraft first. Level flight**
+1. **Turn the top card to match the lower gyro card**
+1. **Suction about 4 inches. Hydraulic shut-off valve: ON**
+1. **Autopilot: ON. In the DC-3 press the heading hold button**
+1. **Turn with the RUD knob. Climb or go down with ELEV**
+1. **Always OFF before landing and in rough air**
+
+# Approach and landing {landing}
+1. **Autopilot: OFF. Fuel: main tanks. Booster pumps: on**
+1. **Mixtures: AUTO RICH. Propellers: 2,250 RPM**
+1. **Beside the runway, below 160 mph: gear down and locked** || Green light, lever NEUTRAL, latch down.
+1. **Tail wheel: locked**
+1. **Go down at 300 to 400 ft per minute**
+1. **120 mph until you are in line with the runway**
+1. **Flaps: in steps below 112 mph** || Less flap in a crosswind.
+1. **Final: 85 to 95 mph**
+1. **Land on the main wheels with the tail low** || Not on three wheels: the makers advise against it.
+1. **Throttles closed. Let the tail come down by itself**
+1. **Yoke back. Small rudder movements until you stop**
+## After landing
+1. **Flaps up, cowl flaps OPEN, booster pumps off**
+1. **Trim neutral, tail wheel unlocked**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Full power, smoothly**
+1. **Flaps: back to 1/4**
+1. **Gear: up**
+1. **120 mph, then flaps up**
+## One engine stops
+1. **Keep it straight with the rudder. 97 mph or more** || Below 88 mph the rudder is not enough.
+1. **Good engine: more power. Gear up, flaps up**
+1. **Dead engine: throttle closed**
+1. **Propeller: FEATHER** || The blades turn edge-on and stop.
+1. **Mixture: IDLE CUT-OFF. Ignition: OFF. Fuel: OFF**
+1. **Good engine: cowl flaps as needed**
+1. **Hydraulic pump selector: to the good engine**
+1. **Climb at 102 to 108 mph, if you can**
+Landing: no more than half flaps until you are sure to reach the runway.
+## Both engines stop
+Glide at 114 to 127 mph, by weight. The heavier, the faster.
+
+# Shutdown {shutdown}
+1. **Parking brake: on. Tail wheel: locked**
+1. **Mixtures: IDLE CUT-OFF**
+1. **Engines stop: throttles fully forward**
+1. **Fuel selectors: OFF. Ignition: OFF**
+1. **Radios: OFF. Battery: OFF**
+1. **Gear lever: DOWN. Flap lever: UP**
+
+# Yoke set-up {yoke}
+- **Two throttle levers**, if you have them. They help you to steer on the ground.
+- **Propeller and mixture levers.** The makers say that normal mixture keys do not work with AUTO LEAN and AUTO RICH. Use the mouse for the mixture if it acts strangely.
+- **Rudder pedals with left and right brakes**
+- **Elevator and rudder trim**
+- **Tail wheel lock**
+- **Gear and flaps:** try your buttons, but know the levers in the cockpit.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: mph or knots?
+- [ ] DC-3 start order works
+- [ ] C-47D start order works
+- [ ] Gear button on the yoke moves lever and latch correctly
+- [ ] Mixture lever on your hardware
+- [ ] Knob for modern GPS and autopilot (DC-3)
+- [ ] Modern autopilot follows the heading bug (players reported a fault)
+- [ ] Feather switches: where are they? ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **The simulator's own manuals:** "DC-3 Operations Manual" and "C-47 Manual", both on the official site. Start, levers, power, speeds, autopilot, landing, shutdown.
+- **US Air Force T.O. 1C-47-1, 1963:** flap limit for 1/4, climb power RPM, go-around, one-engine speeds, feathering steps, glide.
+- **US manual AN 01-40ND-1 for the C-47B and C-47D:** stall speeds at 26,000 lb.
+- **Official forum:** centre of gravity, heading bug.
+## Where sources differ
+- Climb power: 42 inches in the simulator manuals. The 1963 manual uses 42.5 for a short time, then 36 inches and 2,350 RPM. That is kinder to real engines.
+- Highest manifold pressure: 48 inches is the red line in the simulator, but 46 is normal takeoff power.
+- Mixture at the start: real crews leave it off until the engine fires. The simulator needs AUTO RICH.
+- Flying speed of 67 mph for the stall in the simulator manuals is the value with full flaps.
+## My own additions
+- The taildragger page, the yoke page, the tips for power changes and parts of the "will not start" page.
+## Not confirmed
+- How the modern autopilot keys work, the places of some C-47D switches, and if the simulator aircraft really stalls at these speeds.

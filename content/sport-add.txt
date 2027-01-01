@@ -1,0 +1,3 @@
+- General practice, not from the sources: about 1,000 RPM after the start, the order of simple actions where no checklist was found, pitch for speed and power for height, lights, the yoke page, the "will not start" page and the engine-failure steps.
+[tail] - The whole taildragger page, except where a source is named in this book.
+- Advice to trust the coloured arcs on the airspeed indicator: white for flaps, green for normal, yellow for smooth air, red line for never exceed.

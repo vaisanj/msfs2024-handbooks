@@ -1,0 +1,143 @@
+title: Flight Design CTSL
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-ctsl
+short: CTSL
+tags: flaps, choke, thr, stick
+var.glide: 55-60 kt
+
+# Basics {basics}
+@speeds
+Lift off, flaps +15 | 40 kt
+Climb after takeoff | 55-60 kt
+Best climb, flaps 0 | 60 kt
+Cruise climb, flaps -12 | 70-80 kt
+Circuit | 55-60 kt
+**Final** | **50 kt**
+Best glide, engine failed | 55-60 kt
+@end
+## Limits
+@speeds
+**Flaps 0: maximum** | **100 kt**
+**Flaps +15: maximum** | **80 kt**
+**Flaps above +15: maximum** | **64 kt**
+Full control movement | 105 kt
+Smooth air only above | 115 kt
+Never exceed | 150 kt
+Stall, flaps -12 | 40 kt
+Stall, flaps +35 | 34 kt
+Crosswind | 11-13 kt
+@end
+Light UK version, 1,042 lb. Landing gear is fixed.
+
+# Power and fuel {power}
+@speeds
+Engine | Rotax 912, 100 hp
+Full power, 5 minutes | 5,800 RPM
+Cruise | 4,800 RPM, 110 kt
+Fuel use in cruise | 14 litres (3.7 US gal) an hour
+Idle | 1,400-1,600 RPM
+Oil temperature | 50-130 C
+Oil pressure | 1.5-5 bar
+Cylinder head, maximum | 135 C
+Fuel | 2 x 65 litres (34 US gal in all)
+@end
+- One throttle lever and one choke lever. No mixture, no propeller lever.
+- **Keep the wings level in cruise and check both tanks.** About 4 litres cannot be used.
+## Flaps
+An electric switch with five positions. The up position is **-12**: the flaps go above the wing to make the aircraft faster. This is why even "flaps 0" has a speed limit of 100 kt.
+> Players have seen speed warnings at flaps 0. Above 100 kt, use -12.
+
+# Cold start {start1}
+1. **Brakes: pull the lever and lock**
+1. **Fuel valve: on**
+1. **Cold engine: choke on** || Warm engine: choke off.
+1. **Throttle: almost closed** || No more than 5 mm open. The choke works only then.
+1. **Master switch: on**
+1. **Look around: propeller clear**
+1. **Key: both ignitions on, then start** || No more than 10 seconds.
+1. **Oil pressure: rising within 10 seconds** || If not, stop the engine.
+1. **Choke: slowly off**
+1. **Radio and screen: on**
+1. **Warm up: 2,000-2,500 RPM until the oil is at 50 C**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi and checks before takeoff {taxi}
+The CTSL has a nose wheel that turns with the pedals.
+1. **Brake lever: off. Taxi slowly**
+## At the runway, brakes on
+1. **Throttle: 3,850 RPM**
+1. **Key: try each ignition, then both** || No more than 300 RPM drop, and no more than 115 difference.
+1. **Oil: above 50 C. Choke: off. Fuel: on**
+1. **Flaps: +15**
+1. **Trim: set. Controls: free and correct**
+1. **Brake lever and parking valve: off** || Landing with the valve closed would lock the wheels.
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full** || Use the right pedal to stay straight.
+1. **40 kt: it lifts off**
+1. **Stay low until 55-60 kt, then climb**
+1. **300 ft: flaps up in stages**
+1. **500 ft: flaps fully up, not below 60 kt**
+1. **Within 5 minutes: below 5,500 RPM**
+For a short runway the manual allows flaps +30.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel: enough in both tanks**
+1. **Brake lever and parking valve: off. Choke: off**
+1. **Below 100 kt: flaps 0**
+1. **Below 80 kt: flaps +15**
+1. **Circuit: 55-60 kt**
+1. **Below 64 kt: more flap if the wind is calm**
+1. **Final: 50 kt, never less** || 50 kt also in gusts, with flaps +15.
+1. **Over the runway edge: 45 kt**
+1. **Main wheels first. Hold the nose wheel off**
+On a long descent, add a little power now and then to keep the engine warm.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full**
+1. **Hold the nose down until 55-60 kt**
+1. **Flaps: to +15, then up in stages above 300 ft**
+> Below 300 ft after an engine failure, the manual says: land ahead. Turn no more than 30 degrees.
+@include sport-engfail.txt
+For the landing: flaps +15, then full when you are sure to reach the field.
+
+# Shutdown {shutdown}
+1. **Parked: brakes locked**
+1. **Throttle: idle** || Let the engine cool.
+1. **Flaps: up**
+1. **Radio, screen, lights: off**
+1. **Key: off** || The engine stops.
+1. **Master switch: off**
+1. **Fuel valve: off if you leave the aircraft**
+
+@include sport-yoke.txt
+@include g3x.txt
+
+# Please check in the simulator {check}
+- [ ] Flap positions shown: -12, 0, 15, 30, 35?
+- [ ] Airspeed indicator: some players saw too low values
+- [ ] Fuel in the tanks before the start: some players had zero
+- [ ] Is there a parking valve separate from the brake lever?
+- [ ] Is the choke needed?
+- [ ] Lifts off near 40 kt with flaps +15
+- [ ] No autopilot fitted?
+- [ ] Radio is a separate Trig box
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, engine, start, checks:** CTSW and CTSL Operators Manual, issue 2.0, P&M Aviation. It is for the light UK version, 472.5 kg (1,042 lb).
+- **Avionics and problems in the simulator:** player lists and posts on the official forum: G3X Touch, Garmin aera GPS, Trig radio and transponder, no autopilot.
+- **Screen pages:** Garmin G3X Touch Pilot's Guide, 190-02472-00 revision G.
+## Where sources differ
+- Smooth-air speed: 118 kt in one place of the manual, 115 kt in a table. The lower is used.
+- Crosswind: 13 kt with flaps +15, 11 kt with more flap.
+- The manual gives several values for continuous engine speed (4,400 to 5,500 RPM). Only the 5-minute limit is clear.
+## My own additions
+- Above 100 kt use flaps -12. This follows from the flap limits.
+@include sport-add.txt
+## Not confirmed
+- Whether the simulator uses the heavier international version. Then the stall, lift-off and approach speeds are a few knots higher.

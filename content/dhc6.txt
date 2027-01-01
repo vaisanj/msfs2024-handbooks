@@ -1,0 +1,275 @@
+title: De Havilland Canada DHC-6 Twin Otter
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dhc6
+short: DHC-6
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps 10 | 75 kt
+Climb to 400 ft, flaps 10 | 80 kt
+Climb, flaps up | 100 kt
+Approach, flaps up / 10 | 94 / 85 kt or more
+**Landing, flaps 20** | **80 kt**
+**Landing, flaps 37.5** | **74 kt**
+Go-around, flaps 10 | 88 kt
+@end
+## Limits
+@speeds
+**Flaps to 10: maximum** | **103 kt**
+**Flaps past 10: maximum** | **93 kt**
+**Landing gear (wheels)** | **fixed, no limit**
+Rough air, full control movement | 132 kt
+Maximum speed, to 6,700 ft | 166 kt
+Smallest safe, one engine, flaps 10 | 64 kt
+Torque, maximum | 50 PSI
+T5 takeoff / climb / idle | 725 / 695 / 660 C
+@end
+Series 300, wheels, full weight.
+
+# Landing speeds and weights {power}
+@table
+Weight, lb | Flaps 20 | 37.5 | Go-around, 10
+12,300 | 80 | 74 | 88
+11,500 | 77 | 70 | 83
+10,500 | 73 | 67 | 79
+9,500 | 70 | 64 | 75
+8,500 | 66 | 60 | 71
+7,500 | 62 | 57 | 67
+@end
+Flaps 20 is normal. Use 37.5 only for a short runway.
+@speeds
+Maximum takeoff weight | 12,500 lb
+Maximum landing weight | 12,300 lb
+Fuel, front / rear tanks | 1,086 / 1,182 lb
+Maximum height | 25,000 ft
+Steepest climb, flaps up | 87 kt
+Maximum on floats | 160 kt
+@end
+## Maximum speed falls with height
+@table
+Height | Maximum
+6,700 ft | 166 kt
+10,000 ft | 156 kt
+15,000 ft | 141 kt
+20,000 ft | 126 kt
+25,000 ft | 112 kt
+@end
+
+# The engines {levers}
+Three readings matter: **torque** (power), **T5** (temperature) and **NG** (engine core speed). **NP** is propeller speed.
+@table
+Phase | Torque | T5 | NP
+Start | - | 1,090 C, 2 sec | -
+Takeoff | 50 PSI | 725 C | 96%
+Climb | 50 PSI | 695 C | 75-96%
+Cruise, normal | 50 PSI | 695 C | 75%
+Cruise, saving fuel | 40 PSI | 695 C | 75%
+@end
+Stop at whichever limit you reach first. NG maximum: 101.6%.
+## All the levers are overhead
+- **Power:** forward for more. Behind IDLE is reverse, for the ground only.
+- **PROP:** full INCREASE for takeoff and landing. FEATHER for shutdown.
+- **FUEL:** ON or OFF.
+- **Flaps:** the lever is also overhead.
+> Reverse works only with the PROP levers fully forward. One minute at most.
+
+# Where things are {panel}
+- **Overhead:** power, propeller, fuel and flap levers.
+- **Overhead, start panel:** DC MASTER, EXTERNAL/BATTERY, ignition, START switch, generators.
+- **Centre panel:** GNS 530 (COM1 and NAV1) and GNS 430 (COM2 and NAV2), engine gauges.
+- **Near the armrest:** autopilot controls.
+- **Caution lights:** on both sides of the magnetic compass.
+## Ready-made views
+Hold Shift and press a number.
+@table
+Keys | View
+Shift + 1 | main view
+Shift + 2 | pedestal
+Shift + 3 | overhead
+Shift + 4 | flaps and power levers
+Shift + 5 | start panel
+Shift + 8 | autopilot
+@end
+
+# Cold start 1: power on {start1}
+1. **Control lock: remove**
+1. **Parking brake: set**
+1. **Both emergency fuel switches: NORMAL**
+1. **Fuel selector: NORMAL** || Centre position.
+1. **BLEED AIR switches: OFF**
+1. **Generators: OFF**
+1. **EXTERNAL/BATTERY switch: BATTERY**
+1. **DC MASTER: MASTER** || Down is on.
+1. **Voltmeter: about 24 volts**
+1. **IGNITION: NORMAL. ENG IGNITER: BOTH. BUS TIE: NORMAL**
+1. **Power levers: IDLE**
+1. **PROP levers: FEATHER**
+1. **FUEL levers: OFF**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+1. **AFT BOOST and FWD BOOST: ON** || Four BOOST PUMP caution lights go out.
+1. **Red beacon: ON**
+## Right engine first
+1. **START switch: hold RIGHT**
+1. **Oil pressure rises**
+1. **NG steady, above 12%** || Usually 16-18%. Below 12%: do not add fuel.
+1. **Right FUEL lever: ON**
+1. **Watch T5** || Limit 1,090 C for 2 seconds.
+1. **NG about 52%: release the START switch**
+## Left engine
+1. **Same steps, with START held LEFT**
+## Too hot, or no rise in T5
+FUEL lever OFF, release the switch, then see [problems](#nostart).
+Next: [after start](#start3)
+
+# Cold start 3: after start {start3}
+1. **PROP levers: full INCREASE**
+1. **Generators: RESET, then ON** || Both GENERATOR lights go out.
+1. **Hydraulic pressure: 1,300-1,600 PSI**
+1. **Radios and GPS: on and set** || See [GPS](#n-screens).
+1. **Lights: as needed**
+1. **Trims: set** || Rudder and aileron at their marks.
+1. **Parking brake: off**
+The nose wheel is steered with a lever on the yoke column. In the simulator your rudder control should turn it.
+
+# Problems starting {nostart}
+- **Nothing turns:** DC MASTER on? Switch at BATTERY, not EXTERNAL?
+- **Turns but no heat:** FUEL lever on? IGNITION at NORMAL, igniters at BOTH? Boost pumps on?
+- **NG stays below 12%:** weak battery. Do not add fuel. Use external power.
+- **Second engine weak:** run the first engine with its generator on for a while, then generator off and try again.
+- **No hydraulic pressure:** the simulator needs an engine running.
+Starter limit: 25 seconds on, 1 minute off, twice. After a third try, wait 30 minutes.
+
+# Takeoff and climb {takeoff}
+1. **Flaps: 10**
+1. **PROP levers: fully forward**
+1. **Autofeather: ON** || The SEL light comes on.
+1. **Transponder, strobe and landing lights: on**
+1. **Hold the brakes, power to 85% NG, release**
+1. **Power to 50 PSI or 725 C** || Whichever comes first.
+1. **75 kt: lift the nose**
+1. **Climb at 80 kt to 400 ft** || Nose about 12 degrees up.
+## At 400 ft
+1. **Flaps: up**
+1. **Autofeather: OFF**
+1. **Climb power** || 50 PSI, T5 at most 695 C, NP 75-96%.
+1. **Yaw damper: on. Climb at 100 kt**
+## Cruise
+1. **NP 75%, 40-50 PSI** || About 140-150 kt.
+1. **Check fuel** || At 40 PSI about 260 lb per hour for each engine.
+
+# Autopilot {autopilot}
+One control beside the armrest, with lights that show what is active.
+- **HDG:** follow the heading bug
+- **NAV:** follow the GPS line or a VOR
+- **APR:** fly an ILS
+- **REV:** fly the back of an ILS beam
+- **ALT:** hold this height. Press again for a steady climb or descent.
+- **UP / DN:** change the climb or descent
+- **ARM:** stop at the height you selected
+1. **Climb by hand first and trim**
+1. **Autopilot on, then HDG, then ALT or a climb**
+1. **Before landing: autopilot and yaw damper off**
+Autopilot speed and height limits: not found.
+
+# Descent and landing {landing}
+1. **Altimeters set, fuel checked**
+1. **Slow down early**
+1. **Below 103 kt: flaps 10. Keep 85 kt or more**
+1. **Below 93 kt: flaps 20**
+1. **PROP levers: fully forward by 500 ft**
+1. **Yaw damper: off. Nose wheel: centred**
+1. **Final: 80 kt at full weight** || See [the table](#power).
+1. **50 ft over the runway: power IDLE**
+1. **Main wheels first, then the nose**
+1. **Brakes. Reverse if needed**
+After landing: flaps up, bleed air off, lights and transponder as needed, trims for takeoff.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power: takeoff. PROP levers: fully forward**
+1. **Flaps: 10**
+1. **88 kt at full weight, 71 kt at 8,500 lb**
+1. **Climbing and clear: flaps up**
+> With flaps at 37.5, do not raise the nose above level. Speed would fall very fast.
+## One engine fails
+The manuals give no full list of steps. What they do say:
+- Stay above **64 kt** with flaps 10. Below that you lose control of direction.
+- Autofeather turns the dead propeller edge-on by itself, if it was ON.
+- **My advice:** nose down for speed first, rudder against the turn, good engine to takeoff power, flaps 10, and no steep turns.
+
+# Water and snow versions {water}
+> Water: **four BLUE lights, wheels UP**. Runway: four GREEN lights, wheels DOWN. Landing on water with wheels down turns the aircraft over.
+The gear lever is right of centre, between the co-pilot's panel and the GPS.
+## Take-off from water
+1. **Wheels up: 4 blue** || Into the wind.
+1. **Flaps: 20**
+1. **Yoke: held back**
+1. **Takeoff power**
+1. **Do not lift off below 65 kt**
+## Landing on water
+1. **Wheels up: 4 blue**
+1. **Approach at 100 kt, then flaps 20 at 80 kt**
+1. **Sure of landing: flaps 37.5, speed from the table**
+1. **Touch down nose slightly up, power IDLE**
+Steer on water with different power left and right.
+## Skis
+Move the skis only when stopped. Maximum 178 kt.
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Radios: off**
+1. **Power levers: IDLE**
+1. **PROP levers: FEATHER**
+1. **Generators: OFF**
+1. **FUEL levers: OFF**
+1. **Boost pumps: OFF. All lights: off**
+1. **EXTERNAL/BATTERY switch: off**
+1. **DC MASTER: off**
+1. **Control lock: fit**
+
+# Yoke set-up {yoke}
+- **Elevator trim up and down**
+- **Flaps one step up and down**
+- **Autopilot disconnect**
+- **Gear up and down**, for the float version
+- **Levers:** power, propeller, fuel. With three levers, one for both engines each.
+- **Reverse:** a separate button, or the low end of the power lever.
+Before a cold start, put power at idle and the fuel lever at off.
+
+@include gns530.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engines start when following pages 1 to 3 exactly
+- [ ] START switch must be held, or stays by itself?
+- [ ] DC MASTER is on when down
+- [ ] Lifts off cleanly at 75 kt with flaps 10
+- [ ] 80 kt is right at landing with flaps 20
+- [ ] Autopilot buttons are named as in the text
+- [ ] Float version: blue lights mean wheels up
+- [ ] Shift + number views work
+- [ ] GPS keys work as described
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, engine, cockpit, water:** the simulator's own Twin Otter manual (2024), by its makers.
+- **Starting, landing table, shutdown:** the simulator's own Twin Otter checklists.
+- **Cruise example:** the simulator's own Twin Otter introduction flight.
+- **GPS pages:** Garmin GNS 530 pilot's guide, 190-00181-00 revision H. The simulator's version may miss some functions.
+## Where sources differ
+- **Climb:** the long manual gives 100 kt as best climb, the short checklist 85 kt. I used 100.
+- **Propeller levers at start:** the long checklist says FEATHER, the short one fully forward. I used FEATHER.
+- **Fuel at start:** 12% NG or more, or 14%. Waiting until it is steady covers both.
+- **T5 at idle:** 660 C in the manual, 600 C in the checklist.
+- **Smallest safe speed with one engine:** 64 kt, or 65 in the float text.
+- **Flaps before takeoff:** 10, or 10-20 in the short checklist.
+## My own additions
+Slowing early, the engine failure advice, the starting problem list, and the yoke set-up.
+## Not confirmed
+- Engine failure steps: not found.
+- Best glide and maximum crosswind: not found.
+- Autopilot limits: not found.
+- Differences between the simulator's 100 and 300 series, if both are present.

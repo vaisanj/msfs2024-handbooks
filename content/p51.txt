@@ -1,0 +1,210 @@
+title: North American P-51 Mustang
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-p51
+short: P-51 Mustang
+
+# Basics {basics}
+@speeds
+Leave the ground | about 100 mph (87 kt)
+Climb | about 170 mph (148 kt)
+Beside the runway | about 150 mph (130 kt)
+**Final approach, full flaps** | **115-120 mph (100-104 kt)**
+Glide, engine failed | 175 mph (152 kt)
+@end
+## Limits
+@speeds
+**Landing gear: maximum** | **170 mph (148 kt)**
+**Flaps 20: maximum** | **275 mph (239 kt)**
+**Flaps 30 / 40: maximum** | **225 / 180 mph**
+**Flaps full, 50: maximum** | **165 mph (143 kt)**
+Never exceed | 505 mph (439 kt)
+Takeoff power, 5 minutes | 61 inches, 3,000 RPM
+Without time limit | 46 inches, 2,700 RPM
+Coolant: maximum | 121 C
+Stall, flaps up / 40, 9,000 lb | 97 / 92 mph
+@end
+Real P-51D. The simulator has a racing version.
+
+# Know the aircraft {power}
+The standard Mustang in the simulator comes from the Reno Air Races package. It is a modern racing aircraft, not a fighter of 1944. Some gauges are modern. Players say that it is much stronger than a normal P-51D. The numbers here are from the 1944 manual. They are a safe start.
+## Two things to respect
+- **Torque.** The big propeller pulls to the left. Full power at low speed can roll you over.
+- **Stall.** A wing drops with little warning. Players say it enters a spin very easily in the simulator.
+## Power
+@table
+Use | Manifold pressure | RPM
+Takeoff, 5 minutes at most | 61 inches | 3,000
+Climb, no time limit | 46 inches | 2,700
+Fast cruise | 36 inches | 2,400
+@end
+The throttle sets the manifold pressure. The propeller lever sets the RPM. More power: RPM first. Less power: throttle first.
+## Engine gauges
+@speeds
+Coolant, normal | 100-110 C
+Oil temperature, normal / maximum | 70-80 / 90 C
+Oil pressure, normal / minimum | 70-80 / 50 psi
+Coolant before takeoff, at least | 60 C
+Oil before takeoff, at least | 15 C
+@end
+
+# Fuel and load {fuel}
+Three tanks: left wing 92, right wing 92, body 85 US gallons. The body tank is behind you.
+- A full body tank makes the aircraft nervous. In a tight turn it pulls in by itself.
+- The old manual takes off on the body tank, and uses it first, down to 25 gallons. Then change between left and right.
+- For easy flying put only a little fuel in the body tank. Then take off on the left wing tank.
+- Land on the fullest wing tank, or on the body tank.
+> A player's P-51 tipped onto its nose at landing. He set the centre of gravity near 35% in the tablet. Then it landed well.
+
+# Cockpit {panel}
+Places are from the 1944 manual. The racing cockpit can be different.
+- **Left side:** throttle, propeller and mixture levers, landing gear handle, flap handle, trim wheels.
+- **Left side, panel:** radiator and oil cooler switches. Leave both on AUTOMATIC.
+- **Low in the middle:** fuel selector, fuel shut-off, ignition, starter, primer, booster pump.
+- **Right side:** battery and generator switches, lights, canopy handle.
+Turn on the cockpit tooltips and point to read the names.
+
+# Cold start 1: before you begin {start1}
+1. **Parking brake: set**
+1. **Landing gear handle: down**
+1. **Controls: free and correct**
+1. **Flaps: up**
+1. **Ignition: OFF**
+1. **Battery and generator: on**
+1. **Radiator and oil cooler: AUTOMATIC**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Throttle: open about one inch**
+1. **Propeller lever: fully forward**
+1. **Fuel shut-off: on. Fuel selector: left wing tank**
+1. **Booster pump: on (NORMAL)** || Fuel pressure 8 to 12 psi.
+1. **Ignition: BOTH**
+1. **Primer: on for 3 to 4 seconds** || The simulator's own list asks for this.
+1. **Propeller area: clear**
+1. **Starter: on**
+1. **It fires: mixture to run (AUTO RICH)** || Players say that in this simulator you can set it before the start.
+1. **Oil pressure: 50 psi within 30 seconds** || If not, stop the engine.
+1. **Warm up at low RPM until oil and coolant rise**
+Next: [taxi and checks](#taxi)
+
+# It will not start {nostart}
+- Mixture lever on your hardware at the back? Move it forward when the engine fires.
+- Fuel selector on a tank that has fuel? Shut-off on?
+- Booster pump on, ignition on BOTH, battery on?
+- Primer used for a cold engine? Do not use it again on a hot one.
+- Ctrl+E is normally the simulator's automatic start.
+
+# Taxi and checks {taxi}
+1. **Flaps up. Taxi slowly in an S line** || You cannot see over the nose.
+1. **Yoke a little back: the tail wheel steers only a few degrees**
+1. **Yoke forward: the tail wheel turns freely, for sharp turns**
+1. **Use little brake**
+## At the runway, brakes on, yoke back
+1. **2,300 RPM: test both magnetos** || No more than 100 RPM drop.
+1. **Propeller lever: back and forward once** || No more than 300 RPM drop.
+1. **Coolant above 60 C, oil above 15 C**
+1. **Rudder trim: 5 degrees right** || The simulator's list asks for the same.
+1. **Elevator trim: about 2 to 4 degrees nose down with a full body tank, otherwise 0** || The old manual has other numbers. See Sources.
+1. **Mixture: rich. Propeller: fully forward. Booster pump: on**
+1. **Canopy: closed**
+## Simulator run-up
+The simulator's own list asks for about 22 to 23 inches and 2,700 RPM for a moment.
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+1. **Flaps: 0 for a long runway, 15 to 20 for a short one**
+1. **Line up, roll forward a little, yoke back** || This locks the tail wheel.
+1. **Throttle: open slowly, over several seconds** || Feet ready: hard right rudder.
+1. **Up to 61 inches and 3,000 RPM** || For a first flight 46 to 50 inches is enough.
+1. **Keep the tail down until the rudder works well**
+1. **Then raise the tail slowly** || It pulls left again when the tail rises.
+1. **Lift off at about 100 mph or more**
+1. **Gear: up at once when you climb**
+1. **Flaps: up at a safe height**
+1. **46 inches, then 2,700 RPM. Climb at about 170 mph**
+1. **Booster pump: normal. Trim the rudder again**
+
+# Cruise and slow flight {cruise}
+1. **36 inches or less, 2,400 RPM or less**
+1. **Coolant 100 to 110 C**
+1. **Change fuel tank often, left and right** || One heavy wing pulls down.
+1. **Trim rudder after each change of power**
+## Stall
+1. **Relax the yoke at once. Opposite rudder**
+1. **Then add power slowly**
+## Spin
+1. **Throttle: closed**
+1. **Full opposite rudder, then yoke to the middle**
+1. **Wait. Then pull out gently** || You can lose thousands of feet. Practise above 12,000 ft only.
+
+# Approach and landing {landing}
+1. **Mixture rich, fullest tank, booster pump on, coolers AUTOMATIC**
+1. **Propeller: 2,700 RPM**
+1. **Below 170 mph: gear down** || The nose drops. Trim.
+1. **Beside the runway: 150 mph**
+1. **Flaps a little: 15 to 20**
+1. **Turn in with a curve** || Then you see the runway beside the nose.
+1. **Flaps full below 165 mph, above 400 ft**
+1. **Final: 115 to 120 mph** || Keep a little power.
+1. **Over the runway: throttle slowly closed**
+1. **Hold it off. Three wheels together at about 90 mph**
+1. **Yoke fully back. Small, quick rudder**
+1. **Brake very gently** || It tips onto its nose easily.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to about 46 inches** || Right rudder at once. Never slam it forward.
+1. **Propeller: fully forward**
+1. **Gear: up**
+1. **Above 120 mph and 500 ft: flaps up, in steps**
+## Engine fails after takeoff
+1. **Nose down at once**
+1. **Gear: up, or leave it if it is moving. Flaps: full if you can**
+1. **Mixture: off. Ignition: off. Fuel: off. Battery: off**
+1. **Land straight ahead**
+## Higher up
+1. **175 mph, gear and flaps up**
+1. **Fuel: other tank. Booster pump: on. Mixture: rich**
+1. **No start: field in reach, flaps late, land with 120 mph at the edge**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Booster pump: off**
+1. **1,500 RPM, then mixture: off (IDLE CUT-OFF)**
+1. **Engine stops: ignition OFF**
+1. **Fuel shut-off: off**
+1. **All electrical switches: off** || The simulator's list checks this.
+
+# Yoke set-up {yoke}
+- **Throttle, propeller and mixture levers**
+- **Rudder pedals:** very important here.
+- **Rudder trim and elevator trim**
+- **Gear, flaps, brakes left and right**
+- Use a soft control curve. The aircraft reacts strongly.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: mph or knots?
+- [ ] Places of the switches
+- [ ] The engine starts with the mixture already rich
+- [ ] Rudder trim 5 degrees right is enough
+- [ ] Gear and flap limits in the simulator
+- [ ] Yoke back locks the tail wheel
+- [ ] Engine temperature stays normal at 61 inches
+- [ ] Centre of gravity for a good landing: ____
+- [ ] Landing speed: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, power, fuel, start, taxi, takeoff, stopping:** US Army pilot manual AN 01-60JE-1 for the P-51D-5, April 1944.
+- **Lift-off, climb, glide, circuit, final and touchdown speeds:** the Eagle Dynamics manual of the DCS P-51D. That is another simulator, but it follows the real manuals. The 1944 manual gives no such speeds.
+- **Steps of the simulator's own list:** checklist file of the P-51D Reno on this computer.
+- **Behaviour in the simulator:** posts on the official forum.
+## Where sources differ
+- Rudder trim: 5 degrees right in the 1944 manual and the simulator, 6 in DCS.
+- Elevator trim: the 1944 manual says 3 degrees "back" with flaps up, 6 with flaps 20. DCS says 0, or 2 to 4 nose heavy with a full body tank. Start near 0 and feel.
+- The real start is with the mixture off until the engine fires.
+## My own additions
+- The taildragger page, the curved approach, 46 to 50 inches for a first flight, parts of the engine failure steps and the yoke page are general practice.
+## Not confirmed
+- All limits and speeds of the racing version in the simulator.

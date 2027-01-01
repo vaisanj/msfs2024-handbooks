@@ -1,0 +1,120 @@
+title: Jetson One
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-jetson
+short: Jetson One
+
+# Basics {basics}
+@speeds
+**Flying time** | **20 minutes at most**
+Top speed | 63 mph (55 kt)
+Cruise speed | not found
+Landing descent rate | not found
+Throttle lever in the middle | holds the height
+Right stick in the middle | holds the place
+@end
+## Limits
+@speeds
+**Maximum height over ground** | **1,500 ft**
+Pilot weight | 200 lb
+Never exceed | not found
+Landing gear | fixed, no limit
+Emergency glide | none
+@end
+Small, electric, one seat, 8 motors. No wing.
+
+# How it flies {power}
+It works like a big drone. The computer keeps it level.
+@table
+Control | Your hardware | Does
+Left handle | throttle lever | up and down
+Right stick, forward | yoke forward | fly forward
+Right stick, back | yoke back | slow down, fly back
+Right stick, side | yoke left/right | slide sideways
+Right stick, twist | rudder pedals | turn the nose
+@end
+Above the middle the throttle climbs. Below the middle it descends. It does not bank into turns: turn with the pedals.
+## Three modes
+A small wheel on the left handle chooses the mode. The screen shows it.
+- **Basic:** slow and gentle. Longest flying time. Start here.
+- **Normal:** faster.
+- **Sport:** fastest and nervous. Uses much battery.
+
+# Start {start1}
+1. **Throttle lever: fully back**
+1. **Battery: check the bar** || Green is full, yellow is medium, red is low.
+1. **Mode: Basic**
+1. **Kill switch: in** || It has a cord. It must be in for the start.
+1. **Arm button: press** || It is beside the kill switch.
+1. **Throttle lever: past the middle** || The motors start.
+Next: [take-off](#takeoff)
+## If it does not start
+- Kill switch in? Arm button pressed after that?
+- Throttle was not back? Pull it back and try again.
+
+# Take-off and flight {takeoff}
+1. **Open place, little wind**
+1. **Throttle: slowly further past the middle**
+1. **Yoke a little forward** || The manual advises this for a slow, easy lift-off.
+1. **At a few metres: throttle to the middle** || It stays there.
+1. **Yoke forward: fly**
+1. **Turn with the pedals**
+1. **Stay below 1,500 ft over the ground**
+## Cruise button
+The red button on top of the right stick.
+1. **Yoke in the middle**
+1. **Press once: it flies forward by itself**
+1. **Press again, or move the yoke: off**
+Flying forward uses less battery than staying in one place.
+
+# Landing {landing}
+1. **Go back early: at half battery**
+1. **Cruise: off. Yoke to the middle** || It slows down and stops.
+1. **Move over the place, low and slow**
+1. **Throttle: a little below the middle** || Slow descent.
+1. **Hold it still over the ground**
+1. **Touch down, throttle fully back**
+Players say the motors can keep running after a landing in side wind. Keep the throttle fully back and wait.
+Not good? [Try again](#goaround)
+
+# Go-around and low battery {goaround}
+## Try again
+1. **Throttle: past the middle, climb a little**
+1. **Yoke middle: let it stop**
+1. **Start the landing again**
+## Low battery
+Land at once on the nearest flat place. Without power it falls. There is no glide.
+In the simulator the kill switch does **not** stop the motors in flight.
+
+# After the flight {shutdown}
+1. **Throttle lever: fully back**
+1. **Wait until the motors stop**
+1. **Arm button or kill switch: motors off**
+1. **New flight: click the battery to charge it** || There is a click spot in the cockpit.
+
+# Yoke set-up {yoke}
+## Bind these
+- **Throttle axis:** left handle. Find and mark the middle.
+- **Yoke and pedals:** right stick.
+## Watch out
+- No key command is known for the cruise button. Click it with the mouse.
+- A small dead zone in the middle stops slow drifting.
+- Use a separate profile: the pedals turn the nose, the yoke slides you sideways.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Order: kill switch, then arm button
+- [ ] Does the throttle middle hold the height?
+- [ ] How do the motors stop after landing?
+- [ ] Top speed in each mode
+- [ ] How long the battery really lasts
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Everything about the aircraft:** FlightFX Jetson One manual 1.0.0 for Microsoft Flight Simulator, from the official Aircraft Manuals page.
+- **Cruise button and motors after landing:** player posts on the official forum.
+## My own additions
+Starting in Basic, turning back at half battery, the landing order, low battery advice, and the last steps after the flight.
+## Not confirmed
+- How the motors are switched off: the manual has no shutdown page.
+- Cruise speed in each mode.

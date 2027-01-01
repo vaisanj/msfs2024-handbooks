@@ -1,0 +1,191 @@
+title: Fokker F.VII
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-fokkerf7
+short: F.VII
+
+# Basics {basics}
+Three-engine versions. Single engine: see [below](#power).
+@speeds
+Lift the nose | 55-60 kt (102-112 km/h)
+Climb | 70 kt (130 km/h)
+Cruise | 80 kt (148 km/h)
+Around the airfield | 70 kt (130 km/h)
+**Over the runway edge** | **60-65 kt (111-120 km/h)**
+Touchdown | 55-60 kt (102-111 km/h)
+@end
+## Limits
+@speeds
+**Flaps** | **there are none**
+Landing gear | fixed, no limit
+Smooth air only above | 115 kt (213 km/h)
+Never exceed | 133 kt (246 km/h)
+Modern cockpit, these two | 84 and 109 kt
+Stall | 44 kt (81 km/h)
+Maximum weight | 11,684 lb
+@end
+The old cockpit gauge is in km/h, the modern one in knots.
+
+# Versions, power and numbers {power}
+Maximum weight of the modern version: 12,566 lb.
+- **F.VIIa/1m:** one engine.
+- **F.VIIb/3m "Southern Cross":** three engines, original cockpit.
+- **"Friendship":** three engines, floats.
+- **"Josephine Ford":** three engines, skis.
+- **Retrofit:** three engines, modern cockpit with brakes, propeller levers and radios.
+## Power
+@table
+ | RPM | Manifold pressure
+Takeoff | 2,050-2,200 | 24-28 inches
+Climb | 2,050 | 24 inches
+Cruise | 1,850-2,000 | 21.5 inches or less
+Downwind and base | about 1,500 | 12-15 inches
+@end
+Only the modern cockpit has all the pressure gauges. In the others, use RPM.
+## Single engine F.VIIa/1m
+@speeds
+Lift the nose | above 112 km/h (60 kt)
+Over the runway edge | 120 km/h (65 kt)
+Touchdown | above 111 km/h (60 kt)
+Normal maximum | 185 km/h (100 kt)
+Never exceed | 231 km/h (125 kt)
+Stall | 61 km/h (33 kt)
+Maximum weight | 3,500 kg (7,716 lb)
+@end
+
+# Unusual controls {panel}
+## Original three-engine cockpit
+- **No mixture lever** can be seen, but the simulator still uses mixture. Players report that the engines start only when the mixture lever on your hardware is **fully forward**. Do the same with the propeller lever.
+- **Starters are on the back wall**, behind you, with the fuel valves.
+- **Fuel valves (back wall):** left tank, right tank and centre tanks.
+- **Chocks are the parking brake.** The control is on the right panel.
+- No toe brakes and a tail skid instead of a tailwheel. It hardly turns on the ground. Start at the end of a long grass runway.
+## Modern cockpit
+- Overhead: fuel pumps, primers, starters, magnetos, engine masters, battery and alternators.
+- Elevator trim is a wheel on the floor.
+- Toe brakes and a free tailwheel. Push the yoke **fully forward** to free the tailwheel in turns.
+## Turning in the air
+The ailerons pull the nose the wrong way. Start each turn with the rudder, then add the yoke. Do not turn below 500 ft after takeoff.
+
+# Cold start, old cockpit {start1}
+Southern Cross, Friendship and Josephine Ford.
+1. **Your mixture and propeller levers: fully forward**
+1. **Chocks: set** || Right panel.
+1. **Throttles: idle. Magnetos: off**
+1. **Fuel valves on the back wall: right, left and centre tanks on**
+1. **Doors: closed. Controls: free**
+## Engines: 3 (right), then 2 (centre), then 1 (left)
+1. **Magneto for this engine: BOTH**
+1. **Its throttle: open half an inch**
+1. **Its starter on the back wall: on**
+1. **Gauges: normal. Next engine**
+> In late 2025 a player reported that one fuel valve did not work in 2024, so a cold start was impossible. The aircraft was updated in May 2026. If a valve still fails, use Ctrl+E.
+## Single engine version
+Magneto BOTH, mixture rich, fuel valve open, fuel pump on, throttle half an inch, engine master on, prime for 20 seconds if cold, then starter on.
+
+# Cold start, modern cockpit {start2}
+1. **Parking brake: set. Battery: on**
+1. **Both alternators: on. Beacon: on**
+1. **Fuel valves: all open**
+1. **Carburettor heat: off. Throttles: idle**
+1. **Mixtures: lean. Propeller levers: back**
+## Engines: 3 (right), then 2 (centre), then 1 (left)
+1. **Engine master: on. Magneto: BOTH**
+1. **Fuel pump: on**
+1. **Prime: about 20 seconds on a cold day**
+1. **Throttle: open half an inch**
+1. **Mixture: rich. Propeller lever: fully forward**
+1. **Starter: on**
+1. **Gauges normal: throttle to idle, next engine**
+## After start
+1. **Radio master: on. Transponder and radios: on**
+
+# Checks and takeoff {takeoff}
+## Engine check, one engine at a time
+1. **Chocks or brake: set. Yoke: fully back**
+1. **Throttle: up to 2,500 RPM** || This is the card's number, and higher than takeoff RPM. About 2,000 is enough for me.
+1. **Magneto: RIGHT, BOTH, LEFT, BOTH** || RPM should fall by less than 90.
+1. **Modern: propeller lever back, then forward** || RPM and oil pressure fall, then return.
+1. **Throttle: idle**
+## Takeoff
+1. **Line up at the very end of the runway**
+1. **Modern: rudder trim half right, fuel pumps on**
+1. **Yoke: fully back. Throttles: smoothly forward** || 2,050 RPM or more.
+1. **25 kt (46 km/h): yoke forward** || The tail comes up. Keep it level.
+1. **55-60 kt (102-112 km/h): lift off** || The card says above 60.
+1. **Level for a moment, then climb at 70 kt (130 km/h)**
+1. **Climb power** || 24 inches, 2,050 RPM.
+1. **No turns below 500 ft**
+Skis: players say you need snow, full power and the yoke forward to get it moving. 
+**On floats:** turn into the wind, yoke back, full power. When the floats skim on the water, ease the yoke to neutral and let it lift off by itself. This is my own general advice.
+
+# Landing {landing}
+1. **Descend at 300-500 ft per minute**
+1. **Modern: fuel pumps on, propeller levers fully forward**
+1. **Circuit: 1,000 ft above the ground, 70 kt (130 km/h)**
+1. **Lined up on final by 500 ft**
+1. **Runway edge: 60-65 kt (111-120 km/h)** || Without flaps, your path is flat. Start low and far out.
+1. **Small flare, main wheels first, throttles to idle**
+1. **Hold the nose level. No brakes above 45 kt (83 km/h)**
+1. **Below 30 kt (55 km/h): lower the tail gently, yoke back**
+In the old cockpit, the tail skid dragging on the ground is your brake. Use a long runway.
+Braking too early tips it on its nose. Lowering the tail too early lifts it off again.
+
+# Go-around and engine failure {goaround}
+The manual gives only the minimum control speeds. The steps are my own.
+## Go-around
+1. **Throttles: smoothly to full**
+1. **Hold level until 70 kt (130 km/h)**
+1. **Climb gently**
+## One of three engines fails
+1. **Keep more than 98 km/h (53 kt)** || Minimum control speed, old cockpit. The modern one is given as 35 kt, which is below its stall speed.
+1. **Rudder to stay straight. Other engines: full**
+1. **Aim for 70 kt (130 km/h)**
+1. **Land soon. Turn gently**
+
+# Shutdown {shutdown}
+1. **Full stop, then chocks or parking brake: set**
+1. **Engines: 1,400 RPM for 20 seconds**
+1. **Throttles: idle**
+## Old cockpit
+1. **Magnetos 1, 2 and 3: off**
+1. **Fuel valves: off**
+## Modern cockpit
+1. **Magnetos: off. Mixtures: lean. Propeller levers: back**
+1. **Radio master, engine masters and beacon: off**
+1. **Both alternators, then the battery: off**
+
+# Yoke set-up {yoke}
+- **Rudder:** needed for every turn.
+- **Mixture and propeller levers:** put them fully forward and leave them there for the old cockpits. If the engines behave strangely, remove these two from your hardware profile.
+- **Throttle:** one lever for three engines is enough.
+- **Elevator trim:** works from a button, even where no wheel can be seen.
+- **Brakes:** in the manual, only the modern version has them. Test yours.
+- No flaps and no gear lever.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Old cockpit starts when your mixture lever is forward
+- [ ] Which versions have working brakes: ____
+- [ ] All fuel valves on the back wall move
+- [ ] Yoke forward frees the modern tailwheel
+- [ ] Lifts off at about 60 kt (112 km/h)
+- [ ] Steady at 65 kt (120 km/h) on final
+- [ ] The float version leaves the water
+- [ ] The modern version at 80 kt cruise: no overspeed warning
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, steps, controls:** the simulator's own F.VII flight manual and quick reference cards (2022), from flightsimulator.com.
+- **Mixture, skis, fuel valve fault:** players on the official forum.
+- The aircraft was updated for 2024 in May 2026. The manual is older.
+## Where sources differ
+- Lift-off: 55 kt in the text, above 60 kt (112 km/h) on the cards. I show both.
+- Never exceed: 246 km/h in the limits table, 250 on the card. I used the lower. Single engine: 231 and 250.
+- "Smooth air only above" is called VNO in the manual.
+- Takeoff power: 28 inches and 2,200 RPM in the text, 24 and 2,050 on the card.
+- Modern landing: the text says main wheels first, the card says three-point. I used the text.
+- **Brakes:** the manual gives them to the modern version. In May 2026 a player wrote that in the new 2024 version only the single-engine F.VII has brakes. Test yours before you taxi.
+## My own additions
+Go-around and engine failure steps, the 2,000 RPM comment, and the general yoke advice. Some km/h and knots are converted by me.
+## Not confirmed
+- Separate numbers for floats and skis.

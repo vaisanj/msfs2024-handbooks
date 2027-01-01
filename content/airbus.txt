@@ -1,0 +1,163 @@
+# The Airbus idea {m-idea}
+An Airbus has three ways to fly. You choose how much the computer does.
+- **Managed:** the flight computer follows the route, heights and speeds you typed in. You **push** a knob.
+- **Selected:** you choose the number. You **pull** a knob.
+- **By hand:** autopilot off, you move the yoke.
+The pilots remember it like this: push gives the aeroplane control, pull brings it back to you.
+## Flying by hand
+- Let go of the yoke and the aeroplane keeps its attitude. Make a small movement, then return to the middle.
+- In normal flight you do not trim. The computer does it.
+- On the ground, check that the trim is set for takeoff.
+## The screens
+- **PFD:** the flying screen in front of you, with the speed tape on the left.
+- **ND:** the map. **PLAN** mode shows the route, leg by leg.
+- **ECAM:** the two middle screens with engines, messages and systems.
+- **MCDU:** the keyboard and small screen of the flight computer.
+- **EFB:** the tablet, for weights, fuel, takeoff numbers and ground services.
+> When the EFB keyboard is open, your normal keys do not fly the aeroplane. Close it after typing.
+
+# Flight plan in the MCDU {m-fpl}
+Keys beside the screen are called L1 to L6 on the left and R1 to R6 on the right, from the top.
+## Check and start
+1. **DATA key, then L4 A/C STATUS** || Shows the aircraft type.
+1. **INIT key**
+1. **SimBrief user: R2, INIT REQUEST** || Put your SimBrief name in the EFB options first.
+1. **No SimBrief: type FROM/TO, press R1** || Example: EGCC/LEPA.
+1. **Flight number, cost index, cruise level: type each and press its key**
+## Departure
+1. **F-PLN key**
+1. **L1 beside the departure airport**
+1. **L1 DEPARTURE**
+1. **Choose the runway, then the SID** || SID means departure route. Use the arrow keys to see more.
+1. **R6 INSERT**
+## Arrival
+1. **F-PLN key, then L6 beside the destination**
+1. **R1 ARRIVAL**
+1. **Choose approach, then STAR** || STAR means arrival route.
+1. **R6 INSERT**
+## Check the route
+1. **ND to PLAN, and press CSTR** || CSTR shows height and speed limits.
+1. **Move through the route with the arrow keys**
+1. **Look for gaps** || A "discontinuity" is a gap. Clear it with CLR if the route should join.
+Next: [weights and speeds](#m-perf)
+
+# Weights and speeds in the MCDU {m-perf}
+V speeds change with weight, runway and weather. Let the tablet calculate them each time.
+## Weights
+1. **EFB, payload page: load people, cargo and fuel** || Wait until loading is finished.
+1. **INIT key, then the right arrow** || This is the second INIT page.
+1. **R1: ZFW and its balance point (ZFWCG)** || ZFW is the weight without fuel.
+1. **R2: BLOCK** || The fuel on board.
+[a33x] > Pressing R1 and R2 with nothing typed fills in both, after loading is complete.
+[a321lr] > Pressing R1 and R2 with nothing typed fills in both, after loading is complete.
+> Weights are in thousands of kilograms. 10 on the screen is 22,046 lb.
+## Takeoff
+1. **EFB, takeoff page: SYNC**
+1. **CALCULATE**
+1. **SEND TO FMGS**
+1. **MCDU PERF key, then R6 CONFIRM TO DATA** || V1, VR, V2 and the flex temperature appear.
+1. **Check flaps and trim on R3** || For example 1/0.4UP.
+## What the speeds mean
+- **V1:** the last speed to stop. **VR:** lift the nose. **V2:** safe climb speed.
+- **F:** you may go to flaps 1. **S:** you may go to flaps 0.
+- **Green dot (O):** best speed with flaps up.
+## Landing
+1. **PERF key, then R6 NEXT PHASE until APPR**
+1. **L1 pressure, L2 temperature, L3 wind**
+1. **R2 BARO: minimum height from the chart** || RADIO on R3 is for low-cloud automatic landings.
+1. **R4 CONF 3 or R5 FULL** || FULL is the normal choice.
+1. **Read VAPP** || This is your speed on final. VLS is the lowest speed to use.
+
+# Changes in flight {m-change}
+## Go direct to a point
+1. **DIR key**
+1. **Choose the waypoint**
+1. **L1: activate**
+## Change the arrival
+1. **F-PLN key, destination line, R1 ARRIVAL**
+1. **Choose again, then R6 INSERT**
+1. **Push HDG again if NAV has gone off**
+## Distance to the runway
+1. **PROG key** || Type the runway into R4 to see bearing and distance.
+## Approach phase
+The computer must know that the approach has begun. Then it slows to VAPP by itself.
+- It changes alone when you pass the magenta **D** on the route.
+- To do it yourself: **PERF key, L6 ACTIVATE APPR PHASE**, and confirm.
+
+# The autopilot panel (FCU) {m-fcu}
+The FCU is the panel under the windscreen. **Pull = you. Push = computer.**
+@table
+Knob | Pull | Push
+SPD | Hold the speed you set | Speed from the computer
+HDG | Fly the heading you set | Follow the route (NAV)
+ALT | Climb or go down now | Follow the height limits in the route
+V/S | Use the climb rate you set | Level off
+@end
+- Push on ALT works only when the aeroplane is in **NAV**.
+- Pull on ALT gives **OP CLB** or **OP DES**. It ignores the height limits in the route.
+- ALT has two rings: steps of 100 ft or 1,000 ft.
+## Buttons
+- **AP1, AP2:** autopilot. Use both together only for an ILS approach.
+- **A/THR:** automatic thrust.
+- **LOC:** follow the runway line only.
+- **APPR:** follow the runway line and the glide path.
+- **HDG-V/S / TRK-FPA:** changes heading and climb rate into track and flight path angle.
+[a32x] - **EXPED:** climb or go down as fast as allowed. Rarely needed.
+> Turn the ALT knob to the new height **first**. Then push or pull.
+
+# Words at the top of the PFD {m-fma}
+This strip is the FMA. It is the only sure place to see what the autopilot does. Read it after every button.
+- **Green:** working now. **Blue:** waiting.
+- Columns from the left: thrust, up and down, left and right, approach type, and what is switched on.
+@table
+You see | It means
+MAN FLX / MAN TOGA | Takeoff thrust set
+SRS | Takeoff or go-around speed guide
+RWY | Keeping the runway line
+LVR CLB, flashing | Move levers to CL
+THR CLB / THR IDLE | Climb thrust / idle
+SPEED | Thrust is holding speed
+CLB / DES | Climb or descent by the route
+OP CLB / OP DES | Climb or descent, no height limits
+ALT CRZ | At cruise height
+ALT CST | Held by a limit in the route
+NAV | Following the route
+LOC*, G/S* | Joining the ILS
+CAT 3 DUAL | Ready for automatic landing
+@end
+
+# Thrust levers {m-thr}
+The levers click into stops. In normal flight they stay in **CL** and do **not** move. The computer changes the thrust.
+@speeds
+IDLE | taxi, landing. Turns A/THR off
+CL | climb, cruise, approach
+FLX / MCT | normal takeoff
+TOGA | full thrust, go-around
+@end
+- **FLX** is takeoff with less thrust. It needs the flex temperature in the MCDU. No temperature? Use **TOGA**.
+- Setting FLX or TOGA for takeoff makes automatic thrust ready. Moving back to **CL** in the air starts it.
+- To take control of thrust: first put the lever where the thrust is now, then switch A/THR off.
+## With your own throttle
+Open the throttle settings from the **EFB options** and set each stop. Do this first, or CL and FLX may not click in.
+Reverse is the F2 key or a reverse range on your lever.
+
+# ILS approach and automatic landing {m-ils}
+An ILS is a radio beam to the runway. The computer tunes it by itself from your approach.
+1. **RAD NAV key: check the ILS** || It appears within 300 NM.
+1. **LS button: on** || Shows the two ILS scales on the PFD.
+1. **HDG: pull, and turn toward the runway line** || Or stay in NAV if the route joins it.
+1. **Stay below the glide path** || Catch it from underneath.
+1. **Cleared for approach: APPR** || LOC and G/S appear in blue.
+1. **Second autopilot: on** || Needed for an automatic landing.
+1. **LOC green, then G/S green**
+1. **Set the go-around height on ALT** || Do not push or pull it.
+## Land by hand
+1. **Runway in sight: autopilot off**
+1. **"RETARD" call at about 20 ft: levers IDLE**
+## Let it land
+1. **Look for CAT 3 DUAL on the PFD**
+1. **Keep both autopilots on**
+1. **"RETARD": levers IDLE** || You must do this yourself.
+1. **Reverse** || The aeroplane brakes and stays on the centre line.
+1. **Autopilot off before leaving the runway**
+Wind and height limits for this are in [weights](#power).

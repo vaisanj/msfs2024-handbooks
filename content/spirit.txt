@@ -1,0 +1,154 @@
+title: Ryan NYP Spirit of St. Louis
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-spirit
+short: Spirit of St. Louis
+tags: tail
+
+# Basics {basics}
+@speeds
+Climb and glide | 70-75 mph (61-65 kt)
+Slowest flight, little fuel | 48 mph (42 kt)
+Slowest flight, full fuel | 72 mph (63 kt)
+Cruise | 100-110 mph (87-96 kt)
+Cruise engine speed, full fuel | 1,670 RPM
+**Final approach, little fuel** | **65 mph (56 kt), my estimate**
+@end
+## Limits
+@speeds
+Engine, normal power | 1,800 RPM (223 hp)
+Engine, maximum | 1,950 RPM (237 hp)
+Top speed, light | 129 mph (112 kt)
+Top speed, full fuel | 120 mph (104 kt)
+Full fuel | 450 US gallons
+**Brakes, flaps, gear lever** | **none**
+@end
+Never-exceed speed: not found.
+
+# Know the aircraft {panel}
+In May 1927 Charles Lindbergh flew it alone from New York to Paris. The big fuel tanks are in front of the pilot. So **there is no front window**.
+## How to see
+- **Periscope:** slide it open at the left. It shows the view ahead through two mirrors.
+- **Side windows:** turn the nose a little left or right and look out.
+- **Side-slip:** for the landing. See [landing](#landing).
+- **Roof window:** helps in turns.
+## How it flies
+- It does not want to fly straight. Relax for a moment and the nose moves away. This is real, not a fault.
+- The ailerons are weak. Roll is slow.
+- In a turn use rudder all the time.
+- With little fuel it is light and lands very slowly.
+## Fuel
+Five tanks: three in the wings, two in the body. There are no fuel gauges in the real aircraft. Lindbergh used his watch.
+> For your first flights use little fuel, 50 gallons or less. One museum copy flies with 55.
+
+# Start {start1}
+No official checklist was found. This is the normal order for an engine of this time.
+1. **Parking brake: on** || The real aircraft has none. The makers added it for sloping ground.
+1. **Fuel valves: open, a tank with fuel selected**
+1. **Mixture: rich**
+1. **Throttle: open a little**
+1. **Magnetos: BOTH**
+1. **Starter: click the propeller, or use your starter key** || Not confirmed. Or press Ctrl+E.
+1. **Oil pressure: must rise**
+1. **Wait until the engine is warm**
+Look at the tooltips in the cockpit. They give the real names of the levers.
+
+# It will not start, or not move {nostart}
+- **Engine runs but the aircraft stands still and falls on its nose:** the parking brake is on. Click its lever in the cockpit.
+- Fuel valve open? Magnetos on?
+- Mixture lever on your desk at the back?
+- One report says that the engine stopped after about 10 minutes of flight. Check the fuel valves and try another tank.
+
+# Taxi {taxi}
+1. **Parking brake: off**
+1. **Stick: back**
+1. **A little power, then less**
+1. **Turn left and right all the time to look ahead**
+1. **To stop: throttle closed, early** || Only the tail skid slows you.
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+Long runway, no crosswind.
+1. **Periscope: open**
+1. **Choose a point far away through the side window**
+1. **Throttle: slowly to full**
+1. **Small rudder movements**
+1. **Stick forward a little: tail up**
+1. **Let it fly off by itself, then stay low**
+1. **70 to 75 mph: climb gently**
+1. **Safe height: 1,800 RPM or less**
+With full fuel the real aircraft needed almost the whole airfield and lifted off very heavy. It cannot fly slower than 72 mph then. Climb at 80 mph or more.
+
+# Cruise {cruise}
+1. **1,600 to 1,700 RPM**
+1. **Trim until your hands are nearly free**
+1. **Rudder: small, constant corrections**
+1. **Mixture: lean a little in the climb and cruise**
+1. **Change the tank by the clock**
+## The long way to Paris
+Lindbergh's engineers planned 95 mph at the start and 75 mph at the end, when the aircraft was light. The flight took 33.5 hours. His average speed was 108 mph over the ground.
+Do not forget the time acceleration keys of the simulator.
+
+# Landing {landing}
+You cannot see the runway ahead. Use a side-slip, like the pilots of the copies.
+1. **Long circuit. Look at the runway from the side**
+1. **Throttle back. 70 to 75 mph**
+1. **Turn to final a little high**
+1. **Side-slip: left wing down, right pedal** || The nose goes right. Now you see the runway through the left window.
+1. **Keep the speed with the nose, not with the pedals**
+1. **Near the ground: 65 mph, slowly straighten the nose**
+1. **Throttle closed. Hold it just above the ground**
+1. **It floats. Wait**
+1. **Land on the main wheels, tail low**
+1. **Then stick back. Straight with the rudder**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Full throttle**
+1. **Nose straight, 70 to 75 mph, climb gently**
+## Engine stops
+1. **Nose down. 70 to 75 mph**
+1. **Fuel: another tank**
+1. **Mixture: rich. Magnetos: BOTH**
+1. **No restart: land into the wind with a side-slip**
+## Stall
+With little fuel the nose goes down softly. Push a little and it flies again.
+
+# Shutdown {shutdown}
+1. **Parking brake: on**
+1. **Throttle: idle for a minute**
+1. **Mixture: off**
+1. **Magnetos: OFF**
+1. **Fuel valves: closed**
+
+# Yoke set-up {yoke}
+- **Rudder:** pedals or twist stick are almost necessary here.
+- **Throttle and mixture levers.** There is no propeller lever to use.
+- **Saved camera view:** make one for the periscope and one for the left window. Put them on two buttons.
+- **Trim keys**
+- **Parking brake key**
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: mph?
+- [ ] How the starter works: ____
+- [ ] Periscope opens with a click
+- [ ] Parking brake lever: where? ____
+- [ ] Fuel levers: which tank is which? ____
+- [ ] Nose drops at ____ mph with your fuel
+- [ ] Engine runs longer than 10 minutes
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Climb, glide, power, speeds at full and low fuel, handling:** AOPA Pilot article by Barry Schiff on flying a copy, with the original numbers.
+- **120 mph at full load, 1,670 RPM, tank places:** report by the designer Donald Hall for NACA, 1927.
+- **Side-slip landing:** Vintage Aviation News, the chief pilot of the Old Rhinebeck copy.
+- **No brakes, 55 gallon copy:** article on the Old Rhinebeck copy.
+- **Cruise 100-110 mph:** Wikipedia and Vintage Aviation News.
+- **Periscope, parking brake, problems:** official forum, one answer from the maker.
+## Where sources differ
+- Top speed: 129 mph in the AOPA article, 133 mph in Wikipedia.
+- Stability: very unstable for some pilots, only a little for the builder of the copy.
+## My own additions
+- Final approach 65 mph: 1.3 x 48, rounded up. Climb at 80 mph with full fuel. Start and shutdown order. Cruise RPM range. The taildragger and yoke pages.
+## Not confirmed
+- Start procedure in the simulator, names and places of the levers, lift-off speed, never-exceed speed.

@@ -1,0 +1,191 @@
+title: ICON A5
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-icona5
+short: ICON A5
+tags: flaps, gear, thr, stick
+var.glide: 60 kt, white line
+
+# Basics {basics}
+@speeds
+Lift the nose, runway | 50 kt
+Steepest climb | 54 kt
+Best climb rate | 58 kt
+Cruise | 85 kt true
+**Approach** | **60 kt, white line**
+Best glide, engine failed | 60 kt, white line
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **75 kt**
+**Wheels moving or down: maximum** | **75 kt**
+Full control movement | 76-87 kt
+Smooth air only above | 93 kt
+Never exceed | 120 kt
+Stall, flaps up | 43-45 kt
+Stall, full flaps | 39 kt
+Crosswind | 12 kt
+Maximum weight | 1,510 lb
+@end
+> Wheels **UP** for water. Wheels **DOWN** for a runway.
+
+# The aircraft, power and fuel {power}
+A small flying boat with folding wheels. The body itself is the boat.
+@speeds
+Engine | Rotax 912iS, 100 hp
+Full power, 5 minutes only | 5,800 RPM
+After that, maximum | 5,500 RPM
+Cruise | 5,000 RPM
+Fuel use in cruise | about 4 US gal an hour
+Fuel | 20 US gal
+Takeoff roll, runway | 640 ft
+Takeoff run, water | 840-900 ft
+Landing roll, runway | 590 ft
+Landing run, water | 700 ft
+Flaps | up, half (15), full (30)
+@end
+- One throttle. No mixture and no propeller lever.
+- The propeller is behind you. Adding power hardly moves the nose.
+- The wing is made to resist a spin. With the stick fully back it mostly shakes and sinks. Still, do not do this near the ground. If a spin does happen, ICON allows only one answer: pull the parachute handle.
+
+# The angle gauge {panel}
+The largest gauge shows the **angle of attack**: how much the wing is working. ICON teaches pilots to look at it more than at the speed.
+@table
+Line | Use
+Green | cruise
+White | climb and approach, about 60 kt
+Yellow | touchdown and short-field approach
+Red | close to the stall
+@end
+## Other things in the cockpit
+- **Wheel handle** and **water rudder handle:** together on the panel
+- Wheel position light: **blue** means up, ready for water
+- **Flap switch:** electric, up, half, full
+- **Throttle:** centre console
+- Garmin aera 796 map; separate radio and transponder
+
+# Cold start {start1}
+This order is from ICON's own checklist.
+1. **Covers, chocks and ropes: removed** || Players say that they can be there without being visible and then stop the start. Look in the tablet's outside check.
+1. **Wheel switch: DOWN on land, UP on water**
+1. **Master switch: on**
+1. **Warning lights: press to test** || All should light.
+1. **Bilge pump: on, then off** || It pumps water out of the hull.
+1. **Fuel valve: on**
+1. **Strobe lights: on. Brakes: set**
+1. **Throttle: open 1/2 inch**
+1. **Look around: propeller clear** || It is behind the cabin.
+1. **Key: A, wait 6 seconds** || The FUEL PRESS light goes out.
+1. **Key: B, wait 6 seconds** || The light goes out again.
+1. **Key: BOTH, then START** || Let go when it fires. No more than 10 seconds, then rest for 2 minutes.
+1. **Throttle: 2,000 RPM**
+1. **Oil pressure: up within 10 seconds** || If not, stop the engine.
+1. **Throttle: above 2,500 RPM until the ALTERNATOR light is out**
+1. **Radio, map, altimeter: set**
+Some players saw the alternator light stay on. Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Moving on land and on water {taxi}
+## On land
+- The nose wheel turns freely. Steer with the left and right brakes.
+- Roll first, then give a short press. The aircraft can turn almost on the spot.
+## On water
+- There are no brakes. It moves as soon as the engine runs.
+- **Water rudder down** for slow turning. **Up** for takeoff and landing.
+- Hold the stick back at low speed to keep water off the propeller.
+- It turns its nose into the wind by itself.
+## From land into water
+1. **Flaps up, water rudder up. Roll slowly down the ramp on the brakes**
+1. **When it floats, below 4 kt: wheels up** || Blue light.
+1. **Water rudder: down to steer**
+
+# Checks and takeoff {takeoff}
+## Engine check
+1. **Throttle: 4,000 RPM**
+1. **Key: A, then B, then BOTH** || Wait 6 seconds on each. No more than 180 RPM drop. Then idle.
+1. **Trim: takeoff. Controls: free. Canopy: locked**
+## From a runway
+1. **Flaps: UP** || Half flaps only for short or soft runways.
+1. **Throttle: full**
+1. **50 kt: lift the nose** || Short runway with half flaps: 45 kt, then climb at 50 kt.
+1. **Climbing: wheels up, before 75 kt**
+1. **Climb at 58-60 kt, white line**
+## From water
+1. **Wheels: up, blue light. Water rudder: up**
+1. **Flaps: FULL** || With less flap the run is longer.
+1. **Throttle: full**
+1. **It rises onto the top of the water. Hold light back pressure**
+1. **About 45 kt: it lifts off**
+1. **Above 50 kt and before 75 kt: flaps up**
+1. **Climb at 58-60 kt, white line**
+Full power (5,800 RPM) for no more than 5 minutes. Then 5,500 RPM or less.
+
+# Landing {landing}
+Slow below 75 kt before you move the wheels or the flaps.
+## On a runway
+1. **Wheels: DOWN. Check the light**
+1. **Flaps: UP for a normal landing** || Full for a short or soft runway.
+1. **Water rudder: up. Parking brake: off**
+1. **Throttle: about 3,000 RPM. Gauge on the white line, 60 kt**
+1. **Touch down with the gauge on the yellow line**
+1. **Then throttle: idle. Brake gently**
+## On water
+1. **Wheels: UP, blue light**
+1. **Flaps: FULL. Water rudder: up**
+1. **About 3,000 RPM, white line, 60 kt**
+1. **Touch down on the yellow line**
+1. **Throttle: smoothly to idle. Stick slowly further back**
+## On very flat water
+Height is hard to see. Use 3,700-4,000 RPM for a descent of only 100-150 ft/min, and wait for the water.
+> **Never land on water with the wheels down.** ICON warns that the aircraft may turn over.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full**
+1. **Gauge on the white line, 60 kt**
+1. **When it climbs: flaps up**
+1. **Wheels: up if they were down**
+@include sport-engfail.txt
+Without an engine it comes down at about 900 ft/min and goes forward 9 feet for each foot down. Keep the flaps up until you are sure to reach the place. Wheels **down** only for a hard, flat surface. For water or soft ground: wheels **up**.
+
+# Shutdown {shutdown}
+1. **Land: brakes set. Water: near the dock**
+1. **Flaps: up**
+1. **Throttle: idle** || In hot weather wait 2 minutes.
+1. **Key: off** || The engine stops.
+1. **Radio and map: off**
+1. **Lights and master switch: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Does the key have A, B, BOTH and START?
+- [ ] White arc ends at 75 kt?
+- [ ] Lifts off well at 50 kt with flaps up
+- [ ] Wheel lights: blue for up?
+- [ ] Water rudder: which key?
+- [ ] A "land aircraft" warning, as players reported?
+- [ ] Climb: about 800 ft/min, or 1,200 as players saw?
+- [ ] Does the angle gauge work?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Start, checks, takeoff, landing, shutdown, flap and wheel limit, glide:** ICON A5 checklists, ICA014502 issue B, January 2021 (copy on archive.org).
+- **Climb speeds 54 and 58 kt, 93 kt, engine limits:** ICON A5 650 Edition flight manual, ICA015523 (copy on archive.org). This is a slightly lighter later version, 1,433 lb. Its flap and wheel limit is also 75 kt.
+- **Water lift off, climb, stall, crosswind, cruise, glide, cockpit:** AOPA Pilot, article on the ICON A5, August 2015.
+- **Flap use, gauge lines, water landing:** AOPA report on a training flight, 2019.
+- **Never exceed, weight, fuel, distances:** AOPA aircraft guide.
+- **Turning speed 60-75 kt:** American NTSB accident report on an A5.
+- **Equipment and simulator problems:** player posts on the official forum.
+## Where sources differ
+- **Flaps for takeoff:** the checklist says up on a runway and full on water. An AOPA report used half for both. The checklist is used.
+- **Full control movement:** 87 kt at 1,510 lb, 76 kt when very light.
+- **Flaps-up stall:** 43 kt on the display (650 Edition), 45 kt corrected (AOPA).
+- **Water takeoff run:** 840 ft (guide), about 900 ft (flight).
+- **Fuel use:** 3.8 and 4 US gal an hour.
+## My own additions
+- Water steering tips and the red line meaning.
+@include sport-add.txt
+## Not confirmed
+- Oil limits. Whether the simulator follows these limits. Climb speeds for the 1,510 lb version.

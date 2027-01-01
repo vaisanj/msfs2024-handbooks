@@ -1,0 +1,305 @@
+title: Cessna 208B Grand Caravan EX
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c208b-ex
+short: 208B EX
+tags: appanel
+var.apmin: 80
+var.apmax: 175
+var.climb: 110-120
+var.climbpower: climb power
+var.gapower: Takeoff power, flaps TO/APR
+
+# Basics {basics}
+@speeds
+Lift the nose | 70-75 kt
+Climb after takeoff, flaps up at 95 | 85-95 kt
+Cruise climb, flaps up | 110-120 kt
+Best climb rate (to 3,000 ft) | 108 kt
+Approach, flaps up | 100-115 kt
+**Approach, flaps LAND** | **75-85 kt**
+Go-around, flaps TO/APR | 80 kt or more
+Best glide, engine failed | 95 kt
+@end
+## Limits
+@speeds
+**Flaps to TO/APR: maximum** | **150 kt**
+**Flaps to LAND: maximum** | **125 kt**
+Landing gear | fixed, no limit
+Rough air / full control movement | 148 kt
+Maximum speed | 175 kt
+Torque | 2,397 ft-lb
+ITT takeoff / climb / cruise | 850 / 825 / 805 C
+Stall, flaps up / LAND (calibrated) | 78 / 61 kt
+@end
+Indicated airspeed, maximum weight. Real-aircraft figures.
+
+# Engine and fuel {power}
+This is a turboprop. Three readings matter: **torque** (power), **ITT** (temperature) and **Ng** (engine core speed).
+@table
+Phase | Torque | ITT | Ng
+Start | - | 1,090 C, 2 sec | 12% before fuel
+Idle | - | 700 C | 55% or more
+Takeoff | 2,397 | 850 C | 103.7%
+Climb | 2,397 | 825 C | 103.7%
+Cruise | 2,397 | 805 C | 103.7%
+@end
+- Stop at whichever limit you reach first. Low down it is usually torque. Higher up it is ITT or Ng.
+- Above 825 C: 5 minutes at most.
+- Move the power lever gently. The temperature reading lags behind.
+- The torque gauge has a moving red line for takeoff and a blue mark for cruise.
+@speeds
+Propeller | 1,900 RPM; 1,600-1,900 in cruise
+Usable fuel, both tanks | 332 US gal (about 2,246 lb)
+Maximum difference between tanks | 200 lb
+Maximum takeoff weight | 8,807 lb
+Maximum landing weight | 8,500 lb
+@end
+## Less common speeds
+@speeds
+Short-field lift-off | 74 kt
+Short-field climb | 86 kt
+Short-field approach, flaps LAND | 78 kt
+Steepest climb, flaps up | 86 kt
+Crosswind shown in testing | 20 kt
+@end
+
+# The levers {levers}
+On the centre pedestal, from left to right.
+## Emergency power
+Leave it **NORMAL, fully back**. Starting the engine with it forward can overheat the engine.
+## Power
+Forward for more power. IDLE is a stop in the middle of its travel. Behind it are **BETA** and **REVERSE**, for use on the ground only.
+## Prop RPM
+MAX forward for start, takeoff and landing. FEATHER, fully back, for shutdown.
+## Fuel condition
+- **CUTOFF:** no fuel, engine off.
+- **LOW IDLE:** start and taxi.
+- **HIGH IDLE:** takeoff, flight and landing.
+## Flaps
+UP, TO/APR or LAND, to the right of the engine levers.
+
+# Where things are {panel}
+!panel.png
+**1** Switch panel: lights and heat, **2** PFD, **3** Audio panel
+**4** MFD, **5** Autopilot panel, **6** Co-pilot PFD
+**7** Standby instruments, **8** Parking brake
+**9** Inertial separator, **10** Elevator trim wheel
+**11** Emergency power, **12** Power, **13** Prop RPM
+**14** Fuel condition, **15** Flaps, **16** Fuel/oil shutoff
+**17** Rudder trim
+**18** Left side wall, beside your seat: battery, starter, ignition, fuel boost, generator, avionics, circuit breakers
+**19** Overhead: fuel tank selectors
+
+# Cold start 1: before you begin {start1}
+Start at a parking stand, and **do the walkaround**. Players report that the left screen can stay black if the option to start without a walkaround is on.
+## Outside
+1. **Remove covers, chocks and tie-downs**
+## Inside
+1. **Control lock: remove**
+1. **Parking brake: set** || Handle below the panel, left of the pedestal.
+1. **All switches: off. IGNITION: NORM** || Left side wall and the panel left of the screen.
+1. **Circuit breakers: all in** || Left side wall.
+1. **Fuel tank selectors: both ON** || Two handles overhead.
+1. **BLEED AIR HEAT: off**
+1. **Emergency power lever: NORMAL, fully back**
+1. **Power lever: IDLE**
+1. **Prop RPM lever: MAX, fully forward** || Some players report it sticking in FEATHER.
+1. **Fuel condition lever: CUTOFF, fully back**
+1. **Fuel/oil shutoff: pushed fully in** || Red knob, right side of the pedestal.
+Next: [power on](#start2)
+
+# Cold start 2: power on {start2}
+1. **BATTERY: on** || Left side wall.
+1. **Flaps: UP**
+1. **BCN light: on** || Panel left of the left screen.
+1. **AVIONICS No. 1: on** || Left side wall. The left screen shows the engine gauges. Leave No. 2 off for now.
+1. **Check BUS VOLTS: 24 or more**
+1. **Check messages: no red EMERG PWR LVR**
+1. **FUEL BOOST: ON** || Left side wall. FUEL BOOST ON appears and FUEL PRESS LOW goes away. Fuel flow stays at 0.
+Left screen black? See [problems](#nostart).
+Next: [start the engine](#start3)
+
+# Cold start 3: engine {start3}
+Read all the steps first. Keep one hand on the fuel condition lever.
+1. **Look around: propeller clear**
+1. **STARTER: START** || Left side wall. IGNITION ON appears and oil pressure rises.
+1. **Wait until Ng is steady, at 12% or more**
+1. **Fuel condition lever: LOW IDLE** || Fuel flow about 90-140 lb per hour.
+1. **Watch ITT** || It should rise within 10 seconds. Limit 1,090 C for 2 seconds.
+1. **Wait for Ng 55% or more**
+1. **STARTER: OFF** || The STARTER ON message goes away.
+## Stop the start at once if
+- ITT races towards 1,090 C, or does not rise within 10 seconds.
+Move the fuel condition lever to **CUTOFF**, then see [problems](#nostart).
+Next: [after start](#start4)
+
+# Cold start 4: after start {start4}
+1. **Oil pressure and temperatures: normal**
+1. **GENERATOR OFF message: gone** || Battery amps positive.
+1. **FUEL BOOST: NORM** || FUEL BOOST ON goes away.
+1. **AVIONICS No. 2: on** || Left side wall. The other screens and radios come on.
+1. **NAV lights: on**
+1. **STBY ALT PWR: on** || Left side wall. The STBY PWR INOP message goes away.
+1. **Altimeters: set**
+1. **Flight plan and radios** || See [flight plan](#g-fpl) and [radios](#g-com).
+Next: [taxi and checks](#taxi)
+
+# Problems starting {nostart}
+## Left screen stays black
+Reported by many players in 2026.
+- Turn off the option to start the flight without the walkaround, then load again.
+- Ctrl+E, the automatic start, is also reported to bring it on.
+## Starter does nothing
+- Battery on, and 24 volts or more?
+- Both tank selectors on, fuel/oil shutoff in?
+- Is a hardware switch holding the starter off?
+## Turns, but no temperature rise
+- Condition lever really at LOW IDLE? Check that a hardware lever is not pulling it back.
+- Fuel boost on, IGNITION at NORM?
+## Before trying again: clear the engine
+1. **Fuel condition: CUTOFF. Battery on. Fuel boost on**
+1. **STARTER: MOTOR, then OFF** || Blows out unburned fuel.
+1. **Wait** || Starter limit: 30 seconds on, 60 off. After the third try, 30 minutes off.
+
+# Taxi and checks before takeoff {taxi}
+1. **TAXI light on, parking brake off** || At LOW IDLE. Little or no power is needed. BETA slows you without using the brakes.
+## At the runway, parking brake set
+1. **Controls: free and correct**
+1. **Fuel: both ON. FUEL BOOST: NORM**
+1. **Trim: all three set for takeoff** || Elevator, aileron and rudder, at the takeoff marks.
+1. **Inertial separator: NORMAL** || Handle left of the pedestal. Use BYPASS below 5 C in cloud or rain.
+1. **PITOT/STATIC and STALL HEAT: on if below 5 C in cloud or rain**
+1. **Selected altitude: set** || ALT SEL knob.
+1. **Transponder: code set** || See [transponder](#g-xpdr).
+1. **Flaps: TO/APR**
+1. **Prop RPM: MAX**
+1. **STROBE and landing lights: on**
+1. **Autopilot and yaw damper: off. Parking brake: off**
+1. **Fuel condition: HIGH IDLE**
+
+# Takeoff and climb {takeoff}
+1. **Power: forward smoothly** || Let the propeller near 1,900 RPM, then continue to takeoff torque. Not past the red line, 2,397 ft-lb at most.
+1. **Check ITT below 850 C** || Torque rises a little as you speed up. Use right rudder to stay straight.
+1. **70-75 kt: lift the nose**
+1. **Climb at 85-95 kt**
+1. **95 kt, safe height: flaps UP**
+1. **Climb at 110-120 kt** || Keep ITT at 825 C or lower.
+1. **Trim until the yoke feels neutral**
+Autopilot: not below 800 ft after takeoff. See [autopilot](#g-ap).
+## Cruise
+1. **Level off and let the speed build**
+1. **Power: to the blue mark or lower** || ITT 805 C at most. New engines normally run below 775 C.
+1. **Prop RPM: 1,600-1,900**
+1. **Fuel: compare tanks now and then** || Turn off the emptier side until they match.
+
+# Descent and landing {landing}
+## On the way down
+1. **Altimeters: set**
+1. **Reduce power** || Keep below 175 kt, and below 148 kt in rough air.
+1. **Fuel: both ON**
+1. **Fuel condition: HIGH IDLE. Prop RPM: MAX**
+## Approach
+1. **Below 150 kt: flaps TO/APR**
+1. **Below 125 kt: flaps LAND**
+1. **Final: 80 kt** || Allowed range with flaps LAND is 75-85 kt. The propeller creates a lot of drag at idle, so keep some power on.
+1. **Autopilot and yaw damper: off by 200 ft**
+## Landing
+1. **Power: IDLE as you touch down**
+1. **Main wheels first, then lower the nose gently**
+1. **Power lever: back into BETA** || Only once on the ground. Come out of reverse by about 25 kt.
+1. **Brakes as needed**
+A flaps-up approach is flown at 100-115 kt. With ice, use flaps TO/APR at most and 120 kt.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power: takeoff torque**
+1. **Flaps: TO/APR**
+1. **Climb at 80 kt or more**
+1. **Trim** || The nose will want to rise.
+1. **Flaps UP at a safe height and speed** || 95 kt after a normal takeoff.
+## Engine failure after takeoff
+1. **Lower the nose at once: 90 kt**
+1. **Prop RPM: FEATHER**
+1. **Land ahead, with only small turns** || Flaps TO/APR recommended.
+## Engine failure higher up
+1. **Glide at 95 kt** || At maximum weight. Slower when lighter: 87 kt at 7,500 lb.
+1. **Power: IDLE. IGNITION: ON straight away** || If Ng is still above 50% it may relight.
+1. **No relight: prop to FEATHER, fuel condition to CUTOFF**
+1. **Landing: 100 kt flaps up, 80 kt flaps LAND**
+
+# Shutdown {shutdown}
+1. **Clear of the runway: flaps UP, fuel condition LOW IDLE**
+1. **STROBE, landing lights, PITOT and STALL HEAT: off**
+1. **STBY ALT PWR: off**
+1. **Parking brake: set**
+1. **Power: IDLE. Wait one minute** || ITT settles at its lowest.
+1. **Prop RPM: FEATHER**
+1. **Fuel condition: CUTOFF** || The engine stops.
+1. **Lights: off. FUEL BOOST: OFF**
+1. **Wait for Ng below 10%**
+1. **AVIONICS No. 1 and No. 2: off**
+1. **BATTERY: off**
+1. **One fuel tank selector: OFF** || Stops fuel moving between tanks. Turn it on again before the next start.
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Elevator trim up and down** - used constantly in this aircraft
+- **Autopilot disconnect**
+- **Flaps up and down, one step**
+- **Rudder trim left and right**
+- **Go-around (TO/GA)**
+- **Brakes**, if your pedals have none
+## Levers, with three
+- Left: power. Middle: propeller. Right: **fuel condition**, in place of mixture.
+- Decide how to reach BETA and reverse: a separate button, or the lower part of the power lever if your hardware supports it.
+## Watch out
+- Before a cold start, match hardware to the cockpit: power at idle, propeller forward, condition lever fully back.
+- A lever left in the wrong place can cut off the fuel or overheat the engine.
+
+@include g1000.txt
+
+# Worked example: a first flight {g-example}
+A short flight from Groningen (EHGG) to Bremen (EDDW), about 80 nautical miles in a straight line.
+1. **After start, both avionics on:** FPL on the centre screen, enter EHGG, ENT, then EDDW, ENT.
+1. **CDI:** compass shows GPS.
+1. **ALT SEL:** 7,000 ft. **HDG knob:** runway heading.
+1. **Take off by hand.** Flaps UP at 95 kt, climb at 115 kt.
+1. **Above 800 ft above the ground:** AP, HDG, FLC.
+1. **Turn towards the magenta line** with the HDG knob, then press NAV.
+1. **Level at 7,000 ft:** reduce power to the blue mark or lower.
+1. **About 30 miles before EDDW:** set the circuit height, VS, -500, reduce power.
+1. **About 8 miles out:** slow below 150 kt, flaps TO/APR. Prop MAX.
+1. **Autopilot off. Join and land by hand** at 80 kt with flaps LAND.
+> Check the ground height and circuit height on the simulator's map first.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Left screen comes on with AVIONICS No. 1, after a walkaround
+- [ ] Engine starts when following pages 1 to 4 exactly
+- [ ] Every switch is where the text says
+- [ ] Prop lever moves out of FEATHER
+- [ ] Flap lever shows UP, TO/APR, LAND, or degrees instead?
+- [ ] Torque red line near 2,397 at sea level
+- [ ] Lifts off cleanly at 70-75 kt
+- [ ] Stable approach at 80 kt with flaps LAND
+- [ ] Autopilot panel is above the centre screen
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, checklists and engine figures:** Cessna 208B (867 SHP) Grand Caravan EX handbook, 208BPHCUS-00, 2012. This is the first issue; later revisions may differ. I read it as extracted text, without its charts.
+- **Flap speeds and engine limit table:** US type certificate A37CE, revision 22, and the UK certificate. Both agree.
+- **Cockpit layout:** the EX handbook's description, with drawings from the older 675-horsepower G1000 Caravan handbook.
+- **G1000 and autopilot chapters:** Garmin G1000 guides for the Caravan, 190-00749-00, and for Cessna Nav III, 190-00498-08.
+- **Simulator problems** (black left screen, propeller lever, Ctrl+E): player posts on the official forum, July to November 2026. Later updates may have fixed them.
+## Where sources differ
+- Climb after takeoff: the handbook's checklist says 85-95 kt, its speed list 90-100 kt. I used the checklist.
+- Takeoff ITT: the US certificate and the handbook say 850 C; the UK certificate lists 820 C.
+- Some online simulator checklists use the older model's limits (1,865 ft-lb, flaps 10/20/30). They do not fit the EX.
+## My own additions
+General flying practice, not from the handbooks: the 80 kt final target (inside the 75-85 range), keeping some power on final, right rudder, the yoke and lever set-up, the hardware checks and the worked flight.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Indicated stall speeds: only calibrated figures were found.
+- Typical cruise and approach power settings: not found.

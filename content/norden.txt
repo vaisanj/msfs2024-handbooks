@@ -1,0 +1,167 @@
+title: Zlin Savage Norden
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-norden
+short: Savage Norden
+tags: tail, flaps, ap, pump, g3xap, thr, stick
+var.glide: 61 kt
+
+# Basics {basics}
+@speeds
+Lift off | 39 kt
+Steepest climb | 52 kt
+Best climb rate | 61 kt
+Normal cruise | 100 kt
+**Approach, flaps 40** | **48 kt**
+Best glide, engine failed | 61 kt
+@end
+## Limits
+@speeds
+**Flaps 20 (TO): maximum** | **65 kt**
+**Flaps 40 (LAND): maximum** | **52 kt**
+**Flaps 60 (FULL): maximum** | **39 kt**
+Landing gear | fixed, no limit
+Never exceed | 122 kt
+Stall, flaps up | 39 kt
+Stall, full flaps | 24 kt
+Maximum weight | 1,322 lb
+Maximum engine speed | 5,800 RPM
+@end
+From the simulator manual and the sign in the cockpit.
+
+# The aircraft, power and fuel {power}
+A two-seat bush plane with a tail wheel, one seat behind the other. It is made for very short runways.
+@speeds
+Engine | Rotax 916iS, 160 hp
+Propeller | 5 blades, automatic
+Empty weight | 860 lb
+Fuel | 2 x 18.5 US gal
+Flaps | 0, 20, 40, 60 degrees
+Extra flap, only while held | 70 degrees
+Service ceiling | 15,000 ft
+Best climb | up to 2,000 ft/min
+@end
+- One lever controls the engine. The propeller sets itself, and there is no mixture or carburettor heat.
+- Two engine computers, **ECU A** and **ECU B**, run the engine. Keep both on in flight.
+- **Slats** are small wings on the front edge of the wing. They are electric, and they let you fly very slowly.
+> Holding the flap control for 70 degrees makes the aircraft sink fast. Practise it high up first.
+
+# Where things are {panel}
+The manual names these items. It shows their places only in pictures.
+## On the panel
+- **Master battery**, **avionics master** and **backup battery** switches
+- **Fuel pump 1** (under a protective cover) and **fuel pump 2**
+- **ECU A** and **ECU B** switches, **starter** push button
+- Landing light switch with three positions; navigation, strobe and panel light switches
+- **Autopilot arming** switch
+- G3X Touch screen, with separate airspeed, altimeter and trim gauges
+- Circuit breakers, including one for the electric slats
+## Near the seat
+- **Throttle** lever, **flap** lever, **parking brake** lever
+- **Fuel shutoff valve**
+- Trim up and trim down buttons, and the electric trim switch
+- Fuel gauges where the left and right wings meet the cabin
+## Notepad in the cockpit
+Click it for options: engine cowling on or off, headphones, vibration, sleeping set-up and smoke. The Logo Lights key also turns on the smoke.
+
+# Cold start 1: power on {start1}
+The manual has no written start list. It sends you to the checklist in the simulator's tablet (EFB), which also shows where each switch is. **If this page and the tablet differ, follow the tablet.**
+1. **Engine cowling on, covers and chocks removed**
+1. **Parking brake: set**
+1. **Fuel shutoff valve: open**
+1. **Circuit breakers: all in**
+1. **Throttle: idle**
+1. **Master battery: on**
+1. **Backup battery: on**
+1. **Avionics master: on** || The screen shows the engine gauges. Turn it on after the start if the tablet says so.
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **ECU A and ECU B: on**
+1. **Fuel pumps: on** || Open the cover for pump 1. The tablet tells you whether to use one or both.
+1. **Strobe lights: on**
+1. **Look around: propeller clear**
+1. **Starter button: press until the engine runs**
+1. **Oil pressure: rising** || No pressure after a short time? Stop the engine.
+1. **Let the engine warm up gently** || Wait for green engine gauges before full power.
+1. **Altimeter: set** || There is a separate altimeter with its own knob, as well as the one on the screen.
+Next: [on the ground](#tail) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Takeoff and climb {takeoff}
+## Before takeoff
+1. **Controls: free and correct**
+1. **Trim: takeoff position** || Watch the trim gauge.
+1. **Flaps: 20** || My choice. The manual gives no takeoff setting.
+1. **Slats: check their position** || See the note below.
+1. **Fuel pumps on, both ECUs on, engine gauges green**
+1. **Parking brake: off**
+## Takeoff
+1. **Throttle: smoothly to full** || Stay straight with the pedals.
+1. **39 kt: lift off**
+1. **Climb at 52 kt over obstacles, otherwise 61 kt**
+1. **Flaps: up before 65 kt**
+Autopilot: turn on its arming switch first. See [autopilot](#x-ap).
+> Players report that the slats answer to the simulator's spoiler **extend** and **retract** commands, not to the step-by-step ones.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel: check both sides**
+1. **Reduce power and slow below 65 kt** || The flap limit is low. Slow down early.
+1. **Flaps: 20**
+1. **Below 52 kt: flaps 40**
+1. **Final: 48 kt** || Use pitch for speed and power for height.
+1. **Very short landing only: below 39 kt, flaps 60** || In career flights you get a warning if you do this too fast.
+1. **Autopilot: off before landing**
+1. **Hold it just above the runway with the yoke coming back** || Three-point landing.
+1. **Yoke fully back. Keep straight with the pedals**
+For a first landing use a long runway and stay with flaps 40.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full** || Push the nose down to hold speed.
+1. **Flaps: 20 in steps**
+1. **Climb at 52-61 kt**
+1. **Flaps: up at a safe height**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Throttle: idle** || Let the engine cool for a short time.
+1. **Landing lights and avionics master: off**
+1. **Fuel pumps: off**
+1. **ECU A and ECU B: off** || The engine stops.
+1. **Strobe and navigation lights: off**
+1. **Backup battery and master battery: off**
+1. **Fuel shutoff valve: closed if you leave the aircraft**
+
+@include sport-yoke.txt
+@include g3x.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: is it the same as in this book?
+- [ ] One or two fuel pumps for the start?
+- [ ] Does turning off both ECUs stop the engine?
+- [ ] Which takeoff flap setting does the tablet give?
+- [ ] Slats: how do they move, and with which key?
+- [ ] Lifts off near 39 kt and lands well from 48 kt
+- [ ] Sign on the left window post: flaps 65, 52 and 39 kt?
+- [ ] Autopilot works after the arming switch is on
+- [ ] Does the aircraft swing strongly on the ground?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, weights, engine, fuel, flaps, names of switches:** Savage Norden manual for the simulator, version 3, by Got Friends, on flightsimulator.com.
+- **Screen pages:** Garmin G3X Touch Pilot's Guide, 190-02472-00 revision G.
+- **Flap limits for each setting:** a player's picture of the sign on the left window post in the simulator (TO 65, LAND 52, FULL 39 kt).
+- **Slat commands:** players on the official forum.
+## Where sources differ
+- Zlin's website describes the real aircraft with a smaller engine (Rotax 915iS). It gives a never-exceed speed of 235 km/h (127 kt) and a stall of 55 km/h (30 kt). The simulator manual's numbers are used here.
+- Inside the simulator manual, the history text gives a 34 mph (30 kt) stall, but the speed list gives 24 kt. The list is used.
+- The manual gives only one flap limit, 65 kt. The cockpit sign gives a lower limit for more flap. The sign is used.
+## My own additions
+- Reading TO, LAND and FULL as 20, 40 and 60 degrees. Order of the start and shutdown steps, flaps 20 for takeoff, flaps 40 for a first landing.
+@include sport-add.txt
+## Not confirmed
+- The official start order, oil and temperature limits, takeoff flap setting, slat control, crosswind limit, autopilot speed limits.

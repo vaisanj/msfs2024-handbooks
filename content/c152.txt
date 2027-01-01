@@ -1,0 +1,178 @@
+title: Cessna 152
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c152
+short: Cessna 152
+tags: flaps, mix, thrmix
+
+# Basics {basics}
+@speeds
+Lift the nose | 50 kt
+Climb after takeoff | 65-75 kt
+Normal climb, flaps up | 70-80 kt
+Best climb rate (sea level) | 67 kt
+Approach, flaps up | 60-70 kt
+**Approach, full flaps** | **55-65 kt**
+Go-around, flaps 20 | 55 kt
+Best glide, engine failed | 60 kt
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **85 kt**
+Landing gear | fixed, no limit
+Rough air / full control movement | 104 kt
+Smooth air only above | 111 kt
+Never exceed | 149 kt
+Stall, flaps up | 40 kt
+Stall, full flaps | 35 kt
+Crosswind shown in testing | 12 kt
+@end
+Indicated airspeed, 1,670 lb. Real-aircraft figures.
+
+# Power and fuel {power}
+A small two-seat trainer. 110 hp, fixed propeller.
+@speeds
+Takeoff and climb | full throttle
+Full throttle, standing still | 2,280-2,380 RPM
+Maximum engine speed | 2,550 RPM
+Cruise range | 1,900-2,550 RPM
+Oil pressure, normal | 60-90 psi
+Oil temperature, normal | 100-245 F
+Usable fuel, standard tanks | 24.5 US gal
+Maximum weight | 1,670 lb
+@end
+## Cruise at standard temperature
+@table
+Height | RPM | True speed | Fuel per hour
+2,000 ft | 2,300 | 96 kt | 5.4 gal
+4,000 ft | 2,300 | 95 kt | 5.1 gal
+6,000 ft | 2,400 | 100 kt | 5.4 gal
+@end
+## Mixture (red knob)
+Full rich below 3,000 ft. Higher, at full throttle, pull it back slowly until RPM is highest. Lean in cruise. Full rich for landing.
+## Carburettor heat
+This engine can collect ice in the carburettor, even on a mild, damp day. Signs: RPM falls or the engine runs rough. Pull the **carburettor heat** knob fully out. Also use it before you close the throttle for landing. Push it in for takeoff and go-around.
+
+# Cold start {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Control lock: remove**
+1. **Parking brake: set**
+1. **Fuel shutoff valve: ON** || Floor, between the seats. There is no left / right choice.
+1. **Radios and electrical equipment: off**
+1. **Mixture: fully in (rich)**
+1. **Carburettor heat: in (cold)**
+1. **Primer: up to 3 pushes, then locked** || Cold engine only. It is a small knob that pumps fuel.
+1. **Throttle: open 1/2 inch**
+1. **MASTER switch: on, both halves**
+1. **Beacon light: on**
+1. **Look around: propeller clear**
+1. **Key: START, release when it runs**
+1. **Throttle: 1,000 RPM or less**
+1. **Oil pressure: rising to green** || If not, pull the mixture out.
+1. **Radios: on. Flaps: up. Altimeter: set**
+1. **Direction gyro: set to the compass**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+## Too much fuel
+Mixture fully out, throttle fully open, turn the key to START. When it fires: mixture in, throttle back.
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+## At the runway, parking brake set
+1. **Doors: closed. Controls: free and correct**
+1. **Fuel: ON. Mixture: rich**
+1. **Trim: takeoff mark**
+1. **Throttle: 1,700 RPM**
+1. **Key: R, BOTH, L, BOTH** || Each drop 125 RPM or less, no more than 50 between them.
+1. **Carburettor heat: out, RPM falls a little, in again**
+1. **Oil and suction gauges: green**
+1. **Throttle: 1,000 RPM**
+1. **Flaps: up or 10. Lights: on**
+1. **Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Carburettor heat: in**
+1. **Throttle: smoothly to full** || Use right rudder to stay straight.
+1. **50 kt: lift the nose gently**
+1. **Climb at 65-75 kt**
+1. **Flaps: up, if used** || Slowly, above 60 kt.
+1. **Climb at 70-80 kt, full throttle** || This is a slow climber. Be patient.
+1. **Above 3,000 ft: lean the mixture**
+1. **Trim**
+## Short runway
+Flaps 10. Brakes on, full throttle, brakes off. Climb at 54 kt until clear of obstacles.
+
+# Descent and landing {landing}
+1. **Altimeter and direction gyro: set**
+1. **Mixture: rich**
+1. **Carburettor heat: out before you close the throttle**
+1. **Reduce power**
+## Approach
+1. **Below 85 kt: flaps in steps to 30**
+1. **Final: 60 kt** || Allowed range with full flaps is 55-65 kt.
+1. **Throttle: idle near the runway**
+1. **Main wheels first, then lower the nose gently**
+1. **Brake only as needed**
+A flaps-up landing is flown at 60-70 kt. Short runway: 54 kt with flaps 30.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Carburettor heat: in**
+1. **Flaps: 20 straight away**
+1. **55 kt**
+1. **Flaps: up, slowly**
+## Engine failure after takeoff
+1. **Nose down at once: 60 kt**
+1. **Land ahead, with only small turns**
+## Engine failure higher up
+1. **60 kt**
+1. **Choose a landing place**
+1. **Carburettor heat: out** || Ice is a common cause.
+1. **Primer: in and locked. Fuel: ON. Mixture: rich. Key: BOTH**
+1. **Propeller stopped? Key to START**
+Landing without power: 65 kt flaps up, 60 kt with flaps.
+
+# Spins {spin}
+The real aircraft may be spun on purpose, with flaps up. Start high: finish at least 4,000 ft above the ground.
+## Getting out
+1. **Throttle: idle. Ailerons: straight**
+1. **Full rudder against the turn**
+1. **Yoke: quickly forward**
+1. **Hold until the turning stops**
+1. **Rudder straight, pull out gently**
+
+# Shutdown {shutdown}
+1. **Flaps: up. Carburettor heat: in**
+1. **Parking brake: set**
+1. **Radios and lights: off**
+1. **Mixture: fully out** || The engine stops.
+1. **Key: OFF**
+1. **MASTER: off**
+1. **Fuel shutoff valve: leave ON**
+
+@include sport-yoke.txt
+Carburettor heat is also useful on a button.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engine starts when following the cold start page
+- [ ] Primer knob works and locks
+- [ ] Fuel valve has only ON and OFF
+- [ ] Carburettor heat lowers RPM a little
+- [ ] Flap positions: UP, 10, 20, 30
+- [ ] Speed gauge: white ends at 85, green at 111, red at 149
+- [ ] Lifts off well at 50 kt
+- [ ] Stable final at 60 kt with full flaps
+- [ ] Which radios are fitted: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All speeds, limits, start steps, checks, cruise figures, spins:** Cessna 152 handbook, 1978 model, training copy.
+- **Limits cross-check:** FAA type certificate data sheet 3A19.
+## My own additions
+- 60 kt final target, right rudder, "slow climber", carburettor ice explanation, flooded start steps, leaving the fuel valve on, light order.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- The simulator's model year. Radios: not confirmed, so there is no radio page.

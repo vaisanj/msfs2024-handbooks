@@ -1,0 +1,186 @@
+title: DG Aviation DG-1001E
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dg1001
+short: DG-1001E
+
+# Basics {basics}
+@speeds
+Winch, recommended | 60-70 kt
+Tow plane, normal | 65-70 kt
+Least sink | 43-53 kt, by weight
+Best glide | 50-65 kt, by weight
+**Approach, calm air** | **about 54 kt**
+@end
+## Limits
+@speeds
+**Winch: lowest and highest** | **49 and 81 kt**
+**Tow plane: maximum** | **100 kt**
+Rough air, full control movement | 100 kt
+**Landing gear: maximum** | **100 kt**
+Start or stop the motor | 43-65 kt
+Propeller turning: maximum | 86 kt
+Never exceed, up to 10,000 ft | 146 kt
+Stall, about 1,320 lb | about 38 kt
+Maximum weight, 20 m / 18 m wing | 1,742 / 1,653 lb
+@end
+Limits: type certificate. Other speeds: manual of the DG-1000S, same family.
+
+# Know the aircraft {power}
+The DG-1001E is a two-seat training glider. In the nose is a small electric motor with a propeller that folds back. It cannot take off with this motor. It can only hold height or climb slowly after a winch or aerotow launch.
+## Numbers of the motor
+@speeds
+Maximum power | 30 kW (about 40 hp)
+Maximum propeller speed | 4,800 RPM
+Maximum motor temperature | 90 C
+Batteries | 2 x 4.25 kWh
+@end
+## Never exceed falls with height
+@table
+Height | Maximum speed
+up to 10,000 ft | 146 kt
+13,000 ft | 138 kt
+16,000 ft | 131 kt
+20,000 ft | 124 kt
+23,000 ft | 117 kt
+26,000 ft | 111 kt
+@end
+## Water
+The wings can hold water. It helps only when the lift is strong. Leave it out for the first flights. Let it out before landing, and before it can freeze.
+
+# Cockpit {panel}
+- **Yellow or coloured release knob:** lets the cable go.
+- **Blue lever:** air brakes. Pull to open, push fully forward to lock.
+- **Green:** trim.
+- **Motor control unit:** shows propeller speed, battery energy left and temperatures.
+The colours are the usual ones for gliders, not confirmed for this model. I found no list of its cockpit controls. Turn on the cockpit tooltips and point at each control.
+
+# Before the flight {start1}
+No motor is needed for the launch.
+1. **Choose winch or tow plane before the flight** || Choose a runway, not a parking stand.
+1. **Move the controls: free and correct**
+1. **Altimeter: set**
+1. **Air brakes: open, close, lock**
+1. **Trim: neutral** || For both kinds of launch.
+1. **Water: none**
+1. **Motor: off**
+1. **Canopies: both closed and locked**
+1. **Runway: free**
+1. **Think: what will I do if the cable breaks?**
+
+# Launch {takeoff}
+First read [the two launches](#s-launch).
+## Winch
+1. **Yoke forward at the start** || The nose can jump up, most of all with one person on board.
+1. **At a safe height: ease back slowly**
+1. **In the climb: 60 to 70 kt** || Never below 49 or above 81.
+1. **At the top: release**
+1. **Gear up**
+## Tow plane
+1. **Yoke a little back, until the nose wheel is off the ground** || Then keep the nose wheel and the tail wheel both just off the ground.
+1. **Do not lift off below 43 kt**
+1. **Stay low until he climbs**
+1. **Gear up at a safe height**
+1. **On tow: 65 to 70 kt** || Up to 100 is allowed.
+1. **Release**
+The maker writes that even a strong crosswind is possible. Shown in tests: 8 kt.
+
+# In the air {cruise}
+The best speed depends on the weight. These numbers are for the 20 m wing.
+@table
+Weight | Least sink | Best glide
+light | 43 kt | 50 kt
+middle | 48 kt | 56 kt
+heavy | 53 kt | 65 kt
+@end
+For the 18 m wing:
+@table
+Weight | Least sink | Best glide
+light | 45 kt | 54 kt
+middle | 49 kt | 59 kt
+heavy | 54 kt | 66 kt
+@end
+The best glide with 20 m is about 1:46.
+In sinking air fly faster. More: [stay up](#s-stay).
+
+# The electric motor {motor}
+Use it when there is no more lift, and early: at 1,000 ft or more above a field where you can land.
+1. **Speed: 43 to 65 kt**
+1. **Air brakes: closed**
+1. **Motor control: on. Then add power slowly**
+1. **Watch the motor temperature and the battery** || Maximum 90 C.
+1. **Propeller turning: not above 86 kt**
+To stop: power to zero, 43 to 65 kt, wait until the propeller folds back.
+> I did not find the switch names. A guide says that the normal throttle may not work until the motor system is switched on. Use the checklist in the simulator.
+
+# Approach and landing {landing}
+1. **Water: out. Motor: stopped**
+1. **Beside the landing point: gear down**
+1. **Trim for 54 kt** || Faster in strong wind, in rain, or with water.
+1. **Air brakes: try them, then set what you need**
+1. **Nose rises in the simulator when they open: push** || A DG-1001 instructor reported this fault.
+1. **Level off. Keep the air brakes as they are** || Opening them more can drop you.
+1. **Land, then yoke fully back** || This holds the nose off the ground.
+1. **Be careful with full air brakes** || They can also pull the wheel brake.
+More: [circuit and landing](#s-land).
+
+# Too low, or the cable breaks {goaround}
+Do not plan on a go-around. The motor needs time to start, and is weak.
+## Cable breaks
+1. **Push the nose down at once**
+1. **Wait for 54 kt or more**
+1. **Press the release**
+1. **Low: land ahead. Higher: a short circuit**
+## You will not reach the field
+1. **Air brakes closed, gear up**
+1. **Best glide speed: about 55 kt**
+1. **Motor: only if you have height and time**
+1. **Otherwise choose a flat field. Gear down, into the wind**
+## Spin
+1. **Full rudder against the turn. Wait a moment**
+1. **Yoke forward gently until the turning stops. Ailerons in the middle**
+1. **Rudder to the centre. Pull out softly**
+You lose about 160 to 320 ft.
+
+# After landing {shutdown}
+1. **Stay straight until it stops**
+1. **Air brakes: closed**
+1. **Motor system: off**
+1. **Radio and instruments: off**
+1. **Battery: off**
+
+# Yoke set-up {yoke}
+- **Air brakes (spoilers):** put them on the throttle lever. Forward must be closed. Test this on the ground.
+- **Tow release:** a button you can reach without looking. Search for "tow" and "release" in the control options.
+- **Motor power:** if your throttle lever moves the air brakes, use the mouse for the motor.
+- **Trim, landing gear, wheel brake**
+- **Look left and right**
+Use the rudder with each turn. Long wings turn badly without it. Keep the thread on the window straight.
+@include soaring-launch.txt
+@include soaring.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Winch and tow plane can both be chosen
+- [ ] Which wing: 18 m or 20 m
+- [ ] The release button works
+- [ ] Spoiler lever: forward is closed
+- [ ] Nose rises when the air brakes open
+- [ ] How the motor is switched on: ____
+- [ ] Does the throttle lever move the motor?
+- [ ] Full air brakes also pull the wheel brake
+- [ ] Trim speed on the approach near 54 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speed limits, weight, motor:** European type certificate data sheet EASA.A.072, issue 14, part DG-1001E. The sheet gives km/h. I changed it to knots.
+- **Launch, glide, landing, gear limit, stall, speed by height:** the maker's flight manual of the **DG-1000S**. It is an older glider of the same family, without a motor. The DG-1001E manual was not found.
+- **Air brake behaviour:** posts by real DG-1001 pilots on the official forum.
+- **Launch choice and throttle:** a guide by Fly Away Simulation.
+## Where sources differ
+- Wing: that guide says 18 m. The type certificate allows 17.2, 18 and 20 m.
+- The DG-1001E is heavier than the DG-1000S because of its batteries. Use the "middle" or "heavy" rows.
+- The DG-1000S manual changes 185 km/h to 98 kt in one place and 100 kt in another. 100 is right.
+## My own additions
+- The three gliding pages, the circuit, the height for starting the motor, the order of the motor steps and the yoke page are general practice.
+## Not confirmed
+- Gear limit, stall and glide speeds of the DG-1001E itself. All switch names and places. How long the battery lasts.

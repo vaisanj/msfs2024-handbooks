@@ -1,0 +1,184 @@
+title: Latecoere 631
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-late631
+short: Late 631
+
+# Basics {basics}
+@speeds
+Lift-off, full weight, flaps 17 | 158 km/h (85 kt)
+Climb speed | not found
+Cruise | 278 km/h (150 kt)
+Final approach | not found
+**Landing, light, flaps 17** | **140 km/h (76 kt)**
+@end
+## Limits
+@speeds
+**Flaps: maximum speed** | **not found**
+Flap positions | 0 and 17 degrees
+Top speed | 359 km/h (194 kt)
+Never exceed | not found
+Takeoff power | 2,400 RPM
+Other power, at most | 2,300 RPM
+Full weight (73,000 kg) | 160,937 lb
+Light weight (45,000 kg) | 99,208 lb
+Landing gear | none, water only
+@end
+The gauges are in km/h and metres.
+
+# The aircraft and its power {power}
+A French airliner for the Atlantic, with beds, a kitchen and six engines. Engines are numbered 1 to 6 from the left. Cockpit: pilots in front, map tables behind them, then the engineer.
+@table
+Power | RPM | Each engine
+Takeoff | 2,400 | 1,622 hp
+Sea level to 1,500 m | 2,300 | 1,369 hp
+2,000 to 3,500 m | 2,300 | 1,296 hp
+@end
+## Climb rate
+@table
+ | Full weight | Light
+Takeoff power | 560 ft/min | 1,060 ft/min
+Climb power | 300 ft/min | 810 ft/min
+@end
+It climbs very slowly when full. Plan a long, low climb over water.
+## Gauges
+- Speed: 200 km/h is 108 kt.
+- Height: 1,000 m is 3,281 ft.
+- Climb: 1 metre per second is about 200 ft per minute.
+
+# Unusual controls {panel}
+## The clipboard
+It is at the bottom of the centre panel. Click the metal clip to move it. Four pages:
+1. **General** || Cold and dark, AUTOSTART, AUTOSHUTDOWN, doors, dock, buoys, engine covers.
+1. **Engine** || Fuel and oil in every tank. This is the **only** fuel gauge in the cockpit.
+1. **Electrical** || Generators, APU, lights, radios.
+1. **Towing** || Tugboat and ground wheels.
+## Wing floats
+They move up and down with a switch beside the flaps. Lights show up, middle or down. **Down on the water.**
+## Ground wheels
+Only to push the aircraft around on land. You cannot take off or land on them.
+## Tugboat
+Works only with all engines off.
+## Fuel
+Each wing has three tanks. Six more tanks in the hull must be **pumped into the wings** during a long flight. Open the transfer valve, then use the electric transfer pumps.
+## French labels
+"Marche" means on. "Ferme" means closed: for the autopilot switches, closed means **on**.
+
+# Cold start: before {start1}
+The quick way is AUTOSTART on the clipboard, or Ctrl+E.
+1. **Dock or buoy: connected** || Clipboard, page 1. The aircraft cannot drift away.
+1. **Engine covers: off** || Same page.
+1. **Floats: down**
+1. **Master battery: on** || Right engineer panel.
+1. **Magnetos 1 to 6: cut** || Left engineer panel.
+1. **Throttles: free, then about 1 cm open**
+1. **Cowl flaps: fully open**
+1. **APU: on** || Electrical panel. A small engine that makes electricity.
+1. **Priming valve: open**
+1. **Electric fuel pump: on**
+1. **Mixtures: cut**
+Next: [engines](#start2)
+
+# Cold start: engines {start2}
+Order: **3, 4, 2, 5, 1, 6**. This is from the middle to the outside.
+1. **All propeller levers: HIGH PITCH**
+1. **Starter power switch: on** || Right engineer panel. The starters need it.
+## For each engine
+1. **Starter: on**
+1. **Magneto: on**
+1. **Mixture: rich**
+1. **Throttle: 1,000 RPM**
+1. **Oil pressure: rises**
+## After all six
+1. **Electric fuel pump: off. Priming valve: closed**
+1. **All engines: 1,200 RPM**
+1. **Oil above 50 C: 1,500 RPM**
+1. **Engine generators: on. APU: off**
+1. **All propeller levers: LOW PITCH** || For takeoff.
+1. **Dock or buoy: release when you are ready to move**
+
+# Takeoff from the water {takeoff}
+The manual gives speeds and power, but no takeoff list. The steps are mine.
+1. **Floats: down. Flaps: 17 degrees**
+1. **Propellers: low pitch. Mixtures: rich**
+1. **Trim: set. Turn into the wind**
+1. **Yoke back. Throttles: smoothly to full** || 2,400 RPM.
+1. **When the hull skims: yoke to neutral**
+1. **158 km/h (85 kt) at full weight: lift off gently** || A light aircraft lifts off earlier.
+1. **Stay low until the speed has risen well**
+1. **Floats: up** || Less drag.
+1. **Flaps: up slowly, at a safe height**
+1. **Power: 2,300 RPM or less**
+General help: [on the water](#water).
+## Autopilot
+1. **Gyro switch: on (Marche)**
+1. **Master: on**
+1. **On the right heading: heading switch to closed (Ferme)**
+1. **At the right height: altitude switch to closed (Ferme)**
+It has no speed control. Be at your height and heading **before** you switch each one on.
+
+# Landing on the water {landing}
+1. **Start down early. Autopilot: off**
+1. **Floats: DOWN** || Check the light.
+1. **Flaps: 17 degrees**
+1. **Mixtures: rich. Propellers: low pitch**
+1. **Into the wind: final about 160-170 km/h (86-92 kt)** || My own figure. Use more if heavy.
+1. **Just above the water: 140 km/h (76 kt)** || For 45,000 kg.
+1. **Throttles: slowly to idle, nose a little up**
+1. **Yoke back as it slows**
+1. **Engines off, then the tugboat or dock**
+> The 140 km/h is for a light aircraft. After a short flight with much fuel you are heavier, so land faster.
+
+# Go-around and engine failure {goaround}
+The manual has no list. These steps are my own.
+## Go-around
+1. **Throttles: full. Propellers: low pitch**
+1. **Level until about 170 km/h (92 kt)**
+1. **Climb gently. Flaps up at a safe height**
+## One engine fails
+1. **Rudder: keep straight, then trim**
+1. **Other engines: more power**
+1. **Failed engine: throttle closed, mixture cut, magneto off**
+1. **Check its fuel** || Clipboard, page 2.
+1. **Too heavy to hold height? There are fuel dump switches. Point at them to read their names**
+
+# Shutdown {shutdown}
+1. **Dock or buoy: connected**
+1. **Throttles: idle**
+1. **Mixtures 1 to 6: cut**
+1. **Magnetos 1 to 6: cut**
+1. **Fuel valves: closed**
+1. **Radios, lights, generators: off**
+1. **Master battery: off**
+Easy way: AUTOSHUTDOWN on the clipboard. This manual order is my own.
+
+# Yoke set-up {yoke}
+- **Throttles:** the simulator has settings for only four separate levers. Players cannot give all six their own lever. Use **one lever for all engines**.
+- **Flaps up and down**
+- **Trim:** elevator, aileron and rudder.
+- **Rudder:** two rudders, heavy to turn.
+- No brakes and no landing gear.
+- The floats use a cockpit switch. Save a camera view for it.
+@include boats.txt
+@include ownspeeds.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The start order 3-4-2-5-1-6 works
+- [ ] High and low pitch positions of the propeller levers
+- [ ] Lifts off at 158 km/h when full
+- [ ] Final at 160-170 km/h feels safe
+- [ ] Good climb speed: ____ km/h
+- [ ] Flap colour range on the outside speed gauge: ____
+- [ ] One lever moves all six throttles
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, power, start lists, controls:** the simulator's own Latecoere 631 manual (2023), from flightsimulator.com.
+- **Throttle levers:** players on the official forum.
+- The aircraft was updated for 2024 in May 2026. The manual is older.
+## Where sources differ
+- **Cruise:** 173 mph (150 kt) in the manual, 160 kt in a review on stormbirds.blog. Top speed: 223 mph (194 kt), and 213 kt in the review. I used the manual.
+## My own additions
+Takeoff, landing, go-around, engine failure and shutdown steps, the final approach speed, when to move the wing floats, and the page on water handling. Climb rates are converted from metres per second and rounded.
+## Not confirmed
+- Climb speed, flap speed limit, never exceed speed.

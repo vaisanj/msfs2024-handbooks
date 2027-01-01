@@ -1,0 +1,153 @@
+title: Archer Midnight
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-archer
+short: Archer Midnight
+
+# Basics {basics}
+@speeds
+Runway take-off: lift the nose | 78 kt
+Steepest climb | 80 kt
+**Best climb** | **96 kt**
+**Cruise** | **117 kt**
+Runway approach | 90 kt
+Runway touchdown | 78 kt
+Hover begins below | 40-50 kt
+@end
+## Limits
+@speeds
+Fastest cruise | 120 kt
+Never exceed | not found
+**Descent to a hover: speed** | **80 kt or less**
+**Descent rate** | **900 ft/min or less**
+Last part of a landing | 300 ft/min
+Climb in the hover | 750 ft/min
+Taxi | 15 kt
+@end
+The computer controls the 12 motors. You ask for speed and height.
+
+# How it flies {power}
+Electric, 12 motors: 6 at the front tilt, 6 at the back are fixed. Pilot and 4 passengers.
+@table
+Control | Your hardware | In the hover | In fast flight
+Left handle | throttle lever | forward speed | faster or slower
+Right handle, back | yoke back | climb | nose up
+Right handle, side | yoke left/right | slide or turn | bank
+Twist | rudder pedals | turn the nose | yaw
+@end
+**The middle of the throttle lever means: hold.** In the hover it holds your place. In fast flight it holds your speed.
+## Modes, shown at the top of the left screen
+- **HVR:** hover. **SPD:** fast flight, on the wing.
+- **HVR HLD** and **SPD HLD:** holding.
+## Battery
+The screen shows energy, time and range. Range is 100 miles at most; the real one is made for trips of about 20 miles. Hovering uses the most energy.
+
+# Cold start {start1}
+Players report that a cold and dark start can fail. Loading the flight on a runway works better.
+1. **Parking brake: set**
+1. **Throttle lever: middle**
+1. **Aircraft mode switch: GND** || The screens start.
+1. **Key under the right screen: press** || This clears the opening picture.
+1. **Battery: check the energy bar**
+1. **P/L (power lift) switch: ON**
+1. **Doors: closed. Charger: away** || In the Sim Actions menu.
+1. **Aircraft mode switch: FLY**
+1. **Wait for the FCS and TPS checks** || The front motors move. The messages go away.
+1. **No red or yellow messages**
+Next: [take-off](#takeoff)
+## If it does not answer
+- Mode must be FLY, parking brake off.
+- Throttle lever bound to the throttle axis?
+
+# Take-off and climb {takeoff}
+## Straight up
+1. **Landing light: ON. Parking brake: OFF**
+1. **Throttle lever: middle**
+1. **Yoke back gently: it lifts** || Centre the yoke: it holds the height.
+1. **Clear of obstacles: throttle fully forward**
+1. **Above 40 kt the front motors tilt**
+1. **Above about 80 kt: fly it like an aeroplane**
+1. **Climb at 96 kt**
+## From a runway
+1. **Throttle fully forward**
+1. **78 kt: yoke back gently**
+1. **Climb at 96 kt**
+## Cruise
+1. **117 kt, then throttle to the middle: speed hold**
+
+# Autopilot and taxi {autopilot}
+- The autopilot panel is a Garmin one. It can hold height, heading, speed in a climb, and follow a flight plan.
+- Enter the flight plan on the touch controller.
+- The **TOGA** button on the left handle shows the climb angle on the screen.
+## Taxi
+1. **Throttle a little over three quarters, then back to the middle** || It holds the speed. 15 kt at most.
+1. **Steer with the pedals**
+1. **Stop with the brakes**
+> Do not pull the yoke back on the ground. It can lift off.
+
+# Descent and landing {landing}
+## Straight down
+1. **Start early: throttle back below the middle**
+1. **Descend: 80 kt and 900 ft/min at most** || Faster sinking can lead to vortex ring: sinking in your own air.
+1. **The mode changes to HVR when slow**
+1. **Throttle middle: it stops and holds**
+1. **Move over the place with small movements**
+1. **Yoke forward gently: 300 ft/min down**
+1. **On the ground: throttle in the middle**
+## On a runway
+1. **Hold 90 kt with speed hold**
+1. **About 300 ft/min down**
+1. **Raise the nose a little. Touch at about 78 kt**
+1. **Throttle back, then brake**
+Not good? [Go around](#goaround)
+
+# Go-around and low battery {goaround}
+## Go around
+1. **Yoke back: stop the descent**
+1. **Throttle fully forward**
+1. **Climb at 96 kt**
+## Low battery
+1. **In the hover? Go to fast flight now** || It uses much less energy.
+1. **Choose the nearest flat place**
+1. **Descend gently and land once** || Do not hover long.
+## Wind pushes you around in the hover
+Fly forward, come back into the wind.
+
+# Shutdown {shutdown}
+1. **On the ground: motors stop by themselves**
+1. **Aircraft mode switch: GND** || Locks the motors upright.
+1. **Parking brake: ON**
+1. **Lights: OFF**
+1. **Aircraft mode switch: OFF**
+To charge: Sim Actions menu, Ground Charger.
+
+# Yoke set-up {yoke}
+## Bind these
+- **Throttle axis:** left handle. Find and mark the middle.
+- **Yoke and pedals:** right handle.
+- **Increase flaps:** SPD ACCEL, go to fast flight by itself.
+- **Decrease flaps:** SPD DECEL, slow down to the hover by itself.
+## Watch out
+- A throttle lever without a clear middle makes the hover drift. A small dead zone helps.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Which place to load so that the start works
+- [ ] The speed where HVR changes to SPD and back
+- [ ] Middle of your lever really holds position
+- [ ] Flaps commands work SPD ACCEL and SPD DECEL
+- [ ] The charger works
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Everything about the aircraft:** FlightFX Archer Midnight manual 1.0.1 for Microsoft Flight Simulator, from the official Aircraft Manuals page. It says the model is an early version and may not match the real aircraft.
+- **Start problems:** player posts on the official forum.
+## Where sources differ
+The manual disagrees with itself:
+- Hover begins below 40, 50 or 70 kt, on different pages. I show 40-50.
+- Runway approach is 80 kt in the quick guide and 90 kt in the long part. I use 90, the safer one.
+- It says both the side and the twist of the right handle steer on the ground and turn in the hover.
+## My own additions
+The low battery order, the hover in wind, and the hardware advice.
+## Not confirmed
+- Never-exceed speed and real weights. Little is public about the real aircraft.

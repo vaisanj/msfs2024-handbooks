@@ -1,0 +1,213 @@
+title: Mitsubishi MU-2
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-mu2
+short: MU-2
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps 20 | 115 kt
+Flaps up | 140 kt
+Climb | 155 kt
+Cruise | 205 kt
+Circling before landing | 150 kt
+Base leg, flaps 20 | 120 kt or more
+**Landing, flaps 40, 9,000 lb** | **109 kt**
+One engine failed, flaps up | 150 kt
+@end
+## Limits
+@speeds
+**Flaps 5: maximum** | **175 kt**
+**Flaps 20: maximum** | **155 kt**
+**Flaps 40: maximum** | **120 kt**
+**Landing gear: maximum** | **170 kt**
+Maximum speed | 250 kt
+Maximum weight | 10,520 lb
+Fuel | 375 US gal
+Maximum height | 25,000 ft
+@end
+Real limits are for the short MU-2 (P and Solitaire).
+
+# Landing and lift-off speeds {power}
+## Landing
+@table
+Weight, lb | Flaps 20 | Flaps 40
+7,500 | 96 | 99
+8,000 | 99 | 102
+8,500 | 102 | 106
+9,000 | 105 | 109
+9,500 | 108 | 112
+9,955 | 111 | 115
+@end
+Yes, flaps 40 is faster here: the source uses a bigger safety margin for it.
+## Lift the nose
+@table
+Weight, lb | Flaps 5 | Flaps 20
+10,470 | 110 | 103
+10,000 | 108 | 102
+9,000 | 106 | 100
+8,000 | 104 | 99
+@end
+The simulator's manual says 115 kt with flaps 20. A few extra knots are good in this aircraft.
+
+# Know this first {know}
+- **Small wing, very wide flaps.** Fast in cruise, but it needs speed near the ground. In real life pilots need special training for it.
+- **No ailerons.** Panels on the wing (spoilers) roll the aircraft. They destroy some lift, so with one engine use rudder first and little yoke.
+- **Flaps matter a lot.** Raise them in steps and only with enough speed.
+- **Garrett engines:** always turning near full speed, loud on the ground. Power answers at once.
+- **Propeller levers:** EMERG STOP, TAXI, CRUISE, TAKE OFF. They must be at TAKE OFF for takeoff and landing.
+> Never below 120 kt before you are sure of landing.
+
+# Cold start 1: cockpit {start1}
+1. **Parking brake: set. Gear lever: down**
+1. **Generators, inverter, fuel tank switches: off**
+1. **Throttles: off**
+1. **Propeller levers: EMERG STOP**
+1. **Gearing switches: off. Crank switches: off**
+1. **Flaps: 0**
+1. **Battery: ON**
+1. **Beacon: BEACON**
+Modern radios: choose them on the tablet. They need both Radio switches and the inverter on.
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+## Left engine
+1. **Propeller lever: TAXI**
+1. **Throttle: START**
+1. **Gearing switch: GND**
+1. **Fuel enrichment 1: press**
+1. **Crank switch 1: CRANK**
+1. **Starter 1: press**
+1. **Oil pressure: above 40 PSI**
+1. **Left main fuel tank switch: ON**
+1. **Fuel flow and RPM: rising**
+1. **Left generator: ON. Inverter: ON**
+## Right engine
+1. **The same steps with the right switches** || Inverter is already on.
+## Check
+1. **Crank switches moved to RUN by themselves**
+1. **Gearing switches moved to SAFE by themselves**
+1. **Oil, temperature, torque: green**
+
+# If an engine will not start {nostart}
+- **No sound:** battery on? Crank switch at CRANK before you press the starter?
+- **Turns, does not light:** main fuel tank switch for that side on? Throttle at START?
+- **Runs but propeller does not pull:** propeller lever still at EMERG STOP?
+- **Radios dead:** inverter on? Both Radio switches on?
+
+# Taxi and takeoff {takeoff}
+1. **Propeller levers: TAXI. Throttles: back**
+1. **Hold the brakes, release the parking brake. Go slowly**
+## At the runway
+1. **Strobe, navigation, landing lights: on**
+1. **Trim: 2 degrees nose up**
+1. **Flaps: 20** || Flaps 5 on a long runway.
+1. **Propeller levers: TAKE OFF**
+1. **Throttles: takeoff power, smoothly**
+1. **115 kt: lift the nose slowly** || About 8 degrees, never more than 13.
+1. **Climbing: gear UP**
+1. **Gear fully up: flaps 5**
+1. **140 kt: flaps UP**
+1. **Climb at 155 kt, torque 45-50**
+## Cruise
+1. **Propeller levers: CRUISE**
+1. **About 205 kt on the gauge. Trim often**
+
+# Autopilot {autopilot}
+The panel is on the centre console, under the trim lever.
+@table
+Control | What it does
+AP master | on or off
+HDG | follow the heading bug
+CAPTURE | catch an ILS beam, left and right
+TRACK | follow a VOR or the GPS route
+GS | catch the ILS glide path
+ALT | hold the present height
+Turn knob | bank left or right
+VS wheel | climb or descend
+@end
+1. **Trim by hand first, then AP master**
+1. **HDG or TRACK**
+1. **VS wheel: climb or descend**
+1. **At your height: ALT**
+In a climb on VS, watch the speed: 155 kt or more.
+
+# Landing {landing}
+1. **Below 175 kt: flaps 5**
+1. **Propeller levers: TAKE OFF**
+1. **Next to the runway: 150 kt, torque 25-30%**
+1. **Below 170 kt: gear DOWN. Keep 140 kt or more**
+1. **Below 155 kt: flaps 20. Slow to 120-130 kt** || Torque about 25%, down 500 ft per minute.
+1. **Last turn: 120 kt or more**
+1. **Sure of landing, below 120 kt: flaps 40, or stay at 20**
+1. **Slow to the speed in [the table](#power)**
+1. **Over the runway: about 20% torque** || Do not cut the power high up; it drops.
+1. **Main wheels first, hold the nose gently**
+1. **Reverse as needed, then brakes**
+After landing: flaps up, strobe off, propeller levers TAXI.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttles: takeoff power. Propeller levers: TAKE OFF**
+1. **Nose up about 8 degrees. Flaps: 20**
+1. **Climbing, 113 kt or more: gear UP**
+1. **Flaps: 5, then UP at 140 kt**
+## One engine fails after takeoff
+1. **Rudder to stay straight, little yoke**
+1. **Good engine: takeoff power**
+1. **Gear UP when climbing**
+1. **Dead engine, propeller lever: EMERG STOP**
+1. **Keep 130 kt with flaps 20, 140 with flaps 5, 150 with flaps up**
+1. **No climb? Land straight ahead, 100 kt or more**
+## Landing with one engine
+1. **150 kt, then flaps 5 at 140 kt, gear down when sure**
+1. **Flaps 20 late, 125 kt or more. 105 kt over the runway**
+> No go-around below 400 ft with the gear down, or after flaps 20.
+
+# Shutdown {shutdown}
+1. **Parking brake: on**
+1. **Propeller levers: TAKE OFF**
+1. **Throttles: START**
+1. **Both fuel tank switches: OFF** || The engines stop.
+1. **Crank switches: STOP. Gearing switches: SAFE**
+1. **Propellers: wait until they stop**
+1. **Lights: off. Inverter: OFF**
+1. **Generators: OFF. Battery: OFF**
+
+# Yoke set-up {yoke}
+- **Elevator trim and rudder trim** - you will use both a lot
+- **Flaps up and down. Gear up and down**
+- **Autopilot on and off**
+- **Levers:** throttle, propeller
+- **Reverse:** a separate button, or the low end of the throttle
+- **Rudder:** pedals or a twist axis are important with one engine
+
+@include gns530.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 and 2 exactly
+- [ ] Crank and gearing switches move back by themselves
+- [ ] Lifts off well at 115 kt with flaps 20
+- [ ] The landing speeds from the table feel safe
+- [ ] Flaps 40 come down at 120 kt without a warning
+- [ ] The torque gauge: PSI or percent?
+- [ ] Propeller lever EMERG STOP stops a dead engine's drag
+- [ ] GPS pages fit the modern radios
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Starting, switches, 115 kt, torque 45-50, cruise, shutdown:** the simulator's own MU-2 manual and quick reference card.
+- **Flap, gear and landing speeds, engine failure:** the official US training rule for the MU-2 (FAA, SFAR 108), columns for P (-26A) and Solitaire (-40).
+- **GPS pages:** Garmin GNS 530 pilot's guide, 190-00181-00 revision H.
+## Where sources differ
+- **Landing:** the simulator's manual says approach at 150 kt with flaps 40 and touch down at 125. The real limit for flaps 40 is 120 kt. I used the real, slower figures.
+- **Climb:** 150 kt in the manual, 155 or more in the training rule.
+- **Lift-off with flaps 20:** 115 kt in the manual, 99-103 in the rule.
+- **Propeller levers at shutdown:** TAKE OFF, as the manual says.
+- **Type of speed:** the rule uses corrected speeds (KCAS). The gauge may differ by a few knots.
+## My own additions
+Trim advice, low nose before the flare, "few extra knots" at lift-off, the problem list, warnings in the text, and the yoke set-up.
+## Not confirmed
+- Which MU-2 model the simulator shows. Its size fits the short body; the limits depend on it.
+- Best glide speed: not found.

@@ -1,0 +1,241 @@
+title: Boeing 707-320C
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-b707
+short: 707
+
+# Basics {basics}
+@speeds
+V1, VR, V2, VREF | from the [data card](#cards)
+Example, 228,814 lb | V1 122, VR 126, V2 144 kt
+Full take-off power set | by 80 kt
+Climb | 280 kt, then Mach 0.78
+Below 10,000 ft | 250 kt
+Cruise | 300 kt / Mach 0.80
+Descent | 280 kt / Mach 0.80
+**Final, no wind** | **VREF + 5**
+Example, 228,814 lb, flaps 50 | VREF 133 kt
+Go-around, same example | 148 kt
+@end
+## Limits
+@speeds
+**Flaps 14, 25, 40, 50** | **read the placard**
+**Landing gear** | **not found**
+Lowest power on final | 70% N1
+Reverse off | by 60 kt
+Autopilot on | above 1,300 ft
+@end
+The flap placard is under the gear handle.
+
+# Know this first {power}
+The 707 is an old jet. Nothing does the work for you.
+- **No autothrottle.** You move four levers all the time.
+- **No computer for speeds.** The tablet (EFB) gives you a [data card](#cards).
+- **Power is EPR**, a pressure number on the top engine gauges. About 1.0 is idle. Take-off is about 1.8.
+- **Engines are slow.** From idle they need many seconds. On final keep **70% N1 or more**.
+- **It does not want to slow down.** From 300 to 200 kt can take **two minutes** in level flight.
+- **Yaw damper on** in flight. The autopilot needs it.
+- **Three pilots' work.** Let the tablet's [Flight Engineer](#engineer) help you.
+## Three versions
+They differ only in the navigation box: **Combi INS** (old, by position), **UNS-1** (computer) and **GNS** (Garmin with a map). The GNS is the easiest. The EFB can send your flight plan to it.
+
+# The tablet does the work: engineer {engineer}
+Open the tablet (EFB), **Boeing 707** app, **Flight Engineer**. Each button runs a list of switches for one part of the flight.
+@table
+When | Flow to run
+At the stand, dark | Cockpit Preparation
+Doors closed, ready | Before Start
+All four running | After Start
+Brakes off | Taxi
+At the runway | Before Takeoff
+Gear and flaps up | After Takeoff
+Before going down | Descent Prep
+Below the cruise | Descent Approach
+Before final | Before Landing
+Off the runway | After Landing
+At the stand | Shutdown, then Secure
+@end
+A flow can wait: for the APU to run, for doors to close, for the gear to lock. That is normal.
+It does not start the engines or fly. You do that.
+
+# Data cards: your speeds {cards}
+In the tablet, Boeing 707 app, **Data Cards**.
+## Take-off
+1. **Load fuel and cargo first**
+1. **Open TAKEOFF** || It shows EPR, V1, VR, V2, trim and the runway you need.
+1. **Press Set Bugs** || Marks the speeds on your gauges.
+1. **Press Set Trim** || The green band alone is not good enough.
+Red **NO TAKEOFF**? Too heavy. Take off fuel or cargo.
+## Landing
+1. **Open LANDING, type the field height**
+1. **Choose flaps 50, or 40**
+1. **Press Set Bugs**
+- **VREF:** speed over the runway edge.
+- **BUG:** fly this on final. It is VREF plus wind, never less than VREF + 5.
+- **GO-AROUND:** speed and EPR if you climb away.
+## Example from the manual
+At 228,814 lb, 32 C: V1 122, VR 126, V2 144 kt, trim 1.5, EPR 1.82. Landing at the same weight with flaps 50: VREF 133, BUG 138, go-around 148 kt, EPR 1.79.
+
+# Cold start 1: prepare {start1}
+Start at a stand.
+## With the tablet
+1. **Run Cockpit Preparation** || It switches the battery on, starts the APU and checks the panels.
+1. **Load fuel, cargo and the flight plan**
+1. **Data card: Set Bugs, Set Trim**
+1. **Run Before Start**
+## Check these yourself
+1. **Gear handle: DOWN**
+1. **Parking brake: set**
+1. **APU: 95-100%. APU GENERATOR and BLEED: on**
+1. **Four START LEVERS: CUTOFF**
+1. **Fuel boost pumps: on**
+1. **AIR COND units: off**
+1. **Wing isolation valves: open**
+1. **Air pressure: 30 PSI or more**
+1. **Yaw damper: on. Beacon: on**
+Next: [start the engines](#start2)
+
+# Cold start 2: four engines {start2}
+Order: **3, 4, 2, 1**. One at a time.
+1. **Start switch: GROUND START**
+1. **Watch N2. At 15%: START LEVER to START** || Fuel and spark come on.
+1. **Heat (EGT) must rise, then settle**
+1. **At 35% N2: the starter lets go** || Check that the switch is off.
+1. **START LEVER: IDLE**
+1. **Wait until steady, then the next engine**
+Heat rises very fast? **START LEVER back to CUTOFF** at once.
+## After
+1. **Run After Start** || Generators on, APU off, doors checked.
+1. **Warning lights: read them**
+## If an engine will not start
+- **Less than 30 PSI of air?** APU BLEED on, AIR COND off, wing valves open.
+- **No heat:** boost pumps on? Lever moved at 15%?
+- **Hardware throttles:** fully at idle.
+Next: [take-off](#takeoff)
+
+# Taxi and take-off {takeoff}
+1. **Run Taxi** || It also sets flaps 14 and trim.
+1. **Parking brake off. Test the brakes**
+## At the runway
+1. **Flaps: 14, two green lights** || The green lights are the front flaps.
+1. **Trim: as on the data card**
+1. **Speed brake: fully forward**
+1. **Controls: free**
+1. **Run Before Takeoff** || Lights, transponder, start switches to FLIGHT START.
+## Go
+1. **Throttles: push smoothly, wait for equal EPR**
+1. **Take-off EPR: set before 80 kt**
+1. **VR: raise the nose slowly**
+1. **Climbing: gear UP** || Do not touch the brakes while it moves.
+1. **Speed up, flaps UP** || Green lights must go out.
+1. **Gear handle: OFF**
+1. **Climb EPR: set** || The EPR data card has it.
+1. **Run After Takeoff**
+1. **Climb at 280 kt** || Then hold Mach 0.78 up high. 250 kt below 10,000 ft.
+1. **Transition height: altimeters to standard**
+
+# Descent and landing {landing}
+Plan early. This aircraft keeps its speed.
+1. **Run Descent Prep. Landing data card: Set Bugs**
+1. **Throttles back, speed brake as needed** || By hand, 0 to 60 degrees.
+1. **Run Descent Approach**
+1. **10,000 ft: 250 kt or less, landing lights on**
+## Approach
+1. **Below the first placard speed: flaps 14, then 25**
+1. **Gear DOWN, three green** || You may do this early to slow down.
+1. **Speed brake: fully forward**
+1. **Flaps 50** || Or 40.
+1. **Run Before Landing**
+1. **Hold the BUG speed, 70% N1 or more**
+1. **Trim until the yoke needs no force**
+## Landing
+1. **About 30 ft: throttles idle, small flare** || Do not hold it off the runway.
+1. **Wheels down: speed brake fully back** || It does not open by itself.
+1. **Reverse, then brakes**
+1. **Reverse off by 60 kt**
+## Wind
+Add half of the steady headwind and all of the gust to VREF, at least 5 and at most 20 kt.
+Not stable? [Go around](#goaround)
+
+# Go-around {goaround}
+Decide early. The engines are slow.
+1. **Throttles: go-around EPR** || From the landing card.
+1. **Raise the nose, hold the go-around speed**
+1. **Flaps: 25** || My advice. The manual gives no setting.
+1. **Climbing: gear UP**
+1. **Speed up, flaps up in steps**
+## An engine fails on take-off
+1. **Before V1: throttles idle, speed brake, brakes, reverse**
+1. **After V1: continue** || Rudder keeps it straight. Three engines are enough.
+1. **Hold V2, gear UP, climb straight**
+
+# Autopilot {autopilot}
+It holds direction and height, never the speed. Use it above **1,300 ft**.
+1. **Yaw damper: on**
+1. **Trim the aircraft, then autopilot on**
+1. **Mode selector: HDG** || It follows the heading mark.
+1. **ALT switch: on at your height**
+To climb or descend: ALT off, then turn the pitch control. **You** set the power.
+@table
+Mode | What it does
+MAN | you turn it with the turn knob
+HDG | follows the heading mark
+NAV | follows the navigation box
+LOC VOR | follows a radio beam
+GS AUTO | joins the glide slope from below
+GS MAN | goes down the slope at once
+@end
+## ILS
+1. **Tune the ILS, set the course**
+1. **HDG to meet the course, ALT on**
+1. **Selector: GS AUTO** || Two yellow lights: waiting.
+1. **V/L green, then G/S green** || ALT goes off by itself.
+1. **Keep the speed with the throttles**
+1. **Autopilot off, land by hand**
+## Off
+Yoke button. The light flashes until you press again.
+
+# After landing and shutdown {shutdown}
+## Clear of the runway
+1. **Run After Landing** || Flaps up, lights, APU on.
+1. **Do not use reverse to taxi**
+## At the stand
+1. **Parking brake: set**
+1. **Run Shutdown**
+1. **Run Secure** || Everything off.
+## By hand
+1. **START LEVERS 1, 2 and 4: CUTOFF**
+1. **Electric power: to the APU**
+1. **START LEVER 3: CUTOFF**
+1. **Beacon: off. Seat belts: off**
+1. **Fuel boost pumps: off. Hydraulic pumps: off**
+1. **APU: off. BATTERY: off**
+
+# Yoke set-up {yoke}
+- **Pitch trim** - you need it all the time
+- **Autopilot disconnect**
+- **Gear, flaps one step**
+- **Speed brake** - best on a lever
+- **Reverse thrust**
+- **Throttle:** one lever for all four engines is easiest. The tablet's Options page has help for take-off and climb power.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Flap limits on the placard: 14 ____, 25 ____, 40 ____, 50 ____ kt
+- [ ] Gear limit: ____ kt
+- [ ] Each engineer flow runs to the end
+- [ ] Start order 3, 4, 2, 1 works
+- [ ] Your version: INS, UNS-1 or GNS
+- [ ] Maximum take-off weight in the tablet: ____ lb
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Almost everything:** the official "Boeing 707-320C User Manual", version 4.1, for Microsoft Flight Simulator 2024, by Working Title.
+- **Climb, cruise and descent speeds:** the example flight in that manual.
+- **Data card example:** the pictures of the cards in that manual.
+## Where sources differ
+- **After landing and parking:** the engineer flow cuts all four engines together. The long checklist stops 1, 2 and 4 first, then 3. I give both.
+## My own additions
+Go-around flaps and steps, engine failure steps, the 250 kt rule below 10,000 ft, the no-start list and the yoke set-up.
+## Not confirmed
+- **Flap and gear limit speeds:** the manual sends you to the placard. A search result showed numbers from an old FAA sheet, but I could not open it, so I left them out.
+- Maximum speed and weights: not found.

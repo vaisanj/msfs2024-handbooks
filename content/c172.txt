@@ -1,0 +1,276 @@
+title: Cessna 172 Skyhawk (G1000)
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c172-g1000
+short: C172 G1000
+tags: keysframe
+var.apmin: 70
+var.apmax: 150
+var.climb: about 80
+var.climbpower: full throttle
+var.gapower: Full throttle, flaps 20
+
+# Basics {basics}
+@speeds
+Lift the nose | 55 kt
+Climb after takeoff | 70-80 kt
+Normal climb, flaps up | 75-85 kt
+Best climb rate (sea level) | 74 kt
+Approach, flaps up | 65-75 kt
+**Approach, full flaps** | **60-70 kt**
+Go-around, flaps 20 | 60 kt
+Best glide, engine failed | 68 kt
+@end
+## Limits
+@speeds
+**Flaps 10: maximum** | **110 kt**
+**Flaps 20 and FULL: maximum** | **85 kt**
+Landing gear | fixed, no limit
+Rough air / full control movement | 105 kt
+Smooth air only above | 129 kt
+Never exceed | 163 kt
+Stall, flaps up | 48 kt
+Stall, full flaps | 40 kt
+@end
+Indicated airspeed, maximum weight. Real-aircraft figures.
+
+# Power and fuel {power}
+@speeds
+Takeoff and climb | full throttle
+Maximum engine speed | 2,700 RPM
+Cruise range | 2,100-2,700 RPM
+Oil pressure, normal | 50-90 psi
+Oil temperature, normal | 100-245 F
+Usable fuel | 53 US gal
+Allowance for start, taxi, takeoff | 1.4 US gal
+@end
+## Cruise at standard temperature
+@table
+Height | RPM | True speed | Fuel per hour
+2,000 ft | 2,400 | 110 kt | 9.0 gal
+4,000 ft | 2,400 | 109 kt | 8.5 gal
+6,000 ft | 2,500 | 114 kt | 9.0 gal
+8,000 ft | 2,500 | 112 kt | 8.6 gal
+@end
+## Less common speeds
+@speeds
+Steepest climb (sea level) | 62 kt
+Short-field approach, full flaps | 61 kt
+Crosswind shown in testing | 15 kt
+@end
+## Mixture (red knob)
+- Full rich for takeoff and climb below 3,000 ft.
+- Above 3,000 ft at full throttle, pull it back slowly until RPM peaks.
+- In cruise at 75% power or less, lean until EGT peaks, then enrich by 50 F.
+- Full rich again before landing.
+There is no carburettor heat: this engine is fuel injected.
+
+# Where things are {panel}
+!panel.png
+**1** Standby battery switch, **2** MASTER, **3** AVIONICS
+**4** Light, pump and pitot heat switches
+**5** Key (MAGNETOS / START), **6** Circuit breakers
+**7** Parking brake handle, under the panel
+**8** PFD, left screen, **9** Audio panel, **10** MFD, right screen
+**11** Standby airspeed, attitude and altimeter
+**12** Throttle (black), **13** Mixture (red), **14** Flap lever
+**15** Go-around button, left of the throttle
+**16** Trim wheel, **17** Fuel shutoff, **18** Fuel selector
+
+# Cold start 1: before you begin {start1}
+Start at a parking stand, not on the runway.
+## Outside
+1. **Remove everything tagged for removal** || Covers, wheel chocks and tie-downs. Players report that the engine will not start with the engine intake cover still on.
+## Inside
+1. **Control lock: remove** || Pin through the yoke shaft, if shown.
+1. **Parking brake: set** || Handle under the left side of the panel.
+1. **Circuit breakers: all in** || Rows along the bottom left of the panel.
+1. **All light and equipment switches: off** || Switch panel, below the left screen.
+1. **AVIONICS BUS 1 and BUS 2: off** || White split switch, upper left. Must be off while the engine starts.
+1. **Fuel selector: BOTH** || Large handle at the foot of the centre pedestal.
+1. **Fuel shutoff: pushed fully in** || Knob beside the fuel selector.
+Next: [electrical power](#start2)
+
+# Cold start 2: power on {start2}
+1. **Throttle: open 1/4 inch** || Black knob, centre. Only just off the closed stop.
+1. **Mixture: fully out** || Red knob, right of the throttle. This is idle cut-off.
+1. **STBY BATT: hold at TEST, then ARM** || Top left corner of the panel. The real test takes 20 seconds with a green lamp. Players report that the lamp may not light in the simulator. After ARM, the left screen comes on.
+1. **Left screen: check engine gauges** || No red X marks. BUS E about 24 volts or more.
+1. **MASTER: both halves on** || Red split switch, upper left (ALT and BAT).
+1. **BEACON light: on** || Switch panel, below the left screen.
+Next: [start the engine](#start3)
+
+# Cold start 3: engine {start3}
+## Prime (cold engine only)
+1. **FUEL PUMP: on** || Switch panel, below the left screen.
+1. **Mixture: fully in for 3 to 5 seconds, then fully out** || Watch for fuel flow (FFLOW). Some players see no fuel flow in the simulator; count the seconds instead.
+1. **FUEL PUMP: off**
+## Start
+1. **Look around: propeller clear**
+1. **Key: turn to START and hold** || Lower left corner. Hold for no more than 10 seconds.
+1. **When it fires: mixture smoothly fully in, release the key** || The key springs back to BOTH.
+1. **Throttle: about 1,000 RPM**
+1. **Oil pressure: rising to green** || Within 30 to 60 seconds. If not, pull the mixture out to stop the engine.
+Next: [after start](#start4) - Problem? [Will not start](#nostart)
+
+# Cold start 4: after start {start4}
+1. **Check charging** || M BATT amps positive and no LOW VOLTS message.
+1. **NAV lights: on if needed** || Switch panel.
+1. **AVIONICS BUS 1 and BUS 2: on** || White split switch, upper left. The right screen and radios come on.
+1. **Right screen: press ENT** || Only if it is waiting at the start-up page.
+1. **Flaps: up** || Lever to the right of the mixture.
+1. **Altimeter: set** || BARO knob on the left screen, and the standby altimeter.
+1. **Flight plan and radios** || See [flight plan](#g-fpl) and [radios](#g-com).
+For a long taxi: 1,200 RPM, pull the mixture back until RPM peaks, then return to 800-1,000 RPM.
+Next: [taxi and checks](#taxi)
+
+# If it will not start {nostart}
+## Propeller does not turn
+- MASTER (BAT side) on?
+- Battery flat after many attempts? Turn off avionics and lights, then try again.
+- Is a yoke or switch panel holding the key at OFF? A switch on your hardware can override the cockpit.
+## Turns, but does not fire
+- Fuel selector at BOTH, fuel shutoff pushed in, fuel in the tanks?
+- All outside covers removed?
+- Probably not enough fuel primed: repeat the prime.
+## Flooded (primed too much)
+1. **Fuel pump off, mixture fully out**
+1. **Throttle half to fully open**
+1. **Key to START**
+1. **When it fires: mixture in, throttle quickly back**
+## Fires, then stops
+- Move the mixture in sooner.
+- Check that no lever on your hardware is pulling the mixture back.
+## Last resort
+Ctrl+E is normally the simulator's automatic engine start.
+
+# Taxi and checks before takeoff {taxi}
+1. **TAXI light on, parking brake off** || Taxi slowly with little throttle, 800-1,000 RPM.
+## At the runway, parking brake set
+1. **Controls: free and correct**
+1. **Mixture: rich. Fuel: BOTH**
+1. **Trim: takeoff mark** || Wheel on the centre pedestal. Align the pointer with the mark.
+1. **Throttle: 1,800 RPM**
+1. **Key: R, back to BOTH, then L, back to BOTH** || RPM should drop by no more than 150, with no more than 50 difference between the two.
+1. **Throttle: idle check, then 1,000 RPM**
+1. **Selected altitude: set** || ALT knob.
+1. **Navigation source: check** || CDI softkey, left screen. GPS for a flight plan.
+1. **Transponder: code set** || See [transponder](#g-xpdr).
+1. **Flaps: 10**
+1. **LAND and STROBE lights: on**
+1. **Autopilot: off. Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full** || Expect about 2,300-2,400 RPM early in the roll. Use right rudder to stay straight.
+1. **55 kt: lift the nose gently**
+1. **Climb at 70-80 kt**
+1. **Flaps: up** || At a safe height, above 60 kt.
+1. **Climb at 75-85 kt, full throttle**
+1. **Trim until the yoke feels neutral**
+1. **Above 3,000 ft: lean the mixture** || Pull slowly until RPM peaks.
+Autopilot: not below 800 ft after takeoff. See [autopilot](#g-ap).
+## Short runway
+Flaps 10. Hold the brakes, apply full throttle, release. Climb at 56 kt until clear of obstacles. Raise the flaps slowly above 60 kt.
+
+# Descent and landing {landing}
+## On the way down
+1. **Altimeter: set. Fuel: BOTH**
+1. **Reduce power to descend** || Keep below 129 kt unless the air is smooth.
+1. **Mixture: enrich as you descend, full rich before landing**
+1. **LAND and TAXI lights: on**
+## Approach
+1. **Below 110 kt: flaps 10**
+1. **Below 85 kt: flaps 20, then FULL**
+1. **Final: 65 kt** || Allowed range with full flaps is 60-70 kt. Use pitch for speed and power for height.
+1. **Autopilot: off by 200 ft**
+## Landing
+1. **Throttle: idle as you touch down**
+1. **Main wheels first, then lower the nose gently**
+1. **Brake only as needed**
+A flaps-up landing is flown at 65-75 kt.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full**
+1. **Flaps: 20 straight away**
+1. **Climb at 60 kt**
+1. **Flaps 10 once clear of obstacles**
+1. **Flaps up at a safe height, above 65 kt**
+## Engine failure after takeoff
+1. **Lower the nose at once: 70 kt, or 65 kt with flaps**
+1. **Land ahead, with only small turns**
+## Engine failure higher up
+1. **Best glide: 68 kt**
+1. **Choose a landing place**
+1. **Fuel: BOTH, shutoff in. Fuel pump on. Mixture rich. Key at BOTH**
+1. **Propeller stopped? Key to START**
+> The landing speeds without power are the same: 70 kt flaps up, 65 kt with flaps.
+
+# Shutdown {shutdown}
+1. **Flaps: up** || After leaving the runway.
+1. **LAND and STROBE lights: off**
+1. **Parking brake: set**
+1. **Throttle: idle**
+1. **Lights and equipment: off** || Leave BEACON until the engine has stopped.
+1. **AVIONICS BUS 1 and BUS 2: off**
+1. **Mixture: fully out** || The engine stops.
+1. **Key: OFF**
+1. **BEACON: off**
+1. **MASTER: both halves off**
+1. **STBY BATT: OFF**
+1. **Fuel selector: LEFT or RIGHT** || Stops fuel moving between tanks. Remember BOTH before the next start.
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Elevator trim up and down** - most used. A thumb switch on the left grip in the real aircraft.
+- **Autopilot disconnect** - a button on the left grip in the real aircraft.
+- **Flaps up and down, one step**
+- **Brakes**, if your pedals have none
+- **Go-around (TO/GA)**
+- **Look left, right and reset view**
+## Levers, if you have them
+- Black: throttle. Red: mixture. This aircraft has no propeller lever.
+## Watch out
+- A hardware switch or lever can override the cockpit. Players have reported avionics switches that do not respond with some yoke and switch-panel set-ups.
+- Before a cold start, match hardware to the cockpit: mixture lever back, throttle nearly closed, switches off.
+
+@include g1000.txt
+
+# Worked example: a first flight {g-example}
+A short flight from Groningen (EHGG) to Bremen (EDDW), about 80 nautical miles in a straight line.
+1. **After start, avionics on:** FPL, enter EHGG, ENT, then EDDW, ENT.
+1. **CDI:** compass shows GPS.
+1. **ALT knob:** 3,500 ft. **HDG knob:** runway heading.
+1. **Take off by hand.** Flaps up, climb at 80 kt.
+1. **Above 800 ft above the ground:** AP, HDG, FLC.
+1. **Turn towards the magenta line** with the HDG knob, then press NAV.
+1. **Level at 3,500 ft:** about 2,400 RPM, then lean the mixture.
+1. **About 15 miles before EDDW:** set the circuit height, VS, -500, reduce power.
+1. **About 5 miles out:** slow below 110 kt, flaps 10. Autopilot off.
+1. **Join for the runway and land by hand** at 65 kt with full flaps.
+> Check the ground height and circuit height on the simulator's map first.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine starts when following pages 1 to 4 exactly
+- [ ] Every switch is where the text says
+- [ ] Standby battery: does the green lamp light?
+- [ ] Prime: does fuel flow show?
+- [ ] Flap lever positions: UP, 10, 20, FULL
+- [ ] Autopilot buttons are on the screen frames
+- [ ] Airspeed colours: white ends at 85, green at 129, red line at 163
+- [ ] Lifts off cleanly at 55 kt with flaps 10
+- [ ] Stable approach at 65 kt with full flaps
+- [ ] NOSE UP / NOSE DN direction in FLC mode
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, checklists, cruise figures and switch locations:** Cessna Model 172S NAV III (GFC 700) information manual, original issue, 20 December 2007.
+- **G1000 chapters:** Garmin G1000 Pilot's Guide for Cessna Nav III, 190-00498-08, and Cockpit Reference Guide. Main steps compared with the G1000 NXi guide, 190-02178-03.
+- **Simulator behaviour** (covers, test lamp, fuel flow, hardware switches, Ctrl+E): player posts on the official forum from late 2024 and an article on flyawaysimulation.com. Later updates may have changed these.
+## My own additions
+General flying practice, not from the handbooks: the 65 kt final target (inside the 60-70 range), pitch for speed and power for height, right rudder on takeoff, turning lights off in order, starting with hardware matched, the yoke button list, and the worked flight.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Whether the simulator's G1000 is the standard or NXi version, and which autopilot it models.

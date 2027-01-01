@@ -1,0 +1,6 @@
+# Downloaded manuals and web pages belong to others: never upload them
+/sources/*
+!/sources/facts/
+/tools/venv/
+__pycache__/
+*.pdf

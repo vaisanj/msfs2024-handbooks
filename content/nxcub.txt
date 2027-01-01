@@ -1,0 +1,147 @@
+title: CubCrafters NXCub
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-nxcub
+short: NXCub
+tags: flaps, ap, pump, mix, g3xap, thrpropmix, stick
+var.glide: not found; about 64 kt is a safe start
+
+# Basics {basics}
+@speeds
+Lift the nose | 35 kt
+Steepest climb | 51 kt
+Best climb rate | 64 kt
+Cruise | 110-126 kt true
+**Approach** | **52 kt**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **73 kt**
+Landing gear | fixed, no limit
+Full control movement | 86 kt
+Smooth air only above | 117 kt
+Never exceed | 142 kt
+Stall, flaps up | 46 kt
+Stall, full flaps | 39-40 kt
+Maximum weight | 2,300 lb
+Full power | 3 minutes
+@end
+Real aircraft, model CC19-215.
+
+# The aircraft, power and fuel {power}
+This is the XCub with a nose wheel and a stronger engine. It is much easier on the ground than a taildragger.
+@speeds
+Engine | Lycoming IO-390, 215 hp
+Maximum engine speed | 2,700 RPM
+Full power limit | 3 minutes
+Then, no more than | 25.5 inches (180 hp)
+Usable fuel | 44.6 US gal
+Range | about 400 nautical miles
+Flaps | 0, 16, 33, 46 degrees
+@end
+- Three controls: throttle, propeller and mixture. The engine is fuel injected, so there is no carburettor heat.
+- The **nose wheel turns freely.** You steer with the left and right brakes until the rudder begins to work.
+
+# Where things are {panel}
+From flight reports on the real aircraft:
+- **Throttle and propeller:** on the left wall
+- **Mixture:** on the panel
+- **Flap lever:** overhead, three notches
+- **Fuel selector:** by your left leg
+- **Stick:** trim, autopilot disconnect and radio buttons
+- **Screens:** two Garmin G3X Touch displays
+- **Autopilot:** Garmin GFC 500
+
+# Cold start {start1}
+No official start list was found for this model. The order is the usual one for a fuel-injected Lycoming. The checklist in the simulator's tablet (EFB) decides.
+1. **Parking brake: set**
+1. **Fuel selector: a tank with fuel**
+1. **Propeller: fully forward**
+1. **Throttle: open a little**
+1. **Mixture: fully back**
+1. **Battery and alternator: on**
+1. **Cold engine only: fuel pump on, mixture forward for a few seconds, then back. Pump off**
+1. **Look around: propeller clear**
+1. **Starter: on**
+1. **When it fires: mixture smoothly forward**
+1. **Throttle: about 1,000 RPM. Oil pressure: rising**
+1. **Avionics and lights: on. Altimeter: set**
+Next: [taxi](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off** || Players reported that it sometimes does not release. Try the lever and your key both.
+1. **Roll first, then turn with a short press on one brake**
+1. **To go straight again: a short press on the other brake**
+## At the runway, brakes on
+1. **Controls: free and correct**
+1. **Magnetos: try each one, then both**
+1. **Propeller: back and forward once**
+1. **Mixture and propeller: forward. Fuel pump: on**
+1. **Trim: takeoff position**
+1. **Flaps: second notch (33)**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full** || Use small brake presses first, then the pedals alone.
+1. **35 kt: lift the nose a little and hold it**
+1. **Let it fly off by itself**
+1. **Climb at 64 kt** || 51 kt only to clear obstacles.
+1. **Flaps: up in steps, before 73 kt**
+1. **Within 3 minutes: throttle back to 25.5 inches**
+1. **Fuel pump: off at a safe height**
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel pump: on. Mixture: forward**
+1. **Below 73 kt: flaps one notch at a time** || The third notch adds much drag.
+1. **Propeller: forward**
+1. **Final: 52 kt**
+1. **Autopilot: off before landing**
+1. **Main wheels first. Keep the nose wheel up for a moment**
+1. **Steer with the pedals, then with light brakes**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Propeller and mixture: forward**
+1. **Flaps: to the second notch, then up in steps**
+1. **Climb at 51-64 kt**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Fuel pump and landing lights: off**
+1. **Avionics: off**
+1. **Throttle: idle**
+1. **Mixture: fully back** || The engine stops.
+1. **Ignition: off**
+1. **Alternator and battery: off**
+
+@include sport-yoke.txt
+@include g3x.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] Parking brake releases
+- [ ] Light switches work. Players reported faults; some were fixed.
+- [ ] Radio: standby and active change places when touched
+- [ ] Does the fuel selector have a Both position?
+- [ ] Lands well from 52 kt
+- [ ] Yellow arc starts near 117 kt?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, engine, weight, fuel, flaps:** European type certificate data sheet EASA.IM.A.638, issue 3, model CC19-215.
+- **Climb speeds, range, cruise 110 kt:** AOPA aircraft guide, NXCub.
+- **Nose lift, approach, stall, takeoff flaps, cruise 126 kt, cockpit places:** Kitplanes review of the NXCub on avweb.com. Speeds in mph were changed to knots.
+- **Avionics and simulator problems:** player posts on the official forum.
+- **Screen pages:** Garmin G3X Touch Pilot's Guide, 190-02472-00 revision G.
+## Where sources differ
+- **Cruise:** 110 kt (AOPA) and 126 kt at 7,500 ft (Kitplanes).
+- **Steepest climb:** both give 51 kt (59 mph).
+- **Never exceed:** 142 kt (data sheet) and 145 kt (AOPA). The lower is used.
+## My own additions
+- The whole start order, and 64 kt as a start for the glide.
+@include sport-add.txt
+## Not confirmed
+- Best glide, crosswind limit, oil limits, fuel selector positions, the official start order, autopilot limits.

@@ -1,0 +1,195 @@
+title: De Havilland Canada DHC-4 Caribou
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dhc4
+short: DHC-4
+
+# Basics {basics}
+@speeds
+Lift off, flaps 15 | 69 kt
+Flaps fully up | 85 kt
+Normal climb | 105 kt
+Descent | 165 kt
+Turn before landing | 100 kt
+**Over the runway, flaps 30** | **71 kt**
+One engine failed, flaps up | 91 kt
+@end
+## Limits
+@speeds
+**Flaps 15 / 20: maximum** | **105 / 95 kt**
+**Flaps 30 / 40: maximum** | **85 / 80 kt**
+**Landing gear: maximum** | **120 kt**
+Rough air | 110 kt
+Full control movement | 119 kt
+Normal / highest speed | 165 / 208 kt
+Safe speed, one engine | 89 kt
+Maximum weight | 28,500 lb
+@end
+At 26,000 lb. [Other weights](#speeds)
+
+# Takeoff and landing speeds {speeds}
+## Lift off
+@table
+Weight, lb | Flaps 7 | Flaps 15 | Flaps 25
+28,500 | 82 | 72 | 64
+26,000 | 79 | 69 | 59
+24,000 | 75 | 66 | 57
+22,000 | 71 | 66 | 54
+@end
+Flaps 25 is for very short runways only. Those speeds are below the speed you need if an engine fails.
+## Over the edge of the runway
+@table
+Weight, lb | Flaps 20 | Flaps 30 | Flaps 40
+28,000 | 80 | 72 | 73
+26,000 | 78 | 71 | 70
+24,000 | 76 | 70 | 67
+22,000 | 73 | 68 | 64
+@end
+No flaps: 92 kt at 26,000 lb. Gusty wind: add half of the gusts.
+Short runway: 5 kt slower with flaps 30 or 40.
+
+# Engine power {power}
+MAP is the pressure that shows piston engine power, in inches.
+@table
+Phase | MAP | RPM
+Takeoff, 5 minutes | 50 | 2,700
+First climb (METO) | 42.5 | 2,550
+Climb | 35 | 2,250
+Cruise | up to 33 | 1,500-2,200
+@end
+- **Mixture:** AUTO RICH for start, takeoff, climb and landing. AUTO LEAN only in cruise, 33 inches or less.
+- **Avoid 2,310-2,510 RPM** for long.
+- **Change up:** mixture, then RPM, then throttle. **Change down:** throttle, then RPM.
+## Temperatures
+@speeds
+Cylinders before takeoff | 80-180 C
+Cylinders, maximum | 245 C
+Oil temperature | 40-93 C
+Oil pressure | 45-110 PSI
+@end
+After a cold start: 1,000 RPM or less until oil pressure is steady, then 1,200 or less until the oil is 40 C and the cylinders 80 C.
+
+# Cold start 1: cockpit {start1}
+1. **Parking brake: set**
+1. **Electrical power: on**
+1. **Carburettor air: COLD/RAM**
+1. **Flaps selector: 40**
+1. **Ignition switches: OFF**
+1. **Mixtures: IDLE CUTOFF**
+1. **Propellers: FULL INCREASE**
+1. **Throttles: open a little**
+1. **Landing gear selector: DOWN**
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+## Right engine first
+1. **Navigation lights: ON**
+1. **Right boost pump: NORMAL**
+1. **Starter: on** || At most 30 seconds, then wait 60.
+1. **After a few blades: ignition on**
+1. **Primer and vibrator: on**
+1. **It fires: throttle for about 800 RPM**
+1. **Mixture: AUTO RICH**
+1. **Oil pressure: 30 PSI within 30 seconds** || If not, stop the engine.
+## Left engine
+1. **Battery: ON**
+1. **Left boost pump: NORMAL**
+1. **The same steps**
+## After
+1. **Flaps: UP**
+1. **Generators, radios, altimeter: set**
+> **Known trouble in the simulator:** players found that the engine only runs when the mixture is already open a little. If the checklist stops at "800 RPM", move the mixture forward first.
+
+# Taxi and takeoff {takeoff}
+1. **Steer with the nose wheel. Taxi slowly**
+1. **Warm the engines** || See [temperatures](#power).
+## At the runway
+1. **Mixtures: AUTO RICH. Propellers: FULL INCREASE**
+1. **Boost pumps: NORMAL. Autofeather: on**
+1. **Flaps** || 15-20 normally. 7 if heavier than 26,000 lb. 25 for a very short runway.
+1. **Trim: set. Gust lock: unlocked**
+## Go
+1. **Throttles: 50 inches, 2,700 RPM**
+1. **Steer to 50 kt or more, then use the rudder**
+1. **Lift off at [the speed for your weight](#speeds)** || 69 kt at 26,000 lb with flaps 15. Nose not too high.
+1. **Gear: UP. Flaps: half way, then up by 85 kt**
+1. **95 kt: 42.5 inches, 2,550 RPM**
+1. **Then 35 inches, 2,250 RPM, climb at 105 kt**
+1. **Autofeather: OFF**
+
+
+# Landing {landing}
+1. **Descend at up to 165 kt**
+1. **Mixtures: AUTO RICH. Propellers: 2,250 RPM**
+1. **Below 120 kt: gear DOWN**
+1. **Below 105 kt: flaps 15**
+1. **Below 95 kt: flaps 20**
+1. **Below 85 kt: flaps 30** || For a short runway: 40, below 80 kt.
+1. **Propellers: FULL INCREASE**
+1. **Over the edge: 71 kt at 26,000 lb, flaps 30** || See [the table](#speeds).
+1. **Main wheels first**
+1. **Reverse gently if needed**
+1. **Brakes: short presses, one second each**
+1. **Gust lock: LOCKED, when slow**
+On final be a little faster, about 80 kt, and slow down near the runway.
+Without flaps: last turn at 100 kt.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Propellers: FULL INCREASE**
+1. **Throttles: 50 inches**
+1. **Flaps: UP in steps** || 15 at 68 kt, 7 at 74 kt, up at 85 kt.
+1. **Gear: UP**
+## One engine fails
+1. **Rudder, and the dead engine's wing a little higher**
+1. **Good engine: 50 inches, 2,700 RPM**
+1. **Gear: UP. Flaps: up in the same steps**
+1. **Dead engine: throttle CLOSED**
+1. **Dead engine: propeller FEATHER**
+1. **Dead engine: mixture IDLE CUTOFF**
+1. **Hold 91 kt with flaps up** || 74 kt with flaps 15, 73 with 20.
+## Both engines dead
+Glide: 90 kt at 20,000 lb, 98 at 24,000, 106 at 28,000. Propellers feathered.
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Gust lock: LOCKED**
+1. **Throttles: idle**
+1. **Right mixture: IDLE CUTOFF**
+1. **Flaps: as you like** || Needs hydraulic pressure, so do it now.
+1. **Left mixture: IDLE CUTOFF**
+1. **Ignition: OFF when the propellers stop**
+1. **Boost pumps and lights: off**
+1. **Electrical power: off**
+
+# Yoke set-up {yoke}
+- **Flaps up and down** - used more than in most aircraft
+- **Gear up and down. Elevator trim**
+- **Nose wheel steering:** your rudder control
+- **Levers:** throttle, propeller, mixture
+- **Reverse:** a separate button
+Before a cold start, leave the mixture lever where you can reach it quickly.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Right engine starts. Where must the mixture be?
+- [ ] Left engine starts the same way
+- [ ] Lifts off at 69 kt, 26,000 lb, flaps 15
+- [ ] 71 kt over the runway with flaps 30 feels safe
+- [ ] Flaps come down at the speeds shown
+- [ ] Propeller levers have a FEATHER position
+- [ ] Switch names match the text
+- [ ] Radios and autopilot: note what is fitted
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, power, steps, engine failure:** US Air Force flight manual T.O. 1C-7A-1 (1980) and checklist 1C-7A-1CL-1, for the C-7A, the military Caribou.
+- **Lift-off and landing speeds:** the performance part of the same manual, T.O. 1C-7A-1-1, charts A3-4 and A6-1. Read from the lines, so 1 kt more or less.
+- **Starting trouble:** the official simulator forum, players' reports from March 2023, about the version for the 2020 simulator.
+## Where sources differ
+- **Mixture at start:** the real manual opens it after the engine fires. Players say the simulator needs it open before.
+## My own additions
+About 80 kt on final, gentle use of flaps in a go-around, order for changing power, and the yoke set-up. The flap steps in the go-around come from the manual's engine failure page.
+## Not confirmed
+- Speed on final before the runway: not found, only the speed over its edge.
+- Maximum speed in the simulator's own model.
+- Radios, GPS and autopilot in the simulator: not found, so not described.

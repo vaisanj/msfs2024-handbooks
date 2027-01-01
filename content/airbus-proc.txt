@@ -1,0 +1,157 @@
+# Cold start 1: power on {start1}
+The simulator's own checklist is in the top menu. The blue eye beside a line shows you the switch.
+1. **ENG MASTER 1 and 2: OFF. Mode selector: NORM**
+1. **Weather radar and PWS: off** || PWS warns of sudden wind changes.
+1. **Gear lever: DOWN**
+1. **BAT switches: on**
+1. **EXT PWR: ON if AVAIL shows** || Ask for ground power on the EFB.
+1. **APU FIRE: test**
+1. **APU MASTER: on, wait, then START** || The APU is a small engine in the tail. Wait for AVAIL.
+1. **APU BLEED: on** || Gives air to start the engines.
+1. **Parking brake: ON**
+Next: [prepare the cockpit](#start2)
+
+# Cold start 2: prepare {start2}
+Work from the bottom of the overhead panel to the top. At the end there should be **no white lights**.
+1. **CREW OXYGEN: on**
+1. **ADIRS 1, 2, 3: NAV** || They find the position. Do not move the aeroplane.
+1. **STROBE: AUTO. NAV & LOGO: 1**
+1. **SEAT BELTS: on. NO SMOKING: AUTO**
+1. **EMER EXIT LT: ARM**
+1. **Fuel pumps: all on**
+1. **Probe and window heat: AUTO**
+1. **A/SKID & N/W STRG: on**
+1. **Thrust levers: IDLE**
+## Flight computer
+1. **Type the [flight plan](#m-fpl)**
+1. **Load, then set [weights and speeds](#m-perf)**
+1. **FCU: first height on ALT, push SPD and HDG**
+1. **Altimeter: local pressure (QNH)**
+Next: [start the engines](#start3)
+
+# Cold start 3: engines {start3}
+[a32x] Engine **2** first, then engine 1.
+[a33x] Engine **1** first, then engine 2.
+1. **Doors closed. Ground power and chocks away**
+1. **BEACON: ON**
+1. **Pushback** || Parking brake off for the push, then on again.
+1. **APU running, APU BLEED on**
+1. **Mode selector: IGN/START**
+1. **First ENG MASTER: ON**
+1. **Wait for AVAIL on the engine screen**
+1. **Second ENG MASTER: ON, wait for AVAIL**
+## After start
+1. **Mode selector: NORM**
+1. **APU BLEED: off, then APU MASTER: off**
+1. **Ground spoilers: ARM** || Pull the speed brake lever up.
+1. **Rudder trim: RESET**
+1. **Flaps: as on the PERF page** || Usually 1, which gives 1+F on the ground.
+[a32x] 1. **Pitch trim: as on the PERF page**
+[a33x] 1. **Pitch trim: check** || It sets itself once the numbers are in.
+1. **Move all controls and watch the screen**
+Next: [taxi and takeoff](#takeoff)
+## Engine will not start?
+- Is **APU BLEED** on, and the APU showing AVAIL?
+- Are the **fuel pumps** on?
+- Is the mode selector at **IGN/START**?
+
+# Taxi, takeoff and climb {takeoff}
+1. **Nose light: TAXI. Parking brake: off**
+1. **Little thrust** || 40% N1 at most. Stay under {{taxi}}.
+1. **AUTO BRK: MAX**
+1. **Radar: SYS 1. PWS: AUTO**
+1. **T.O CONFIG: press** || Must show no warning.
+## At the runway
+1. **TCAS: TA/RA**
+1. **STROBE: on. LAND lights: on. Nose: T.O. RWY TURN OFF: on**
+## Takeoff
+1. **Hold the yoke half forward**
+1. **Thrust up a little, wait until both engines agree, then FLX or TOGA** || See [thrust levers](#m-thr).
+1. **From 80 kt: yoke slowly to the middle by 100 kt**
+1. **VR: lift the nose gently to about 15 degrees** || Take 5 to 6 seconds. Then follow the guide bars.
+1. **Climbing: gear UP**
+1. **AP1: on**
+1. **LVR CLB flashes: levers to CL** || At 1,000 to 1,500 ft above the airport.
+1. **At F: flaps 1** || F and S are on the speed tape.
+1. **At S: flaps 0**
+1. **Spoilers: disarm. Nose and turn-off lights: off**
+1. **Transition altitude: STD** || {{std}}
+1. **Above 10,000 ft: LAND lights off**
+## Cruise
+Nothing more to do. Before the top of descent, set the [landing page](#m-perf).
+
+# Descent and landing {landing}
+## On the way down
+1. **ALT: lower height, then push** || Do it near the arrow on the ND.
+1. **Too high? Speed brakes half**
+1. **Below 10,000 ft: 250 kt, LAND lights on, seat belts on**
+1. **Altimeter: local pressure**
+1. **AUTO BRK: LO, or MED on a short runway**
+## Approach
+1. **Start the [approach phase](#m-change)**
+1. **ILS: see [ILS approach](#m-ils)**
+1. **Green dot speed: flaps 1**
+1. **S speed: flaps 2**
+1. **Gear DOWN. Spoilers: ARM. Nose light: T.O**
+1. **F speed: flaps 3, then FULL**
+1. **Speed: VAPP**
+Before each step, be below the flap limit in [Basics](#basics).
+## Landing
+1. **"RETARD" at about 20 ft: levers IDLE**
+1. **Raise the nose slightly, touch down**
+1. **Reverse**
+1. **60 to 70 kt: reverse off**
+Not working out? [Go around](#goaround)
+
+# Go-around and problems {goaround}
+## Go-around
+1. **Levers: TOGA** || All the way forward, first. This also starts the guidance.
+1. **Nose up, follow the bars**
+1. **Flaps: one step up**
+1. **Climbing: gear UP**
+1. **HDG: push for the route, or pull for a heading**
+1. **LVR CLB flashes: levers to CL**
+1. **F speed: flaps 1. S speed: flaps 0**
+1. **Spoilers: disarm**
+For a new approach, check that the arrival is still in the F-PLN.
+## One engine fails on takeoff
+The simulator manual has no page for this. These are general steps.
+1. **Before V1: levers IDLE, reverse, stop**
+1. **After V1: keep going** || Use the rudder to stay straight.
+1. **Climb at V2 or a little more. Gear UP**
+1. **Follow the red and blue lines on the ECAM screen**
+Glide speed with both engines out: not found.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **Spoilers: disarm**
+1. **LAND lights off. STROBE: AUTO. Nose light: TAXI**
+1. **Radar and PWS: off**
+1. **Flaps: 0**
+1. **TCAS: STBY**
+1. **APU MASTER: on, then START**
+## At the stand
+1. **Parking brake: ON**
+1. **APU BLEED: on**
+1. **ENG MASTER 1 and 2: OFF**
+1. **SEAT BELTS: off**
+1. **BEACON: off**
+1. **Fuel pumps: off**
+## Leaving the aeroplane
+1. **ADIRS 1, 2, 3: OFF. CREW OXYGEN: off**
+1. **Lights, signs and EMER EXIT LT: off**
+1. **APU BLEED: off, EXT PWR: off, APU MASTER: off**
+1. **BAT switches: off**
+
+# Yoke set-up {yoke}
+The real aeroplane has a side stick. A yoke works, but use small movements. The cockpit stick does not feel like a yoke: after you let go, the aeroplane keeps its attitude.
+- **Autopilot disconnect**
+- **Autothrust disconnect**
+- **Gear up / down**
+- **Flaps one step** - 0, 1, 2, 3, FULL
+- **Spoilers:** arm, and one lever for speed brakes
+- **Throttle with reverse**, set up in the EFB. See [thrust levers](#m-thr).
+- **Parking brake, wheel brakes, nose wheel steering**
+- **Pitch trim:** not needed in the air
+
+@include airbus.txt

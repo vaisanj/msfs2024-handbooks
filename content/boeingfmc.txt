@@ -1,0 +1,145 @@
+# The flight computer: the idea {g-screens}
+The flight computer (**FMC**) flies the plan. You talk to it with a small screen and keys, the **CDU**.
+[b737] The CDU sits between the seats, near the throttles.
+[b748] The CDU sits between the seats, near the throttles.
+[b744] The CDU sits between the seats. It is an old black and green screen, but the pages work the same way.
+[b787] The CDU is a page on the large lower screen, with a keyboard below it.
+## How it works
+1. **Type on the keys** || The text waits on the bottom line, the **scratchpad**.
+1. **Press the key beside a line** || The text jumps to that line.
+1. **Wrong text: CLR** || Clears the scratchpad.
+1. **Remove a line: DEL, then the key beside it**
+1. **EXEC: press when it lights** || Nothing changes in the plan until you do.
+- **Empty boxes** must be filled. **Dashes** are optional.
+- **NEXT PAGE / PREV PAGE** show more of the same subject.
+- **INIT REF** opens the set-up pages.
+Do the pages in this order: position, [route](#g-fpl), [weights, take-off](#g-perf).
+
+# Flight computer: position and route {g-fpl}
+## Position
+1. **INIT REF, INDEX, then POS** || Choose POS INIT if asked.
+1. **Press the key beside the GPS position** || It copies to the scratchpad.
+1. **Press the key beside SET IRS POS**
+The navigation units (IRS) must be on NAV.
+## Route
+1. **Open ROUTE (RTE)**
+1. **Type the departure airport, key beside ORIGIN** || Four letters, like EHAM.
+1. **Type the arrival airport, key beside DEST**
+1. **Next page: airways left, waypoints right** || Use DIRECT with a waypoint if there is no airway.
+1. **DEP ARR: choose runway and departure**
+1. **DEP ARR again, arrival side: approach and arrival** || You can also do this later, in the air.
+1. **ACTIVATE, then EXEC**
+## Check it
+1. **LEGS: read every line**
+1. **A gap says DISCONTINUITY** || Press DEL, then the key beside the gap. Do this only if a straight line is right.
+1. **Map to PLAN, then STEP through the points**
+A plan made in the simulator's flight planner may already be loaded. Check it all the same.
+
+# Flight computer: direct to a point {g-dto}
+1. **LEGS, page 1**
+1. **Press the key beside the point you want** || The name goes to the scratchpad. You can also type a new name.
+1. **Press the top left key** || This puts the point first.
+1. **Look at the line on the map**
+1. **EXEC**
+1. **LNAV on, if you steered with HDG**
+
+# Flight computer: weights and take-off {g-perf}
+## Weights: PERF INIT
+1. **ZFW: press its key twice** || ZFW is the weight without fuel. First press reads it, second press fills it.
+1. **RESERVES: type it in thousands of pounds** || 8.5 means 8,500 lb. This is the fuel you want left.
+1. **CRZ ALT: the cruise height**
+1. **COST INDEX: a number** || Low saves fuel, high saves time. 50 is a fair start.
+1. **EXEC**
+## Engine power
+[b737] 1. **N1 LIMIT: choose TO** || TO-1 and TO-2 give 10% and 20% less power, for light weights and long runways.
+[b747] 1. **THRUST LIM: choose TO, and CLB for the climb**
+[b787] 1. **THRUST LIM: choose TO, and CLB for the climb**
+## Speeds: TAKEOFF REF
+1. **Page 2: wind and outside temperature**
+[b737] 1. **Page 1: type the flaps, usually 5** || The page accepts 1, 5, 10, 15 or 25.
+[b747] 1. **Page 1: type the flaps, 10 or 20**
+[b787] 1. **Page 1: type the flaps, 5, 15 or 20** || The tutorial flight uses 10.
+1. **CG: press its key twice** || The page then shows the **trim**. Set it.
+1. **Press the keys beside V1, VR and V2** || The speeds move to the speed tape.
+1. **Write V2 down**
+NO VSPD on the speed tape? You skipped the last step.
+> If you change weight, runway or flaps, do this page again.
+
+# The autopilot panel {g-ap}
+The long panel under the windscreen is the **MCP**. You choose one mode for **speed**, one for **direction**, one for **height**. Then read the top of the flight screen. **Green means active, white means waiting.**
+@table
+Button | What it does
+A/T ARM | lets the computer move the throttles
+LNAV | follow the route
+VNAV | climb, cruise and descend by the plan
+HDG SEL | turn to the heading in the window
+[b737] LVL CHG | climb or descend at the speed in the window
+[b747] FLCH | climb or descend at the speed in the window
+[b787] FLCH | climb or descend at the speed in the window
+V/S | climb or descend at a set rate
+ALT HOLD | stay at this height
+LOC | follow the runway beam, left and right only
+APP | runway beam and descent: the full ILS
+[b737] CMD | autopilot on
+[b747] CMD | autopilot on
+[b787] A/P | autopilot on
+@end
+[b737] On the 737, LOC is called VOR LOC.
+[b747] The V/S button also has FPA, a fixed descent angle.
+[b787] The V/S button also has FPA, a fixed descent angle.
+## Words for the throttles
+@table
+On the screen | Meaning
+THR REF | full power for this phase
+HOLD | throttles are left alone, during take-off
+SPD | holding the chosen speed
+IDLE or RETARD | pulled back
+@end
+
+# Autopilot: climb, cruise, descend {g-apuse}
+## Before take-off
+1. **Both flight directors: on**
+1. **Speed window: V2**
+1. **Heading window: runway heading**
+1. **Height window: first height**
+1. **LNAV and VNAV: press** || They wait, in white.
+1. **A/T ARM: on**
+## Climb
+1. **{{apon}}: autopilot on** || Trim first and let go of the yoke.
+1. **Read the top line: LNAV and VNAV SPD**
+1. **New height: turn the height knob, then push it** || In VNAV it will not climb above this window.
+## No VNAV? Do it by hand
+1. **Height window: target**
+[b737] 1. **LVL CHG, then set the speed**
+[b747] 1. **FLCH, then set the speed**
+[b787] 1. **FLCH, then set the speed**
+## Descend
+1. **About 10 miles before T/D: set a lower height** || T/D on the map is the point to start down. With no lower height the aircraft stays up.
+1. **VNAV starts down by itself**
+1. **Too fast: speed brake** || Push it back down when finished.
+1. **Push the speed knob to choose the speed yourself** || Push again to give it back to VNAV.
+## Autopilot off
+Hold the yoke, press the disconnect button. Press it again to silence the warning.
+> V/S does not protect your speed. Watch it in a climb.
+
+# Flying an ILS {g-ils}
+## Prepare, before the descent
+1. **DEP ARR: runway, approach, arrival. EXEC**
+1. **INIT REF: APPROACH** || The page shows the landing speed (VREF) for each flap setting.
+1. **Press the key beside {{landflap}}, then the key beside the flap / speed line**
+1. **Minimums: set the height from the chart**
+1. **Autobrake: {{autobrake}}**
+## Fly
+1. **Push the speed knob and slow down in steps** || Flaps in steps too. See [Basics](#basics).
+1. **Join the final course with LNAV or HDG** || Turn less than about 30 degrees to meet it. Be below the slope.
+1. **Cleared for the approach: APP**
+1. **LOC turns green, then G/S turns green**
+1. **Now set the height window to the missed approach height** || Ready for a [go-around](#goaround).
+1. **Gear down, landing flaps, speed VREF + 5**
+1. **Speed brake: ARMED**
+## The last part
+- **By hand:** autopilot and autothrottle off when you see the runway. Throttles idle near the ground, raise the nose a little.
+[b747] - **Automatic landing:** below 1,500 ft the screen must say **LAND 3** or LAND 2. FLARE and ROLLOUT wait in white. Turn the autothrottle off at the flare and close the throttles.
+[b787] - **Automatic landing:** below 1,500 ft the screen must say **LAND 3** or LAND 2. FLARE and ROLLOUT wait in white. Turn the autothrottle off at the flare and close the throttles.
+[b737] - **Automatic landing:** needs both autopilots on. I could not confirm how well it works in this 737, so land by hand.
+Not stable by 500 ft? [Go around](#goaround).

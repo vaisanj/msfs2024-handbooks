@@ -1,0 +1,174 @@
+title: Robin CAP 10
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-cap10
+short: Robin CAP 10
+tags: flaps, pump, mix, thrmix, tail, stick
+var.glide: 76 kt
+
+# Basics {basics}
+@speeds
+Lift off | 59 kt
+First climb, flaps 15 | 76 kt
+Normal and best climb, flaps up | 86 kt
+Approach, flaps 15 | 81 kt
+**Final, full flaps (40)** | **65 kt**
+Go-around, full flaps | 73 kt
+Best glide, engine failed | 76 kt
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **86 kt**
+Landing gear | fixed, no limit
+Full control movement, normal | 108 kt
+Full control movement, aerobatic | 127 kt
+Smooth air only above | 162 kt
+Never exceed | 184 kt
+Stall, flaps 0 / 15 / 40 | 54 / 49 / 46 kt
+Crosswind shown in testing | 20 kt
+@end
+Real-aircraft figures. "Aerobatic" means 1,720 lb or less.
+
+# Power and fuel {power}
+A wooden two-seat aerobatic trainer with a tailwheel. Simple controls: throttle and mixture, no propeller lever.
+@speeds
+Maximum engine speed | 2,700 RPM
+Full throttle, standing still | about 2,250 RPM
+Climb | about 2,350 RPM
+Oil pressure, normal | 4.2-6.3 bar
+Oil temperature, maximum | 118 C
+Usable fuel, front tank | 72 litres (19 US gal)
+Usable fuel, rear tank | 78 litres (21 US gal)
+Maximum weight, normal | 1,830 lb
+Maximum weight, aerobatic | 1,720 lb
+@end
+**In a dive the propeller can push the engine past 2,700 RPM.** Pull the throttle back.
+## Fuel tanks
+Front tank for starting, takeoff and aerobatics. Use the rear tank only in normal level flight. At 65% power it uses about 34 litres (9 US gal) an hour.
+
+# Cold start {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Parking brake: set**
+1. **Alternator, magnetos and radios: off**
+1. **Fuel selector: front tank**
+1. **Master switch: on**
+1. **Flaps: up**
+1. **Beacon light: on**
+1. **Throttle: fully forward. Mixture: rich**
+1. **Electric fuel pump: on, wait for fuel flow, then off** || This primes the engine. Skip it when the engine is hot.
+1. **Throttle: open about 1 cm** || Hot engine: 4 to 5 cm.
+1. **Mixture: fully lean**
+1. **Look around: propeller clear**
+1. **Magnetos: 1+2 (both)**
+1. **Starter: until it fires**
+1. **Mixture: rich at once**
+1. **Throttle: 1,000 RPM**
+1. **Oil pressure: above 1.8 bar within 30 seconds** || If not, stop the engine.
+1. **Alternator: on. Radios: on. Altimeter: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+- The mixture must be lean while cranking and go to rich when it fires. If that fails in the simulator, try rich from the start.
+
+# Taxi and checks before takeoff {taxi}
+1. **Keep to 1,000 RPM for the first minute**
+1. **Parking brake: off. Test the brakes**
+1. **Taxi slowly** || See [tailwheel handling](#tail).
+## At the runway, brakes held
+1. **Oil temperature: green**
+1. **Throttle: 1,800 RPM. Mixture: rich**
+1. **Magnetos: 1, 1+2, 2, 1+2** || Each drop 125 RPM or less, no more than 50 between them.
+1. **Throttle: idle check, then 1,000 RPM**
+1. **Fuel selector: front tank**
+1. **Trim: neutral. Flaps: 15**
+1. **Controls: free and correct**
+1. **Canopy: closed and locked**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full** || About 2,250 RPM at first.
+1. **Keep straight: the nose pulls to the left**
+1. **From 27 kt: raise the tail gently**
+1. **59 kt: lift off**
+1. **Climb at 76 kt**
+1. **300 ft: flaps up**
+1. **Climb at 86 kt**
+1. **Level: reduce power, lean the mixture, trim** || Lean until the RPM just starts to fall, then a little richer.
+
+# Descent and landing {landing}
+1. **Mixture: rich. Fuel selector: fuller tank**
+1. **Throttle: 1,700-1,800 RPM, 108 kt**
+1. **Altimeter: set**
+## Approach
+1. **Below 86 kt: flaps 15, then 81 kt**
+1. **Flaps 40, final at 65 kt**
+1. **Near the ground: throttle idle, hold off**
+1. **Touch down on three wheels, stick fully back**
+1. **Stay on the pedals until you stop**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Speed: 73 kt**
+1. **Flaps: 15**
+1. **Climbing: flaps up, then 86 kt**
+@include sport-engfail.txt
+Landing without power: 76 kt, then 65 kt on final. At 300 ft or lower, land ahead. If the propeller has stopped and the starter fails, the real manual uses a dive to about 151 kt. This costs about 1,000 ft.
+
+# Aerobatics {aero}
+1. **Height: plenty** || My advice: 5,000 ft above the ground.
+1. **Weight: 1,720 lb or less, no luggage**
+1. **Fuel: front tank, at least 10 litres. Rear tank empty**
+1. **Flaps: up. Electric fuel pump: off**
+1. **Canopy: locked. Trim: neutral**
+## Lowest speeds to begin, two people on board
+@speeds
+Loop | 124 kt
+Slow roll | 124 kt
+Half roll | 119 kt
+Stall turn | 108 kt
+**Snap roll: 86 kt and never faster** | **86 kt**
+Inverted loop | 146 kt
+@end
+Load limits: **+6 and -4.5 G**. Normal category: +4.4 and -1.8 G.
+## Spin by accident
+1. **Throttle: idle at once**
+1. **Full rudder against the turn. Ailerons: neutral**
+1. **When the turn stops: centre the controls, pull out gently**
+> The elevator position for the spin recovery was not confirmed, so it is not given here.
+
+@include sport-tail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Radios and equipment: off**
+1. **Throttle: 1,100 RPM for one minute**
+1. **Mixture: fully lean** || The engine stops.
+1. **Magnetos: OFF. Alternator: off**
+1. **Beacon light: off. Master switch: off**
+1. **Fuel selector: closed**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engine starts with lean mixture, then rich when it fires
+- [ ] Speed gauge: knots or km/h? 100 km/h is 54 kt
+- [ ] Speed gauge: white ends at 86 kt (160 km/h), red at 184 kt (340 km/h)
+- [ ] Flap positions: 0, 15, 40
+- [ ] Fuel selector: front, rear, closed
+- [ ] Lifts off well at 59 kt
+- [ ] Full throttle on the ground: about 2,250 RPM
+- [ ] Engine keeps running upside down
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, start steps, checks and emergency steps:** CAP 10 B/C flight manual, edition 1 (2010) with revision 1, read through a web reading tool, not page by page.
+- **Fuel use, and a second look at the start steps, weights and crosswind:** checklist of the Lausanne Aero Club for a real CAP 10 C.
+## Where sources differ
+- Nothing important. The CAP 10 B and C share this manual.
+## My own additions
+- Aerobatic height, "try rich from the start", and the general taildragger page.
+## Not confirmed
+- That the simulator uses exactly these speeds, and whether it shows the B or C model.
+- Elevator position in spin recovery.
+- How long the engine may run upside down.

@@ -1,0 +1,159 @@
+title: Airbus Helicopters EC135
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-ec135
+short: EC135
+tags: tailrotor
+var.pedal: left
+var.climb: 65 kt
+var.auto: about 60 kt (a general figure; the real one was not found)
+var.rrpm: 95-104%, engines on
+
+# Basics {basics}
+@speeds
+Take-off: gain speed to | 50 kt by 50 ft
+**Climb** | **65 kt from 100 ft**
+Approach speed | not found
+Autorotation speed | not found
+Autopilot upper modes | above 60 kt
+Rotor for take-off | 100%
+Pedal when you add power | left
+@end
+## Limits
+@speeds
+**Never exceed, sea level** | **155 kt**
+Higher up | less (not found)
+**Rotor, engines on** | **95-104%**
+**Rotor, engines off** | **80-106%**
+Rotor, engines off, heavy | 85% or more
+Torque, 5 minutes | 2 x 75%
+Torque, continuous | 2 x 69%
+Maximum weight | 5,997 lb
+@end
+Heavy means above 4,189 lb. For the T1 version.
+
+# Power, fuel, weight {power}
+@speeds
+Gas temperature, 5 minutes | 895 C
+Gas temperature, continuous | 855 C
+One engine, 2.5 minutes | 119.8% torque
+One engine, continuous | 86% torque
+Maximum weight | 5,997 lb
+With a later approval | 6,250 lb
+Usable fuel, early tank | 177 US gal
+Usable fuel, later tank | 185 US gal
+Maximum height | 20,000 ft
+@end
+## Fuel tanks: important
+Small supply tanks feed the engines. The main tank fills them through the **XFER pumps**. If these pumps are off, the supply tanks run empty and the engines stop. Players report this. Keep the XFER pumps on in flight.
+
+# Cold start 1: prepare {start1}
+No manual for this aircraft was found. These steps come from the EC135 tutorial of another simulator, so names can differ a little. Use the simulator's checklist beside them.
+1. **Collective: fully down**
+1. **Rotor brake: released**
+1. **BAT MSTR: ON**
+1. **Fuel PRIME pumps: both ON**
+1. **Lights: as needed**
+1. **FADEC 1 and 2: ON** || These computers control the engines.
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+1. **ENG 1 MAIN: IDLE**
+1. **Wait: the rotor settles at 72-74%**
+1. **ENG 2 MAIN: IDLE**
+1. **Avionics masters: ON**
+1. **Inverters: ON**
+1. **Pitot heat: ON**
+1. **XFER pumps: both ON**
+1. **PRIME pumps: both OFF**
+1. **ENG 1 and ENG 2 MAIN: FLIGHT**
+1. **Rotor: 97% or more**
+1. **Autopilot and stability system: ON**
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **Engine does not light:** PRIME pumps on? FADEC on?
+- **Engines stop after some minutes:** XFER pumps off, supply tanks empty.
+- **Switch does nothing:** players say many switches do not work in this aircraft.
+- Try **Ctrl+E**, the simulator's automatic start.
+
+# Take-off and climb {takeoff}
+1. **Both engines FLIGHT, rotor 100%**
+1. **Collective up slowly, left pedal** || Small movements: players say the tail is very sensitive.
+1. **Hover at 3 to 5 ft, read the torque**
+1. **Cyclic gently forward**
+1. **50 kt by about 50 ft**
+1. **65 kt by about 100 ft: climb**
+1. **Torque 69% or less after 5 minutes**
+Above 60 kt the autopilot's upper modes can hold height and heading.
+
+# Descent and landing {landing}
+No approach speed was found. 65 kt is my own suggestion: it is the climb speed, so you can always climb away.
+1. **Lower the collective to descend**
+1. **Turn into the wind, slow to about 65 kt**
+1. **Autopilot upper modes: off before 60 kt**
+1. **Below 40 kt: less than 500 ft/min**
+1. **Below 30 kt: less than 300 ft/min**
+1. **Hover at 3 to 5 ft, left pedal ready**
+1. **Lower the collective slowly to the ground**
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up. Left pedal**
+1. **Nose slightly down until 65 kt**
+1. **Climb at 65 kt**
+## One engine fails
+1. **Lower the collective to stay inside the limits** || 119.8% for 2.5 minutes, then 86%.
+1. **Hold about 65 kt**
+1. **Land with a shallow approach**
+## Both engines fail
+1. **Collective: down at once. Right pedal**
+1. **Rotor: 80-106%** || 85% or more when heavy.
+1. Continue with [autorotation](#h-danger).
+
+# Shutdown {shutdown}
+The exact order was not found. In general:
+1. **Collective: fully down**
+1. **Autopilot: OFF**
+1. **ENG 1 and ENG 2 MAIN: IDLE, let them cool**
+1. **Pitot heat, avionics: OFF**
+1. **ENG 1 and ENG 2 MAIN: OFF**
+1. **XFER pumps: OFF**
+1. **Rotor slow: rotor brake**
+1. **Lights, BAT MSTR: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Autopilot on and off**
+- **Rotor trim** and **trim release**
+- **Look left, right and reset view**
+## Levers
+- Main lever: collective. You need no throttle lever: the engine switches do the work.
+## Watch out
+- Make the pedals less sensitive if the nose swings a lot.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Switch names on the overhead panel: PRIME, XFER, FADEC, MAIN
+- [ ] The start works with pages 1 and 2
+- [ ] Engines keep running with the XFER pumps on
+- [ ] Left pedal is needed when power rises
+- [ ] A good approach speed
+- [ ] The simulator's own shutdown order
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits:** EASA type certificate data sheet R.009, issue 21, section EC135 T1 (CDS).
+- **Start, take-off and landing figures:** Aerofly FS EC135 tutorial, made for another simulator.
+- **Version and behaviour in this simulator:** player posts on the official forum. They identify it as the T1.
+- **Rotor direction:** aerospaceweb.org lists the German maker MBB with rotors that need left pedal.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article.
+## My own additions
+65 kt for the approach and with one engine, the one-engine steps, the shutdown order, using Ctrl+E, the button list and the hardware advice.
+## Not confirmed
+- Autorotation speed and approach speed.
+- How the never-exceed speed falls with height.
+- That the simulator aircraft is a T1 with this cockpit.

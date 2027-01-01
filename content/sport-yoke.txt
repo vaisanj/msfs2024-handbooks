@@ -1,0 +1,19 @@
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Elevator trim up and down** - most used.
+[flaps] - **Flaps up and down, one step**
+[gear] - **Landing gear up and down**
+[ap] - **Autopilot disconnect**
+- **Brakes**, left and right, if your pedals have none
+- **Look left, right and reset view**
+[tail] - **Tailwheel lock**, if the aircraft has one
+## Levers, if you have them
+[thr] - One lever only: throttle. There is no propeller or mixture lever to assign.
+[thrprop] - Throttle and propeller. There is no mixture lever to assign.
+[thrmix] - Throttle and mixture. There is no propeller lever to assign.
+[thrpropmix] - Throttle (black), propeller (blue) and mixture (red).
+[turbine] - Power, propeller, and the fuel lever (condition or idle control lever).
+## Watch out
+- Rudder matters in this aircraft. If you have no pedals, assign a twist axis or turn on the rudder help in the simulator's assistance options.
+[stick] - The real aircraft has a stick. Small yoke movements are enough; lower the sensitivity if it feels nervous.
+- A hardware switch or lever can override the cockpit. Before a cold start, match your levers and switches to the cockpit.

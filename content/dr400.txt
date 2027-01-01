@@ -1,0 +1,158 @@
+title: Robin DR400-100 Cadet
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dr400
+short: Robin DR400 Cadet
+tags: flaps, pump, mix, thrmix, stick
+var.glide: 73 kt
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps first step | 54 kt
+First climb, flaps first step | 70 kt
+Best climb rate, flaps up | 78 kt
+Approach, flaps first step | 81 kt
+**Final, full flaps** | **60 kt**
+Go-around | 67 kt
+Best glide, engine failed | 73 kt
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **92 kt**
+Landing gear | fixed, no limit
+Full control movement | 116 kt
+Smooth air only above | 140 kt
+Never exceed | 166 kt
+Stall, flaps up / full * | 51 / 45 kt
+Crosswind shown in testing * | 22 kt
+@end
+Limits are for the real DR400/100. Flying speeds and * are for its heavier sister, the DR400/120.
+
+# Power and fuel {power}
+A light wooden trainer with two seats, one fuel tank and a fixed propeller. It has a stick, a throttle and a mixture lever.
+@speeds
+Maximum engine speed, steady | 2,600 RPM
+Full throttle, standing still | 2,220 RPM or more
+Usable fuel, newer aircraft | 109 litres (29 US gal)
+Fuel use at 75% power | 25 litres (6.6 US gal) an hour
+Maximum weight | 1,764 lb
+@end
+## Cruise RPM for 75% power (from the DR400/120)
+@table
+Height | RPM
+Sea level | 2,420
+3,000 ft | 2,520
+5,000 ft | 2,560
+@end
+## Speed gauge
+It may show km/h. Useful numbers: 110 km/h is 60 kt, 145 is 78, 170 is 92 (flaps), 308 is 166 (never exceed).
+## Carburettor heat
+Ice can form in the carburettor on damp days. The real aircraft uses full heat or none. Players report that the lever has **no effect** in the simulator.
+
+# Cold start {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Parking brake: set**
+1. **Radios: off**
+1. **Battery switch: on**
+1. **Canopy: closed** || It slides forward and back.
+1. **Beacon light: on**
+1. **Carburettor heat: off (forward)**
+1. **Mixture: rich (forward)**
+1. **Fuel valve: open**
+1. **Electric fuel pump: on**
+1. **Cold engine: push the throttle forward and back 2 or 3 times** || This primes it. Not for a warm engine.
+1. **Throttle: open 1/4**
+1. **Magnetos: both on (L+R)**
+1. **Look around: propeller clear**
+1. **Starter: press until it runs, 30 seconds at most** || Players say it is the small red button below the fuel valve in the centre.
+1. **Oil pressure: good within 15 to 20 seconds** || If not, stop the engine.
+1. **Throttle: 1,200 RPM. Electric fuel pump: off**
+1. **Alternator: on, its warning light goes out**
+1. **Radios: on. Altimeter: set. Flaps: up**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+## Too much fuel
+Pump off, mixture fully back, throttle fully open. Starter. When it fires: mixture forward, throttle back.
+Let the starter rest for one minute between tries.
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+1. **Below 1,200 RPM until the oil is warm**
+## At the runway, parking brake set
+1. **Canopy: closed and locked**
+1. **Controls: free and correct. Trim: takeoff**
+1. **Throttle: 2,000 RPM. Mixture: rich**
+1. **Magnetos: L, both, R, both** || Each drop 175 RPM or less, no more than 50 between them.
+1. **Carburettor heat: on, about 100 RPM less, off**
+1. **Throttle: idle, 600-650 RPM, then 1,200**
+1. **Flaps: full, then first step**
+1. **Electric fuel pump: on**
+1. **Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full** || 2,220 RPM or more.
+1. **54 kt: lift the nose gently**
+1. **Climb at 70 kt**
+1. **Obstacles cleared: 78 kt, flaps up**
+1. **Electric fuel pump: off**
+1. **Level: set the cruise RPM, lean the mixture, trim**
+
+# Descent and landing {landing}
+1. **Altimeter: set. Mixture: richer as you descend**
+1. **Carburettor heat: on if the air is damp**
+## Approach
+1. **Mixture: rich. Electric fuel pump: on**
+1. **Below 92 kt: flaps first step**
+1. **Speed: 81 kt**
+1. **Carburettor heat: off**
+1. **Below 81 kt: flaps full**
+1. **Final: 60 kt** || Up to 70 kt in wind, but the landing is longer.
+1. **Throttle: idle. Main wheels first, then lower the nose gently**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Carburettor heat: off. Mixture: rich**
+1. **Speed: 67 kt**
+1. **Flaps: first step, then 78 kt**
+1. **Safe height: flaps up**
+@include sport-engfail.txt
+For a restart the throttle is open 1/4. Without an engine and without wind it glides about 9 times its height.
+
+# Shutdown {shutdown}
+1. **After landing: pump off, flaps up**
+1. **Parking brake: set**
+1. **Radios and equipment: off**
+1. **Throttle: 1,000 RPM**
+1. **Mixture: fully back** || The engine stops.
+1. **Magnetos: OFF**
+1. **Alternator: off. Battery switch: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Starter: small red button below the fuel valve
+- [ ] Speed gauge: knots or km/h?
+- [ ] Speed gauge: white ends at 92 kt (170 km/h), red at 166 kt (308 km/h)
+- [ ] Flaps: up, first step, full
+- [ ] A flap speed warning below 92 kt? Players call this a fault
+- [ ] Carburettor heat: any effect?
+- [ ] Lifts off well at 54 kt
+- [ ] Stable final at 60 kt with full flaps
+- [ ] Full throttle on the ground: about 2,220 RPM or more
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, weight, engine speed, fuel:** European type certificate, section for the DR400/100.
+- **Flying speeds, steps, stall, crosswind and fuel use:** official flight manual of the **DR400/120** (2018, in French). It has the same propeller type and speed limits, but four seats and 1,984 lb. A flight manual for the /100 was not found.
+- **Starter button, carburettor heat, flap warning:** player posts on the official forum.
+## Where sources differ
+- The speed limits are the same for the /100 and the /120. The weights are not.
+## My own additions
+- "Safe height: flaps up" after a go-around.
+## Not confirmed
+- Flying speeds for the real DR400/100. It is lighter, so it stalls a little slower than shown.
+- That the simulator uses exactly these speeds.
+- Radios fitted in the simulator.

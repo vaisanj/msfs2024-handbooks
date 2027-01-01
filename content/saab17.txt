@@ -1,0 +1,174 @@
+title: Saab B 17
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-saab17
+short: Saab B 17
+
+# Basics {basics}
+@speeds
+Lift-off | not found
+**Climb** | **210 km/h (113 kt)**
+Cruise, true speed | 217 kt (402 km/h)
+Around the airfield | not found
+**Approach** | **150 km/h (80 kt)**
+Touchdown | not found
+@end
+## Limits
+@speeds
+**Flaps: maximum speed** | **not found**
+**Landing gear: maximum speed** | **not found**
+Top speed, true | 270 mph (235 kt)
+Never exceed | not found
+Takeoff RPM | 2,500
+Cruise RPM, at least | 2,250
+Crosswind, advised | 10 kt
+Highest flight level | 18,000 ft
+Maximum weight | 8,532 lb
+@end
+The gauges can be changed between km/h and knots.
+
+# The aircraft {power}
+A Swedish dive bomber from 1940. The simulator has the B 17A with a 1,065 horsepower engine with 14 cylinders. Two seats, tailwheel, retractable gear.
+## Swedish or English cockpit
+The tablet (EFB) has a settings page. It changes the gauges and labels to Swedish with metric numbers, or to English. The button to show or hide the tablet is on the right side of the front panel.
+## Numbers
+@speeds
+Fuel | 177 US gal
+Range | 606 miles
+Oil temperature | 60-90 C
+RPM after start | above 700
+@end
+## The big wheel doors
+When a real pilot dived to bomb, he put the landing gear **down** in the dive. The large doors worked as air brakes. The manual gives no speed limit for this, so try it with care.
+## Known fault
+Players reported through 2026 that in the 2024 version the engine sound stays at idle whatever you do. Trust the RPM gauge, not your ears.
+
+# Controls {panel}
+- **Mixture lever:** positions OFF (cut off), NORM and RICH. Use NORM for nearly all flying.
+- **Propeller lever:** sets RPM. Fully forward for takeoff.
+- **Reserve fuel pump:** on the lighting panel. On for start, takeoff and landing.
+- **Cowl flaps lever:** right side, under the lamp. Opens the cooling flaps of the engine.
+- **Oil radiator flap:** closed for the start, half open in cruise.
+- **Carburettor heat:** right side. Normally cold.
+- **Emergency gear:** a knob and an air pressure gauge. Green means that there is enough air.
+- **Magneto switch:** M1+M2 means both.
+- **Bomb doors lever:** next to the seat on the right, near the cowl flaps lever. Do not mix them up.
+- **Hide the stick:** click the bracket below it.
+- **Radio and transponder:** modern units on the right. You can also use the simulator's ATC window.
+
+# Cold start {start1}
+## Prepare
+1. **Parking brake: on**
+1. **Gear lever: down. Emergency gear air: green**
+1. **Trim: neutral. Flaps: up**
+1. **Reserve fuel pump: off. Avionics: off**
+1. **Mixture: cut off. Propeller: fully forward**
+1. **Oil radiator flap: closed. Cowl flaps: open**
+1. **Fuel valve: right tank. Fuel gauge switch: right tank**
+1. **Carburettor heat: cold**
+Next: [start the engine](#start2)
+
+# Start the engine {start2}
+1. **Mixture: RICH**
+1. **Throttle: fully forward** || This gives the engine fuel before the start.
+1. **Mixture: OFF**
+1. **Throttle: back to half an inch open**
+1. **Reserve fuel pump: on**
+1. **Magneto: M1+M2**
+1. **Mixture: NORM**
+1. **Starter cover: open. Starter knob: turn**
+1. **Engine runs: reserve fuel pump off**
+## After start
+1. **RPM: above 700**
+1. **Oil: wait for 60 to 90 C**
+1. **Avionics: on. Canopies: closed**
+## It will not start
+- **Throttle left fully forward?** Bring it back before you turn the starter.
+- Mixture lever on your hardware at the back? It may pull the cockpit lever to OFF.
+- Ctrl+E starts it for you.
+
+# Taxi and takeoff {takeoff}
+1. **Parking brake: off. Taxi slowly** || Steer with the rudder pedals. Swing left and right to see.
+## Before takeoff
+1. **Flaps: as needed** || The manual gives no number. Start with a small setting.
+1. **Propeller: forward. Mixture: NORM**
+1. **Landing lights: on. Reserve fuel pump: on**
+## Takeoff
+1. **Throttle: smoothly to full. Check 2,500 RPM**
+1. **Rudder: hold it straight** || Strong pull to one side. Open the throttle slowly.
+1. **Let the tail rise, then lift off gently** || Lift-off speed not found.
+1. **Climbing: gear up**
+1. **Flaps: up**
+1. **Reserve fuel pump: off. Landing lights: off**
+1. **Climb at 210 km/h (113 kt)**
+## Cruise
+1. **Oil radiator flap: half**
+1. **Mixture: NORM. RPM: 2,250 or more**
+1. **Change tank from time to time**
+
+# Landing {landing}
+1. **Fuel: right tank**
+1. **Cowl flaps: on. Carburettor heat: cold**
+1. **Slow down before you move the gear or flaps** || No limits were found. Near the climb speed, 210 km/h (113 kt), is my own careful choice.
+1. **Gear: down. Check the indicator**
+1. **Mixture: NORM. Reserve fuel pump: on**
+1. **Propeller: forward**
+1. **Flaps: down**
+1. **Final: 150 km/h (80 kt)**
+1. **Landing lights: on**
+1. **Throttle: idle. Hold it off and touch gently**
+1. **Yoke back. Stay quick on the rudder**
+Crosswind: the manual advises no more than 10 kt.
+
+# Go-around and engine failure {goaround}
+The manual has no list for these. The steps are my own.
+## Go-around
+1. **Throttle: smoothly to full** || Hold it straight with the rudder.
+1. **Level, then climb gently**
+1. **Gear: up. Flaps: up in small steps**
+1. **Climb at 210 km/h (113 kt)**
+## Engine failure
+1. **Nose down: about 210 km/h (113 kt)** || Glide speed not found.
+1. **Fuel: other tank. Reserve fuel pump: on**
+1. **Mixture: NORM. Magneto: M1+M2**
+1. **No success: land ahead into the wind**
+## Gear will not come down
+Use the emergency gear knob. It uses air pressure.
+
+# Shutdown {shutdown}
+1. **After landing: flaps up, reserve fuel pump off**
+1. **Parking brake: set**
+1. **Mixture: cut off** || The engine stops.
+1. **Magneto: off**
+1. **Reserve fuel pump: off**
+1. **Avionics and lights: off**
+
+# Yoke set-up {yoke}
+- **Throttle, propeller, mixture:** three levers fit well.
+- **Gear and flaps**
+- **Elevator and rudder trim**
+- **Rudder pedals:** important for takeoff.
+- **Brakes, left and right**
+- The manual suggests two assistance options for beginners: **Auto-Rudder** and **Assisted Takeoff**.
+@include ownspeeds.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine starts with the steps above
+- [ ] Does the engine sound change with power?
+- [ ] Lift-off speed: ____
+- [ ] Flap positions: ____
+- [ ] Gear and flap colours on the outside speed gauge: ____
+- [ ] Steady at 150 km/h (80 kt) on final
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, RPM, steps, controls:** the simulator's own Saab B17A manual and quick reference card (iniBuilds, November 2023), from flightsimulator.com.
+- **Sound fault:** players on the official forum, 2024 to August 2026.
+## Where sources differ
+- **Gear lever before the start:** the manual's list says OFF, its card says DOWN. I used DOWN.
+- **Speeds:** 150 km/h is 81 kt; the manual says 80.
+- Mixture "cut off" and "OFF" are the same position, as far as I can tell.
+## My own additions
+Go-around and engine failure steps, the 210 km/h choice for gear and flaps, and how to open the throttle.
+## Not confirmed
+- Lift-off, stall and never exceed speeds, gear and flap limits, and flap angles.

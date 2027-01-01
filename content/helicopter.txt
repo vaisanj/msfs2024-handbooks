@@ -1,0 +1,84 @@
+# Flying a helicopter: the controls {h-controls}
+@table
+Control | What it does | Your hardware
+Cyclic | tilts the rotor: speed and bank | yoke or stick
+Collective | more or less lift: height | the throttle lever
+Pedals | point the nose | rudder pedals or twist
+Twist throttle | engine speed | a second lever, or the mouse
+@end
+## Set up the lever
+- Bind it to **Collective Axis**, not to an aeroplane throttle command. Remove the old throttle binding, or both will fight.
+- Move the lever and watch the collective in the cockpit. If it goes the wrong way, use the reverse option.
+- The twist throttle has its own command: **Set Helicopter Throttle Axis**. Bind it only if you have a spare lever.
+- Save this as a separate helicopter profile.
+## Help from the simulator
+The assistance options can include **Assisted Tail Rotor** and **Assisted Cyclic**. Switch both on for the first flights. Turn them off one at a time.
+## With a yoke
+A yoke moves far and has a strong centre. A helicopter wants tiny movements. Press, wait, then correct. Set a small dead zone.
+Rotor speed: **{{rrpm}}**.
+
+# Pick-up and hover {h-hover}
+Use a large open area. Point into the wind.
+1. **Rotor speed: normal. Collective: fully down**
+1. **Look 20 metres ahead** || Not down at the ground.
+1. **Raise the collective very slowly**
+[tailrotor] 1. **Nose starts to turn: {{pedal}} pedal** || More power needs more {{pedal}} pedal. Less power needs less.
+[tandem] 1. **Nose starts to turn: small pedal** || Two rotors turn in opposite directions, so power does not swing the nose much.
+1. **Stop any drift with tiny cyclic movements**
+1. **Lift to 3 to 5 ft and hold**
+## In the hover
+- Collective: height. Cyclic: place. Pedals: direction.
+- It answers late. Make one small change, then wait.
+- Swinging from side to side? You move too much. Centre the yoke for a moment.
+- Lost it? Ease forward and fly away. This is easier than saving a bad hover.
+## Tipping over
+If one skid or wheel sticks while you lift, the helicopter can roll over. **Lower the collective smoothly.** Sideways cyclic alone may not save it.
+
+# Take-off and climb {h-takeoff}
+1. **Steady hover, gauges normal**
+1. **Cyclic: gently forward** || The nose drops a little.
+1. **Collective: a little up** || Only to stop it sinking.
+1. **Feel the extra lift as speed builds** || The nose wants to rise. Hold it with forward cyclic.
+1. **Climb speed: {{climb}}**
+1. **Set climb power with the collective**
+Low and slow is the dangerous area: if the engine stops there, you have no height and no speed to use. Gain speed first, then height.
+## In flight
+- Speed: cyclic. Height: collective. Ball in the centre: pedals.
+- To descend, lower the collective. Do not push the nose down.
+
+# Approach and landing {h-landing}
+1. **Lower the collective, hold your approach speed**
+1. **Choose a shallow path, into the wind**
+1. **Slow down slowly with a little aft cyclic**
+1. **Below 30 kt: descend slower than 300 ft/min** || This is the most important number here.
+1. **Add collective as the speed disappears** || The extra lift goes away and the helicopter sinks.
+[tailrotor] 1. **Hold the nose with {{pedal}} pedal as power rises**
+1. **Stop in a hover at 3 to 5 ft**
+1. **No drift: lower the collective gently to the ground**
+1. **Collective fully down**
+Too fast, too high or too steep? [Go around](#goaround).
+
+# Dangers {h-danger}
+## Vortex ring: sinking in your own air
+You are slow, you have power on, and you descend straight down at 300 ft/min or more. The helicopter shakes and sinks faster. **Pulling more collective makes it worse.**
+1. **Cyclic forward: get speed**
+1. **Collective: a little down**
+1. **Flying again: climb away**
+[tandem] With two rotors, move out sideways, so both rotors reach clean air together.
+Not every simulator aircraft shows this effect.
+## Engine failure: autorotation
+Air flowing up through the rotor keeps it turning.
+1. **Collective: down at once**
+[tailrotor] 1. **Pedal: stop the turn** || The nose swings when the power stops. You need less {{pedal}} pedal.
+1. **Speed: {{auto}}**
+1. **Keep the rotor in its range with the collective** || Too slow: collective down. Too fast: a little up.
+1. **Turn into the wind, choose a place**
+1. **Near the ground: aft cyclic to slow down**
+1. **Level the skids or wheels**
+1. **Last metre: pull the collective to soften the landing**
+## Low rotor speed
+Collective down, throttle open if you can, a little aft cyclic. Do this first, then look for the reason.
+[twoblade] ## Two-blade rotor: never push over
+[twoblade] Pushing the nose down quickly makes you light in the seat. The rotor then has little control and can hit its own mast.
+[twoblade] 1. **Feel light? Gentle aft cyclic first**
+[twoblade] 1. **Only then correct a roll**

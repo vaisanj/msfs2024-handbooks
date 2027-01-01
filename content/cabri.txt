@@ -1,0 +1,154 @@
+title: Guimbal Cabri G2
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-cabri
+short: Cabri G2
+tags: tailrotor
+var.pedal: right
+var.climb: 50-60 kt
+var.auto: 50 kt
+var.rrpm: 515-540 RPM, engine on
+
+# Basics {basics}
+@speeds
+Start of climb | 50 kt
+Best climb rate | 50 kt
+School climb speed | 60 kt
+Cruise, economical | 90 kt
+**Approach** | **60 kt**
+**Engine failed (autorotation)** | **50 kt**
+Longest glide | 80 kt
+**Pedal when you add power** | **right**
+@end
+## Limits
+@speeds
+**Never exceed, sea level** | **130 kt**
+Never exceed, engine off | 110 kt
+Both fall by | 2 kt per 1,000 ft
+Level flight, maximum | 100 kt
+**Rotor, engine on** | **515-540 RPM**
+**Rotor, engine off** | **450-610 RPM**
+Power 90-100% | 5 minutes
+@end
+Normal rotor speed is 530 RPM, shown as 100%.
+
+# Power, fuel, weight {power}
+@speeds
+Engine, take-off | 160 hp
+Engine, continuous | 145 hp
+Yellow power range, 90-100% | 5 minutes at most
+Maximum weight | 1,543 lb
+Fuel | 45 US gal
+Maximum height | 13,000 ft
+@end
+This is a piston engine, so the carburettor can ice up. Watch the **carb heat** gauge and add heat when needed.
+The governor holds the rotor speed. Leave it on in flight.
+## The rotor turns the other way
+Most American helicopters need left pedal with power. The Cabri needs **right pedal**. If the nose starts to swing left, use right pedal at once and do not wait.
+
+# Cold start 1: before you start {start1}
+I did not find a start procedure I could confirm. Use the **checklist inside the simulator** for the exact order. These points come from players who had trouble.
+1. **Do the walkaround. Remove the blade-tip covers** || Players report that the rotor will not turn if they stay on. The checklist does not mention them.
+1. **Fuel cut-off: open** || It is between the seat backs and easy to miss.
+1. **Collective: fully down**
+1. **Match your hardware throttle to idle**
+Next: [the engine](#start2)
+
+# Cold start 2: engine and rotor {start2}
+1. **Open the simulator's checklist and follow it** || The advanced version also lists fuel injections (priming). Players use 2 or 3.
+1. **Starter: use the mouse in the cockpit** || A button on a stick has behaved differently for some players.
+1. **Engine steady, then engage the clutch** || The rotor must begin to turn.
+1. **Rotor speed rises to the green range**
+1. **Governor: on**
+1. **Warnings: out. Rotor: 515-540 RPM**
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **Engine dies when the clutch engages, or the rotor stays still:** blade-tip covers? Do the walkaround.
+- **Engine turns but does not fire:** fuel cut-off between the seats.
+- **Rotor stops rising below about 580 RPM:** players report this when the clutch has not fully engaged. Wait, then restart the flight.
+- Still stuck? Try **Ctrl+E**, the simulator's automatic start, or load the flight with the engine running.
+
+# Take-off and climb {takeoff}
+1. **Rotor 515-540 RPM, governor on**
+1. **Collective up slowly, right pedal**
+1. **Hover at 3 to 5 ft, check the power**
+1. **Cyclic gently forward**
+1. **50 kt: climb** || Best climb rate. Schools use 60 kt for a better view.
+1. **Power below 90% when you can**
+## Cruise
+1. **Cruise at about 90 kt** || 100 kt at most in level flight.
+1. **Training flights: 70 kt**
+New to helicopters? Read [the controls](#h-controls) first.
+
+# Descent and landing {landing}
+1. **Lower the collective to descend**
+1. **Turn into the wind, slow to 60 kt**
+1. **Slow down steadily to walking pace**
+1. **Below about 25 kt: less than 300 ft/min**
+1. **Hover at 3 to 5 ft** || Be ready with right pedal as power rises.
+1. **Lower the collective slowly to the ground**
+1. **Collective fully down**
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up. Right pedal**
+1. **Nose slightly down until 50 kt**
+1. **Climb at 50-60 kt**
+## Engine failure
+1. **Collective: down. Left pedal**
+1. **Speed: 50 kt** || Enter at about 60. Never slower than 30.
+1. **Rotor: 450-610 RPM** || Above 590, raise the collective a little.
+1. **About 60 ft: start to slow down**
+1. **About 20 ft: a stronger flare**
+1. **About 10 ft: level, then pull the collective**
+## Low rotor speed
+Act before 505 RPM: collective down, throttle open.
+## Sudden turn to the left
+Full right pedal and hold it. Cyclic forward if you have height.
+
+# Shutdown {shutdown}
+The exact order was not found. Use the simulator's checklist. In general:
+1. **Collective: fully down**
+1. **Throttle: idle, let the engine cool**
+1. **Clutch: release**
+1. **Engine: stop**
+1. **Rotor slow: rotor brake**
+1. **Avionics, generator, battery: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Trim release** - a player solved a pulling cyclic with this
+- **Look left, right and reset view**
+- **Governor**
+## Levers
+- Main lever: collective. Second lever: helicopter throttle.
+## Watch out
+- If you use hardware for the throttle, be careful in the start. Use the mouse first.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Write down the start steps in the simulator's checklist, so this book can include them
+- [ ] Write down the shutdown steps too
+- [ ] The rotor turns only after the tip covers are removed
+- [ ] Right pedal is needed when power rises
+- [ ] Green rotor range is about 515 to 540
+- [ ] Red line on the speed gauge at 130
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speed limits, rotor range, weight, power:** EASA type certificate data sheet R.145, issue 8.
+- **Flying speeds, pedals, autorotation, low rotor speed:** University of Dubuque Cabri training procedures, 2018.
+- **Start problems:** player posts on the official simulator forum. These are experiences, not a manual.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article.
+## Where sources differ
+For leaving a vortex ring, the school paper gives Guimbal's way (forward cyclic with power) and the FAA way (forward cyclic with less collective). The chapter here uses the FAA way.
+For autorotation the school gives 30-50 kt. I show 50, the safer end.
+## My own additions
+The general shutdown order, using Ctrl+E, the button list and the hardware advice.
+## Not confirmed
+- The real start and shutdown order.
+- Oil and temperature limits.

@@ -1,0 +1,142 @@
+title: Magni M-24 Orion gyroplane
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-m24
+short: M-24 Orion
+
+# Basics {basics}
+@speeds
+Take-off roll, rotor speeding up | 20-30 mph (17-26 kt)
+Cruise | 55-75 kt
+Usual flying speed | 60-70 mph (52-61 kt)
+Approach speed | not found
+A door opens in flight | 50-60 mph (43-52 kt)
+@end
+## Limits
+@speeds
+**Never exceed, UK rules** | **100 mph (87 kt)**
+Never exceed, simulator manual | 105, unit not given
+**Slowest level flight** | **30 mph (26 kt)**
+Stall | it has none, it sinks
+Steepest bank | 60 degrees
+Strongest wind | 40 kt
+Engine, 5 minutes / continuous | 5,800 / 5,500 RPM
+Maximum weight, simulator | 992 lb
+@end
+The real speed gauge is in mph. Check yours.
+
+# What is a gyroplane? {power}
+It looks like a helicopter but flies more like an aeroplane.
+- The **propeller** at the back pushes you forward.
+- The **rotor** on top has no engine in flight. The air turns it. It is always in autorotation.
+- So it cannot hover and it cannot take off straight up.
+- There is no collective lever. You have a stick, pedals and a throttle.
+## Three rules
+- **Never make yourself light in the seat.** Do not push the nose down fast. The rotor needs load.
+- **Keep speed.** Below 30 mph it cannot hold its height, even with power.
+- **Engine off?** It glides down with the rotor turning. You are still in control.
+@speeds
+Engine | Rotax 915 iS, 141 hp
+Fuel | 21 US gal
+Range | 372 miles
+Climb rate | 980 ft/min
+@end
+
+# Cold start {start1}
+1. **Parking brake: ON**
+1. **Master: ON**
+1. **Start power: ON**
+1. **Line A and line B: ON**
+1. **Fuel pumps: ON**
+1. **Strobe lights: ON**
+1. **Throttle: about 40%** || About 2,100 RPM.
+1. **Start the engine**
+1. **Start power: OFF**
+1. **Engine gauges: check**
+1. **Doors: closed and locked** || Push them from inside. A door opening was part of a real accident.
+1. **Wait: oil at 50 C before take-off**
+Next: [take-off](#takeoff)
+
+# Take-off and climb {takeoff}
+First you must spin up the rotor. The **pre-rotator** uses the engine for this.
+1. **On the runway, into the wind. Parking brake: ON**
+1. **Throttle: 2,100-2,400 RPM**
+1. **Rotor brake: OFF**
+1. **Stick: fully FORWARD**
+1. **Pre-rotator: engage** || Players bind it to the **Cowl Flaps** command.
+1. **Rotor at 130 RPM: stick fully BACK**
+1. **Parking brake: OFF**
+1. **Rotor at 220 RPM: pre-rotator off**
+1. **Throttle: take-off power**
+1. **The nose rises: ease the stick forward** || Balance on the main wheels.
+1. **It lifts off. Stay low and let the speed build** || Players use about 60 kt.
+1. **Then climb**
+> Do not roll fast with a slow rotor. The blades can flap and hit the aircraft.
+
+# Descent and landing {landing}
+No approach speed was found. 60 mph (52 kt) is my own suggestion, from the usual flying speed.
+1. **Turn into the wind**
+1. **Hold about 60 mph with the stick**
+1. **Control the height with the throttle**
+1. **Close to the ground: bring the nose up slowly**
+1. **Throttle: idle. Let it settle, almost no speed**
+1. **Main wheels first, stick back**
+1. **Stopped: stick fully forward**
+1. **Rotor below 100 RPM: rotor brake ON**
+Do not taxi until the rotor is slow.
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Throttle: full, smoothly**
+1. **Hold the nose level until the speed builds**
+1. **Then climb**
+Decide early. When you are very slow, full power alone may not stop the sinking. You must lower the nose, and this costs height.
+## Engine failure
+1. **Nose down gently: hold about 60 mph**
+1. **Choose a field close by, into the wind**
+1. **Near the ground: raise the nose, land slowly**
+Do not stretch the glide by pulling back. You only sink faster.
+## Door open
+50-60 mph, then land calmly.
+
+# Shutdown {shutdown}
+1. **Parking brake: ON**
+1. **Stick: fully forward, locked**
+1. **Rotor brake: ON**
+1. **Throttle: idle, let the engine cool**
+1. **All switches: OFF**
+1. **Master: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Cowl flaps open and close:** the pre-rotator, according to players
+- **Trim up and down**
+- **Parking brake** and **rotor brake**
+- **Look left, right and reset view**
+## Levers
+- One lever: throttle, as in a small aeroplane. Use your aeroplane profile, not the helicopter one.
+## Watch out
+- Closing the throttle quickly rolls the real aircraft to the left. Be ready.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Is the speed gauge in mph or knots? Where is the red line?
+- [ ] Cowl Flaps works the pre-rotator
+- [ ] It lifts off with the rotor at 220 RPM or more
+- [ ] A good approach speed
+- [ ] The switch names: Start power, Line A, Line B
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Start, take-off, shutdown, data:** BlueMesh Magni M24 user manual for Microsoft Flight Simulator, from the official Aircraft Manuals page.
+- **Limits:** UK CAA type data sheet BG05, issue 15.
+- **Usual speed, doors, roll when closing the throttle:** UK accident report on G-CGTI (AAIB bulletin 10/2011).
+- **Flying technique:** FAA Rotorcraft Flying Handbook, FAA-H-8083-21, gyroplane chapters.
+- **Pre-rotator binding and 60 kt tip:** player posts.
+## Where sources differ
+Never exceed: 100 mph in the UK data, 105 without a unit in the simulator manual, which also names a top speed of 121 mph. I use the lower UK figure. Maximum weight: 450 kg in the simulator manual, 535 kg in the UK for this engine.
+Players let the pre-rotator go at about 200 RPM. The manual says 220.
+## My own additions
+60 mph for the approach and glide, the cooling time, the button list.
+## Not confirmed
+- Approach, best climb and best glide speeds.

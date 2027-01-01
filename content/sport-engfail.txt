@@ -1,0 +1,12 @@
+## Engine failure after takeoff
+1. **Lower the nose at once** || Keeping speed is the first job.
+1. **Land ahead, with only small turns**
+## Engine failure higher up
+1. **Glide speed: {{glide}}**
+1. **Choose a landing place**
+1. **Fuel: valve open, tank with fuel selected**
+[pump] 1. **Electric fuel pump: on**
+[mix] 1. **Mixture: rich**
+[choke] 1. **Choke: off**
+1. **Ignition: on. Try the starter**
+1. **No restart: land. Fuel and ignition off before touchdown**

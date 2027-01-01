@@ -1,0 +1,180 @@
+title: Boeing CH-47D Chinook
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-ch47d
+short: CH-47D
+tags: tandem
+var.pedal: no
+var.climb: about 70-80 kt (my suggestion; the real one depends on weight)
+var.auto: 70 kt, or 100 kt to reach farther
+var.rrpm: 97-101%
+
+# Basics {basics}
+@speeds
+Climb speed | not found
+**Engines failed: slowest descent** | **70 kt**
+Engines failed: longest glide | 100 kt
+Running landing, maximum | 60 kt
+Windshield wipers off above | 130 kt
+Pedal when you add power | none, almost
+@end
+## Limits
+@speeds
+**Airspeed, maximum mark** | **170 kt**
+Autopilot system: one off | 100 kt
+Autopilot system: both off | 160 kt
+Sideways or backward | 45 kt
+**Rotor, normal** | **97-101%**
+**Rotor, engines off, maximum** | **108%**
+Rotor, lowest, short time | 91%
+Steepest pitch / bank | 30 / 60 degrees
+Maximum weight | 50,000 lb
+@end
+Heavy or high: the real speed limit is much lower.
+
+# How it is different {power}
+- **Two big rotors, no tail rotor.** More power does not swing the nose. The pedals only turn the helicopter.
+- **Collective is called thrust control.**
+- **AFCS** is the stability system. With it off, the helicopter is hard to fly.
+- **Cyclic trim** tilts the rotors in forward flight so the body stays level. Leave it on AUTO.
+- **ECL** means engine condition lever: STOP, GND (ground), FLT (flight).
+## Limits for the engines
+@speeds
+Torque, both engines | 100%
+Torque, one engine | 123%
+Wind from behind for engine start | 10 kt
+Wind for APU start | 25 kt
+Bank with altitude hold | 45 degrees
+@end
+Torque figures are for the older 712 engine. A newer engine (714A) exists. Which one the simulator has is not known.
+
+# Cold start 1: power {start1}
+The APU is a small engine at the back that gives power for the start.
+1. **Engine condition levers (ECL): STOP**
+1. **All fuel pumps: OFF**
+1. **SWIVEL: LOCK. CYCLIC TRIM: AUTO**
+1. **AFCS: OFF**
+1. **HYD FLT CONTR: BOTH**
+1. **BATT: ON**
+1. **APU: RUN for 3-5 seconds, START for 2 seconds, then RUN**
+1. **APU GEN: ON**
+1. **PWR XFER 1 and 2: ON**
+1. **Parking brake: set**
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+1. **Left MAIN FUEL PUMPS: ON. XFEED: OPEN**
+1. **Thrust control: fully down**
+1. **First engine START switch: turn the engine** || MTR on the 712 engine, hold START on the 714A.
+1. **N1 at 15% (712) or 10% (714A): ECL to GND** || On the 714A the lever is at GND already.
+1. **Watch the gas temperature (PTIT)**
+1. **Idle: N1 60% or more (712), 50% (714A)**
+1. **Engine oil pressure: rises**
+1. **Second engine: same way, within 3 minutes**
+1. **Transmission oil: 7 psi or more**
+Next: [to flight](#start3)
+
+# Cold start 3: to flight {start3}
+1. **Both ECLs: FLT** || Slowly, together.
+1. **Rotor: about 100%**
+1. **GEN 1 and 2: ON**
+1. **APU GEN: OFF. PWR XFER 1 and 2: OFF**
+1. **APU: OFF**
+1. **All fuel pumps: ON. XFEED: CLOSE**
+1. **AFCS: BOTH**
+1. **Flight controls: check**
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **No power for the start:** APU running, APU GEN on, PWR XFER on?
+- **Both engines start together:** players report this in the simulator. Then just check both.
+- **Gas temperature climbs fast:** ECL to STOP, keep turning the engine.
+- **N1 too low after 45 seconds (712):** ECL to STOP.
+- Try **Ctrl+E**, the simulator's automatic start.
+
+# Taxi, take-off and climb {takeoff}
+1. **Parking brake: off. Taxi slowly on the wheels**
+1. **SWIVEL: LOCK. AFCS: BOTH**
+1. **Rotor 97-101%, torque and temperatures normal**
+1. **Thrust control: up slowly**
+1. **Hover at about 10 ft** || The body is long: give the tail space.
+1. **Check the controls and the gauges**
+1. **Cyclic gently forward, a little thrust**
+1. **Gain speed, then climb at about 70-80 kt**
+Every 30 minutes check the fuel.
+
+# Descent and landing {landing}
+1. **AFCS: BOTH. Parking brake: as you need it**
+1. **Lower the thrust control, turn into the wind**
+1. **Slow down early** || It is heavy and takes a long way.
+1. **Below 30 kt: less than 300 ft/min**
+1. **Hover at about 10 ft**
+1. **Lower gently: the rear wheels touch first**
+1. **Thrust control: fully down**
+## Rolling landing
+Touch down at 60 kt ground speed or less. Needs less power than a hover.
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Thrust control: up, stay inside 100% torque**
+1. **Nose slightly down, gain speed**
+1. **Climb at about 70-80 kt**
+## One engine fails
+1. **Lower the thrust control: keep the rotor at 96% or more**
+1. **Keep or gain speed**
+1. **Make a rolling landing**
+## Both engines fail
+1. **Thrust control: down at once**
+1. **70 kt, rotor about 100%** || 100 kt to reach farther.
+1. Continue with [autorotation](#h-danger).
+## AFCS fails
+One side off: below 100 kt. Both off: below 160 kt, tiny movements.
+
+# Shutdown {shutdown}
+1. **Cyclic and pedals: centre. Thrust control: ground position**
+1. **Parking brake: set. AFCS: OFF**
+1. **APU: start. APU GEN: ON**
+1. **GEN 1 and 2: OFF. PWR XFER 1 and 2: ON**
+1. **ECLs: GND for 2 minutes**
+1. **XFEED: CLOSE. Fuel pumps: OFF**
+1. **ECLs: STOP**
+1. **Avionics: OFF**
+1. **Rotors stopped: PWR XFER, APU GEN, APU: OFF**
+1. **Lights, BATT: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Autopilot or stability system on and off**
+- **Rotor trim** and **trim release**
+- **Look left, right and reset view**
+- **Brakes**
+## Levers
+- Main lever: collective (thrust control). Leave the two engine levers to the mouse.
+## Watch out
+- Aeroplane throttle bindings can move the engine condition levers. Remove them.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Switch names on the overhead panel match
+- [ ] Do both engines start at once?
+- [ ] Is there a working AFCS switch? Players could not find one
+- [ ] Torque limits and the engine type shown
+- [ ] Rotor about 100% in flight
+- [ ] Does it hold height without drifting?
+- [ ] A good climb speed
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, start, shutdown, emergencies:** US Army operator's manual for the CH-47D, TM 1-1520-240-10, change 3, 31 January 2003.
+- **Simulator behaviour:** player posts on the official forum.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article.
+## My own additions
+70-80 kt for the climb, the 10 ft hover height, rear wheels first, the one-engine advice to keep speed, using Ctrl+E, the button list and the hardware advice.
+## Not confirmed
+- The engine version, and so the torque limits.
+- Climb speed: the army chart for it was not readable.
+- Gas temperature limits: on a picture I could not read safely.
+- How much of the start is simulated.

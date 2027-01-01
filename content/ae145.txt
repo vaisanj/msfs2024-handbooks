@@ -1,0 +1,166 @@
+title: Aero Ae-45 and Ae-145
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-ae145
+short: Ae-45 / Ae-145
+tags: tail, flaps, gear, ap, mix, thrmix, pump
+
+# Basics {basics}
+@speeds
+Cruise, Ae-45 | 124 kt (230 km/h)
+Cruise, Ae-145 | 135 kt (250 km/h)
+Top speed, Ae-45 | 143 kt (265 km/h)
+Top speed, Ae-145 | 151 kt (280 km/h)
+Lift-off, climb, approach | not found: [measure them](#ownspeeds)
+@end
+## Limits
+@speeds
+**Flaps and landing gear** | **not found: below the white arc**
+Engine, Ae-45 | 2 x 105 hp
+Engine, Ae-145 | 2 x 140 hp
+Climb, Ae-145 | 980 ft per minute
+Highest altitude, Ae-145 | 19,400 ft
+Takeoff run, Ae-145 | 1,500 ft
+@end
+No flight manual was found. The speed gauge may show km/h.
+
+# Ae-45 or Ae-145? {which}
+A small Czechoslovak twin for four people, from 1947. It has a tail wheel, and its main wheels go up.
+@table
+Point | Ae-45 | Ae-145
+Engines | Walter Minor 4-III, 105 hp | Walter M 332, 140 hp, supercharged
+Cruise | 230 km/h | 250 km/h
+Gauges | old European style | more like a western aircraft of the 1960s
+Autopilot | none reported | yes
+Good for | short flights, old feeling | long trips
+@end
+Choose the Ae-145 for your first flights. It has more power.
+## Kilometres per hour to knots
+@table
+km/h | kt
+100 | 54
+120 | 65
+140 | 76
+160 | 86
+180 | 97
+200 | 108
+230 | 124
+250 | 135
+@end
+
+# Know the aircraft {power}
+- **Throttles and mixtures** work as in other aircraft.
+- **Propellers are electric.** You do not move a lever. You choose a position such as takeoff, climb or cruise. The engine speed follows.
+- **Gear and flaps are electric.**
+- **Yokes can be hidden.** In the Ae-145 click the two red lights above the ampere gauge, at the bottom left of the panel.
+> A reviewer had a propeller lever on his desk. It worked against the electric switches and made strange noises. Do not assign a propeller lever for this aircraft.
+
+# Empty tanks: read this first {fuel}
+In MSFS 2024 players found **no fuel in the tanks** when they started at a parking place. The fuel setting before the flight did not help.
+1. **Start on the runway** || There the tanks are full and the engines run.
+1. **Or call the fuel truck by radio** || Only at larger airports.
+Check the fuel gauges before you look for other reasons.
+In 2023 another problem was reported: after taxiing on grass the picture became very slow until the flight was started again. Use hard runways if you see this.
+
+# Start {start1}
+No official checklist was found. This is the normal order for such an aircraft.
+1. **Parking brake: set. Gear switch: DOWN. Flaps: up**
+1. **Fuel gauges: not empty**
+1. **Battery: on**
+1. **Fuel valves: open. Fuel pumps: on, if fitted**
+1. **Propeller switches: takeoff position**
+1. **Mixtures: rich. Throttles: open a little**
+1. **Left magnetos: BOTH. Left starter: press**
+1. **Oil pressure: must rise**
+1. **The same for the right engine**
+1. **Generators: on. Radios: on**
+1. **Warm up at about 1,000 RPM**
+
+@include sport-nostart.txt
+
+# Taxi and checks {taxi}
+1. **Steer with pedals, light brakes and the two throttles**
+## Before takeoff
+1. **Test the magnetos of both engines**
+1. **Propellers: takeoff position. Mixtures: rich**
+1. **Fuel valves: open. Trim: neutral**
+1. **Flaps: up, or the first step for a short runway**
+1. **Controls: free**
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+A reviewer says: it wants to fly, and it lifts off quickly with or without flaps. It does not slide sideways like some other tail wheel aircraft.
+1. **Both throttles: slowly to full**
+1. **Straight with the pedals**
+1. **Tail up with a light push**
+1. **Let it fly off by itself. Note the speed** || Write it in [the check list](#check).
+1. **Climbing, no runway left: gear up**
+1. **Faster, then flaps up**
+1. **Propellers: climb position**
+1. **Climb so that the speed is at least 1.5 times your stall speed** || My own rule.
+
+# Cruise {cruise}
+1. **Level flight. Throttles back a little**
+1. **Propellers: cruise position**
+1. **Mixtures: lean a little when high**
+1. **Trim. In the Ae-145 autopilot: on**
+1. **Compare the fuel gauges left and right**
+
+# Approach and landing {landing}
+1. **Slow down early: throttles back**
+1. **Gear: down when the speed needle is in the white arc** || Listen and look for the lights.
+1. **Mixtures: rich. Propellers: takeoff position**
+1. **Flaps: in steps in the white arc**
+1. **Final: 1.3 times your stall speed** || See [the speed page](#ownspeeds).
+1. **Keep a little power until you are over the runway**
+1. **Throttles slowly closed. Main wheels first or all three**
+1. **Yoke back. Straight with the pedals**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Full power, propellers in takeoff position**
+1. **Nose to level, then climb**
+1. **Gear up. Flaps up in steps**
+## One engine stops after takeoff
+This aircraft is weak on one engine. The lowest safe speed was not found.
+1. **Nose down a little. Keep the speed**
+1. **Pedal: push on the side of the good engine** || "Dead foot, dead engine".
+1. **Gear up, flaps up**
+1. **It turns or sinks anyway? Less power on the good engine and land ahead**
+## One engine stops in cruise
+1. **Straight with the pedals. Good engine: more power**
+1. **Fuel valves, pumps, mixture, magnetos: check**
+1. **No restart: land at the next airport. Gear and flaps late**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Radios and lights: off**
+1. **Throttles: idle. Mixtures: off**
+1. **Magnetos: off. Fuel valves: closed**
+1. **Generators, battery: off**
+@include ownspeeds.txt
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Fuel at the parking place: yes / no
+- [ ] Speed gauge: km/h or knots?
+- [ ] White arc: from ____ to ____
+- [ ] Lift-off at ____
+- [ ] Stall at ____ , with flaps ____
+- [ ] Propeller switch positions: ____
+- [ ] Start order works
+- [ ] Autopilot of the Ae-145: how? ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Ae-145 climb, altitude, takeoff run, electric systems:** page of the simulator makers on Local Legend 11.
+- **Cruise and top speeds, autopilot, propeller positions, takeoff behaviour:** Stormbirds review, 2023.
+- **Engines, top speeds checked:** two history pages on the Aero 45.
+- **No fuel, grass problem, hiding the yokes:** official forum.
+## Where sources differ
+- The makers' page gives the M 332 engines and the same numbers for both aircraft, with 160 mph cruise (139 kt). The other sources give smaller engines and less speed for the Ae-45. I used those.
+## My own additions
+- Start order, one-engine advice, the rule of 1.5 times stall speed, and the simple steps in all phases.
+@include sport-add.txt
+## Not confirmed
+- All takeoff, climb, approach, stall, flap, gear and one-engine speeds. All switch places.

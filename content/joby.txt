@@ -1,0 +1,154 @@
+title: Joby S4
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-joby
+short: Joby S4
+
+# Basics {basics}
+@speeds
+Hover | below 40 kt
+Changing to fast flight | 40-80 kt
+On the wing | above about 80 kt
+**Efficient cruise example** | **130 kt**
+Climb speed | not found
+**Last part of a landing** | **300 ft/min down**
+@end
+## Limits
+@speeds
+Fastest cruise | 200 mph (174 kt)
+Speed hold can be set | 50-180 kt
+Never exceed | not found
+**Climb or descent in the hover** | **750 ft/min**
+Hover speed, most | 40 kt
+Taxi | 15 kt
+Maximum height | 15,000 ft
+Range | 150 miles
+@end
+It has no brakes, and it cannot use a runway.
+
+# How it flies {power}
+Electric. The motors tilt: up for the hover, forward for fast flight. A computer does the difficult work.
+@table
+Control | Your hardware | In the hover | In fast flight
+Left handle | throttle lever | speed 0-40 kt | faster or slower
+Right handle, back | yoke back | climb | nose up
+Right handle, side | yoke left/right | slide sideways | bank
+Twist | rudder pedals | turn the nose | yaw
+@end
+- **Yoke in the middle:** it holds the height in the hover.
+- **TRC** is on by itself. It holds your place against the wind.
+## Battery
+@speeds
+Full battery | 150 kWh
+Hover | about 450 kW
+Straight climb in the hover | about 600 kW
+Climb on the wing | about 250 kW
+Cruise at 130 kt | about 100 kW
+@end
+So hovering uses more than four times as much as cruising. Keep 3-5 minutes of hover for the landing.
+
+# Cold start {start1}
+Players report that a cold start away from a runway or helipad often breaks it. Load the flight on a runway or helipad.
+1. **Throttle lever: fully back**
+1. **Battery switch: ON**
+1. **Wait for the screens**
+1. **Right-most key under the right screen: press** || This clears the opening picture.
+1. **Aircraft mode is LOAD** || Motors off, safe for passengers.
+1. **Doors: closed. Charger: away** || First key under the right screen: Sim Actions.
+1. **7th key under the right screen: FLY** || Motors and controls now work.
+Next: [take-off](#takeoff)
+## If it does not answer
+- Mode still LOAD?
+- Start again on a runway.
+
+# Take-off and climb {takeoff}
+Only straight up.
+1. **Throttle lever: fully back (0 kt)**
+1. **Yoke back gently: it lifts** || At most 750 ft/min.
+1. **Clear of obstacles: yoke to the middle**
+1. **Throttle lever: fully forward** || This asks for fast flight, past 40 kt.
+1. **The motors tilt forward. TRC goes off**
+1. **Above about 80 kt: fly it like an aeroplane**
+1. **Climb gently, not steeply** || It saves energy.
+## Cruise
+1. **Throttle to the middle: speed hold** || Or use the speed joystick, in steps of 10 kt.
+1. **About 130 kt uses little energy**
+1. **LEVEL button: holds the height**
+
+# Buttons that help {autopilot}
+There is no normal autopilot. There are four helpers.
+@table
+Helper | How | Screen shows
+Speed hold | throttle to the middle | SPEED
+Level hold | LEVEL button | LEVEL
+Slow down to hover | DECELERATION, short press | DCL TO HVR
+Stop over the destination | DECELERATION, long press | DCL TO WP
+@end
+- **DISENGAGE** switches every helper off.
+- Stop over the destination needs a flight plan. Point the nose at the place first.
+- In the hover a short press on DECELERATION switches TRC on or off.
+## Taxi
+Throttle a little forward: up to 15 kt. Steer with the pedals. Throttle fully back: it stops.
+
+# Descent and landing {landing}
+1. **Descend early, still on the wing** || A fast straight descent costs much energy to stop.
+1. **DECELERATION: short press** || Or pull the throttle below the middle.
+1. **Hold the height while it slows**
+1. **Below 40 kt: hover. TRC on** || It holds your place.
+1. **Throttle fully back: it stops**
+1. **Move over the spot with small movements**
+1. **Yoke forward gently: about 300 ft/min**
+1. **Touch down: the motors stop by themselves**
+Players find it easier to keep a little forward speed until close to the ground.
+Not good? [Go around](#goaround)
+
+# Go-around and low battery {goaround}
+## Go around
+1. **Yoke back: climb**
+1. **Throttle lever: fully forward**
+1. **On the wing: turn and try again**
+## Low battery
+1. **Stay on the wing. Do not hover**
+1. **Fly to the nearest flat place**
+1. **Slow down late, land without waiting**
+The screen shows **cruise range**: this already keeps 3 minutes of hover.
+
+# Shutdown {shutdown}
+1. **Throttle lever: fully back**
+1. **7th key under the right screen: LOAD** || Motors locked and safe.
+1. **Lights: OFF**
+1. **Battery switch: OFF**
+To charge: Sim Actions menu. You can choose the charging speed.
+
+# Yoke set-up {yoke}
+## Bind these
+- **Throttle axis:** left handle
+- **Yoke and pedals:** right handle
+@table
+Joby button | Simulator command
+Speed hold | Arm Autothrottle
+Speed up / down | Increase / Decrease Autopilot Reference Airspeed
+DECELERATION | Autopilot Airspeed Hold
+DISENGAGE | Toggle Disengage Autopilot
+LEVEL | Toggle Autopilot Wing Leveler
+@end
+## Watch out
+- A small dead zone stops slow drifting.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Starting on a helipad works
+- [ ] The 7th key changes LOAD to FLY
+- [ ] TRC holds your place in wind
+- [ ] The five commands in the table work
+- [ ] A good climb speed
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Everything about the aircraft:** FlightFX Joby S4 manual V2 for Microsoft Flight Simulator, from the official Aircraft Manuals page.
+- **Start and landing tips:** player posts on the official forum.
+## My own additions
+The low battery order, throttle back before the start and at the end, and keeping the height while slowing down.
+## Not confirmed
+- Climb speed, never-exceed speed and weights. Little is public about the real aircraft.
+- The battery-off step at shutdown.

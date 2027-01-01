@@ -1,0 +1,164 @@
+# G1000: the screens {g-screens}
+**Left screen, PFD:** speed, attitude, altitude, compass.
+[keysframe] **Right screen, MFD:** map, engine gauges, flight plan.
+[appanel] **Centre screen, MFD:** map, engine gauges, flight plan.
+[appanel] **Right screen:** a second PFD for the co-pilot.
+**Softkeys** are the unmarked buttons under each screen. Their names appear on the screen above them.
+[keysframe] ## Knobs, both screens
+[appanel] ## Knobs
+@table
+Knob | Turn it to | Press it to
+NAV | tune navigation radio | switch NAV1 / NAV2
+[keysframe] HDG | move the heading bug | match current heading
+[keysframe] ALT | set target altitude | -
+COM | tune voice radio | switch COM1 / COM2
+[keysframe] CRS/BARO | outer: pressure; inner: course | centre the course on a VOR
+[appanel] BARO | altimeter pressure | standard pressure
+FMS | outer: move; inner: change | cursor on / off
+[appanel] HDG * | move the heading bug | match current heading
+[appanel] ALT SEL * | set target altitude | -
+[appanel] CRS1 * | set your course | centre the course on a VOR
+@end
+[appanel] * On the autopilot panel above the centre screen.
+## Keys
+- **D with an arrow:** fly direct to a place
+- **FPL:** flight plan
+- **PROC:** departures, arrivals, approaches
+- **MENU:** more options
+- **ENT:** accept. **CLR:** cancel, or hold on the MFD to return to the map
+Tasks: [flight plan](#g-fpl) - [direct-to](#g-dto) - [radios](#g-com) - [autopilot](#g-ap) - [ILS](#g-ils)
+
+# G1000: entering letters {g-fms}
+Everything is entered with the FMS knob, which is two knobs in one.
+1. **Press the knob** || The cursor appears. Not needed in every window.
+1. **Turn the large outer knob** || Moves to the next field or letter.
+1. **Turn the small inner knob** || Changes the letter or opens a list.
+1. **Press ENT** || Accepts.
+1. **Press the knob again** || The cursor goes away.
+## Example: EHGG
+Small knob to E, large knob one click right, small knob to H, and so on. Then ENT.
+> Made a mistake? CLR cancels the entry.
+
+# G1000: radios {g-com}
+COM (voice) is at the top right of the screens and NAV at the top left.
+1. **Large COM knob: whole number. Small: decimals** || You are changing the standby frequency, shown in the blue box.
+1. **Press the double-arrow key** || Swaps standby and active.
+1. **Press the COM knob** || Moves the blue box between COM1 and COM2.
+The NAV radio works the same way with its own knob and key, on the left.
+## Nearest airport frequency
+1. **NRST softkey on the left screen**
+1. **FMS knob to the frequency, then ENT** || It goes to standby.
+1. **Press the double-arrow key**
+> Holding the COM double-arrow key for two seconds tunes 121.5, the emergency frequency.
+
+# G1000: transponder and altimeter {g-xpdr}
+## Transponder code
+1. **XPDR softkey, left screen**
+1. **CODE softkey**
+1. **Press the four digits** || Active five seconds after the last digit.
+In the air it should show **ALT**. If not: XPDR, then ALT.
+7000 is the usual visual-flight code in Europe, 1200 in the USA.
+## Altimeter
+[keysframe] 1. **Turn the large CRS/BARO knob** || The value is under the altitude tape.
+[appanel] 1. **Turn the BARO knob** || The value is under the altitude tape.
+1. **Set the standby altimeter to match**
+[appanel] For standard pressure (1013 / 29.92) press the BARO knob.
+[keysframe] For standard pressure (1013 / 29.92) use the **STD BARO** softkey. It is in the PFD softkey menu, named PFD Opt on the newer version.
+
+# G1000: flight plan {g-fpl}
+A plan made on the simulator's planning map may already be loaded. Check it here first.
+[keysframe] 1. **FPL key, right screen**
+[appanel] 1. **FPL key, centre screen**
+1. **Press the FMS knob** || Cursor on.
+1. **Small knob: enter the departure airport, then ENT**
+1. **Repeat for each waypoint, ending with the destination**
+1. **Press the FMS knob** || Cursor off.
+1. **CDI softkey, left screen, until the compass shows GPS**
+## Changes
+- **Add a waypoint:** highlight the one that should follow it, then enter the new name.
+- **Remove one:** highlight it, press CLR, then ENT.
+- **Skip ahead:** highlight a waypoint, press the direct-to key, then ENT twice.
+
+# G1000: direct-to {g-dto}
+The quickest way to navigate anywhere.
+1. **Press the D-with-arrow key**
+1. **Enter the airport or waypoint with the FMS knob**
+1. **ENT** || "Activate?" is highlighted.
+1. **ENT again** || A magenta line appears.
+1. **CDI softkey until the compass shows GPS**
+1. **Fly the line, or press NAV on the autopilot**
+## Nearest airport, in a hurry
+1. **NRST softkey, left screen** || The nearest is already selected.
+1. **Direct-to key, ENT, ENT**
+
+# Autopilot: the idea {g-ap}
+[keysframe] The buttons are on the screen frame. You choose one mode for **direction** and one for **height**. Look at the strip at the top of the left screen: **green is active, white is waiting**.
+[appanel] The buttons are on the panel above the centre screen. You choose one mode for **direction** and one for **height**. Look at the strip at the top of the left screen: **green is active, white is waiting**.
+@table
+Key | What it does
+AP | autopilot on or off
+[appanel] YD | yaw damper; comes on with AP
+FD | guidance bars only; you fly
+HDG | follow the heading bug
+NAV | follow GPS or VOR, as shown on the compass
+APR | fly an approach, including descent
+ALT | hold the present height
+VS | climb or descend at a set rate
+FLC | climb or descend at a set speed
+[keysframe] NOSE UP / DN | adjust VS or FLC
+[appanel] UP / DN wheel | adjust VS or FLC
+@end
+## Limits in this aircraft
+- Use between **{{apmin}} and {{apmax}} kt**.
+- Off for takeoff and landing. Off below 800 ft, or 200 ft on an approach.
+- It does **not** control engine power. You must add or reduce power yourself.
+> AP alone only holds the present pitch and keeps the wings level. Always choose modes too.
+
+# Autopilot: climb, cruise, descend {g-apuse}
+## After takeoff, above 800 ft
+[keysframe] 1. **ALT knob: target height** || Always do this first.
+[appanel] 1. **ALT SEL knob: target height** || Always do this first.
+1. **HDG knob: press to match the present heading**
+1. **Trim, then press AP**
+1. **Press HDG, or NAV to follow the plan**
+[keysframe] 1. **At {{climb}} kt press FLC** || It holds that speed. Keep {{climbpower}}.
+[appanel] 1. **At {{climb}} kt press FLC** || It holds that speed. Keep {{climbpower}}.
+At the target height it changes to ALT by itself. Then set cruise power.
+## Descend
+[keysframe] 1. **ALT knob: new lower height**
+[appanel] 1. **ALT SEL knob: new lower height**
+[keysframe] 1. **Press VS, then NOSE DN to -500** || 100 ft per minute for each press.
+[appanel] 1. **Press VS, then turn the wheel to -500** || 100 ft per minute for each click.
+1. **Reduce power** || Watch the speed.
+## Turn it off
+Autopilot disconnect on the yoke, or the AP key. Hold the yoke first.
+> VS holds the climb rate even if speed is falling. In a climb, prefer FLC and watch the speed.
+[keysframe] > In FLC, check which way NOSE UP and NOSE DN change the speed. Players report it may seem reversed.
+
+# Flying an ILS approach {g-ils}
+The ILS guides you to the runway left-right (localizer) and up-down (glideslope).
+## Well before the airport
+1. **PROC key, "Select approach", ENT**
+1. **Choose the airport, the ILS and a transition** || "Vectors" means you steer to the final course yourself.
+1. **Choose "Load" or "Activate", then ENT** || Load keeps it for later. Activate uses it now.
+1. **Check the ILS frequency is active in NAV1** || Compare with the chart. Swap with the double-arrow key if it is in standby.
+## Joining
+1. **Set the height for the final approach and hold it** || You should meet the glideslope from below.
+1. **Steer with HDG to cross the final course at a shallow angle**
+1. **CDI softkey until the compass shows LOC1** || It may switch by itself.
+1. **Press APR** || LOC and GS appear in white, then turn green when caught.
+1. **Slow to approach speed, with flaps** || See [Basics](#basics).
+1. **GS turns green: reduce power to hold speed**
+1. **By 200 ft: autopilot off, then land**
+> Pressing the CDI softkey after LOC is green makes the autopilot drop to wings level. Press APR again.
+
+# GPS approach and missed approach {g-rnav}
+## RNAV (GPS) approach
+Load it with PROC as for the ILS, but:
+- Leave the compass on **GPS**. No frequency is needed.
+- Activate the approach, then press **APR**.
+- The height guidance is called **GP** instead of GS. Some approaches have none, so you descend yourself.
+## Missed approach
+1. **{{gapower}}, climb** || See [go-around](#goaround).
+1. **Press the go-around button** || It turns the autopilot off and shows a climb on the guidance bars.
+1. **When climbing safely: set height, then AP with HDG or NAV**

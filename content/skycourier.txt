@@ -1,0 +1,183 @@
+title: Cessna 408 SkyCourier
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-skycourier
+short: SkyCourier
+tags: appanel
+var.apmin: 113
+var.apmax: 210
+var.climb: 113 or more
+var.climbpower: climb power, a little below takeoff power
+var.gapower: Takeoff power, propellers forward, flaps 1
+
+# Basics {basics}
+@speeds
+Too late to stop, flaps 1 | 89 kt
+Lift the nose, flaps 1 | 93 kt
+First climb | 100 kt
+Flaps up, then climb | 113 kt or more
+Circling before landing | 150 kt
+**Approach, flaps 2** | **120 kt**
+**Over the runway** | **105 kt**
+@end
+## Limits
+@speeds
+**Flaps, first step: maximum** | **170 kt**
+**Flaps, full: maximum** | **140 kt**
+**Landing gear** | **fixed, no limit**
+Full control movement | 151 kt
+Maximum speed | 210 kt
+Smallest safe speed, one engine | not found
+Propeller, after takeoff | 1,500 RPM
+Maximum takeoff weight | 19,000 lb
+Maximum landing weight | 18,600 lb
+@end
+For full weight. Limits come from learning websites.
+
+# Good to know {power}
+No manual for this aircraft was found. The speeds come from a pilot who says he flies it for work, writing on the official simulator forum.
+@speeds
+Takeoff distance, full weight | 3,800 ft
+Landing distance, 18,600 lb | 3,000 ft
+Cruise, true speed | 190-200 kt
+Fuel in cruise, each engine | 750-800 lb/h
+Descent | about 700 ft per minute
+@end
+- **Propellers:** fully forward for start, takeoff and go-around. 1,500 RPM for the rest of the flight.
+- **It taxis fast.** Pull the power levers back to GROUND FINE, just before reverse, to hold it.
+- **When standing still:** brakes on, power levers at idle, for cooling.
+- **Condition levers:** hard to bind to a lever. Use the mouse.
+
+# Cold start 1: power on {start1}
+1. **Outside: remove engine covers, pitot covers, chocks**
+1. **Parking brake: set**
+1. **BATTERY: OPS** || Left panel.
+1. **Emergency lights: ARMED**
+1. **Navigation lights and beacon: on** || Between the seats.
+1. **Propeller levers: fully forward**
+1. **Power levers: idle**
+1. **Inertial separators: STBY** || In MAIN the engine may not start in the simulator.
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+## Right engine first
+1. **R Auto Ignition: ARM** || Right side of the pilot's panel.
+1. **R Boost: ON**
+1. **R Starter: START**
+1. **NG above 12%: right condition lever to RUN**
+1. **Temperature rises within about 10 seconds**
+1. **NG above 50%: R Starter OFF** || Middle position.
+1. **R Boost: NORM**
+## Left engine
+1. **The same steps with the L switches**
+## After both
+1. **L GEN and R GEN: NORM**
+1. **Propeller autofeather: ARM**
+1. **Left and right bleed air: ON** || Co-pilot's panel.
+1. **Avionics, flight plan, altimeter: set**
+
+# If an engine will not start {nostart}
+- **NG rises to 18% but no fuel flow:** inertial separator in MAIN? Put it in STBY. Boost to ON.
+- **Nothing:** battery at OPS, not at another position?
+- **No ignition:** Auto Ignition at ARM.
+- **Condition lever looks OFF but the engine runs:** a known fault. Move the lever to RUN and leave it there.
+- **Warnings shown twice, or beeping that does not stop:** also known faults.
+- **Does not roll:** chocks outside, parking brake.
+
+# Taxi, takeoff and climb {takeoff}
+1. **Taxi with the power levers in GROUND FINE**
+1. **Flaps: 1. Trim: takeoff position**
+1. **Propeller levers: fully forward**
+1. **Autofeather: ARM. Bleed air: ON. Pitot heat: ON**
+1. **Rudder bias: on**
+1. **Message NO TAKEOFF? One of these is not set**
+## Go
+1. **Power: smoothly to the torque marks**
+1. **Up to 89 kt you can still stop**
+1. **93 kt: lift the nose**
+1. **Climb at 100 kt**
+1. **Safe height, 113 kt: flaps UP**
+1. **Power back about 10%**
+1. **Propellers: 1,500 RPM**
+1. **Power up again to the torque marks**
+## Cruise
+1. **190-200 kt true speed**
+1. **Check fuel: about 1,500 to 1,600 lb per hour for both**
+
+# Descent and landing {landing}
+1. **Descend at about 700 ft per minute, power back**
+1. **Next to the runway: about 150 kt**
+1. **Below 140 kt: flaps 1, then 2** || Flaps 1 is probably allowed up to 170 kt.
+1. **Final: 120 kt**
+1. **Slow down gently near the runway**
+1. **Over the edge of the runway: 105 kt**
+1. **Power slowly to idle. Main wheels first**
+1. **Nose down: GROUND FINE, then reverse if needed**
+1. **Brakes**
+Lighter aircraft: a few knots less is fine, but the exact figures were not found.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Propeller levers: fully forward**
+1. **Power: to the torque marks**
+1. **Nose up, 105 kt or more**
+1. **Flaps: 1**
+1. **Climbing at 113 kt: flaps UP**
+## One engine fails before 89 kt
+1. **Power idle, brakes, reverse, stop**
+## One engine fails after 89 kt
+1. **Keep straight with the rudder**
+1. **93 kt: lift off. Climb at 100 kt**
+1. **Good engine: full power**
+1. **Dead propeller: autofeather turns it edge-on** || Check that it slows and stops.
+1. **Safe height, 113 kt: flaps UP**
+1. **Dead engine: condition lever OFF, boost OFF**
+1. **Land at the nearest runway**
+
+# Shutdown {shutdown}
+Usual order; exact steps were not found.
+1. **Parking brake: set**
+1. **Power levers: idle for a minute**
+1. **Avionics, pitot heat, lights: off**
+1. **Condition levers: OFF**
+1. **Boost: OFF. Generators: OFF**
+1. **Bleed air: OFF**
+1. **Battery: OFF**
+
+# Yoke set-up {yoke}
+- **Elevator trim. Flaps up and down**
+- **Autopilot disconnect**
+- **Levers:** power, propeller. Leave the condition levers for the mouse.
+- **Reverse and GROUND FINE:** the low end of the power lever, or a button
+- **Autopilot wheel for climb and descent:** players say it works the wrong way round
+
+@include g1000.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 and 2 exactly
+- [ ] Flap limits written in the cockpit or on the speed tape: ____
+- [ ] Red mark on the speed tape: ____ kt
+- [ ] The wheels do not move
+- [ ] 93 kt and 105 kt feel right
+- [ ] Weight limits shown on the tablet: ____
+- [ ] Propellers turn slower at 1,500 RPM
+- [ ] Autopilot keys are on a panel, not beside the screen
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, distances, cruise, propeller and taxi technique:** posts by a player who says he flies the real C408, official simulator forum, 2024. Not an official manual.
+- **Maximum speed, flap limits, 151 kt, fixed wheels:** learn-atc.com, "typical published values, for learning only". A secondary source.
+- **Weights:** learn-atc.com and choosemyplane.com, which agree.
+- **Start steps:** a player's list that worked for him, same forum, December 2024.
+- **Separators and condition levers:** fault reports, same forum, 2025.
+- **Screens:** Garmin G1000 NXi guides for the Cessna 208B. The SkyCourier also has the G1000 NXi, but some menus may differ.
+## Where sources differ
+- **Approach:** choosemyplane.com gives 92 kt, without weight or flaps. I kept the pilot's 105 kt for 18,600 lb.
+- **Auto Ignition and Boost at the start:** the player's list uses them. Real pilots say they are not for a normal start.
+- **Separators:** real use is open on the ground; the simulator then does not start.
+## My own additions
+Which flap step has 170 and which 140 kt (the source only gives "140-170"), order of some steps, 113 kt as lowest autopilot speed, go-around and engine failure order built from the takeoff speeds, shutdown, yoke set-up.
+## Not confirmed
+- Official flight manual or FAA data sheet: not found, so the limits are not confirmed.
+- Stall speed with flaps and one-engine minimum speed: not found.

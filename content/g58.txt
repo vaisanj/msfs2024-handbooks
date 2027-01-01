@@ -1,0 +1,225 @@
+title: Beechcraft Baron G58
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-g58
+short: Baron G58
+tags: keysframe, flaps, gear, ap, thrpropmix
+var.apmin: 90
+var.apmax: 210
+var.climb: 105-136
+var.climbpower: full throttle, 2,500 RPM
+var.gapower: Full throttle, 95 kt, flaps up, gear up
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps up | 85 kt
+Climb after takeoff | 100 kt
+Best climb rate | 105 kt
+Normal climb | 136 kt
+**Approach, full flaps** | **95 kt**
+Go-around | 95 kt
+**One engine (blue line)** | **101 kt**
+**One engine: never below** | **84 kt**
+Glide, no engines | 115 kt
+@end
+## Limits
+@speeds
+**Gear down: maximum** | **152 kt**
+**Flaps APPROACH: maximum** | **152 kt**
+**Flaps DOWN: maximum** | **122 kt**
+Rough air | 156 kt
+Smooth air only above | 195 kt
+Never exceed | 223 kt
+Stall, full flaps | 74 kt
+@end
+Indicated airspeed, 5,500 lb. Real-aircraft figures.
+
+# Power and fuel {power}
+Two engines, so two of each lever: throttle, propeller, mixture.
+@speeds
+Takeoff | full throttle, 2,700 RPM
+Cruise climb | full throttle, 2,500 RPM
+Oil pressure limits | 10-100 psi
+Oil temperature for takeoff | 24 C or more
+Oil temperature, maximum | 116 C
+Cylinder temperature, maximum | 238 C
+Usable fuel, standard tanks | 194 US gal
+Fuel for takeoff | 13 gal or more each side
+Maximum ramp weight | 5,524 lb
+Crosswind shown in testing | 22 kt
+@end
+## Cruise at standard temperature, lean mixture, 2,500 RPM
+@table
+Height | Pressure | True speed | Fuel, each engine
+4,000 ft | 25 in | 196 kt | 15.2 gal/h
+6,000 ft | 24 in | 197 kt | 14.7 gal/h
+8,000 ft | 22 in | 195 kt | 13.5 gal/h
+10,000 ft | 21 in | 193 kt | 12.5 gal/h
+@end
+Pressure is manifold pressure, set with the throttles.
+## Mixture (red levers)
+In takeoff and climb, set the fuel flow at the **cyan mark** on the fuel flow gauge. The mark moves down as you climb. Lean in cruise. Enrich on the way down.
+## Fuel
+Each engine uses its own wing tank. Fuel selectors: ON, OFF, CROSSFEED. Crossfeed is only for one failed engine, in level flight.
+
+# Cold start 1: power on {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Parking brake: set**
+1. **Beacon light: on. Other panel switches: off**
+1. **Landing gear handle: down**
+1. **Throttles: closed. Propellers: forward. Mixtures: forward**
+1. **Flaps: up. Cowl flaps: open** || Cowl flaps are doors that cool the engines.
+1. **Fuel selectors: both ON**
+1. **L and R BAT, L and R ALT: on** || Only the left screen comes on, with engine gauges. This is normal.
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+Do one engine completely, then the other.
+## Cold engine
+1. **Throttle: fully open. Propeller: forward. Mixture: forward**
+1. **Fuel boost pump: HI**
+1. **When the fuel flow stops rising: pump OFF**
+1. **Throttle: close, then open about 1/2 inch**
+1. **Look around: propeller clear**
+1. **Magneto/start switch: START, release when it runs** || No longer than 30 seconds in any 4 minutes.
+1. **Throttle: 900-1,000 RPM**
+1. **Oil pressure: out of the red within 30 seconds** || If not, stop the engine.
+1. **Repeat for the other engine**
+## Warm engine
+1. **Mixture: fully back**
+1. **Fuel boost pump: HI for 30 to 60 seconds, then OFF**
+1. **Then do the cold engine steps**
+Next: [after start](#start3) - Problem? [Will not start](#nostart)
+
+# Cold start 3: after start {start3}
+1. **Avionics master: on** || The right screen comes on.
+1. **Right screen: press ENT** || If it waits at the start page.
+1. **Autopilot self-test: wait for the tone**
+1. **Voltage: 27.5 to 29 volts on both sides**
+1. **Altimeters: set**
+1. **Flight plan and radios** || See [flight plan](#g-fpl) and [radios](#g-com).
+Next: [taxi and checks](#taxi)
+
+# If it will not start {nostart}
+## Propeller does not turn
+- L BAT and R BAT on?
+- Battery flat? Turn off avionics and lights, then try again.
+- Is a switch on your hardware holding the start switch at OFF?
+## Flooded (too much fuel)
+1. **Mixture: fully back. Propeller: forward**
+1. **Throttle: open**
+1. **Start switch: START**
+1. **When it fires: throttle to idle, mixture forward**
+## Turns, but does not fire
+- Fuel selector ON and fuel in the tank?
+- Too little fuel pumped in: repeat the pump step.
+## Last resort
+Ctrl+E is normally the simulator's automatic engine start.
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+## At the runway, parking brake set
+1. **Controls: free and correct**
+1. **Throttles: 2,200 RPM**
+1. **Propeller levers: back and forward** || Let RPM fall by 200-300.
+1. **Throttles: 1,700 RPM**
+1. **Magnetos: try each one** || Each drop 150 RPM or less, no more than 50 between them.
+1. **Throttles: 1,500 RPM. Propellers: quickly to feather and back** || Do not let RPM fall by more than 300.
+1. **Trim: green band**
+1. **Flaps: set for takeoff** || The 85 kt lift-off speed is for flaps up.
+1. **Fuel selectors: ON. Boost pumps: OFF** || LOW if it is 32 C or hotter.
+1. **Autopilot and yaw damper: off. Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Throttles: full. Propellers: forward**
+1. **Mixtures: fuel flow at the cyan mark**
+1. **85 kt: lift the nose**
+1. **Climbing: gear up**
+1. **100 kt until clear of obstacles**
+1. **105 kt: best climb rate, 2,700 RPM**
+1. **Later: 2,500 RPM and 136 kt** || Propeller synchroniser on.
+1. **Level: cowl flaps closed, cruise power, lean the mixtures**
+1. **Trim**
+The real [autopilot](#g-ap) minimum is 400 ft after takeoff; the chapter in this book uses a safer 800 ft.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Cowl flaps: closed**
+1. **Reduce power early** || Avoid long flight at idle; it cools the engines too fast.
+1. **Mixtures: richer step by step**
+1. **Speed: 170 kt is the recommended descent speed below 13,000 ft**
+## Approach
+1. **Fuel selectors: ON**
+1. **Below 152 kt: flaps APPROACH, gear down** || Three green lights.
+1. **Mixtures and propellers: forward**
+1. **Below 122 kt: flaps DOWN**
+1. **Final: 95 kt**
+1. **Autopilot and yaw damper: off by 200 ft**
+1. **Gear: check down again**
+1. **Throttles: idle near the runway. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around {goaround}
+1. **Throttles and propellers: fully forward**
+1. **95 kt**
+1. **Flaps: up**
+1. **Gear: up**
+1. **Cowl flaps: open as needed**
+
+# One engine fails {oneengine}
+## On the runway
+Close both throttles and brake.
+## After lift-off
+1. **Keep straight with rudder. Speed first** || Below 84 kt you can lose control. If it turns, reduce power on the good engine and lower the nose.
+1. **Gear and flaps: up**
+1. **Failed engine: throttle closed**
+1. **Failed engine: propeller to feather** || Fully back. The blades turn edge-on and stop dragging.
+1. **Good engine: power as needed**
+1. **101 kt (blue line), bank a little to the good engine**
+1. **Failed engine: mixture back, fuel selector OFF, pump, magnetos and alternator OFF**
+At high weight the aircraft may not climb. Then land ahead.
+## Landing on one engine
+Fly 107 kt until the final line, then 95 kt with full flaps. Use full flaps only when you are sure to land.
+## Both engines
+Feather both, gear and flaps up, 115 kt: about 2 miles for each 1,000 ft.
+## Gear does not come down
+Gear handle down, pull the landing gear MOTOR circuit breaker, then use the hand crank behind the pilot's seat. It may not work in the simulator.
+
+# Shutdown {shutdown}
+1. **Flaps: up. Cowl flaps: open. Parking brake: set**
+1. **Avionics master: off**
+1. **Lights and equipment: off**
+1. **Throttles: 1,000 RPM. Boost pumps: OFF**
+1. **Mixtures: fully back** || The engines stop.
+1. **Magnetos: OFF**
+1. **L and R ALT, L and R BAT: off**
+
+@include sport-yoke.txt
+Without a pair of levers, one throttle, one propeller and one mixture lever can move both engines together.
+
+@include g1000.txt
+
+# Please check in the simulator {check}
+I could not test these. Some players reported faults with cowl flaps and with the speed marks on the G1000.
+- [ ] Engines start when following the cold start pages
+- [ ] Is there a cyan mark on the fuel flow gauge?
+- [ ] Cowl flap levers move and change the temperatures
+- [ ] Flap positions: UP, APPROACH, DOWN
+- [ ] Speed tape: white ends at 122, green at 195, red at 223, blue mark at 101
+- [ ] Lifts off well at 85 kt with flaps up
+- [ ] Stable final at 95 kt with full flaps
+- [ ] Autopilot buttons are on the right screen's frame
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All speeds, limits, start steps, checks, cruise figures, autopilot limits, autopilot key position:** Beechcraft Baron G58 handbook and flight manual, 58-590000-67, revision A11.
+- **G1000 chapters:** shared text from Garmin guides.
+- **Simulator faults:** player posts on the official forum.
+## Where sources differ
+- Real autopilot minimum after takeoff is 400 ft. The shared chapter says 800 ft, which is safer.
+- Older Barons have other speeds. They were not used.
+## My own additions
+- Flaps APPROACH before gear, "land ahead", full flaps late on one engine, light bank wording, light order, button list, hints about hardware.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Takeoff speed with flaps APPROACH: not found.
+- Which tanks the simulator has: 194 or 166 usable gallons.

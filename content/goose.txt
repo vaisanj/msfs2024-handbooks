@@ -1,0 +1,202 @@
+title: Grumman G-21A Goose
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-goose
+short: G-21A
+
+# Basics {basics}
+@speeds
+Lift off | about 75 mph
+Climb after takeoff | 108 mph
+Cruise | 145 mph
+Descent, circling before landing | 80-100 mph
+**Landing: final and touchdown** | **70-80 mph**
+Engine speed in cruise | 1,900 RPM
+Manifold pressure in cruise | 27 inches
+@end
+## Limits
+@speeds
+**Flaps, first step: below** | **100 mph**
+**Full flaps: height** | **200 ft or lower**
+**Landing gear: maximum speed** | **not found**
+Maximum speed, stall speed | not found
+Maximum weight | 8,000 lb
+Fuel | 220 US gal
+Maximum height | 24,000 ft
+@end
+This book uses **miles per hour (mph)**, like the aircraft's manual. 100 mph is 87 kt.
+
+# Know this first {power}
+- **Three surfaces:** it lands on runways, grass and water.
+- **Wheels up on water, wheels down on land.** Say it aloud on every landing.
+- **Top-heavy on the ground.** Taxi slowly or it can tip over.
+- **Small wheel at the tail.** Its lock must be OFF to turn and ON for a runway takeoff or landing.
+- **Two piston engines:** throttle sets the pressure, the propeller lever sets RPM.
+- **Old radio navigation does not work.** Gauges that do not move are only decoration.
+
+# Where things are {panel}
+## Ceiling
+- Throttle, mixture, propeller and carburettor heat levers
+- Flaps lever
+- Magnetos and starter buttons
+- Engine gauges
+## In front
+- Flight instruments and switch panel
+- Tail wheel lock lever
+- Parking brake
+- **EFB Off/On** switch, behind the yoke on its right side: shows the phone
+- **Radio Off/On** switch, left of the yoke: must be On for the radio
+## On the wall behind you
+- Fuel tank selector and fuel valves
+- Wobble pump: a hand pump for fuel pressure
+- **Landing gear lever**
+> Turn your view backwards once before the first flight, so you know where the gear lever is.
+
+# Cold start 1: prepare {start1}
+1. **Parking brake: set**
+1. **Battery: ON**
+1. **Generator: ON**
+1. **Press the Volt button: 10-30 volts**
+1. **Fuel valves: open** || Wall behind you.
+1. **Propeller levers: fully forward**
+1. **Carburettor heat: as needed**
+1. **Mixture levers: fully forward, rich**
+1. **Throttles: closed**
+1. **Flight controls: free**
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+## Right engine first
+1. **Beacon light: on**
+1. **Right magneto: BOTH**
+1. **Wobble pump: until fuel pressure is above 5 PSI**
+1. **Right start button: press**
+1. **Right throttle: open about half an inch**
+1. **Check RPM and pressure**
+## Left engine
+1. **Left magneto: BOTH**
+1. **Fuel pressure still above 5 PSI?**
+1. **Left start button: press**
+1. **Left throttle: open about half an inch**
+> For the left engine the quick card also says "Mixture/Choke: fully out". It does not explain this. Try rich first.
+## It does not start
+- Fuel valves open? Pressure above 5 PSI?
+- Magneto at BOTH? Mixture forward?
+- Battery on, and the volt test good?
+
+# Taxi and takeoff from land {takeoff}
+1. **Navigation lights: on**
+1. **Parking brake: release**
+1. **Tail wheel lock: OFF**
+1. **Taxi slowly** || Steer with the rudder.
+## On the runway
+1. **Line up straight. Tail wheel lock: ON**
+1. **Flaps: fully UP**
+1. **Propellers and mixtures: forward**
+1. **Throttles: smoothly to full**
+1. **Yoke: slightly back. Rudder: slightly left**
+1. **About 40 mph: the tail comes up**
+1. **About 75 mph: pull gently and lift off**
+1. **Climbing: gear UP** || Lever behind you.
+1. **108 mph: reduce to 30 inches, 2,000 RPM**
+## Cruise
+1. **Propellers: 1,900 RPM**
+1. **Throttles: 27 inches**
+1. **Engine gauges: normal**
+
+# Landing on land {landing}
+1. **Propellers: fully forward**
+1. **Slow to 80-100 mph**
+1. **Gear: DOWN. Look and check**
+1. **Tail wheel lock: ON**
+1. **Below 100 mph: first step of flaps**
+1. **200 ft or lower: full flaps**
+1. **70-80 mph down to the runway**
+1. **Throttles: idle as you touch**
+1. **Yoke: slowly back as it slows**
+1. **Brakes: gently** || Hard braking can tip it on its nose.
+1. **Flaps: up. Tail wheel lock: OFF to turn off**
+Not working out? [Go around](#goaround)
+
+# Water {water}
+> **Wheels UP.** Wheels down on water turns the aircraft over.
+## Landing on water
+1. **Gear: UP. Look and check**
+1. **Tail wheel lock: OFF**
+1. **Into the wind, wings level**
+1. **200 ft or lower: full flaps**
+1. **70-80 mph down to the water, yoke slightly back**
+1. **Throttles: idle as you touch**
+1. **Flaps: up soon**
+1. **Yoke: slowly back as it slows**
+## Moving on water
+Steer with the rudder and with different power on each side. There are no brakes.
+## Takeoff from water
+1. **Gear: UP. Flaps: UP**
+1. **Into the wind, long clear water**
+1. **Throttles: smoothly to full, 36.5 inches. Yoke slightly back**
+1. **Sticks to the water? Flaps to 30 degrees** || Flaps up again soon after you fly.
+1. **108 mph: reduce to 30 inches, 2,000 RPM**
+## From water to a beach
+1. **At the shore: gear DOWN**
+1. **Add power slowly and roll out**
+
+# Go-around and engine failure {goaround}
+The manual has no steps for either. This is general practice.
+## Go-around
+1. **Throttles: full. Propellers: forward**
+1. **Stop the descent, hold 80 mph or more**
+1. **Flaps: up in steps**
+1. **Gear: UP when climbing**
+## One engine fails
+1. **Nose down for speed first**
+1. **Rudder against the turn**
+1. **Good engine: full power**
+1. **Gear and flaps: up**
+1. **Cannot hold height? Land ahead** || Water is fine, with the wheels up.
+Speeds for flying on one engine: **not found**.
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Navigation lights: off**
+1. **Fuel valves: OFF**
+1. **Wait for zero fuel pressure** || The engines stop.
+1. **Throttles: closed**
+1. **Both magnetos: OFF**
+1. **Generator: OFF**
+1. **Battery: OFF**
+
+# Yoke set-up {yoke}
+- **Gear up and down** - the lever is behind you, so a button helps a lot
+- **Tail wheel lock**
+- **Flaps up and down**
+- **Elevator trim**
+- **Brakes left and right**
+- **Levers:** throttle, propeller, mixture
+- If you can, use a separate throttle for each engine. It is the best way to steer on water.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 and 2 exactly
+- [ ] What the left engine's "Mixture/Choke: fully out" means
+- [ ] Airspeed gauge is in mph, not knots
+- [ ] Lifts off at about 75 mph: ____
+- [ ] 108 mph is a good climb speed: ____
+- [ ] A little left or right rudder during takeoff?
+- [ ] The gear lever is on the wall behind you
+- [ ] Gear position can be seen on a gauge or only by looking out
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Everything except the items below:** the simulator's own Goose guide and its quick reference card (2024), read in full.
+- **Lift-off, tail-up and climb speeds:** flight notes for the Goose in an older Microsoft Flight Simulator (krepelka.com). A secondary source for another simulator.
+- **36.5 inches, 30 inches and 2,000 RPM, flaps 30 for water:** Pilot magazine, a flight in a real G-21.
+## Where sources differ
+- **Flaps for a water takeoff:** the simulator's guide says up, Pilot magazine uses 30 degrees.
+- **Approach:** 80-100 mph in the guide, 90 mph in the old notes, 90-100 kt (104-115 mph) in the magazine.
+- Tail wheel lock for landing on a runway: one page says ON for the approach, another says "as required". I used ON.
+- Left rudder on takeoff: the card says hold slightly left. Most aircraft with American engines need right rudder. Watch the nose and use what it needs.
+## My own additions
+Steps for go-around and engine failure, the no-start list, flying into the wind on water, water takeoff steps, and the yoke set-up.
+## Not confirmed
+- Maximum speed, flap and gear speed limits, stall speed: not found.
+- Lift-off and climb speeds from a real flight manual: not found.
+- Speeds with one engine failed: not found.

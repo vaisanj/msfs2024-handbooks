@@ -1,0 +1,176 @@
+title: Beechcraft Bonanza V35
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-v35
+short: Bonanza V35
+tags: flaps, gear, ap, pump, mix, thrpropmix
+var.glide: 105 kt
+
+# Basics {basics}
+@speeds
+Lift off | 71 kt
+Steepest climb | 77 kt
+Best climb rate | 96 kt
+Cruise climb | 107 kt
+**Final approach, full flaps** | **70 kt**
+Best glide | 105 kt
+Final without engine | 83 kt
+@end
+## Limits
+@speeds
+**Flaps, first part (15 degrees)** | **154 kt**
+**Full flaps: maximum** | **117 kt**
+**Landing gear: maximum** | **145 kt**
+Full control movement | 134 kt
+Normal flying, smooth air above it | 167 kt
+Never exceed | 196 kt
+Highest crosswind shown | 17 kt
+Stall, flaps up / full | 64 / 52 kt
+@end
+Indicated knots, for the first V35 aircraft.
+
+# Know the aircraft {power}
+The Bonanza with the V-shaped tail. It is fast, and its wheels go up. One engine, 285 horsepower. The two tail surfaces do the work of the elevator and the rudder together. You fly it in the normal way.
+@table
+Use | Manifold pressure | RPM
+Takeoff | full throttle | 2,700
+Cruise climb | 25 inches | 2,500
+Cruise 75%, 4,000 ft | 23.5 inches | 2,500
+@end
+At 75% power you fly about 169 kt true airspeed at 4,000 ft and use 15.2 US gallons per hour.
+- **Throttle first, then propeller** when you reduce power. The other way when you add power.
+- **Cowl flaps:** open on the ground and in the climb, closed in cruise and descent.
+## Gauges
+@speeds
+Cylinder head, maximum | 238 C (460 F)
+Oil temperature, maximum | 116 C (240 F)
+Oil pressure | 30-100 psi
+@end
+## Fuel
+Left and right tank. Together 44 US gallons, or 74 with the large tanks. There is no BOTH position: change the tank in flight. For takeoff choose the fuller tank. The gauge should show more than the yellow part.
+
+# Cockpit {panel}
+- **Centre:** push-pull knobs for throttle, propeller and mixture.
+- **Ignition key:** OFF, R, L, BOTH, START.
+- **Auxiliary fuel pump:** electric. Only for the start and in an emergency.
+- **Gear and flap switches:** look carefully which is which before you touch one.
+- **Fuel selector:** on the floor side of the cockpit.
+- **GPS:** an older version of the GNS 530. One early player wrote that it did not work, another that it did.
+> A player found the elevator very sensitive. Make small movements, and lower the sensitivity in the options.
+
+# Cold start 1: before you begin {start1}
+1. **Parking brake: set**
+1. **Gear switch: DOWN. Flaps: up**
+1. **Avionics and lights: off**
+1. **Fuel selector: the fuller tank**
+1. **Cowl flaps: open**
+1. **Battery: ON. Three green gear lights, or the gear indicator DOWN**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Mixture: full RICH (in)**
+1. **Propeller: high RPM (in)**
+1. **Throttle: fully open** || Only for the next step.
+1. **Auxiliary pump: on. Fuel flow reaches its highest point: off**
+1. **Throttle: back, only about 1/4 inch open**
+1. **Key: START. Engine fires: BOTH**
+1. **Throttle: 1,000 to 1,200 RPM**
+1. **Oil pressure: must rise**
+1. **Alternator: ON. Check that it charges**
+1. **Avionics and lights: on**
+Too much fuel in the engine: mixture out, throttle open, start. When it fires: throttle back, mixture in.
+@include sport-nostart.txt
+
+# Taxi and checks {taxi}
+1. **Brake off. Not above 1,200 RPM until the oil is 24 C**
+## Run-up
+1. **Parking brake: set. 1,700 RPM**
+1. **Propeller: back for 300 to 400 RPM less, then in**
+1. **Magnetos: R, BOTH, L, BOTH** || Not more than 150 RPM drop, not more than 50 between them.
+1. **Auxiliary pump: off**
+1. **Trim: 0** || 3 degrees nose up with only the front seats in use.
+1. **Flaps: test, then up**
+1. **Mixture: rich. Controls: free**
+
+# Takeoff {takeoff}
+1. **Full throttle, 2,700 RPM**
+1. **Steer with the pedals**
+1. **71 kt: lift off gently**
+1. **77 kt over the first obstacles**
+1. **Climbing, no runway left: gear up**
+1. **96 kt: best climb**
+1. **Safe height: 25 inches, 2,500 RPM, 107 kt**
+
+# Cruise {cruise}
+1. **Level flight: cowl flaps closed**
+1. **2,500 RPM and about 23.5 inches**
+1. **Mixture: lean to the highest exhaust temperature, then richer by 25 F**
+1. **Change the tank every 30 minutes**
+1. **Rough air: 134 kt**
+## Going down
+1. **Begin early: this aircraft is slow to slow down**
+1. **Reduce power a little at a time. Cowl flaps stay closed**
+1. **Mixture: richer as you go down**
+In a hurry: power idle, propeller high RPM, slow to 145 kt, gear down.
+
+# Approach and landing {landing}
+1. **Fuel: the fuller tank. Mixture: rich**
+1. **Below 145 kt: gear DOWN. Green lights?**
+1. **Flaps: first part, then full below 117 kt**
+1. **Base: about 90 kt**
+1. **Propeller: high RPM**
+1. **Final: 70 kt at full weight** || Use 75 kt while you learn.
+1. **Over the runway: throttle slowly closed**
+1. **Land on the main wheels. Lower the nose gently**
+> Say it aloud on final: "Gear down, three green."
+## After landing
+1. **Flaps up** || Be careful: not the gear switch!
+1. **Trim 0. Cowl flaps open**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Full throttle, 2,700 RPM**
+1. **70 kt until clear of obstacles**
+1. **Flaps up. Gear up. Cowl flaps open**
+@include sport-engfail.txt
+## Glide far
+Gear up, flaps up, cowl flaps closed, propeller to low RPM, 105 kt. You fly about 1.7 nautical miles for each 1,000 ft.
+Final without engine: 83 kt. Put the gear down only when you are sure to reach the field.
+## Gear does not go down
+1. **Slow down. Gear switch: DOWN**
+1. **Pull the gear circuit breaker**
+1. **Hand crank behind the front seats: about 50 turns to the left** || I do not know if the simulator has it.
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Avionics, lights: off**
+1. **Propeller: high RPM. Throttle: closed**
+1. **Mixture: out (IDLE CUT-OFF)**
+1. **Engine stops: key OFF**
+1. **Battery and alternator: OFF**
+@include sport-yoke.txt
+> One player had flaps stuck at 100%. His hardware had two controls for the flaps. Use only one.
+@include gns530.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: knots or mph?
+- [ ] Top of the white arc: 117 or 123 kt?
+- [ ] Fuel tanks: 44 or 74 gallons?
+- [ ] Engine starts with this order
+- [ ] Flap positions: ____
+- [ ] GPS 530 works
+- [ ] Autopilot type: ____
+- [ ] Stall near 64 and 52 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Nearly everything:** Beechcraft Pilot's Operating Handbook for V35, V35A and V35B, 35-590118-31.
+- **Limits checked:** US type certificate 3A15.
+- **Simulator notes:** official forum.
+## Where sources differ
+- Limits depend on the serial number. This book uses the lower ones, for the first V35. Later aircraft (from D-8872): flaps 123 kt, gear 154 kt.
+## My own additions
+- 75 kt for practice, 90 kt on base, tank change every 30 minutes, steering and landing tips.
+@include sport-add.txt
+## Not confirmed
+- Which serial number the simulator shows, the autopilot, and the exact places of the switches.

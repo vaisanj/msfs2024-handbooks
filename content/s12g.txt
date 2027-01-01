@@ -1,0 +1,238 @@
+title: Stemme S12-G
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-s12g
+short: S12-G
+
+# Basics {basics}
+@speeds
+Lift-off, flaps +5 | 47 kt
+Best climb, flaps +5 | 62 kt
+Best glide, engine stopped | 57 kt
+**Approach** | **59 kt**
+@end
+## Limits
+@speeds
+**Flaps +5 and +10: maximum** | **97 kt**
+**Flaps +16 (landing): maximum** | **76 kt**
+**Landing gear: maximum** | **76 kt**
+Open or close the nose: maximum | 76 kt
+Rough air, full control movement | 97 kt
+Never exceed | 146 kt
+Stall, flaps up / full flaps | 47 / 40 kt
+Engine, 5 minutes / continuous | 5,800 / 5,500 RPM
+Maximum weight | 1,984 lb
+@end
+Real aircraft and simulator manual agree on the main speeds.
+
+# Know the aircraft {power}
+The S12 is a two-seat glider that takes off with its own engine. The engine sits behind the seats. The propeller is in the nose. When you glide, the blades fold and the nose closes over them.
+## What is unusual
+- **Two propeller positions: T/O and CRUISE.** T/O is for takeoff, climb and landing. The change takes 2 to 5 minutes.
+- **The engine is turbocharged.** RPM rises as you climb. Pull the throttle back to stay below the limit.
+- **Flaps go up as well as down:** -10, -5, 0, +5, +10, +16. The minus positions are for fast flight.
+- **No winch, no tow plane.** The real manual forbids both. Take off with the engine. So this book has no launch speeds.
+- **The least sink speed was not found.** The maker's manual has an empty page there.
+## Flaps
+@table
+Use | Flaps
+Takeoff, climb, circuit | +5
+Landing | +16, or +5 to +10 in wind
+Taxi | 0
+@end
+## Fuel
+Two tanks, 16.6 US gallons each. Both must have fuel for takeoff.
+
+# Cockpit {panel}
+Names from the simulator manual. Places are approximate.
+- **Between the seats:** throttle, propeller switch (T/O and cruise), choke, flap and air brake levers, parking brake handle.
+- **Panel, screens:** G3X Touch, one for flying and one for map and engine. Each has its own power switch.
+- **Panel, switches:** main battery, engine battery, alternator, auxiliary fuel pump, fuel selector knob, landing gear handle.
+- **Panel, handles:** cowling flaps lever, propeller brake, propeller position, nose cone lever.
+- **Key:** magnetos and starter.
+- **Fuel valve:** a knob away from the main panel.
+- **LX Navigation and LX Variometer:** the gliding computer.
+The canopy jettison handle and the TCU emergency switch do nothing in the simulator.
+
+# Cold start 1: before you begin {start1}
+1. **Parking brake: set**
+1. **Seats, straps, canopy: closed and locked**
+1. **Controls: free and correct**
+1. **Radios and screens: off**
+1. **Fuel: enough in both tanks**
+1. **Landing gear handle: down**
+1. **Cowling flaps lever: fully open** || They cool the engine.
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Main battery: on** || Two green gear lights.
+1. **Engine battery switch: on**
+1. **Nose cone lever: open and locked** || The engine instruments come on.
+1. **Fuel valve: open**
+1. **Propeller switch: T/O** || Look for the green light.
+1. **Fuel selector: BOTH**
+1. **Cold engine: choke on, throttle at idle** || Warm engine: no choke, throttle open up to 10%.
+1. **Propeller area: clear**
+1. **Key: turn to START and hold at least 3 seconds** || The engine fires only after 3 seconds. This gives the blades time to open.
+1. **It runs: release the key**
+1. **Throttle: about 2,000 RPM**
+1. **Oil pressure: green within 10 seconds** || If not, stop the engine.
+1. **Choke: off after 1 to 2 minutes**
+1. **Alternator, screens, radios: on**
+No start after 10 seconds? Wait 2 minutes, then try again.
+Next: [taxi and checks](#taxi)
+
+# It will not start {nostart}
+- Did you hold the key for 3 seconds or more?
+- Nose cone fully open and locked? The engine system has power only then.
+- Engine battery switch on? Fuel valve open? Fuel selector BOTH?
+- Choke only for a cold engine.
+- Is a lever on your hardware holding the throttle open?
+- Ctrl+E is normally the simulator's automatic start.
+
+# Taxi and checks {taxi}
+1. **Taxi slowly, flaps 0**
+1. **About 2 minutes at 2,000, then 2,500 RPM** || Until the temperatures are green.
+1. **Turn into the wind for the test** || Wind cools the engine.
+1. **4,150 RPM: test both magnetos** || Less than 300 RPM drop, less than 120 difference.
+1. **Throttle: idle**
+## Before the runway
+1. **Canopy: locked**
+1. **Air brakes: in and locked**
+1. **Flaps: +5**
+1. **Trim: neutral, or a little nose up**
+1. **Cowling flaps: open**
+1. **Propeller: T/O, green light**
+1. **Fuel selector: BOTH. Auxiliary pump: on**
+1. **Key: BOTH**
+1. **Parking brake: fully released**
+
+# Takeoff and climb {takeoff}
+1. **Line up. Hold the brakes, add power, check RPM** || Below 5,500 standing still: full power is allowed. 5,500 to 5,600: use 100%. More: pull back to 5,400.
+1. **Brakes off. Keep it straight with the rudder**
+1. **Yoke a little forward, but do not let the tail rise much**
+1. **Lift off at about 47 kt**
+1. **Stay low until 62 kt, then climb at 62 kt**
+1. **Gear: up** || It is electric. The red lights go out when it is finished.
+1. **RPM: below 5,800. After 5 minutes at most: below 5,500**
+1. **Safe height: auxiliary pump off**
+1. **Cowling flaps: one or two steps less, if the engine is cool** || Oil 194 to 230 F is good.
+In real tests the best climb rate was 645 ft per minute. Steepest climb: 51 kt. Highest crosswind shown: 9 kt.
+> Players reported that the engine loses RPM after 10 to 15 minutes in the simulator. Watch the temperatures and the cowling flaps.
+
+# Cruise with the engine {cruise}
+1. **Propeller switch: CRUISE** || The change takes 2 to 5 minutes. There is no light for it.
+1. **Throttle: 4,300 to 5,000 RPM** || Never above 5,500.
+1. **Flaps: 0. Fast: -5 or -10**
+1. **Cowling flaps: third step** || Not fully closed in cruise.
+1. **Fuel selector: left, right or BOTH**
+
+# Stop the engine and glide {glide}
+1. **Propeller switch: T/O. Throttle: idle**
+1. **Slow to about 54 kt**
+1. **Cowling flaps: fully open**
+1. **Wait until oil and engine are below 212 F**
+1. **Key: OFF**
+1. **Propeller brake: pull until the propeller stops**
+1. **Propeller position handle: pull very slowly to the stop** || The blades line up with the nose.
+1. **Fuel valve: close. Wait about 3 minutes**
+1. **Alternator and engine battery switch: off**
+1. **Nose cone: close and lock**
+## Start again in the air
+1. **Below 76 kt, best 54**
+1. **Fuel valve: open. Engine battery switch: on**
+1. **Nose cone: open and locked. Cowling flaps: open**
+1. **Propeller: T/O. Fuel selector: BOTH**
+1. **Choke only if the engine is cold. Throttle: idle**
+1. **Key: START, 3 seconds or more**
+1. **Warm up at about 2,500 RPM before you use full power**
+Do this while you can still glide to a field.
+
+# Approach and landing {landing}
+## With the engine
+1. **Propeller switch: T/O, 5 minutes before** || A go-around in cruise position climbs badly.
+1. **Fuel selector BOTH, auxiliary pump on, cowling flaps open**
+1. **Flaps: +5**
+1. **59 kt**
+1. **Gear: down below 76 kt. It takes about 30 seconds** || Two green lights.
+1. **Parking brake: must be off**
+1. **Final: flaps +16, throttle idle** || Crosswind or rough air: +5 or +10 and 10% faster.
+1. **Air brakes: control your height with them**
+1. **Level off early** || The gear is tall. You sit high above the ground.
+1. **Touch down on all three wheels, slowly**
+1. **Air brakes: fully open. Yoke: fully back**
+1. **Brakes: gently**
+## Gliding
+The same, without the engine steps. With full air brakes you go only 7 ft forward for each foot down.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Air brakes: in and locked**
+1. **62 kt, shallow climb**
+1. **Gear: up. Flaps: +5**
+1. **Propeller: T/O. Cowling flaps: fully open**
+1. **RPM: below 5,800**
+## Engine stops just after takeoff
+1. **Nose down at once: more than 59 kt**
+1. **Air brakes as needed, land ahead**
+## Engine stops higher up
+1. **Below 76 kt. Best glide: 57 kt**
+1. **Fuel valve open, selector BOTH, auxiliary pump on**
+1. **Choke off, throttle idle**
+1. **Key: START for 3 seconds or more**
+1. **No start: land as a glider**
+## Smoke or fire in the engine
+1. **Fuel valve: close. Throttle: fully open** || This empties the fuel pipes.
+1. **Engine stops: key off, engine battery off, main battery off**
+1. **Land as soon as you can**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Cowling flaps: fully open**
+1. **About 2,200 RPM until below 212 F** || Five minutes at most.
+1. **Radios and screens: off**
+1. **Throttle: idle**
+1. **Key: OFF**
+1. **Engine battery switch: off. Main battery: off**
+1. **Fuel valve: close**
+
+# Yoke set-up {yoke}
+- **Throttle lever:** engine power.
+- **Second lever:** air brakes (spoilers). Forward must be closed.
+- **Flaps up and down, one step**
+- **Landing gear, trim, brakes**
+- Propeller brake, position handle and nose cone: use the mouse.
+Use the rudder with each turn. Long wings turn badly without it. The real aircraft has a stick, so small yoke movements are enough.
+## LX gliding computer
+- The **page knob** changes between map, task and settings.
+- **MC minus / plus** sets the climb you expect from the next thermal.
+- The **thermal button** shows green points for lift and red for sink.
+- Load a flight plan in the tablet, then **File Plan with ATC**. Then it appears as a task.
+@include soaring.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] The key must be held for 3 seconds
+- [ ] Nose cone must be open before the start
+- [ ] Propeller change takes minutes, green light for T/O
+- [ ] Gear takes about 30 seconds
+- [ ] Engine loses RPM after 10 to 15 minutes
+- [ ] Propeller brake and position handle fold the blades
+- [ ] Stall speeds near 47 and 40 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Simulator manual of the S12-G, version 3 (Got Friends, on the official site):** main speeds, weight, fuel, flaps, control names.
+- **Real Stemme S12 flight manual (L400-912.810):** limits, start, takeoff, engine stop, landing, emergencies, shutdown.
+- **European data sheet EASA.A.054:** the same speed limits.
+- **LX manual (Got Friends):** gliding computer.
+- **Official forum:** engine losing RPM.
+## Where sources differ
+- Maximum for flaps +16: 75 kt in one place of the real manual, 76 in others.
+- Real approach: 59 kt. AOPA's test flight used the same.
+- The real manual has a brake valve and a brake lever. The simulator has one handle.
+- The simulator checklists may use fewer steps.
+## My own additions
+- The gliding pages, the yoke page and the "will not start" page are mostly general practice.
+## Not confirmed
+- Least sink speed.
+- Exact places of the switches.

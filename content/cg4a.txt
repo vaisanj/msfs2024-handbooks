@@ -1,0 +1,139 @@
+title: Waco CG-4A glider
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-cg4a
+short: CG-4A
+
+# Basics {basics}
+@speeds
+Towed flight | 110-130 mph (96-113 kt)
+After release, glide | see [Gliding](#glide)
+**Before landing** | **75 mph (65 kt)**
+Last part of the glide | 65 mph (56 kt)
+Touchdown | 60 mph (52 kt)
+@end
+## Limits
+@speeds
+**Maximum speed** | **150 mph (130 kt)**
+**Stall** | **49 mph (43 kt)**
+**Flaps** | **none: spoilers instead**
+Wheels | dropped after takeoff
+Height above the tow plane | up to 20 degrees
+Landing run | about 200 yards
+@end
+This glider sinks quickly. You have one try at the landing.
+
+# The glider {power}
+A cargo glider from 1942, made of steel tubes, wood and cloth. Two pilots and 13 soldiers, or a jeep. Nearly 14,000 were built. A C-47 pulled it with a rope of 350 ft.
+## No engine, so
+- Height is your fuel.
+- Nose down gives speed. Nose up takes it away.
+- You cannot go around.
+## Controls
+- **Wheel:** push and pull for the nose, turn to roll.
+- **Rudder pedals:** small movements on tow.
+- **Big vertical lever, one on each side:** spoilers on top of the wings. They are strong.
+- **Above your head:** trim for roll, rudder and nose.
+- **Large lever above you:** pull down to **release the rope**.
+- **Smaller lever just behind it:** pull down to **drop the wheels**.
+- **Short lever between the seats:** opens the nose on the ground.
+> The two levers above you are close together. Know which is which before you move one.
+## Panel, left to right
+Lights, turn gauge, climb gauge, speed, height, compass.
+
+# Before the flight {start1}
+1. **Aircraft: Waco CG-4A** || In the list it is an airplane, not a glider.
+1. **Launch method: tow plane, and choose the C-47** || The manual warns against small tow planes: a Cessna 172 cannot lift it.
+1. **Long runway, little wind**
+1. **Controls: move freely**
+1. **Spoilers: closed**
+1. **Trim: neutral**
+1. **Look up: find the rope release and the wheel lever**
+1. **Plan your landing place now** || The tow plane climbs to about 3,000 ft, comes back towards the field, and lets you go.
+> In January 2025 a player reported that the tow plane turned 90 degrees left and stopped. In January 2026 another reported that it worked after an update.
+
+# Takeoff and tow {takeoff}
+1. **Move the rudder left and right** || This tells the tow pilot that you are ready. He starts after a few seconds.
+1. **Small rudder movements: stay behind him**
+1. **His tail comes up: pull gently and lift off** || You fly before he does.
+1. **Stay a little ABOVE the tow plane** || No more than 20 degrees on the rope.
+1. **Climbing: drop the wheels** || Smaller lever above you. You will land on skids.
+1. **Climb at the same rate as he does**
+1. **He turns: turn with him, same angle**
+## If you start swinging from side to side
+- Move the controls **less**. Large corrections make it worse, and the rope can break.
+- Level the wings first. Then drift back slowly behind him.
+## Too high
+Push down gently. If you pull his tail up, he cannot climb.
+
+# Release {release}
+1. **Do you see your landing place? Is it into the wind?**
+1. **Pull down the large lever above you** || Or your "release" button. The tow pilot may rock his wings to ask you to release.
+1. **Do not pull the nose up** || The speed disappears at once.
+1. **Nose a little down: build speed**
+1. **Turn towards your landing place**
+
+# Gliding {glide}
+Keep well above the stall at **49 mph (43 kt)**.
+- The manual says "around 120 knots" after release. This is very close to the maximum of 130 kt. I think it may mean 120 **mph** (104 kt).
+- My suggestion: 80-100 mph (70-87 kt). Slower sinks less, faster is safer in turns.
+- Speed is easy to lose and hard to get back.
+## If it starts to stall
+1. **Push the wheel forward at once**
+1. **Wait for speed, then level gently**
+Do not do this close to the ground: keep spare speed there.
+## Turns
+- Small angles. A steep turn raises the stall speed.
+- Stay close to the field. Plan as if you will sink faster than you expect.
+
+# Landing {landing}
+1. **Fly past the field with enough height** || Then turn across, then turn in.
+1. **Too high: open the spoilers for one or two seconds, then close them** || Look at the result before you use them again.
+1. **Slow to 75 mph (65 kt)**
+1. **Spoilers closed when the height is right**
+1. **Long, flat glide, slowing to 65 mph (56 kt)**
+1. **Close to the ground: hold it level, let it sink**
+1. **The skids touch at about 60 mph (52 kt)**
+1. **Keep straight with the rudder** || You have little control now.
+It stops very quickly, in about 200 yards.
+## Too low?
+Close the spoilers. Hold 65-75 mph. Do not pull: that only brings the ground closer. Land straight ahead.
+
+# After landing {shutdown}
+1. **Wait until it stops**
+1. **Pull up the short lever between the seats** || The nose opens. A jeep and soldiers appear.
+1. **Lights: off**
+There are no engines to stop.
+
+# Yoke set-up {yoke}
+- **Tow release:** look for "tow plane / winch release" in the control options. Put it on a button you can reach without looking.
+- **Spoilers:** one axis or two buttons, open and close. Your throttle lever can do this.
+- **Elevator trim**
+- **Rudder**
+- **Dropping the wheels:** use the lever in the cockpit.
+- **Use a soft control curve** for the tow. Small movements are important.
+- Players say you set the controls under **airplanes**, not gliders.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] C-47 is in the list of tow planes
+- [ ] The tow plane takes off straight
+- [ ] Wheels drop with the cockpit lever
+- [ ] Speed gauge in mph
+- [ ] Good glide speed with least sinking: ____
+- [ ] Stall speed: ____
+- [ ] Height when the tow plane lets you go: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Almost everything:** the simulator's own CG-4A flight manual (2024), from flightsimulator.com.
+- **Tow plane fault, airplane controls:** players on the official forum.
+- **Maximum speed:** the CG-4A page of another simulator, IL-2, gives the same dive limit (241 km/h).
+## Where sources differ
+- **Release:** the manual says 3,000 ft on a course back to the airfield. A later update may have changed this.
+- **Stall:** 49 mph here. IL-2 gives 65-86 km/h (40-53 mph), depending on weight.
+- **Glide:** the 120 kt question, explained on the [Gliding](#glide) page. IL-2 gives an approach of 98-128 km/h (61-80 mph).
+## My own additions
+The 80-100 mph glide, the name of the release setting, advice against swinging, the circuit, and the control curve.
+## Not confirmed
+- Best glide speed, and the maximum weight.
+- A US Army training manual from 1945 exists at the Museum of Flight, but I did not read it.

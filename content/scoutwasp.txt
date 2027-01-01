@@ -1,0 +1,176 @@
+title: Westland Scout and Wasp
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-scoutwasp
+short: Scout & Wasp
+tags: tailrotor
+var.pedal: left
+var.climb: 60 kt
+var.auto: about 60 kt (a general figure; the real one was not found)
+var.rrpm: the green arc
+
+# Basics {basics}
+@speeds
+**First climb** | **60 kt**
+Cruise, as the manual lists | 70 kt true speed
+**Approach** | **50 kt**
+Descent rate | 500 ft/min
+Start of the landing flare | 50 ft
+Autorotation speed | not found
+Pedal when you add power | left
+@end
+## Limits
+@speeds
+Never exceed | not found
+Top speed, Scout | 131 mph (114 kt)
+Top speed, Wasp | 120 mph (104 kt)
+Landing gear | fixed, no limit
+Rotor | keep in the green arc
+Maximum height | 12,000 ft
+@end
+Scout: skids, army. Wasp: wheels, navy.
+
+# The two helicopters {power}
+@table
+ | Scout | Wasp
+Engine | 685 hp | 710 hp
+Cruise | 122 mph | 110 mph
+Top speed | 131 mph | 120 mph
+Climb, ft/min | 1,670 | 1,440
+Landing gear | skids | wheels
+@end
+The cockpits work the same way. The main rotor has 4 blades.
+## The governor
+It starts to work when the throttle is fully open. Then it holds the rotor speed by itself. You cannot switch it off. **Do not move the throttle in flight:** the rotor can go too fast.
+## The torque gauge
+It can show black, clear and "zero power" marks while the governor settles. This is normal after the start.
+
+# Cold start 1: prepare {start1}
+1. **Do the walkaround** || The tablet's Ground page removes covers, blanks and flags.
+1. **Flight controls: check**
+1. **Throttle: closed**
+1. **Landing light: OFF. Engine anti-ice: OFF**
+1. **Hydraulics: POWER**
+1. **High pressure fuel lever: ON**
+1. **Low pressure fuel switch: OPEN**
+1. **Circuit breakers: all in**
+1. **Bus bars: SPLIT**
+Next: [engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Battery: GROUND**
+1. **Warning panel lights: check, press to test**
+1. **Ignition switch: TEST, then OFF**
+1. **Fuel: check. Collective: fully down**
+1. **Starter: ON**
+1. **Rotor must turn by 25% N1** || N1 is the compressor speed.
+1. **Oil pressure: rises**
+1. **Ignition switch: NORMAL**
+1. **Starter: off by 58% N1**
+1. **Throttle: open** || Smoothly.
+1. **Generator: ON**
+1. **Battery: FLIGHT**
+1. **Hydraulics and anti-ice: check**
+1. **Throttle: fully open** || The governor takes over.
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **Engine does not light:** high pressure lever ON? Low pressure switch OPEN?
+- **Rotor still at 25% N1:** stop the start. Is the rotor brake off? (Wasp and Scout have one.)
+- **No power:** battery at GROUND for the start, at FLIGHT afterwards.
+- **Cannot take off:** throttle not fully open, so the governor is not working.
+- Try **Ctrl+E**, the simulator's automatic start.
+
+# Take-off and climb {takeoff}
+1. **Throttle fully open, rotor in the green**
+1. **Warning panel: no lights**
+1. **Wasp: wheel chocks removed** || On the tablet.
+1. **Collective up slowly, left pedal**
+1. **Hover at 3 to 5 ft**
+1. **Cyclic gently forward**
+1. **Climb at 60 kt**
+## Cruise
+1. **Temperatures and pressures: green**
+1. **Anti-ice: as needed**
+
+# Autostab {autopilot}
+This system helps to hold the helicopter steady. Its key is **Autopilot Master** (Z on the keyboard).
+1. **Fly steadily: speed, bank and nose not changing**
+1. **Hold the key, settle, then release** || It keeps what you had at the moment of release.
+## What it holds
+- **Below 40 kt:** the nose position.
+- **Above 40 kt:** the speed.
+- **Bank more than 5 degrees:** the bank.
+- **Wings level:** the heading. Change it with the heading knob.
+The **AUTOSTAB RELEASE** button on the back of the stick switches it off.
+> If the speed is still changing when you release the key, the nose can move in a surprising way.
+
+# Descent and landing {landing}
+1. **Autostab: release**
+1. **Lower the collective: 500 ft/min**
+1. **Approach at 50 kt, into the wind**
+1. **From about 50 ft: slow down gently**
+1. **Below 30 kt: less than 300 ft/min**
+1. **Add collective and left pedal**
+1. **Hover at 3 to 5 ft, then lower gently**
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up. Left pedal**
+1. **Nose slightly down until 60 kt**
+1. **Climb at 60 kt**
+## Engine failure
+1. **Collective: down at once. Right pedal**
+1. **About 60 kt, rotor in the green**
+1. Continue with [autorotation](#h-danger).
+## Fast turn to the right that left pedal does not stop
+Near the ground: close the throttle, then raise the collective to soften the landing. This is the real crew's drill.
+## Hydraulics failed
+The collective is hard to move. Above 60 kt the nose may pitch up or down. Fly gently and land.
+
+# Shutdown {shutdown}
+1. **Generator: OFF**
+1. **Ignition switch: OFF**
+1. **Collective: fully down**
+1. **Throttle: closed**
+1. **Low pressure fuel switch: SHUT**
+1. **High pressure fuel lever: OFF**
+1. **Battery: GROUND**
+1. **Rotor slow: rotor brake ON**
+1. **Hydraulics, anti-ice, lights: OFF**
+1. **Battery: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Autopilot master** (Autostab)
+- **Look left, right and reset view**
+- **Rotor brake**
+## Levers
+- Main lever: collective. Second lever: **Set Helicopter Throttle Axis**. Fully open in flight.
+## Watch out
+- Put the hardware throttle at closed before a cold start.
+- The tablet hides when you click the bolt left of the ADF panel.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The red line on the speed gauge: please note the number
+- [ ] The green arc on the rotor gauge
+- [ ] The start works with pages 1 and 2
+- [ ] The governor works after the throttle is fully open
+- [ ] Autostab holds heading and speed
+- [ ] Left pedal is needed when power rises
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Procedures, speeds, autostab, governor:** iniBuilds Scout and Wasp manual and Quick Reference Card 1.0.0, from the official Aircraft Manuals page. They were written for the 2020 simulator; the 2024 aircraft may differ a little.
+- **Pedal direction, the fast-turn drill, hydraulics:** UK accident reports on Scout helicopters (AAIB), for example G-BWHU in bulletin 7/2026.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, an R66 handbook and a flyawaysimulation.com article.
+## Where sources differ
+The manual gives two cruise speeds: 122 mph (106 kt) for the Scout in the history part and 70 kt in the data list. An accident report describes a Scout cruising at about 90 kt. Treat 70 as a calm speed, not a limit.
+## My own additions
+The hover height, releasing autostab before the approach, using Ctrl+E, the button list and the hardware advice.
+## Not confirmed
+- Never-exceed speed, rotor range in numbers, autorotation speed, weights and fuel.

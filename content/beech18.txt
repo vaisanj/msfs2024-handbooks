@@ -1,0 +1,215 @@
+title: Beechcraft Model 18
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-beech18
+short: Beech 18
+
+# Basics {basics}
+@speeds
+Lift off | 70-75 kt
+Gear up, safe with one engine | 90 kt
+Climb and circuit | 105 kt
+**Final approach** | **90-95 kt**
+**Over the runway edge** | **85 kt**
+Best glide | 95 kt
+One engine: climb | 95 kt
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **100 kt**
+**Landing gear: maximum** | **110 kt**
+Rough air | 175 kt
+Never exceed | 220 kt
+Takeoff power, 1 minute | 36 inches, 2,300 RPM
+Cylinder heads: max. continuous | 232 C
+Stall, flaps up / down | 80 / 75 kt
+@end
+Real Expeditor, military sister of the D18S. Power off.
+
+# Know the aircraft {power}
+The "Twin Beech" has two round engines of 450 horsepower, two fins at the tail, and a tail wheel. The simulator has the D18S. The best manual that I found is the Canadian one for the Expeditor. It is the military version of the same aircraft.
+## Power
+@table
+Use | Manifold pressure | RPM
+Takeoff, 1 minute | 36 inches | 2,300
+First reduction | 33.5 inches | 2,200
+Climb | 28 inches | 2,000
+Cruise, 6,000 ft | 28 inches or less | 1,700-2,000
+Circuit | about 20 inches | 2,000
+@end
+Less power: throttle first, then propeller. More power: propeller first.
+Cruise uses about 40 to 48 US gallons per hour.
+## Gauges
+@speeds
+Oil pressure, normal | 70-90 psi
+Oil temperature, normal | 60-70 C
+Fuel pressure, normal | 3-5 psi
+Cylinder heads, short time | 260 C at most
+@end
+
+# Cockpit {panel}
+Names from the real manual. Places can be different in the simulator.
+- **Centre:** throttles, propeller and mixture levers, fuel selectors, carburettor heat, oil shutters, tail wheel lock.
+- **Starter:** one selector for LEFT or RIGHT engine, then a button. There is also a booster button for the spark.
+- **Primer and wobble pump:** hand pumps for the start.
+- **Gear and flaps:** electric. Put the flap switch back to the middle after use.
+- **Feather buttons:** to stop the propeller of a dead engine.
+- **Cowl gills:** small doors that cool the engines.
+## Fuel
+Front, rear and nose tanks. Use the **front tanks** for takeoff and landing. A player with a detailed mod found that the rear tanks work only when the engine turns fast, because they have no electric pump.
+
+# Cold start 1: before you begin {start1}
+1. **Parking brake: set. Tail wheel: unlocked**
+1. **Gear switch: DOWN. Flaps: up**
+1. **Controls: free**
+1. **Throttles: a little open. Propellers: forward**
+1. **Mixtures: RICH (forward)**
+1. **Carburettor heat: COLD**
+1. **Oil shutters: closed. Cowl gills: open**
+1. **Fuel selectors: FRONT tanks**
+1. **Battery: on**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+Right engine first.
+1. **Wobble pump: until fuel pressure is 3 to 4 psi** || If the simulator has an electric pump, switch it on.
+1. **Primer: 7 strokes if cold, 3 to 4 if warm**
+1. **Starter selector: RIGHT**
+1. **Propeller area: clear. Starter: press and hold**
+1. **After eight blades: ignition BOTH**
+1. **Booster: hold until the engine runs well**
+1. **Oil pressure: 20 psi within 30 seconds** || If not, stop the engine.
+1. **30 seconds at about 700 RPM, then 1,000**
+1. **The same for the left engine**
+1. **Generators: ON. Inverter and radios: on**
+## Warm up
+@table
+Oil temperature | RPM
+below 20 C | 1,000
+20-30 C | 1,200
+30-40 C | 1,500
+above 40 C | ready for the run-up
+@end
+
+# It will not start {nostart}
+- Set ignition to BOTH before the starter, if the order above does not work.
+- Mixture lever on your hardware at the back? It must be forward.
+- Starter selector on the right engine?
+- Front tanks selected, with fuel?
+- Starter longer than 30 seconds: stop, wait 2 minutes.
+- Too much primer: mixture off, throttle fully open, turn the engine, then begin again.
+- Ctrl+E is normally the simulator's automatic start.
+
+# Taxi and checks {taxi}
+1. **Steer with the throttles and light brakes**
+1. **Straight: you can lock the tail wheel**
+## Run-up
+1. **Parking brake on. 1,500 RPM**
+1. **Propeller levers: back, then forward** || At least 300 RPM drop.
+1. **Mixtures: back a little until RPM falls, then RICH**
+1. **About 30 inches: test the magnetos** || 50 to 75 RPM drop is normal, 100 is the limit.
+## Before the runway
+1. **Fuel: FRONT. Mixtures: RICH. Propellers: forward**
+1. **Flaps: up. Trim: neutral. Cowl gills: part open**
+1. **Lined up: roll a few feet, then LOCK the tail wheel**
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+1. **Throttles: slowly to 30 inches. Is it straight?**
+1. **Then 36 inches, 2,300 RPM**
+1. **Small pushes on the pedals** || The rudder works well from 30 to 40 kt.
+1. **The tail comes up at about 40 kt**
+1. **70 to 75 kt: lift off** || In a crosswind 75 to 80.
+1. **Stay low until 90 kt, then gear: up**
+1. **95 kt: 33.5 inches, 2,200 RPM**
+1. **500 ft: 28 inches, 2,000 RPM. Climb at 105 kt**
+For a short runway use 10 degrees of flaps and lift off at 65 to 70 kt.
+> A magazine pilot teaches lift-off only at 90 kt. Then an engine failure is less dangerous. Use this on a long runway.
+
+# Cruise {cruise}
+1. **28 inches or less, 1,900 to 2,000 RPM**
+1. **Cowl gills: closed if the engines stay cool**
+1. **Mixture: lean slowly until the engine gets rough, then a little richer**
+1. **Fuel: rear tanks, in level flight**
+1. **Ice in the carburettor: heat on**
+Going down: about 140 kt, reduce power slowly. Rough air: 130 kt.
+For the longest distance: 1,700 RPM and 125 kt.
+
+# Approach and landing {landing}
+1. **Fuel: FRONT. Mixtures: RICH**
+1. **About 20 inches, 105 kt**
+1. **Before base: gear down below 110 kt. Green light**
+1. **Base: flaps as needed below 100 kt**
+1. **Final: 90 to 95 kt. Keep some power**
+1. **Over the edge: 85 kt. Propellers: forward**
+1. **Land on the main wheels, tail low**
+1. **Throttles closed. Let the tail come down slowly**
+1. **Yoke back. Steer with small pedal movements and light brakes** || The rudder is weak at low speed.
+Crosswind: 13 kt is the limit straight from the side. Little or no flap, and a few knots more. Full flaps take the air away from the rudders, so do not land on three wheels with full flaps.
+## After landing
+1. **Stop clear of the runway. Flaps up, cowl gills open**
+1. **Tail wheel: unlocked before you turn**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power as needed, up to full. Propellers forward**
+1. **Gear: up. Climb speed soon**
+1. **Flaps: up at a safe height. Trim**
+## One engine stops below 90 kt
+1. **Both throttles: closed. Land straight ahead**
+## Above 90 kt
+1. **Rudder: straight. 95 kt**
+1. **Good engine: full power**
+1. **Gear: up. Flaps: up**
+1. **Dead engine: throttle closed, FEATHER**
+1. **Its mixture: off. Its fuel and ignition: off**
+1. **Its cowl gills: closed. Trim**
+1. **Climb at 95 kt**
+Below about 82 to 90 kt the rudder may not hold it.
+## Landing with one engine
+1. **Gear late, flaps only when you are sure**
+1. **Final 95 kt, over the edge 85** || Without flaps 90.
+
+# Shutdown {shutdown}
+1. **Tail wheel: straight and locked. Parking brake: set**
+1. **1,000 RPM for a short time**
+1. **Radios: off**
+1. **Right mixture: IDLE CUT-OFF** || Open its throttle slowly as it stops.
+1. **The same for the left engine**
+1. **Ignition: off. Fuel: off**
+1. **Generators, battery, all switches: off**
+
+# Yoke set-up {yoke}
+- **Two throttle levers**, if you have them. They steer on the ground.
+- **Propeller and mixture levers**
+- **Rudder pedals with left and right brakes**
+- **Elevator and rudder trim**
+- **Gear, flaps, tail wheel lock**
+- A player could not bind the knob for the climb rate of the autopilot. The mouse wheel works.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: mph or knots?
+- [ ] Is there a wobble pump, a primer and a booster?
+- [ ] Engines start with this order
+- [ ] Which tanks can be selected: ____
+- [ ] Feather buttons work
+- [ ] Flap and gear limits in the simulator
+- [ ] Stall near 80 and 75 kt
+- [ ] Autopilot: how is it switched on? ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Nearly all numbers and steps:** Canadian Forces manual EO 05-45B-1 for the Expeditor, 1968.
+- **Lift-off at 90 kt, minimum control speed 82 kt, fuel use:** AOPA Pilot, June 2017, Barry Schiff. His aircraft was a later E18S.
+- **Flaps and three-wheel landings:** Beech 18 pilots on the AvCanada forum.
+- **Simulator notes:** official forum. No official manual exists for this aircraft.
+## Where sources differ
+- Flap limit: 100 kt in the Canadian manual, 120 mph (104 kt) from a pilot.
+- A player copied a page of the D18S manual: gear limit 109 kt and full flaps 95 kt. So 95 kt is the safest speed for full flaps.
+- Stall: 81 and 73 kt in the E18S.
+- Approach: 85 to 95 kt by pilots.
+- Carburettor and engine types can differ between the Expeditor and the D18S.
+## My own additions
+- The taildragger page, the yoke page, and parts of the "will not start" page. The steps about an electric pump.
+## Not confirmed
+- The simulator's own limits, switch places, tanks and autopilot.

@@ -1,0 +1,124 @@
+title: MX Aircraft MXS-R
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-mxs
+short: MXS-R
+tags: tail, mix, thrpropmix, stick
+var.glide: not found; stay above 75 kt
+
+# Basics {basics}
+@speeds
+Lift off | not found
+Climb | not found
+Cruise | 180 kt
+Fastest level speed | 210 kt
+**Approach** | **not found; try about 80 kt**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps** | **none fitted**
+Landing gear | fixed, no limit
+Never exceed | 230 kt
+Stall | 58 kt
+Maximum weight | 1,840 lb
+Maximum for aerobatics | 1,600 lb
+@end
+Figures for the MXS family. Nothing special to the race version (R) was found.
+
+# The aircraft, power and fuel {power}
+A one-seat aerobatic and racing aircraft made of carbon fibre. You sit leaning back at 45 degrees.
+@speeds
+Engine | Lycoming AEIO-540, 250-380 hp
+Empty weight | 1,260 lb
+Fuel | 58 US gal
+Fuel with larger tanks | 78 US gal
+Range | 750 nautical miles
+Climb | 3,500 ft/min
+Roll | 420 degrees a second
+Design breaking load | +14 / -14 G
+@end
+- Throttle, propeller and mixture levers. No flaps.
+- The 14 G figure is where the structure may break. It is **not** a limit for normal flying. The normal G limit was not found.
+
+# Cold start {start1}
+No start list for this aircraft was found. The order is the usual one for a fuel-injected Lycoming. The checklist in the simulator's tablet (EFB) decides.
+1. **Brakes: hold or set**
+1. **Fuel: a tank with fuel selected**
+1. **Throttle: open a little**
+1. **Propeller: fully forward**
+1. **Mixture: fully back**
+1. **Master switch: on**
+1. **Cold engine only: fuel pump on, mixture forward for a few seconds, then back**
+1. **Look around: propeller clear**
+1. **Ignition on, starter**
+1. **When it fires: mixture smoothly forward**
+1. **Throttle: about 1,000 RPM. Oil pressure: rising**
+1. **Radio: on. Altimeter: set**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Takeoff and climb {takeoff}
+## Before takeoff
+1. **Controls: free and correct. Canopy: locked**
+1. **Ignition: try each side, then both**
+1. **Propeller and mixture: forward. Trim: set**
+## Takeoff
+1. **Throttle: to full over several seconds, with right pedal**
+1. **Hold it a little tail-low and let it lift off by itself**
+1. **Stay low until about 90 kt, then climb** || My own cautious figure.
+Lower the joystick or yoke sensitivity in the simulator if it feels too nervous.
+
+# First aerobatics {aero}
+Fly high, and light: no more than 1,600 lb.
+- The speed for full control movement was not found. Use big movements only at medium speed.
+- **Never above 230 kt.** Level flight alone can reach 210 kt, so going down is quickly too fast. Close the throttle.
+- Begin with slow rolls and loops.
+- Spin: throttle closed, stick centre, full pedal against the turn, then ease out.
+
+# Landing {landing}
+1. **Mixture and propeller: forward**
+1. **Downwind: about 100 kt. Base: about 90 kt**
+1. **Final: about 80 kt, on a curve** || The curve keeps the runway in view.
+1. **Straighten just before the ground. Throttle: idle**
+1. **Stick slowly back: three-point landing**
+1. **Stay on the pedals until you stop**
+> These speeds were used in a flight report on the Extra 330LT, which has nearly the same stall speed. They are a place to begin, not official figures.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to full, with right pedal**
+1. **Gain speed first, then climb**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Clear of the runway, stopped**
+1. **Radio and fuel pump: off**
+1. **Throttle: idle**
+1. **Mixture: fully back** || The engine stops.
+1. **Ignition: off. Master switch: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] Red line at 230 kt?
+- [ ] Lift-off speed you see: ____
+- [ ] Is 80 kt a good final speed?
+- [ ] Fuel tanks and how to choose them
+- [ ] Smoke: which switch?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, weights, fuel, range, roll, design load:** mxaircraft.com, MXS page.
+- **Engine type, climb:** Wikipedia, MX Aircraft MXS.
+- **Circuit speeds 100, 90, 80 kt:** AOPA Pilot, "Speed demon", 2010, for the Extra 330LT (stall 60 kt).
+## Where sources differ
+- No differences found. Wikipedia probably uses the maker's numbers.
+## My own additions
+- The start order, using the Extra's circuit speeds, 75 and 90 kt as cautious speeds, aerobatics advice.
+@include sport-add.txt
+## Not confirmed
+- **Everything special to the MXS-R.** Takeoff, climb, approach and glide speeds, speed for full control movement, G limit, the official start list.

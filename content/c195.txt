@@ -1,0 +1,148 @@
+title: Cessna 195 Businessliner
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c195
+short: Cessna 195
+tags: tail, flaps, pump, mix, thrpropmix
+var.glide: 90 kt
+
+# Basics {basics}
+@speeds
+Lift off | 48-52 kt
+Steepest climb | 65 kt
+Best climb rate | 87-90 kt
+Long climb, cools the engine | 87-104 kt
+Cruise, 65% power | 143 kt
+**Approach** | **not found**
+Best glide, engine failed | 90 kt
+@end
+## Limits
+@speeds
+**Flaps, small angle: maximum** | **113 kt**
+**Flaps, large angle: maximum** | **95 kt**
+Landing gear | fixed, no limit
+Full control movement | 109 kt
+Smooth air only above | 154 kt
+Never exceed | 173 kt
+Stall, flaps up | 54-56 kt
+Stall, full flaps | 53-55 kt
+Maximum weight | 3,350 lb
+@end
+Real aircraft. Your airspeed display may show mph: see [Landing](#landing).
+
+# The aircraft, power and fuel {power}
+A large touring aircraft with a round (radial) engine, made from 1947 to 1954. It has a tail wheel and no wing struts.
+@speeds
+Engine | Jacobs radial, 275-300 hp
+Cruise engine speed | 1,800-2,100 RPM
+Usable fuel, normal tanks | 75 US gal
+Usable fuel, large tanks | 93 US gal
+Ceiling | 18,300 ft
+Takeoff over 50 ft obstacle | 1,800 ft
+Landing over 50 ft obstacle | 1,540 ft
+@end
+- Three controls: throttle, propeller and mixture.
+- **Propeller control in = high RPM** for takeoff and landing. **Out = low RPM** for cruise and for starting.
+- Oil can collect in the lower cylinders of a round engine. Real crews turn the propeller by hand before a start.
+- The split flaps add much drag and only little lift.
+
+# Cold start {start1}
+This is the real aircraft's order. It is unusual: the starter turns first, and the ignition comes later.
+1. **Parking brake: set**
+1. **Fuel selector: a tank with fuel**
+1. **Master switch: on**
+1. **Mixture: forward (rich)**
+1. **Propeller control: out (low RPM)** || This saves oil pressure for the engine.
+1. **Throttle: open a little**
+1. **Primer: 4 to 6 strokes on a cold engine**
+1. **Ignition key: still off**
+1. **Look around: propeller clear**
+1. **Starter: press and hold** || Count four propeller blades.
+1. **Key: BATT, then BOTH when it fires** || BATT gives a strong spark at low speed. Your switch may show B.
+1. **Oil pressure: rising and steady**
+1. **Propeller control: slowly in (high RPM)**
+1. **Warm up at low RPM. Radio on, altimeter set**
+In the simulator a normal start with the key at BOTH may also work.
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Checks before takeoff {taxi}
+> Swinging round on the ground (ground loop) is the main danger of this type. Some real aircraft have wheels that turn up to 15 degrees in a crosswind.
+1. **Controls: free and correct**
+1. **Magnetos: try each one, then both**
+1. **Propeller: out and in once. Then in (high RPM)**
+1. **Mixture: forward. Fuel: fuller tank**
+1. **Trim: takeoff position. A little right rudder trim**
+1. **Flaps: up or small angle**
+1. **Tailwheel: roll straight, then lock** || If your version has a lock.
+
+# Takeoff and climb {takeoff}
+1. **Throttle: forward slowly, over several seconds** || Use the right pedal.
+1. **Lift the tail only a little**
+1. **48-52 kt: it lifts off with the tail low** || 55-60 mph.
+1. **Climb at 65 kt over obstacles, then 87-90 kt**
+1. **Flaps: up**
+1. **Throttle back a little. Propeller: about 2,100 RPM**
+1. **Cruise: 1,800-2,100 RPM. Lean the mixture slowly**
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel: fuller tank**
+1. **Mixture: forward. Propeller: in**
+1. **Below 113 kt: first flaps. Below 95 kt: full flaps**
+1. **Tailwheel: locked**
+1. **Final: about 70 kt** || My estimate, 1.3 times the stall speed. It is not from a handbook.
+1. **Three-point landing, or main wheels first with a little power**
+1. **Yoke fully back. Stay on the pedals until you stop**
+@table
+mph | kt
+55 | 48
+75 | 65
+80 | 70
+104 | 90
+110 | 95
+130 | 113
+@end
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to full, with right pedal**
+1. **Flaps: up in steps** || They make very much drag.
+1. **Climb at 65 kt, then 87 kt**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Radio and lights: off**
+1. **Throttle: idle** || Let the engine cool.
+1. **Propeller control: out** || This sends oil back to the engine.
+1. **Mixture: fully back** || The engine stops.
+1. **Key: off**
+1. **Master switch: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Is the aircraft in My Library? Players had to turn on the older version there.
+- [ ] Speed display: mph or knots?
+- [ ] Key positions: does it have BATT?
+- [ ] Is there a primer you can move?
+- [ ] Electric fuel pump: players see one, the real aircraft has none
+- [ ] Is there a tailwheel lock?
+- [ ] Lands well from 70 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Knots limits, climb, start order, lift off, cruise, fuel:** AOPA Pilot, "Cessna 195", August 1997, flown in a 195B with 275 hp.
+- **Weight, stall, climb, glide, flaps, distances in mph, shutdown with low RPM:** EAA "Cessna 195 Knowledge Exercise", with answers.
+- **Ceiling, 300 hp version:** AOPA aircraft guide.
+- **Simulator problems:** player posts on the official forum. The aircraft is by Carenado, first made for the 2020 simulator.
+## Where sources differ
+- **Steepest climb:** 65 kt in both. **Best climb:** 87 kt (AOPA), 90 kt (EAA).
+- **Stall:** 54 kt flaps up and 53 kt full flaps (AOPA); 56 and 55 kt without power (EAA).
+## My own additions
+- The 70 kt final, and the small steps around the engine start.
+@include sport-add.txt
+## Not confirmed
+- Approach speed, which engine the simulator has, oil limits, crosswind limit, flap angles.

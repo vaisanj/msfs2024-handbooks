@@ -1,0 +1,283 @@
+title: Airbus A310-300
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-a310
+short: A310
+
+# Basics {basics}
+Flap positions are slats/flaps.
+@speeds
+V1, VR, V2 | from the [tablet](#perf)
+Flaps 15/0, then 0/0 | at F, then at S
+Below 10,000 ft | 250 kt
+ILS with 15/15 | 160-180 kt, or F
+**Final** | **VAPP, from the [FMS](#perf)**
+Rough air, to 25,000 ft | 295 kt
+@end
+## Limits
+@speeds
+**15/0: maximum** | **245 kt / Mach 0.54**
+**15/15: maximum** | **210 kt**
+**20/20: maximum** | **195 kt**
+**30/40: maximum** | **180 kt**
+**Gear, moving or down** | **270 kt**
+Maximum speed | 340 kt / Mach 0.84
+Maximum height | 41,100 ft
+@end
+F and S are marks on the speed tape.
+
+# Weights and wind {power}
+@speeds
+Maximum takeoff weight | 337,307 lb
+Maximum landing weight | 273,373 lb
+Maximum without fuel | 251,326 lb
+Empty, ready to fly | 176,370 lb
+Fuel | 132,940 lb
+Crosswind shown in testing | 28 kt
+Maximum tailwind | 10 kt
+Highest runway | 8,500 ft
+Tyre speed | 195 kt
+@end
+## High up
+@speeds
+Gear moving | Mach 0.59
+Gear down | Mach 0.65
+Rough air, 27,000-29,000 ft | 290 kt
+Rough air, above that | Mach 0.78
+@end
+## Automatic landing
+@speeds
+Headwind / crosswind / tailwind | 20 / 15 / 5 kt
+@end
+Not with one engine.
+## If the speed tape fails
+With flaps 30/40 and the nose 4 degrees up, these N1 settings give about landing speed plus 10 kt.
+@table
+Weight, lb | N1
+220,460 | 55%
+264,550 | 60%
+308,650 | 66%
+352,740 | 70%
+@end
+## Older than the A320
+- It has a **real yoke**. You trim it yourself.
+- The throttles **move by themselves** when automatic thrust is on.
+- The Airbus push and pull rules of the A320 do not apply here. See [autopilot](#fcu).
+
+# Cold start 1: power on {start1}
+1. **Fuel levers: OFF. Ignition: OFF**
+1. **Gear lever: DOWN. Parking brake: on**
+1. **Batteries: AUTO**
+1. **External power: on, if AVAIL shows** || Ask for it on the tablet.
+## APU, the small engine in the tail
+1. **L INNER TANK PUMP 2: on**
+1. **APU MASTER: on**
+1. **APU START: push, wait for AVAIL**
+1. **APU GEN: on**
+Next: [prepare the cockpit](#start2)
+
+# Cold start 2: prepare {start2}
+1. **IRS, all three: NAV** || They find the position. Do not move.
+1. **OXYGEN LO PR SUPPLY: on**
+1. **[Flight computer](#fms): fill in**
+1. **Seat belts: on. No smoking: AUTO. EMER EXIT LT: ARM**
+1. **ATS lever: on** || Needed for automatic thrust.
+1. **PITCH TRIM and YAW DAMPER levers: on** || Only after the IRS is ready.
+1. **Tank pumps: all on**
+1. **Window heat and probe heat: on**
+1. **Flight directors: on**
+1. **Landing elevation: height of the destination airport**
+1. **Thrust rating panel (TRP): AUTO** || Add the flex temperature for less thrust.
+1. **V2: set on the FCU speed window**
+Next: [start the engines](#start3)
+
+# Cold start 3: engines {start3}
+Engine **2** first, then engine 1. These steps are for the GE engine.
+1. **Doors closed. Ground power away**
+1. **BEACON: on**
+1. **APU BLEED: on** || Gives air to turn the engines.
+1. **Ignition: A or B**
+1. **Engine 2 START switch: press** || Blue OPEN light.
+1. **20% N2: fuel lever ON**
+1. **45% N2: OPEN light goes out** || If it stays on, stop the start.
+1. **Repeat for engine 1**
+N1 must turn within 30 seconds after N2 reaches idle.
+## After start
+1. **Ignition: OFF**
+1. **APU BLEED off, APU MASTER off**
+1. **Speed brake lever: ARM**
+1. **Rudder trim: 0**
+1. **Slats and flaps: as calculated**
+1. **Pitch trim: as on the load sheet**
+Next: [taxi and takeoff](#takeoff)
+
+# Taxi, takeoff and climb {takeoff}
+1. **Nose light: TAXI. Parking brake: off**
+1. **Move yoke and rudder fully, watch the screen**
+1. **FCU: PRE SEL 250 kt, press PROF and NAV**
+1. **Autobrake: MAX. Radar: on**
+1. **Takeoff configuration: test**
+## On the runway
+1. **Brakes cool** || Below 300 C with fans off, or 150 C with fans on.
+1. **STROBE, LAND, RWY TURN OFF: on. Nose: TO. TCAS: TA/RA**
+## Takeoff
+1. **Yoke a little forward**
+1. **Throttles to 40% N1, wait until both agree**
+1. **Throttles up, then press the go-levers** || In the simulator, the ATC COMM button does this.
+1. **Yoke in the middle by 100 kt**
+1. **VR: lift the nose smoothly to 12.5 degrees**
+1. **Follow the bars** || They hold V2 + 10 kt.
+1. **Climbing: gear UP. Autopilot: on**
+1. **Throttles move back: TRP shows CL** || Not moving? Set CL yourself.
+1. **F speed: flaps 0 (15/0)**
+1. **S speed: slats 0**
+1. **Speed brake: disarm. Gear lever: OFF**
+1. **Transition altitude: standard pressure**
+## Cruise
+The TRP should show **CR**.
+
+# Descent and landing {landing}
+## Before going down
+Begin 80 to 100 NM before the top of descent.
+1. **FMS: arrival, approach and weather**
+1. **Landing elevation: set. Autobrake: LO, or MED if short**
+1. **DH: -5** || Use a real number only for a CAT 2 or 3 landing.
+## Going down
+1. **FCU ALT: turn to the lower height, then PULL** || P.DES shows as waiting.
+1. **Altimeter: local pressure**
+1. **Below 10,000 ft: 250 kt, seat belts on, lights on**
+## ILS approach
+1. **Slats 15/0, slow to S** || At least 3 NM before the final approach point.
+1. **LAND button** || Heading within 30 degrees of the runway line.
+1. **2,000 ft above ground: 15/15** || Speed brakes in from now on.
+1. **5 NM to go: gear DOWN, spoilers ARM**
+1. **20/20, then 30/40, then VAPP**
+Ready by 1,000 ft and steady by 500 ft. If not, [go around](#goaround).
+## Landing
+1. **Autopilot and automatic thrust: off** || Unless you let it land.
+1. **20 to 30 ft: nose up 1 to 2 degrees, throttles idle** || The tail touches at 11 degrees.
+1. **Reverse**
+1. **80 kt: reverse idle**
+
+# Go-around and problems {goaround}
+## Go-around
+1. **Press the go-levers** || In the simulator: also the bottom left screw on the FCU.
+1. **Throttles: fully up**
+1. **Nose up, follow the bars**
+1. **Flaps: one step up**
+1. **Climbing: gear UP**
+1. **NAV or HDG**
+1. **Throttles move back to CL**
+1. **LVL/CH, then flaps up at F and S**
+## Stop the takeoff (before V1)
+1. **Throttles: idle**
+1. **Automatic thrust: off**
+1. **Full reverse**
+1. **Stopped: parking brake on**
+After V1, keep going.
+## Fast descent
+1. **Turn HDG away, press HDG SEL**
+1. **Lower height on ALT, press LVL/CH**
+1. **Throttles idle, speed brake full**
+1. **Below 20,000 ft and 270 kt: gear down helps**
+Glide speed with both engines out: not found.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **Strobe: AUTO. Landing lights: off. Nose: TAXI**
+1. **APU: start**
+1. **Spoilers: disarm. TCAS: STBY. Radar: off**
+1. **Pitch trim: 1 degree nose up**
+1. **Slats and flaps: 0/0**
+## At the stand
+1. **Parking brake: on. APU BLEED: on**
+1. **Fuel levers: OFF**
+1. **Beacon: off. Seat belts: off**
+1. **Fuel pumps: off** || Keep L INNER TANK PUMP 2 on for the APU.
+1. **Probe heat: off**
+## Leaving the aeroplane
+1. **IRS: OFF, then wait 10 seconds**
+1. **Oxygen, lights, screens: off**
+1. **APU BLEED, then APU: off. Last fuel pump: off**
+1. **Emergency lights: off**
+1. **Batteries: off**
+
+# Flight computer (FMS) {fms}
+Keys beside the screen are 1 to 6 on each side.
+1. **STATUS page: check the aircraft**
+1. **INIT A: FROM/TO** || Example: EGCC/LEPA.
+1. **Align the IRS, if the page asks**
+1. **Alternate airport, cost index, cruise level**
+1. **F-PLN: choose the runway first**
+1. **Then the SID, airways and STAR** || SID means departure route, STAR means arrival route.
+1. **Look for gaps and close them**
+Runway first is important. Without it the SID or STAR may be wrong.
+Next: [weights and speeds](#perf)
+
+# Weights and speeds {perf}
+Speeds depend on weight, runway and weather. Let the tablet calculate them.
+1. **Tablet: load people, cargo and fuel**
+1. **Open the load sheet**
+1. **FMS INIT B: type the weights from it**
+1. **Tablet, T.O PERF: calculate**
+1. **FMS TO/APPR page: type V1, VR, V2 and flaps**
+1. **FCU: set V2**
+1. **TRP: flex temperature, if used**
+## For landing
+1. **FMS APPR page: read the speeds**
+1. **Type the minimum height (MDA)**
+1. **20/20 landing? Choose it there and on the GPWS switch** || The ground warning system must know.
+
+# Autopilot (FCU) {fcu}
+@table
+Button | What it does
+AP 1 / AP 2 | Autopilot
+A/THR | Automatic thrust, moves the throttles
+NAV | Follow the route
+HDG SEL | Fly the heading you set
+PROFILE | Follow the heights of the route
+LVL/CH | Climb or go down now
+ALT HLD | Stay at this height
+V/S | Use the climb rate you set
+LAND | Follow the ILS to the runway
+@end
+## Change height
+- **With the route:** turn ALT, then **pull** it. PROFILE waits, then starts.
+- **Without the route:** turn ALT, then press **LVL/CH**.
+Pulling the speed knob ends PROFILE. You then control the speed.
+## Automatic thrust
+The **TRP** panel chooses the thrust limit: takeoff, climb (CL) or cruise (CR). AUTO changes it for you. Check the top of the PFD after each button. Blue means waiting, green means working.
+
+# Yoke set-up {yoke}
+This Airbus has a real yoke, so yours fits well.
+- **Pitch trim**
+- **Autopilot disconnect**
+- **Autothrottle disconnect**
+- **Go-levers:** the cockpit ATC COMM button. Look for a matching key event.
+- **Gear up / down**
+- **Flaps one step** - 0/0, 15/0, 15/15, 20/20, 30/40
+- **Speed brake**
+- **Throttle with reverse:** set up in the tablet. Choose reverse on the axis, then load the flight again.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine 2 then engine 1 starts with pages 1 to 3
+- [ ] ATC COMM button sets takeoff thrust
+- [ ] FCU screw starts the go-around
+- [ ] Throttles move back alone to CL
+- [ ] Red mark on the speed tape, low down: 340 kt?
+- [ ] Steps before 30/40 are 20/20, not 15/20
+- [ ] VAPP at your usual landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Procedures, weights and limits:** the official A310-300 manual for Microsoft Flight Simulator, by iniBuilds (February 2023). Written for the 2020 version, so details may have changed.
+- **Maximum speed and height:** European type certificate EASA.A.172, issue 08.
+## Where sources differ
+- **Maximum speed:** the certificate gives 360 or 340 kt, depending on the weight version. I used 340: it belongs to the 153-tonne version, and the manual also hints at about 340.
+- **Flap step before landing:** the manual says 15/20 in the steps, but 20/20 in its limits table. I used 20/20.
+## My own additions
+The comparison with the A320, the yoke set-up, the short meanings of the FCU buttons and some step order.
+## Not confirmed
+- The simulator's own checklist is locked, so I could not compare it.
+- V speeds and VAPP by weight: no table in the manual.
+- Steps with one engine failed after V1, and glide speed: not found.

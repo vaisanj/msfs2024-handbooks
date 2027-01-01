@@ -1,0 +1,217 @@
+title: Cirrus Vision Jet SF50
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-sf50
+short: SF50
+var.apmin: 105 (clean)
+var.apmax: 250
+var.aplow: Not below 400 ft after takeoff, 1,000 ft en route, or 200 ft on an approach. With flaps 50%: 95-190 kt. Flaps 100%: 85-150 kt.
+var.climb: your climb speed
+var.climbpower: MCT thrust
+var.gapower: T/O thrust, press TO/GA, flaps 50%
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps 50% | 85 kt
+Flaps up | 115 kt
+Approach, flaps 50% | 140 kt
+**Landing, 5,000 lb, flaps 100%** | **81 kt**
+Landing, 5,500 lb, flaps 100% | 85 kt
+On final: add | up to 10 kt
+Best glide, 6,000 / 5,000 lb | 114 / 104 kt
+@end
+## Limits
+@speeds
+**Flaps 50%: maximum** | **190 kt**
+**Flaps 100%: maximum** | **150 kt**
+**Gear down: maximum** | **210 kt**
+**Gear up (retracting): maximum** | **150 kt**
+Rough air / full control movement | 150 kt
+Maximum speed | 250 kt / Mach 0.53
+Maximum height | 28,000 ft
+Parachute: best below | 135 kt
+@end
+Green donut on the speed tape: landing speed.
+
+# Landing speeds and weights {power}
+@table
+Weight, lb | Flaps up | 50% | 100%
+4,000 | 89 | 82 | 71
+4,500 | 95 | 87 | 76
+5,000 | 100 | 91 | 81
+5,500 | 104 | 96 | 85
+6,000 | 109 | 100 | 89
+@end
+Flaps up is for emergencies only.
+@speeds
+Maximum takeoff weight | 6,000 lb
+Maximum landing weight | 5,550 lb
+Usable fuel | 296 US gal (2,001 lb)
+Maximum difference between tanks | 15 US gal
+Crosswind shown in testing | 16 kt
+@end
+## Engine
+@speeds
+Takeoff thrust (T/O) | 5 minutes at most
+ITT during start | 836 C; 900 for 30 sec; 1,000 for 15 sec
+ITT takeoff | 862 C; 877 for 10 sec
+ITT continuous | 836 C
+N1 maximum | 104.7%
+@end
+One lever controls the engine: IDLE, MCT (climb and cruise) and T/O (takeoff). The gauges move their own red lines, so just stay out of the red.
+
+# Cold start 1: power on {start1}
+Start at a parking stand and **do the walkaround**. Engine covers left on are a reported reason for the engine turning but not lighting.
+## Outside
+1. **Remove all covers, plugs and the gust lock**
+## Inside
+1. **Door: latched**
+1. **Engine knob: OFF. Thrust lever: IDLE**
+1. **Fuel control switch: AUTO**
+1. **Parking brake: set**
+1. **BAT 1 and BAT 2: on** || BAT 2 wakes the PFD. BAT 1 wakes the MFD.
+1. **GEN 1 and GEN 2: on**
+1. **OXYGEN MASTER: on**
+1. **Strobe lights: on**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+The computer does most of the work. You watch.
+1. **Read the messages** || ENGINE START BAT TEMP and ENGINE START VOLTS must not be there.
+1. **Hold the brakes. Thrust lever: IDLE**
+1. **Engine knob: RUN** || FUEL PUMP ON appears.
+1. **Engine button: press**
+1. **Watch N2, N1 and ITT** || The engine should light within 8 seconds. N1 must move by 25% N2.
+1. **Engine steady: all gauges normal**
+## Stop the start if
+- ITT passes the red line, it does not light in 8 seconds, N1 stays at zero at 25% N2, or oil pressure stays low.
+Turn the engine knob to **OFF**, then see [problems](#nostart).
+Next: [after start](#start3)
+
+# Cold start 3: after start {start3}
+1. **Batteries on for 2 minutes? BLEED switch: BLEED** || Gives cabin pressure and air.
+1. **Cabin temperature: set**
+1. **Parachute (CAPS) pin: remove**
+1. **Radios, altimeter, transponder: set** || See [touchscreens](#g-com).
+1. **Flight plan: enter** || See [flight plan](#g-fpl).
+1. **Heading and first altitude: set**
+1. **Controls: free and correct**
+1. **Trim: set for takeoff**
+1. **Flaps: 50%**
+1. **TO/GA button: press** || Guidance bars show 10 degrees up.
+Next: [taxi and takeoff](#takeoff)
+
+# Problems starting {nostart}
+- **Turns but does not light:** were all engine covers removed? Engine knob at RUN?
+- **Screens dark:** both BAT switches on?
+- **Hardware throttle:** must be fully at idle.
+## Before trying again: clear the engine
+1. **Thrust lever: IDLE. Engine knob: OFF**
+1. **BLEED switch: FRESH**
+1. **Engine button: hold 15-30 seconds**
+1. **Start again from the beginning**
+
+# Taxi, takeoff and climb {takeoff}
+1. **Parking brake off, test the brakes**
+## At the runway
+1. **PROBE HEAT: on** || On the ground, 5 minutes at most when warmer than 5 C.
+1. **ENGINE IPS: on if 5 C or colder in cloud or rain**
+1. **Landing lights: on. Flaps 50%, trim set**
+1. **No warning messages**
+## Takeoff
+1. **Hold the brakes. Thrust lever: T/O** || N1 lines up with the T mark.
+1. **Brakes: release**
+1. **85 kt: lift the nose to 10 degrees**
+1. **Climbing: gear UP** || Before 150 kt.
+1. **115 kt: flaps UP**
+1. **Thrust lever: MCT** || Within 2 minutes if you can, 5 at most.
+1. **Autopilot: from 400 ft** || See [autopilot](#g-ap).
+## Climb and cruise
+1. **Keep the nose below 20 degrees**
+1. **Transition altitude: altimeter to standard**
+1. **Cabin pressure: check**
+1. **Cruise: MCT or less** || Watch the red line. Up high the limit is Mach 0.53, well below 250 kt.
+
+# Descent and landing {landing}
+## On the way down
+1. **Thrust: reduce early** || Jets slow down poorly while descending.
+1. **Landing elevation: check. Altimeter: local setting**
+1. **Ice protection: as needed**
+## Approach
+1. **Below 190 kt: flaps 50%**
+1. **Hold 140 kt**
+1. **Below 210 kt: gear DOWN, three green**
+1. **Below 150 kt: flaps 100%**
+1. **Slow to landing speed plus 10** || Green donut, or the [table](#power).
+1. **Autopilot: off by 200 ft**
+1. **Cross the runway edge at landing speed**
+1. **Thrust: IDLE. Touch down without a long float**
+1. **Brakes as needed** || There is no reverse thrust.
+Use flaps 50% with ice on the wings, or in crosswinds above 15 kt.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Thrust lever: T/O. Press TO/GA**
+1. **Nose: 7 degrees up**
+1. **Flaps: 50%**
+1. **Climbing: gear UP**
+1. **115 kt and clear of obstacles: flaps UP**
+## Engine failure, low
+1. **Lower the nose: 100 kt**
+1. **Land straight ahead** || Gear and flaps if there is time.
+## Engine failure, high
+1. **Glide: 114 kt at 6,000 lb, 104 kt at 5,000 lb**
+1. **Turn towards an airport** || About 48 miles of glide from 20,000 ft, without wind.
+1. **For a restart: 120-200 kt**
+1. **No runway in reach: parachute** || Slow below 135 kt first, then pull the red CAPS handle in the ceiling.
+Landing without power: 100 kt flaps up, 95 at 50%, 90 at 100%.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **Flaps UP, PROBE HEAT off, lights as needed**
+## At the stand
+1. **Thrust lever: IDLE. Parking brake: set**
+1. **ENGINE IPS: off**
+1. **BLEED switch: FRESH**
+1. **OXYGEN MASTER: off. Lights: off**
+1. **GEN 1 and GEN 2: off**
+1. **Engine knob: OFF, then press the engine button**
+1. **Wait for N2 below 24%**
+1. **Parachute pin: replace**
+1. **BAT 1 and BAT 2: off**
+
+# Yoke set-up {yoke}
+The real aircraft has a side stick. A yoke works the same way.
+- **Pitch and roll trim**
+- **Autopilot disconnect**
+- **TO/GA**
+- **Gear up / down**
+- **Flaps one step up / down** - UP, 50%, 100%
+- **Thrust lever:** one axis. Learn where MCT and T/O are on your lever.
+- **Parachute:** leave it unassigned, so you cannot fire it by accident.
+
+@include g3000.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine starts when following pages 1 to 3 exactly
+- [ ] Switch names match the cockpit
+- [ ] Lifts off cleanly at 85 kt
+- [ ] 81-85 kt is right at landing, flaps 100%
+- [ ] Touch controller buttons are named as in the text
+- [ ] Is there an automatic thrust (AT) button?
+- [ ] A climb speed that works well: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Checklists:** the simulator's own Vision Jet checklist, read from the installed files.
+- **Speeds and limits:** Cirrus Vision SF50 flight manual, 31452-001, revision 4. Later models may differ.
+- **Touchscreens and autopilot:** Garmin G3000 reference guide for the TBM 930, 190-02047-02. The Vision Jet's system, Perspective Touch, is closely related but some buttons may differ.
+- **Engine covers:** a player's report on a flight simulator forum.
+## Where sources differ
+- Lift-off: the simulator says 85 kt and 10 degrees; the manual says 80-90 kt and 5 degrees. I used the simulator.
+## My own additions
+General advice, not from the manuals: slowing early, and the yoke set-up.
+## Not confirmed
+- Normal climb speed: the manual only points to its tables.
+- Where each switch sits in the cockpit.

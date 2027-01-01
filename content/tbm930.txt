@@ -1,0 +1,205 @@
+title: Daher TBM 930
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-tbm930
+short: TBM 930
+var.apmin: 85
+var.apmax: 266
+var.aplow: Off for takeoff and landing. Not below 1,000 ft above ground in climb or cruise, or 200 ft on an approach.
+var.climb: 124 kt
+var.climbpower: torque 100% or less and ITT below 840 C
+var.gapower: GO AROUND button, takeoff power, flaps TO
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps TO | 90 kt
+First climb | 115 kt
+Climb, flaps up | 124 kt
+Steepest climb | 100 kt
+**Final, flaps LDG** | **85 kt**
+Go-around, first climb | 85-90 kt
+**Best glide, all up** | **120 kt**
+@end
+## Limits
+@speeds
+**Flaps TO: maximum** | **178 kt**
+**Flaps LDG: maximum** | **122 kt**
+**Gear down: maximum** | **178 kt**
+**Gear up: move it below** | **150 kt**
+Rough air, full control movement | 158 kt
+Maximum speed | 266 kt
+Crosswind | 20 kt
+Torque at 2,000 RPM | 100%
+Temperature (ITT) takeoff / cruise | 850 / 840 C
+@end
+Maximum height 31,000 ft.
+
+# Weights and cruise {power}
+@speeds
+Maximum on the ramp | 7,430 lb
+Maximum takeoff weight | 7,394 lb
+Maximum landing weight | 7,024 lb
+Maximum without fuel | 6,032 lb
+Usable fuel | 292 US gal
+Left and right tanks: difference | 15 gal at most
+@end
+## Normal cruise, standard day, 6,300 lb
+@table
+Height | Torque | Fuel, gal/h | Gauge / true speed
+10,000 ft | 100% | 75 | 227 / 268 kt
+20,000 ft | 100% | 68 | 216 / 299 kt
+25,000 ft | 100% | 65 | 211 / 317 kt
+28,000 ft | 96% | 61 | 204 / 322 kt
+31,000 ft | 86% | 55 | 192 / 320 kt
+@end
+On a hotter day use less torque. Keep ITT below 840 C; 790 C is kinder to the engine.
+> The torque gauge is the one to watch at low height, the ITT gauge at great height.
+
+# Cold start 1: cockpit {start1}
+1. **Parking brake: set** || Press the pedals, then turn the knob.
+1. **Landing gear: DN**
+1. **MAN OVRD lever: fully back, off**
+1. **Throttle: CUT OFF**
+1. **Fuel tank selector: L or R**
+1. **BLEED, A/C, AP/TRIMS: OFF**
+1. **FUEL SEL: MAN. AUX BP: OFF**
+1. **IGNITION: AUTO. STARTER: OFF**
+1. **INERT SEP: OFF**
+1. **Oxygen: ON**
+Next: [power on](#start2)
+
+# Cold start 2: power on {start2}
+1. **CRASH LEVER: UP**
+1. **SOURCE: BATT** || More than 24.5 volts. Ground power instead: GPU, about 28 volts.
+1. **GENERATOR: MAIN**
+1. **Screens: wait until they are ready**
+1. **Gear: three green lights**
+1. **Fuel: check quantity**
+1. **FUEL SEL: AUTO**
+Next: [start the engine](#start3)
+
+# Cold start 3: engine {start3}
+1. **Strobe lights: on. Propeller clear**
+1. **AUX BP: ON** || The message AUX BOOST PMP ON appears.
+1. **STARTER: ON** || Hold for 2 seconds.
+1. **Ng 13%: throttle to LO-IDLE**
+1. **Watch ITT** || Limit 870 C for 20 seconds, 1,000 C for 5 seconds.
+1. **Ng 50% within one minute**
+1. **Ng about 52%: the starter stops itself** || If not: STARTER to ABORT.
+> No rise in ITT within 10 seconds, or much too hot: throttle CUT OFF, STARTER to ABORT.
+## After the start
+1. **Throttle: FLIGHT IDLE** || Ng about 70%.
+1. **AUX BP: AUTO. FUEL SEL: AUTO**
+1. **AP/TRIMS: ON**
+1. **BLEED: AUTO. A/C: as needed**
+1. **INERT SEP: ON** || Keeps stones out on the ground.
+
+# Problems starting {nostart}
+- **Dead cockpit:** CRASH LEVER must be UP, SOURCE at BATT.
+- **Does not turn:** under 24.5 volts? Use ground power (GPU).
+- **No rise in ITT:** AUX BP on? IGNITION at AUTO? Tank selector at L or R? Throttle really at LO-IDLE?
+- **After a failed start, blow out the fuel:** throttle CUT OFF, IGNITION OFF, AUX BP ON, STARTER ON for 30 seconds at most.
+- **Starter waiting times:** 1 minute after the first try, 5 after the second, 30 after the third.
+> Players have reported a battery stuck at 20.4 volts from cold. Ground power, or loading the aircraft again, may help.
+
+# Taxi, takeoff and climb {takeoff}
+1. **Trims: takeoff position. Flaps: TO**
+1. **Parking brake: off. Taxi slowly**
+1. **Lights, pitot heat L and R, stall heat: on**
+1. **INERT SEP: as needed**
+## Go
+1. **Hold the brakes. Torque 40-60%**
+1. **Release. Torque 100%** || Add power smoothly and keep straight with the right rudder.
+1. **90 kt: lift the nose to 10 degrees**
+1. **Climbing: tap the brakes**
+1. **Gear: UP, below 150 kt**
+1. **Above 115 kt and 500 ft: flaps UP**
+1. **Yaw damper: on**
+1. **Climb at 124 kt**
+1. **Cruise: set torque from [the table](#power)**
+> Strong engine, light aircraft: at low speed, full power rolls and turns it left. Add power smoothly.
+Change fuel tank by hand if FUEL SEL is at MAN. In AUTO it changes itself.
+
+# Descent and landing {landing}
+1. **Plan early** || 3 miles for each 1,000 ft. The aircraft is slippery.
+1. **INERT SEP: ON**
+1. **Below 178 kt: gear DN, three green**
+1. **Below 178 kt: flaps TO. Keep 100 kt or more**
+1. **Below 122 kt: flaps LDG**
+1. **Autopilot off by 200 ft. Yaw damper: off**
+1. **Final: 85 kt. Torque 10% or more**
+1. **Over the runway: power slowly to FLIGHT IDLE** || Pulling it back quickly makes the aircraft drop.
+1. **Main wheels first**
+1. **Reverse if needed, out of it by 40 kt**
+1. **Brakes**
+After landing: flaps UP, INERT SEP stays ON, lights off as needed.
+## Flaps do not work
+Stuck up to TO: 105 kt, 60% longer landing. Stuck between TO and LDG: 100 kt, 50% longer.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **GO AROUND button. Takeoff power, smoothly**
+1. **Nose up 10 degrees. Flaps: TO**
+1. **Climbing at 85 kt, or 90 if heavy: gear UP** || Heavy means above 6,579 lb.
+1. **115 kt: flaps UP**
+## Engine stops just after takeoff
+1. **Nose down at once. Land ahead**
+1. **Flaps TO, 100 kt or more**
+1. **Sure of landing: flaps LDG, 85 kt or more**
+1. **Throttle: CUT OFF. Tank selector: OFF**
+1. **CRASH LEVER: down before you touch**
+## Engine stops higher up
+1. **Gear and flaps UP. Glide at 120 kt**
+1. **Turn towards a field or runway**
+1. **Sure of reaching it: gear and flaps down**
+1. **Final: 85 kt. CRASH LEVER: down**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **All outside lights: off**
+1. **Oxygen: OFF. FUEL SEL: MAN**
+1. **AP/TRIMS, A/C, BLEED: OFF**
+1. **Throttle: FLIGHT IDLE for 2 minutes**
+1. **Throttle: LO-IDLE for 15 seconds**
+1. **Throttle: CUT OFF**
+1. **INERT SEP: OFF. AUX BP: OFF**
+1. **GENERATOR: OFF**
+1. **SOURCE: OFF**
+1. **CRASH LEVER: down**
+
+# Yoke set-up {yoke}
+- **Elevator trim up and down**
+- **Flaps one step up and down**
+- **Autopilot disconnect**
+- **Gear up and down**
+- **Go-around button (TO/GA)**
+- **Lever:** throttle
+- **Buttons:** fuel cut-off and low idle, because one lever does everything in this aircraft
+- **Reverse:** a separate button, or the low end of the lever
+
+@include g3000.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine starts when following pages 1 to 3 exactly
+- [ ] Ng is near 13% when you add fuel
+- [ ] Starter stops by itself near 52%
+- [ ] CRASH LEVER must be UP before anything works
+- [ ] Lifts off cleanly at 90 kt with flaps TO
+- [ ] 85 kt is right on final with flaps LDG
+- [ ] FUEL SEL at AUTO changes tanks by itself
+- [ ] FLC holds 124 kt in the climb
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, all steps, cruise table:** Daher TBM 930 pilot's operating handbook, edition 0, December 2015.
+- **Touchscreens and autopilot:** Garmin G3000 reference guide for the TBM 930, 190-02047-02.
+- **Battery problem:** the official simulator forum, a player's report.
+## Where sources differ
+No important differences found.
+## My own additions
+The descent rule of 3 miles for each 1,000 ft, the left turn warning, 100 kt or more with flaps TO (the handbook gives it for an engine failure), part of the starting problem list, and the yoke set-up.
+## Not confirmed
+- A normal approach speed with flaps TO: not found.
+- Stall speeds: only drawn as a graph, not copied here.
+- How closely the simulator follows the real starter and the crash lever.

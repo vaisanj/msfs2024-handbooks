@@ -1,0 +1,168 @@
+title: De Havilland Canada DHC-2 Beaver
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dhc2
+short: DHC-2 Beaver
+tags: tail, flaps, mix, thrpropmix
+var.glide: not found; about 83 kt (95 mph) is a safe start
+
+# Basics {basics}
+@speeds
+Lift off, wheels | 48 kt (55 mph)
+First climb, flaps down | 56-70 kt (65-80 mph)
+Steepest climb | 70 kt (80 mph)
+Best climb rate | 83 kt (95 mph)
+**Final, wheels** | **70-74 kt (80-85 mph)**
+**Final, floats** | **65 kt (75 mph)**
+Best glide | not found
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **91 kt (105 mph)**
+Full control movement | 109 kt (125 mph)
+Never exceed | 139 kt (160 mph)
+Stall, flaps up | 52 kt (60 mph)
+Stall, full flaps | 39 kt (45 mph)
+Maximum weight, floats | 5,600 lb
+Amphibian, gear moving | 104 kt (120 mph)
+Amphibian, gear down | 113 kt (130 mph)
+@end
+Real aircraft figures. The real speed display is in mph.
+
+# The aircraft, power and fuel {power}
+The classic bush aircraft of northern Canada, on wheels, skis or floats.
+@speeds
+Engine | R-985 radial, 450 hp
+Takeoff power seen | up to 36 inches
+Continuous, maximum | 33.5 inches, 2,200 RPM
+Cruise | 29 inches, 1,900 RPM
+Fuel use in cruise | about 25 US gal an hour
+Oil | 6 US gal
+Ceiling | 18,000 ft
+Empty weight, floats | 3,450 lb
+@end
+## Fuel tanks
+@table
+Tank | US gallons
+Front, under the floor | 35
+Centre, under the floor | 35
+Rear, under the floor | 25
+Wing tips (if fitted) | 21.5 each
+@end
+**You must change tanks by hand.** Players find the selector at the bottom left of the panel. Change before a tank is empty.
+> Fuel in the rear tank moves the balance back. Using it early is good practice.
+
+# Flaps {flaps}
+The real flaps move with oil pressure. You choose UP or DOWN on a lever and then work a pump handle. The simulator may do this with one key.
+@table
+Name | Use
+UP | cruise
+CLIMB (about 7 degrees on the floatplane) | climb after 500 ft
+TAKEOFF (35 degrees) | takeoff; approach on floats
+LANDING (50 degrees) | rough water or emergency only
+@end
+For a landing on wheels, one study source gives flaps 20.
+- Flaps move the nose a lot. Trim after each change.
+- Do not forget the takeoff flaps.
+- **Never raise the flaps near the stall speed.** Flaps-up stall is 13 kt (15 mph) higher.
+
+# Cold start {start1}
+No exact start list was found. This is the usual order for a small radial engine with a hand pump. The checklist in the simulator's tablet (EFB) decides.
+1. **Parking brake: set** || On floats: free of ropes, and clear water ahead.
+1. **Fuel selector: front tank**
+1. **Propeller: forward (high RPM). Mixture: rich**
+1. **Throttle: open a little**
+1. **Master switch: on**
+1. **Wobble pump (hand fuel pump): work it until fuel pressure shows**
+1. **Primer: a few strokes on a cold engine, then lock it**
+1. **Look around: propeller clear**
+1. **Starter: on. Ignition: BOTH after a few blades**
+1. **Keep working the wobble pump until the engine runs steadily**
+1. **Oil pressure: rising** || If not, stop the engine.
+1. **Warm up for several minutes at low RPM**
+1. **Radio: on. Altimeter: set**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Checks before takeoff {taxi}
+1. **Controls: free and correct**
+1. **Magnetos: try each one, then both**
+1. **Propeller: back and forward once, then forward**
+1. **Mixture: rich. Fuel: a full tank**
+1. **Flaps: TAKEOFF**
+1. **Trim: takeoff position**
+1. **Amphibian: wheels down for a runway, UP for water**
+On floats there are no brakes. The aircraft moves as soon as the engine runs. Use the water rudders for slow turns and lift them before takeoff.
+
+# Takeoff and climb {takeoff}
+## On wheels
+1. **Throttle: slowly forward, no more than 36 inches**
+1. **48 kt (55 mph): lift off**
+1. **Climb at 56 kt (65 mph), then let the speed rise to 70 kt (80 mph)**
+1. **Power: 33.5 inches, 2,200 RPM or less**
+1. **500 ft: flaps to CLIMB. Trim again**
+1. **Climb at 83 kt (95 mph)**
+## On water
+1. **Water rudders: up. Yoke: fully back**
+1. **Throttle: slowly forward**
+1. **As the nose comes up and then falls: ease the yoke forward** || The floats now ride on top of the water.
+1. **Light back pressure: it lifts off**
+> One accident report describes a heavy Beaver that stalled while turning slowly after takeoff. Keep at least 70 kt (80 mph) and turn gently.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel: fullest tank. Mixture: rich**
+1. **Amphibian: check the wheels twice** || Down for a runway, UP for water.
+1. **Below 91 kt (105 mph): flaps in steps**
+1. **Propeller: forward**
+1. **Power: about 20 inches, going down about 400 ft/min**
+1. **Final on wheels: 70-74 kt. On floats: 65 kt**
+1. **Wheels: three-point landing, yoke back**
+1. **Water: nose a little up, touch down gently, then yoke back**
+On very flat water it is hard to see your height. Keep a little power and go down slowly.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to climb power. Hold the nose down**
+1. **Flaps: to TAKEOFF**
+1. **Climb at 70 kt (80 mph)**
+1. **500 ft: flaps to CLIMB**
+@include sport-engfail.txt
+A frequent cause is an empty tank: change the tank and work the wobble pump.
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up** || On floats: stop near the dock.
+1. **Throttle: idle** || Let the engine cool.
+1. **Radio and lights: off**
+1. **Mixture: fully back** || The engine stops.
+1. **Ignition: off**
+1. **Master switch: off**
+1. **Fuel selector: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] Is there a wobble pump and a primer?
+- [ ] Speed display: mph or knots?
+- [ ] Flap positions and how they move
+- [ ] Career flap warning at any speed, as players reported?
+- [ ] Fuel selector at the bottom left of the panel
+- [ ] Red line: 160 or 180 mph?
+- [ ] Lands well on wheels from 70-74 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Climb, limits, cruise, fuel, float landing:** AOPA Pilot, "Beaver checkout", June 2013. The aircraft had floats with wheels.
+- **Stall speeds, first climb at 65 to 80 mph, flaps to CLIMB at 500 ft:** the flight manual, as quoted in an American NTSB accident report (number 97819).
+- **Wheel takeoff and landing speeds, continuous power, tank sizes, gear speeds, never exceed:** a pilot's study cards for the DHC-2 Mark 1 on brainscape.com. This is a weaker source.
+- **Tank selector and simulator problems:** player posts on the official forum.
+All speeds were changed from mph.
+## Where sources differ
+- **Never exceed:** 160 mph in one set of study cards, 180 mph in another. The lower is used.
+## My own additions
+- The description of the flap lever and pump handle, from general knowledge. The start order, water handling tips, 83 kt as a start for the glide.
+@include sport-add.txt
+## Not confirmed
+- The official start list, best glide, oil limits, maximum weight on wheels, crosswind limit, never-exceed speed.

@@ -1,0 +1,214 @@
+title: Fairchild Republic A-10C Thunderbolt II
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-a10c
+short: A-10C
+
+# Basics {basics}
+@speeds
+Lift the nose, loaded | about 135 kt
+Nose after take-off | 10 degrees up
+Cruise | 300 kt
+Pattern, clean | 200-250 kt
+Before gear and flaps | 150 kt or more
+Final turn, 30,000 lb | 135 kt
+**Final, flaps DN, 30,000 lb** | **120 kt**
+Final, flaps UP, 30,000 lb | 130 kt
+Each 1,000 lb more | + 2 kt
+Go-around | 200-220 kt
+@end
+## Limits
+@speeds
+**Flaps and gear: maximum** | **200 kt**
+Flaps go up by themselves | 185-219 kt
+Never faster than | 450 kt / Mach 0.75
+Stall, 30,000 lb | 120 kt (sim manual)
+Glide, 30,000 lb | 140 kt
+Maximum weight | 46,000 lb
+@end
+Fly the final on the green circle, not on a number.
+
+# Weights and engine {power}
+This book is about flying only. It has no weapons.
+@speeds
+Weight empty | 24,959 lb
+Normal weight | 30,384 lb
+Maximum take-off weight | 46,000 lb
+Fuel inside | 11,000 lb
+Top speed, sea level | 381 kt
+Highest | 45,000 ft
+Climb | 6,000 ft per minute
+Engines | two TF34, 9,065 lb thrust each
+@end
+## Know this
+- **Slow and steady.** It turns well but has little extra power when heavy.
+- **Two engines far apart.** If one stops, the nose swings. Use the rudder.
+- **No autothrottle.**
+- **Flaps:** UP (0), MVR (7 degrees), DN (20 degrees).
+- **Speed brakes** open on the wings. They are part of a normal landing: 40%.
+- Throttles block your view? The **warn silence** button beside them hides them.
+
+# Cold start 1: power on {start1}
+The simulator's **interactive checklist** shows each switch. It can also do the steps for you. Use it the first time. The steps here come from a manual for another simulator of the same aircraft.
+## Left side
+1. **Throttles: fully back, OFF**
+1. **APU: OFF**
+1. **ENG OPER, both: NORM**
+1. **ENG FUEL FLOW, both: NORM**
+1. **Fuel BOOST PUMPS, all four: on**
+1. **CROSSFEED: OFF**
+1. **Gear handle: down**
+1. **Flaps: UP. Speed brakes: closed**
+## Right side, electric panel
+1. **BATTERY: on**
+1. **INVERTER: STBY**
+1. **AC GEN left and right: PWR**
+1. **Canopy: as you like**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+## Small engine (APU)
+1. **APU: START**
+1. **Wait for 100%** || Its heat settles at 400-450 C.
+1. **APU GEN: PWR**
+## Left engine, then right engine
+1. **Left throttle: OFF to IDLE** || The rest is automatic.
+1. **Wait: core speed about 56%**
+1. **Left hydraulic pressure: 2,800-3,350 psi**
+1. **Right throttle: OFF to IDLE**
+1. **Wait: core speed about 56%**
+1. **Right hydraulic pressure: the same**
+## After
+1. **Speed brakes: open and close once**
+1. **APU GEN: OFF, then APU: OFF**
+## If an engine will not start
+- APU at 100% before you move a throttle?
+- ENG OPER at NORM? Boost pumps on?
+- Hardware throttle: it may not reach OFF. Use the mouse once.
+Next: [before taxi](#start3)
+
+# Cold start 3: before taxi {start3}
+1. **CDU and EGI switches: on** || Right side. The navigation box needs time to find itself.
+1. **CDU alignment page: NAV when ready**
+1. **Flight plan: FPM key** || See [navigation](#nav).
+1. **Front panel screens: on**
+1. **Yaw and pitch SAS: on** || They keep the aircraft steady.
+1. **T/O TRIM button: press** || Left panel.
+1. **Flaps: MVR**
+1. **Speed brakes: closed**
+1. **Canopy: closed**
+1. **ANTI-SKID: on**
+1. **PITOT HEAT: on**
+Next: [taxi and take-off](#takeoff)
+
+# Taxi and take-off {takeoff}
+1. **Nose wheel steering: on**
+1. **Taxi at 15-25 kt** || Steer with the rudder, not the brakes.
+## On the runway
+1. **Hold the brakes, throttles to 90%**
+1. **No warning lights?**
+1. **Brakes off, throttles full forward**
+1. **70 kt: nose wheel steering off**
+1. **About 10 kt before take-off speed: pull gently** || Near 135 kt when loaded, slower when light.
+1. **Nose 10 degrees up, wait** || Let it fly off by itself.
+1. **Climbing: gear UP**
+1. **Flaps UP** || Before 185 kt.
+1. **Speed up, then climb**
+## Cruise
+1. **About 300 kt**
+
+# Navigation {nav}
+The **CDU** is the small computer on the right side.
+1. **FPM key: open the flight plan pages**
+1. **Type the departure and arrival airports** || The sim's manual uses LEAM to LEAL as its example.
+1. **Choose the departure, press INSERT**
+1. **Add points**
+1. **Choose arrival and approach**
+The line and the needle on the compass screen (HSI) show the route.
+> The autopilot does **not** follow the route in this simulator. You set or fly the heading yourself.
+**ILS and TACAN** panels are at the back of the right side.
+
+# Landing {landing}
+1. **Fuel: enough? Altimeter: set**
+1. **ANTI-SKID: on. Landing lights: on**
+1. **Pattern: 2,000 ft, 200-250 kt, gear and flaps up**
+1. **Slow down, not below 150 kt until gear and flaps are out**
+1. **Below 185 kt: flaps DN** || Above that they will not move.
+1. **Below 200 kt: gear DOWN, three green**
+1. **Speed brakes: 40%**
+1. **Final turn: 135 kt or more**
+1. **Final: green circle, about 120 kt** || At 30,000 lb. Add 2 kt for each 1,000 lb.
+1. **Descend at about 500 ft per minute**
+## The light beside the front window
+- **Green circle:** good.
+- **V, point down:** too slow. Add power.
+- **V, point up:** too fast. Take some power off.
+- **Circle and V together:** nearly right.
+The lights work only with the nose wheel down.
+## Touchdown
+1. **Small flare: raise the nose slightly** || Not too much. The tail can hit.
+1. **Main wheels down: throttles IDLE**
+1. **Lower the nose, rudder to stay straight**
+1. **Below 70 kt: nose wheel steering on, brake**
+ILS: fly level at 2,000 ft and 150 kt, join the beam, then gear, flaps and speed brakes at the outer marker.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttles: full forward**
+1. **Speed brakes: close**
+1. **Climbing: gear UP**
+1. **Flaps: UP**
+1. **Speed: 200-220 kt**
+## One engine fails on take-off
+1. **Below 70 kt: always stop** || Throttles idle, brakes.
+1. **Already flying: rudder first** || Hold the nose straight.
+1. **Both throttles: full forward**
+1. **Gear UP at once**
+1. **Speed: 10 kt above your take-off speed** || Nearly level at first.
+1. **Above 150 kt and safe: flaps UP**
+1. **Turn towards the good engine, gently**
+## Both engines stop
+Glide at **140 kt** at 30,000 lb. Gear down at 160 kt or more near the field, final 150 kt or more, flare at about 120 kt. Add 2 kt for each 1,000 lb.
+
+# Shutdown {shutdown}
+1. **Speed brakes: closed. Flaps: UP**
+1. **Parking brake: set**
+1. **ANTI-SKID: off**
+1. **TACAN, ILS: off. Screens: off**
+1. **Lights: off**
+1. **CDU and EGI: off**
+1. **Throttles: IDLE, then OFF**
+1. **INVERTER: OFF**
+1. **BATTERY: off**
+The last four steps are my own order.
+
+# Yoke set-up {yoke}
+- **Pitch and roll trim**
+- **Gear, flaps one step**
+- **Speed brakes** - with a position, if you can
+- **Nose wheel steering** if your rudder needs it
+- **Throttle:** two levers if you have them
+This aircraft has a stick. A yoke works, but use small movements.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The interactive checklist has the same start order
+- [ ] The engines start by moving the throttles from OFF to IDLE
+- [ ] Flaps do not move above 185 kt
+- [ ] The light beside the window works
+- [ ] Landing weight in the tablet: ____ lb
+- [ ] Speed on the green circle: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Weights, power, cruise, screens, flight plan:** the official "A10C Thunderbolt II" manual for Microsoft Flight Simulator, by DC Designs. It has no take-off or landing speeds.
+- **Start, taxi, take-off, pattern, gear and flap limit:** the A-10C II flight manual for DCS World. That is **another simulator**, but the same aircraft type.
+- **Final, glide and engine failure speeds, Mach 0.75:** the US Air Force manual for the **A-10A** (T.O. 1A-10A-1, 1988). It is the older version of the aircraft, with the same wing.
+## Where sources differ
+- **Stall:** the sim manual says 120 kt at 30,000 lb. The Air Force manual flies the final at 120 kt at that weight, so the real stall must be lower. Keep to the green circle.
+- **Flaps go up by themselves:** DCS says 185 to 219 kt, the Air Force manual 185 to 210 kt.
+- **Flaps for take-off:** one DCS table says DN, two other places say MVR. I use MVR.
+## My own additions
+The last shutdown steps, the throttle help and the yoke set-up.
+## Not confirmed
+- Start steps in this simulator's own A-10C. Trust its interactive checklist first.
+- Exact take-off speed for each weight: not found.

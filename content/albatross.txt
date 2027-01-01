@@ -1,0 +1,223 @@
+title: Albatross G-111 and HU-16
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-albatross
+short: Albatross
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps 15 | 80 kt
+Climb, flaps up | 115 kt
+Steepest climb | 90 kt
+Cruise climb | 120 kt
+Cruise | 130 kt
+Descent | 115-130 kt
+**Final approach** | **85-90 kt**
+@end
+## Limits
+@speeds
+**Flaps 15: maximum** | **170 kt**
+**Flaps past 15: maximum** | **130 kt**
+**Landing gear: maximum** | **150 kt**
+Rough air / full control movement | 120 kt
+Maximum speed | 252 kt
+Smallest safe speed, one engine | 105 kt
+Stall, clean / full flaps | 78 / 69 kt
+Full power 54.5 in, 2,700 RPM | 1 minute
+@end
+Same figures for both versions.
+
+# Engine power {power}
+MAP is the pressure that shows piston engine power, in inches.
+@table
+Phase | MAP | RPM
+Takeoff | 54.5 | 2,700
+First climb (METO) | 45-46.5 | 2,500
+Cruise climb | 36 | 2,300-2,400
+Cruise | 30 | 1,800
+Descent | 20 | 2,300
+@end
+## Mixture
+- **Takeoff and short final:** full rich.
+- **Below 40 inches:** the middle, normal position.
+- **Cruise and descent:** slightly leaner than normal.
+- **Taxi:** as lean as the engine will run. Rich idling dirties the spark plugs and the engine loses power.
+## Oil temperature
+Aim for 70-75 C. Above 100 C the engine fails soon. More air: open oil cooler doors, less power, more speed.
+## Weights and fuel
+@speeds
+Maximum takeoff weight, land | 37,000 lb
+Maximum landing weight, land | 34,000 lb
+Main tanks, each | 340 US gal
+Float tanks, each | 212 US gal
+Outside tanks, each | 295 US gal
+@end
+
+# Where things are {panel}
+- **Ceiling:** throttles, mixtures, propeller RPM switches, flap handle, rudder boost lever, and a red part with the Prop Feather buttons and Crash Bars.
+- **Lower centre panel:** battery, avionics, oil cooler and cowl flap switches.
+- **In front of your knees:** hydraulic selector handle.
+- **Below the right side of your seat:** hydraulic hand pump.
+- **Clipboard:** options such as outside tanks, realistic engine limits, steering, pushback and anchor.
+## Two versions
+- **HU-16:** military. Old radios, or a GNS 530. Choose on the clipboard.
+- **G-111:** civil. Modern Garmin screens.
+Autopilot: on/off and a height hold button on the lower panel, and a switch for GPS or NAV1.
+
+# Cold start 1: prepare {start1}
+1. **Chocks and pitot cover: remove** || Outside.
+1. **BATTERY: on. Generators: off**
+1. **Fuel: check the gauges**
+1. **Oil cooler and cowl flap doors: closed** || The engines start cold. Open them when warm.
+1. **Avionics master: on**
+1. **Fuel pumps: off**
+1. **Mixtures: CUTOFF**
+1. **Gust lock: off** || Pull the latch first, then lever forward.
+1. **Throttles: idle. Magnetos: off**
+1. **Fuel selectors: LEFT MAIN and RIGHT MAIN**
+1. **Supercharger: LOW**
+1. **Propeller switches: MAX RPM**
+1. **Flaps: UP**
+1. **Hydraulic selector: PARKING BRAKE, then one pump of the handle** || Brake set. One more pump releases it.
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+## Left engine first
+1. **Beacon: on**
+1. **Engine master: on**
+1. **Left magneto: BOTH**
+1. **Left mixture: full rich**
+1. **Left fuel pump: on**
+1. **Primer: hold 4 seconds or more**
+1. **Starter: hold, 15 seconds at most**
+1. **Oil pressure: rises**
+1. **Left generator: on**
+## Right engine
+1. **The same steps** || Magneto, mixture, pump, primer, starter, oil pressure, generator.
+## Then
+1. **At least 700 RPM** || Below 600 the generators stop charging.
+1. **Mixtures: leaner, for taxi**
+1. **Fuel pumps: off**
+1. **Lights, radios, altimeter: set**
+
+# If an engine will not start {nostart}
+- **No sound:** battery on, engine master on?
+- **Turns only:** mixture rich, magneto BOTH, fuel pump on, primer held for 4 seconds?
+- **Runs rough at idle:** dirty spark plugs. Lean the mixture and raise RPM.
+- **Yoke does not move:** gust lock still on.
+- **Gear or flaps do not move:** 1,000 RPM or more is needed for hydraulic pressure, about 3,000 PSI.
+
+# Taxi and takeoff {takeoff}
+1. **Press the brakes, release the parking brake** || Pump once more.
+1. **Hydraulic selector: ENGINE PUMP** || Otherwise the wheel brakes can fail.
+1. **Rudder boost: on**
+## Before the runway
+1. **Fuel pumps: on. Pitot heat and propeller de-ice: on**
+1. **Flaps: 15**
+1. **Mixtures: full rich. Landing light: on**
+1. **Controls: free**
+## Go
+1. **Throttles: 54.5 inches**
+1. **80 kt: lift the nose**
+1. **Climbing: tap the brakes, gear UP**
+1. **300 ft and 115 kt: reduce to 45 inches, 2,500 RPM**
+1. **Flaps: UP. Climb at 115 kt**
+## Cruise climb and cruise
+1. **36 inches, 2,400 RPM, 120 kt**
+1. **Rudder boost and fuel pumps: off**
+1. **Level: 30 inches, 1,800 RPM**
+1. **Above 10,000 ft: supercharger HIGH** || Reduce below 35 inches first.
+
+# Descent and landing {landing}
+1. **Supercharger: LOW**
+1. **20 inches, 2,300 RPM, 115-130 kt**
+1. **Fuel pumps: on. Rudder boost: on**
+1. **Cowl and oil cooler doors: nearly closed on the way down**
+## Approach
+1. **Below 150 kt: gear DOWN for a runway** || For water see [water](#water).
+1. **Flaps 15, then more below 130 kt**
+1. **Doors: open. Propellers: MAX RPM. Mixtures: rich**
+1. **Final: 85-90 kt**
+1. **Touch down gently, throttles idle**
+1. **Brake only as much as needed**
+1. **Flaps: UP. Mixtures: lean for taxi**
+> Too fast for the flaps? They will not move, or they close again. Slow down.
+
+# Water {water}
+> **Wheels UP for water.** Wheels down on water turns the aircraft over.
+## Starting and moving
+1. **Throttles: neutral or a little reverse at start** || One engine alone turns the aircraft.
+1. **Rudder boost: on, always on water**
+1. **Steer with different power left and right**
+## Takeoff
+1. **Gear: UP. Flaps: 15. Into the wind**
+1. **Heavy, above 35,000 lb: gentle power at first** || Full power too soon pushes the nose under. Trim slightly nose up.
+1. **At 20-40 kt it rises and skims: full power**
+1. **80 kt: lift off**
+## Landing
+1. **Gear: UP. Check again**
+1. **Into the wind, wings level**
+1. **Any flaps; full flaps when heavy**
+1. **Touch gently at 85 kt or a little less**
+## Anchor
+Below 10 kt, engines idle or stopped, nose hatch open. Use the clipboard.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Full power: 54.5 inches, MAX RPM**
+1. **Climbing: gear UP**
+1. **Flaps: 15, then UP at 115 kt**
+## One engine fails
+1. **Keep 105 kt or more** || Nose down if needed. Rudder against the turn.
+1. **Good engine: up to full power** || Then 45 inches when you can.
+1. **Failed engine, mixture: CUTOFF**
+1. **Its Prop Feather button: push** || Red part of the ceiling.
+1. **When it stops: throttle idle, magneto off**
+## Fire, or landing at once
+1. **Crash Bar for that engine: pull down** || Closes fuel and hydraulics, generator off, fire bottle.
+
+# Shutdown {shutdown}
+1. **Fuel pumps and transfer pumps: off**
+1. **Avionics master: off. Rudder boost: off**
+1. **Throttles: idle**
+1. **Mixtures: CUTOFF** || The engines stop.
+1. **Magnetos: off**
+1. **Battery: off**
+1. **Gust lock: on**
+
+# Yoke set-up {yoke}
+- **Two throttle levers**, if you have them: the best steering on water
+- **Gear up and down. Flaps up and down**
+- **Elevator and rudder trim**
+- **Mixture:** a lever, because you change it often
+- **Propeller RPM:** two buttons. The aircraft has switches, not levers.
+- **Pushback** is Alt+P. It works on water too.
+
+@include gns530.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 and 2 exactly
+- [ ] Parking brake works with the selector and one pump
+- [ ] Lifts off cleanly at 80 kt, land and water
+- [ ] Flaps 15 work at 170 kt, full flaps only below 130
+- [ ] GPS pages fit your version (HU-16 with modern radios)
+- [ ] Failed engine stops turning after the Prop Feather button
+- [ ] Autopilot button names
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, checklists, systems, water:** the official Albatross manual for the simulator, version 2.3.6, July 2026.
+- **GPS pages:** Garmin GNS 530 pilot's guide, 190-00181-00 revision H. For the HU-16 only.
+## Where sources differ
+All inside the same manual:
+- **Flaps:** the limits table gives 140 kt for full flaps, the text says 130. I used 130.
+- **Full power:** 1 minute in the table, 5 minutes in the text about realistic engines. I used 1.
+- **First climb:** 45, 46 or 46.5 inches.
+- **Cruise climb:** 2,300 or 2,400 RPM.
+- **Cooling doors at start:** the checklist says fully open, the text says closed. I used closed.
+## My own additions
+The go-around steps, rudder in an engine failure, the problem list, 80 kt on water (the manual gives one rotation speed), slower touchdown on water, and the yoke set-up.
+## Not confirmed
+- Climb and landing speeds with one engine failed: not found.
+- Maximum crosswind: not found.
+- The G-111's Garmin screens are not explained here.

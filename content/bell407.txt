@@ -1,0 +1,173 @@
+title: Bell 407
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-bell407
+short: Bell 407
+tags: tailrotor
+var.pedal: left
+var.climb: 60 kt
+var.auto: 55-80 kt
+var.rrpm: 99-100%, engine on
+
+# Basics {basics}
+@speeds
+Best climb | 60 kt
+Approach speed | not found
+**Engine failed: slowest descent** | **55 kt**
+Engine failed: longest glide | 80 kt
+Engine failed: maximum | 100 kt
+Hydraulics failed | 70-100 kt
+Pedal when you add power | left
+@end
+## Limits
+@speeds
+**Never exceed, to 3,000 ft** | **140 kt**
+At torque 93.5-100% | 100 kt
+Doors off | 100 kt
+Sideways or backward | 35 kt
+**Rotor, engine on** | **99-100%**
+**Rotor, engine off** | **85-107%**
+Torque, 5 minutes | 100%
+Torque, continuous | 93.5%
+@end
+Never-exceed falls with height: see the next page.
+
+# Power, fuel, weight {power}
+@table
+Density height | Never exceed at 0 C | at 20 C
+Sea level | 140 | 140
+2,000 ft | 140 | 140
+4,000 ft | 140 | 133
+6,000 ft | 132 | 124
+8,000 ft | 123 | 112
+10,000 ft | 111 | 102
+@end
+@speeds
+Temperature (MGT), 5 minutes | 779 C
+Temperature (MGT), continuous | 727 C
+Maximum climb rate | 2,000 ft/min
+Maximum weight | 5,000 lb
+With a load on the hook | 6,000 lb
+Usable fuel | 127.8 US gal
+Maximum height | 20,000 ft
+@end
+Anti-ice and pitot heat: on at 5 C or colder in cloud or rain.
+
+# Cold start 1: switches {start1}
+Many players report that the cold start fails in this aircraft: the throttle will not turn to FLY. If that happens, load the flight with the engine running.
+## Overhead
+1. **BATT: OFF. GEN: OFF**
+1. **ANTI COLL: ON** || Flashing light.
+1. **HYD SYS: ON**
+1. **ENG ANTI ICE: OFF**
+1. **AVIONICS MASTER: OFF**
+1. **Rotor brake: fully up and latched**
+## Then
+1. **BATT: ON** || At least 24 volts.
+1. **HORN MUTE: press** || The low rotor horn sounds because the rotor is still.
+1. **FUEL BOOST/XFR, LEFT and RIGHT: ON**
+1. **Collective: fully down**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Throttle: from OFF to IDLE**
+1. **Starter: press** || The engine computer manages the start.
+1. **Watch the temperature and NG** || NG is the first turbine speed.
+1. **Oil pressure: rises. Rotor: turns**
+1. **Engine steady at idle**
+1. **GEN: ON** || About 28.5 volts.
+1. **Throttle: slowly to FLY** || Keep torque below 40%.
+1. **Rotor and engine: 100%**
+1. **AVIONICS MASTER: ON**
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **Throttle will not go to FLY:** reported by many players. Remove any hardware throttle binding and turn it with the mouse. Or start with the engine running.
+- **Loud horn:** HORN MUTE stops it until the rotor is at speed. It warns below 95% rotor speed.
+- **Nothing happens:** BATT on? Both fuel pumps on? Rotor brake up?
+- Try **Ctrl+E**, the simulator's automatic start.
+
+# Take-off and climb {takeoff}
+1. **Throttle: FLY. Rotor: 99-100%**
+1. **Hydraulics: check** || Controls move smoothly.
+1. **Warning lights: out**
+1. **Collective up slowly, left pedal**
+1. **Hover at 3 to 5 ft, read the torque**
+1. **Cyclic gently forward**
+1. **Climb at 60 kt** || Torque 93.5-100%: 5 minutes at most, and below 100 kt.
+## Cruise
+1. **Torque 93.5% or less**
+1. **Watch the never-exceed table** || [Power and limits](#power)
+The PEDAL STOP light shows that a stop limits left pedal above about 55 kt. This is normal.
+
+# Descent and landing {landing}
+No approach speed was found in the sources. 60 kt is my own suggestion: it is the best climb speed, so you can always climb away.
+1. **Lower the collective to descend**
+1. **Turn into the wind, slow to about 60 kt**
+1. **Slow down steadily**
+1. **Below 30 kt: less than 300 ft/min**
+1. **Hover at 3 to 5 ft, left pedal ready**
+1. **Lower the collective slowly to the ground**
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up. Left pedal**
+1. **Nose slightly down until 60 kt**
+1. **Climb at 60 kt**
+## Engine failure
+The nose swings left.
+1. **Collective: down. Right pedal**
+1. **Speed: 55 kt, or 80 to reach farther**
+1. **Rotor: 85-107%**
+1. **Near the ground: slow down, level, pull the collective**
+## Tail rotor lost
+Throttle to idle and autorotate at 55 kt or more.
+## Hydraulics failed
+The controls get heavy. Fly 70-100 kt, then make a running landing at about 15 kt.
+
+# Shutdown {shutdown}
+1. **Collective: fully down**
+1. **Throttle: IDLE for 2 minutes**
+1. **ENG ANTI ICE: OFF**
+1. **FUEL BOOST/XFR LEFT: OFF**
+1. **AVIONICS MASTER: OFF. GEN: OFF**
+1. **IDLE REL: press. Throttle: OFF**
+1. **Rotor below 40%: rotor brake**
+1. **FUEL BOOST/XFR RIGHT: OFF**
+1. **BATT: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Cyclic (rotor) trim**, if the simulator offers it
+- **Look left, right and reset view**
+- **Rotor brake**
+## Levers
+- Main lever: collective. Leave the throttle to the mouse: it stays at FLY all flight.
+## Watch out
+- A hardware throttle can fight the cockpit throttle during the start.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Does the cold start work? If not, where does it stop?
+- [ ] Switch names on the overhead panel
+- [ ] The throttle has OFF, IDLE and FLY positions
+- [ ] HORN MUTE stops the horn
+- [ ] Left pedal is needed when power rises
+- [ ] Red line on the speed gauge at 140
+- [ ] A comfortable approach speed
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Engine limits, weight, fuel, rotor range:** EASA type certificate data sheet IM.R.512, issue 4, standard 407 with the 250-C47B engine.
+- **Speeds, never-exceed table, start, shutdown, emergencies:** Eagle Copters flight manual supplement for a 407 with a different engine (Honeywell). I used it only for the airframe and the switches, not for engine temperatures.
+- **Simulator behaviour:** player posts on the official forum.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article.
+## My own additions
+60 kt for the approach, turning off the right fuel pump near the end, using Ctrl+E, the button list and the hardware advice.
+## Not confirmed
+- The start sequence of the original engine: the steps come from the other engine version.
+- The start temperature limit.
+- Which cockpit version the simulator models.

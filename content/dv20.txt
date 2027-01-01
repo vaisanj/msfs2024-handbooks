@@ -1,0 +1,150 @@
+title: Diamond DV20
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dv20
+short: Diamond DV20
+tags: flaps, pump, choke, thrprop, stick
+var.glide: 70 kt with flaps T/O
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps T/O | 51 kt
+Climb, flaps T/O | 65 kt
+Climb, flaps up | 70 kt
+**Approach, full flaps (LDG)** | **59-60 kt**
+Go-around, flaps T/O | 58 kt
+Best glide, engine failed | 70 kt
+@end
+## Limits
+@speeds
+**Flaps T/O and LDG: maximum** | **81 kt**
+Landing gear | fixed, no limit
+Full control movement | 104 kt
+Smooth air only above | 117 kt
+Never exceed | 161 kt
+Stall, flaps up | 43 kt
+Stall, flaps LDG | 38 kt
+Crosswind shown in testing | 15 kt
+@end
+Indicated airspeed, 1,609 lb. Real-aircraft figures.
+
+# Power and fuel {power}
+The DV20 Katana is a light trainer with a Rotax 912 engine, about 80 hp. It glides very well: about 14 to 1.
+- **Throttle:** power.
+- **Propeller lever:** engine speed. The RPM gauge shows the propeller speed.
+- **No mixture lever.** A cold engine needs the **choke**.
+- **Carburettor heat:** against ice in the carburettor.
+@speeds
+Takeoff RPM | about 2,400 (maximum 2,550)
+Longer than 5 minutes | 2,420 RPM at most
+Cruise | 1,900-2,400 RPM
+Oil pressure limits | 1.5-5 bar
+Oil temperature | 50-140 C
+Cylinder temperature, maximum | 150 C
+Usable fuel, one tank | 20.3 US gal
+@end
+
+# Cold start {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Canopy: closed and locked**
+1. **Parking brake: set**
+1. **Fuel shut-off valve: OPEN**
+1. **Trim: middle**
+1. **Propeller lever: fully forward**
+1. **Carburettor heat: off**
+1. **Avionics master: off**
+1. **Master switch: on** || Warning lights come on.
+1. **Electric fuel pump: on** || The fuel pressure light goes out.
+1. **Cold engine: throttle idle, choke fully out** || Warm engine: throttle forward about 2 cm, no choke.
+1. **Look around: propeller clear**
+1. **Key: START, release when it runs**
+1. **Throttle: 1,500 RPM at most**
+1. **Oil pressure: green within 10 seconds** || If not, stop the engine.
+1. **Choke: slowly in**
+1. **Avionics master: on. Altimeter: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+1. **Warm up at 1,100-1,500 RPM until the oil is at 50 C**
+## At the runway, parking brake set
+1. **Canopy: locked. Fuel valve: OPEN**
+1. **Flaps: T/O. Trim: middle**
+1. **Controls: free and correct**
+1. **Throttle: 1,700 RPM**
+1. **Propeller lever: back and forward, 3 times** || RPM falls by 100-200.
+1. **Key: L, R, BOTH** || Each drop 150 RPM or less, no more than 50 between them.
+1. **Carburettor heat: on, RPM falls a little, off**
+1. **Throttle: full for 5 seconds, then idle** || About 2,450 RPM.
+1. **Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Electric fuel pump: on. Propeller lever: forward**
+1. **Throttle: full** || About 2,400 RPM. Steer with the rudder.
+1. **51 kt: lift the nose wheel**
+1. **Climb at 65 kt**
+1. **At a safe height: propeller 2,400 RPM, pump off**
+1. **Flaps: up, then climb at 70 kt**
+1. **Level: 1,900-2,400 RPM, throttle as needed**
+1. **Trim**
+Short runway: lift off at 57 kt and climb at 58 kt.
+
+# Descent and landing {landing}
+1. **Altimeter: set**
+1. **Reduce power. Carburettor heat: on if the air is damp**
+## Approach
+1. **Slow below 81 kt early** || It glides well, so it slows down badly.
+1. **Flaps: T/O**
+1. **Propeller lever: fully forward**
+1. **Carburettor heat: on. Electric fuel pump: on**
+1. **Flaps: LDG**
+1. **Final: 60 kt** || Add a little in strong wind.
+1. **Throttle: idle. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Propeller lever: forward. Throttle: full**
+1. **Carburettor heat: off**
+1. **Flaps: T/O**
+1. **Climb at 58 kt, then 65 kt**
+Engine off: land at 59 kt, flaps as needed. A glide of 1,000 ft takes you about 2.3 miles.
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Flaps: up. Carburettor heat: off**
+1. **Throttle: idle. Parking brake: set**
+1. **Electric fuel pump: off**
+1. **Avionics master: off. Lights: off**
+1. **Key: OFF** || The engine stops.
+1. **Master switch: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+I could not test these. Players reported problems with the fuel valve and with the radios.
+- [ ] Engine starts when following the cold start page
+- [ ] Fuel valve: does OPEN in the cockpit really give fuel?
+- [ ] Choke and carburettor heat knobs work
+- [ ] RPM gauge shows about 2,400 at takeoff
+- [ ] Flap positions: UP, T/O, LDG
+- [ ] Speed gauge: white ends at 81, green at 117, red at 161
+- [ ] Lifts off well at 51 kt with flaps T/O
+- [ ] Radios fitted, and do they work? ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All speeds, limits, start steps and checks:** HOAC DV 20 Katana flight manual, 1993, revision 3.
+- **Limits cross-check:** European type certificate data sheet for the DV 20.
+- **Simulator problems:** player posts on the official forum.
+## Where sources differ
+- **Final speed:** the manual gives 59 kt in one table and 60 kt in the checklist.
+- **Flight limits:** the European sheet uses calibrated speeds, so its never-exceed speed is 157 kt instead of 161.
+## My own additions
+- "Slows down badly", choke in slowly, lights off, button list, glide distance worked out from 14 to 1.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Cruise speed and fuel use: the manual has only graphs, so they are left out.
+- Radios: not confirmed, so there is no radio page.

@@ -1,0 +1,169 @@
+title: Pipistrel Virus SW121
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-virus
+short: Virus SW121
+tags: flaps, ap, choke, pump, thrprop, stick
+var.glide: not found; about 64 kt is a safe start
+
+# Basics {basics}
+@speeds
+Lift the nose | not found
+Climb, flaps up | 78 kt
+Fast cruise | 124 kt true
+**Approach, flaps +2** | **60-65 kt**
+Landing without flaps | 65 kt
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **81 kt**
+**Airbrakes: maximum** | **100 kt**
+Landing gear | fixed, no limit
+Full control movement | 100 kt
+Smooth air only above | 120 kt
+Never exceed, near sea level | 163 kt
+Stall, flaps up | 50 kt
+Stall, flaps +2 | 47 kt
+Crosswind shown in testing | 18 kt
+Maximum weight | 1,323 lb
+@end
+Real aircraft, petrol version with the Rotax 912.
+
+# Power and fuel {power}
+@speeds
+Engine | Rotax 912 S3, 100 hp
+Full power, 5 minutes only | 5,800 RPM
+After that, maximum | 5,500 RPM
+Climb setting | 5,500 RPM
+Cruise setting | 5,000 RPM, 23 inches
+Fuel use in cruise | 18 litres (4.8 US gal) an hour
+Fuel | 100 litres (26 US gal)
+Baggage, maximum | 55 lb
+Maximum height | 18,000 ft
+@end
+- Throttle lever and a **blue propeller lever**. No mixture lever.
+- The never-exceed speed falls by about 2.2 kt on the airspeed display for each 1,000 ft of height. At 10,000 ft it is about 141 kt.
+## Flap lever
+@table
+Position | Use
+Up (-5 degrees) | cruise
+0 | slow flight
++1 (9 degrees) | takeoff; landing in crosswind
++2 (19 degrees) | normal landing
+@end
+
+# Where things are {panel}
+- **Flap lever:** at the back of the centre console, between the seats
+- **Airbrake lever:** opens plates on top of the wing. They make you go down faster. They stay closed for takeoff.
+- **Blue lever:** propeller speed
+- **Screens:** Garmin G3X with buttons and knobs, not a touch screen
+- **Autopilot:** Garmin GFC 500, listed by players
+- **GNS 430:** radio and GPS map. **GTX 330:** transponder
+- Stall warning: a buzzer
+
+# Cold start {start1}
+The official start list was not found. This order suits a Rotax 912 engine. The checklist in the simulator's tablet (EFB) decides.
+1. **Parking brake: set**
+1. **Airbrakes: closed**
+1. **Fuel: open, tank with fuel selected**
+1. **Propeller lever: fully forward**
+1. **Cold engine: choke on, throttle closed** || Warm engine: choke off.
+1. **Battery and generator: on**
+1. **Fuel pump: on**
+1. **Ignitions: both on**
+1. **Look around: propeller clear**
+1. **Starter: no more than 10 seconds**
+1. **Oil pressure: rising within 10 seconds** || If not, stop the engine.
+1. **Choke: slowly off**
+1. **Avionics: on. Altimeter: set**
+1. **Warm up at 2,000-2,500 RPM until the oil is at 50 C**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi and checks before takeoff {taxi}
+It has a nose wheel, so steering is easy.
+1. **Parking brake: off. Taxi slowly**
+## At the runway, brakes on
+1. **Controls: free and correct**
+1. **Ignitions: try each one, then both**
+1. **Propeller lever: back and forward once**
+1. **Propeller lever: forward. Choke: off. Fuel pump: on**
+1. **Airbrakes: closed**
+1. **Flaps: +1** || My choice. Check it with the tablet.
+1. **Trim: takeoff position**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full**
+1. **Light back pressure. Let it lift off by itself** || The lift-off speed was not found.
+1. **Stay low until about 65 kt, then climb**
+1. **Flaps: up before 81 kt**
+1. **Climb at 78 kt. Propeller lever: 5,500 RPM** || Full 5,800 RPM for 5 minutes at most.
+1. **Cruise: 5,000 RPM, 23 inches**
+> The wing is very smooth. In a descent the speed rises quickly.
+
+# Descent and landing {landing}
+1. **Start down early. Keep below 120 kt in rough air**
+1. **Altimeter: set. Fuel pump: on**
+1. **Too high? Airbrakes below 100 kt**
+1. **Below 81 kt: flaps +1, then +2**
+1. **Propeller lever: forward**
+1. **Final: 60-65 kt** || Strong crosswind: flaps +1 and 65 kt.
+1. **Autopilot: off before landing**
+1. **Throttle: idle. Hold it just above the runway** || It floats for a long way if it is too fast.
+1. **Main wheels first**
+> Do not get slower than 60 kt on final. Near 50 kt the controls answer weakly.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Airbrakes: closed**
+1. **Throttle: full. Propeller lever: forward**
+1. **Flaps: to +1**
+1. **Climb above 65 kt, then flaps up and 78 kt**
+@include sport-engfail.txt
+Keep the airbrakes closed until you are sure to reach the field.
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up. Airbrakes: closed**
+1. **Fuel pump and lights: off**
+1. **Avionics: off**
+1. **Throttle: idle** || Let the engine cool.
+1. **Ignitions: off** || The engine stops.
+1. **Generator and battery: off**
+
+@include sport-yoke.txt
+
+# Navigation and autopilot {radios}
+A short help, from player reports.
+- The compass can follow two sources. Press **CDI SRC** until it shows **FMS** if the autopilot should follow the GPS route.
+- In NAV mode with another source, it will not turn to the route.
+- The GNS 430 works as in many small aircraft: direct-to button, right knob for letters, ENT twice.
+- The autopilot does not move the throttle.
+
+# Please check in the simulator {check}
+- [ ] Screens: G3X, or G1000 as one reviewer wrote?
+- [ ] Lift-off speed you see: ____
+- [ ] Flap positions and the takeoff setting in the tablet
+- [ ] Airbrakes: is there a lever, and which key moves it?
+- [ ] Is there a choke?
+- [ ] Speed warning in cruise with flaps not fully up?
+- [ ] Does the power stay on after 20 minutes? Players saw it fail.
+- [ ] Lands well from 60-65 kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, engine, weight, fuel:** European type certificate data sheet EASA.A.573, SW 121 petrol version.
+- **Approach, flaps for landing, landing stall, crosswind:** French BEA accident report on G-OVSI, which quotes the flight manual.
+- **Climb, cruise, landing without flaps, flap lever place:** Australian Flying, flight in a Virus SW121 Explorer.
+- **Flaps-up stall:** AOPA aircraft guide.
+- **Start numbers** (10 seconds, warming up): manual of another aircraft with a Rotax 912, the CTSL.
+- **Flap angles, avionics, simulator problems:** player posts on the official forum.
+## Where sources differ
+- **Avionics:** players list a G3X. One reviewer wrote G1000 NXi.
+- **Flaps-up stall:** 50 kt is a corrected speed. The display may show a little less or more.
+## My own additions
+- The start order, flaps +1 for takeoff, 65 kt before climbing, 64 kt as a start for the glide.
+@include sport-add.txt
+## Not confirmed
+- Lift-off and glide speeds, takeoff flaps, the official start list, choke, autopilot limits.

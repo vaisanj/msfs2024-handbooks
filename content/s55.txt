@@ -1,0 +1,178 @@
+title: Savoia-Marchetti S.55
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-s55
+short: S.55
+
+# Basics {basics}
+@speeds
+Lift-off | not found
+Climb | not found
+Cruise, S.55 | 177 km/h (96 kt)
+Cruise, S.55X | 233 km/h (126 kt)
+**Approach reference, S.55X** | **144 km/h (78 kt)**
+Touchdown | as slow as possible
+@end
+## Limits
+@speeds
+**Flaps** | **none in the guide**
+Landing gear | none, water only
+Never exceed | about 280 km/h (150 kt)
+Minimum, S.55X | 111 km/h (60 kt)
+Stall, S.55 | 105 km/h (57 kt)
+Highest flight level, S.55X | 16,400 ft
+Maximum weight, S.55X | 18,210 lb
+Anchor or push back | below 10 kt
+@end
+Gauges are in km/h, or km/h x10 in the older cockpit (12 means 120).
+
+# The aircraft and its versions {power}
+Two hulls, a thick wing, and the cockpit in the middle of the wing. Both engines sit high above it, one behind the other.
+- **S.55 "Jahu" and "Santa Maria":** older, simple, open cockpit.
+- **S.55X:** stronger engines and better gauges. It crossed the Atlantic in a group of 24 in 1933.
+- **S.55X modernized:** also has the tablet (EFB).
+## The most important habit: power moves the nose
+The engines are far above the centre of the aircraft.
+- **More power: the nose goes DOWN.**
+- **Less power: the nose goes UP.**
+Move the throttles slowly and be ready with the yoke. You do not need to trim again: when the speed settles, the balance returns. Even on the water, pulling the power off suddenly at high speed can throw the aircraft into the air.
+## Fuel
+Two tanks, one in each hull. The gauges show percent. You can load more than the maximum weight; then you need calm water, a very long run, and a very gentle landing.
+
+# Unusual controls {panel}
+## The levers
+The **left** throttle is the **rear** engine in the guide's water advice. Point at a lever to read its tooltip before you start.
+## Air starts the engines
+There is no electric starter. Compressed air turns the engine. A small motorcycle engine, the APU ("Motorino Avviamento"), fills the air tank.
+## Radiator flaps
+One lever for the cooling. Fully open to start and on the water.
+## HUSUN compass: four needles
+Needles 0, 1, 2 and 3 mean hundreds. Read the needle that points at the scale at the top, and add the number on the scale.
+- Needle **2** at **60**: heading 260.
+- Needle **1** at **80**: heading 180 (south).
+- Needle **3** at **60**: heading 360 (north).
+## Askania compass (S.55X)
+It shows if you have drifted away from your line. Set it when you are on the right heading. Needle to the right: turn 30 degrees right until it is back in the middle.
+## Italian labels
+Batteria: battery. Pompa Benzina: fuel pump. Anteriore: front. Posteriore: rear. Luce Interna: cockpit light.
+
+# Cold start {start1}
+The front engine is always first.
+1. **Anchor: in** || It comes up by itself when you start.
+1. **Magnetos: off. Mixtures: idle cut-off**
+1. **Battery (Batteria): on**
+1. **Both fuel pumps: on**
+1. **APU (Motorino Avviamento): on**
+1. **Radiator flaps: fully open**
+## Front engine
+1. **Magneto: 1-2 (both)**
+1. **Mixture: full rich**
+1. **Wait for air: at least 3.5 on the air gauge** || Far left of the panel. A full tank is better.
+1. **Start switch: pull and HOLD**
+1. **At about 450 RPM it fires: release**
+1. **Mixture: leaner if needed**
+## Rear engine
+1. **Magneto 1-2, mixture rich, wait for air, start**
+## After start
+- **S.55X:** leave the APU on until just before takeoff. Its battery is small.
+- **Older S.55:** APU off. Its battery lasts at least 20 hours.
+
+# Takeoff from the water {takeoff}
+## Moving on the water
+- It has no water rudder. The three air rudders do the work.
+- **Tight turn:** full rudder first, then short bursts of the **rear** engine, back to idle each time.
+- It turns into the wind by itself. In strong wind, stay in open water.
+- **Backwards:** "Pushback" on the clipboard, or Alt+P. Only when you have almost stopped.
+## Takeoff
+The guide gives no speeds. The steps are mine.
+1. **Into the wind, long clear water. APU: off**
+1. **Yoke back. Throttles: slowly to full**
+1. **The nose goes down with power: hold it with the yoke**
+1. **When it skims, let the speed build** || Never cut the power suddenly now.
+1. **Above about 120 km/h (65 kt): pull gently** || My own figure. S.55X or heavy: about 135 km/h.
+1. **Low climb until the speed has risen**
+1. **Fuel pumps: off** || This saves the battery.
+1. **Radiator flaps: as the water temperature needs**
+General help: [on the water](#water).
+
+# Cruise and autopilot {cruise}
+1. **Trim for level flight** || Players find it very steady.
+1. **Mixture: leaner when high**
+1. **Watch water temperature and oil pressure**
+1. **Fuel: compare both hull tanks**
+## Autopilot
+The real aircraft had none. The simulator adds a simple one.
+1. **Fly level, at your height and on your heading**
+1. **Clipboard: "Autopilot"** || Click the top edge of the board, at the left of the copilot's seat.
+1. **It holds this height and heading until you switch it off**
+To change: switch it off, fly to the new height or heading, then switch it on again. In the S.55X you can also turn it with the Askania heading knob.
+## S.55X electricity
+A small wind turbine charges the battery above 90 km/h (50 kt).
+
+# Landing on the water {landing}
+1. **Start down early, with small power changes** || Less power lifts the nose. Push a little.
+1. **Mixtures: rich. Fuel pumps: on**
+1. **Into the wind, long clear water**
+1. **Final, S.55X: about 144 km/h (78 kt)**
+1. **Final, older S.55: about 137 km/h (74 kt)** || My own figure: 1.3 x the stall speed.
+1. **Near the water: throttles very slowly to idle** || The nose rises by itself. Do not pull too much.
+1. **Touch smoothly, as slowly as you can**
+1. **Yoke back as it slows**
+1. **S.55X: APU on again**
+Heavy aircraft run a very long way on the water.
+
+# Go-around and engine failure {goaround}
+The guide has no list. These steps are my own.
+## Go-around
+1. **Throttles forward SLOWLY, and pull at the same time** || Full power pushes the nose down. This is dangerous near the water.
+1. **Level until about 150 km/h (81 kt)**
+1. **Climb gently**
+## One engine fails
+1. **Nose: expect it to rise when the power is lost. Push**
+1. **Other engine: more power**
+1. **No strong turn to one side, because both engines are in the middle**
+1. **Failed engine: mixture cut-off, magneto off**
+1. **Land on good water soon**
+
+# Shutdown {shutdown}
+1. **Throttles: idle**
+1. **Both mixtures: idle cut-off**
+1. **Magnetos: off. Fuel pumps: off**
+1. **APU: off. Lights and radio: off**
+1. **Battery: off**
+1. **Anchor: out** || Clipboard, or the cleats at the front of each hull. Only on water, engines off, almost stopped.
+This is the general order. The guide has no shutdown list.
+
+# Yoke set-up {yoke}
+- **Two throttles**, or one for both. Separate levers help you turn on the water.
+- **Rudder**
+- **Elevator trim**
+- **Mixture**
+- **Pushback:** Alt+P
+- No flaps, gear, brakes or propeller levers are listed in the guide.
+- **Leave the cockpit:** engines off, then click the back of the pilot's seat. In the S.55X, open the roof first.
+@include boats.txt
+@include ownspeeds.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine starts at 3.5 or more on the air gauge
+- [ ] Which throttle is the rear engine
+- [ ] Lift-off speed: ____ km/h
+- [ ] Steady on final at 140-145 km/h
+- [ ] Good climb speed: ____ km/h
+- [ ] Cruise RPM: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Controls, start, water handling, never exceed, autopilot:** the simulator's own S.55 Pilot's Guide, version 2.0.7, August 2026, for the 2024 aircraft, from flightsimulator.com.
+- **S.55X minimum and approach speed:** a thesis from the Politecnico di Torino. It calculates 1.3 x a minimum speed of 111 km/h.
+- **S.55 stall:** Wikipedia, for an S.55 with two 500 hp engines.
+- **S.55 cruise:** the S.55 page on flightsimulator.com. **S.55X cruise, height, weight:** all-aero.com.
+## Where sources differ
+- all-aero.com gives a stall of 68 mph (59 kt) for the American S-55.
+- Wikipedia has a top speed of 205 km/h for the 500 hp version; all-aero.com has 279 km/h for the S.55X.
+## My own additions
+Takeoff, landing, go-around, engine failure and shutdown steps, the lift-off speeds, and the older S.55's approach speed.
+## Not confirmed
+- Lift-off and climb speeds, cruise RPM, and temperature limits.
+- The Jahu and Santa Maria may stall at a different speed.

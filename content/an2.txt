@@ -1,0 +1,229 @@
+title: Antonov An-2
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-an2
+short: An-2
+
+# Basics {basics}
+@speeds
+Lift off, with flaps | 48 kt (85-90 km/h)
+After takeoff, speed up to | 65 kt (120 km/h)
+Flaps up | 75 kt (140 km/h)
+Climb | 76-81 kt (140-150 km/h)
+Cruise | 103 kt (190 km/h)
+Descent | 97 kt (180 km/h)
+**Final** | **below 75 kt (140 km/h)**
+Stall | 27 kt (50 km/h)
+Forced landing, flaps 40 | 43-46 kt (80-85 km/h)
+@end
+## Limits
+@speeds
+Descent, calm air: maximum | 119 kt (220 km/h)
+Descent, rough air: maximum | 102 kt (190 km/h)
+Maximum speed | 139 kt (258 km/h)
+**Flaps: maximum speed** | **not found**
+Maximum height | 14,750 ft
+@end
+The gear is fixed. The dial shows km/h.
+
+# Engine and weights {power}
+@speeds
+Maximum takeoff weight | 12,000 lb
+Empty | 7,300 lb
+Fuel | 317 US gal
+Takeoff run | 560-1,600 ft
+Landing run | 1,400 ft
+Range | 525 miles
+@end
+## Power settings
+The first number is the pressure gauge, the second the engine speed.
+@table
+When | Pressure / RPM
+Takeoff | 9 / 2100
+Takeoff, heavy, flaps 30 | 10.5 / 2200
+First climb | 9 / 2050
+Climb, above 150 ft | 8.5 / 1850
+Descent | 5.2 / 1500
+Final | below 5
+@end
+## Keep these
+@speeds
+Oil temperature | 60-75 C
+Cylinder heads | 120-215 C, best above 150
+Oil pressure | 4-5 (over 3 after start)
+Fuel pressure | 0.25-0.35
+Air pressure | over 40 (over 30 before start)
+Voltage | over 28.5 V
+@end
+
+# The cockpit is different {panel}
+Some levers work the other way from a Cessna. Learn these first.
+@table
+Lever | Back | Forward
+Throttle | idle | full power
+Mixture | **RICH** | engine off
+Propeller | low RPM | high RPM
+Fuel master valve | closed | open
+@end
+- **Mixture:** leave it at RICH, fully **back**. Russian pilots rarely moved it.
+- **Flaps:** two buttons. The one by the throttle lowers them, the one on the lower left of the console raises them. They stop where you let go. Marks at 0, 15, 30 and 45 degrees.
+- **Trims:** electric switches. A lamp shows when each trim is in the middle.
+- **Brakes:** work with air pressure. Use the lever, and the rudder pedals to turn.
+- **Slats:** the front edge of the wing opens by itself at about 35 kt (64 km/h).
+There are versions with wheels, skis and floats.
+
+# Cold start 1: prepare {start1}
+## Outside
+1. **Oil can and step: put away**
+1. **Wheel chocks: away**
+## Inside
+1. **Magnetos: OFF**
+1. **Move all controls fully**
+1. **Air system valve: OPEN** || Air pressure over 30.
+1. **Parking brake: set**
+1. **Battery: on**
+1. **Circuit breakers and gauge switches: on**
+1. **Oil shutter and cowl flap switches: on** || Cowl flaps let air cool the engine.
+1. **Trims: middle, lamps on**
+1. **Fuel selector: BOTH**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+An electric motor spins a heavy wheel. Then you connect the wheel to the engine.
+1. **Propeller: forward. Mixture: back (RICH)**
+1. **Fuel master valve: forward (open)**
+1. **Carburettor heat: off**
+1. **Oil shutter and cowl flaps: CLOSED**
+1. **Manual fuel pump: until pressure is 0.25 to 0.35**
+1. **Primer: 6 strokes**
+1. **Propeller area clear, magnetos OFF**
+1. **Starting switch (circuit breaker 7): on**
+1. **Starter switch: left click** || The wheel spins. Wait until the ammeter shows 8.
+1. **Starter switch: right click** || The wheel turns the engine.
+1. **Magnetos: BOTH**
+## After start
+1. **Fuel pressure: help with the manual pump**
+1. **Throttle: 700 to 800 RPM**
+1. **Oil pressure: over 3** || Not rising? Stop the engine.
+1. **Starting switch: off**
+1. **Generator: on. Power inverter: on**
+1. **Primer: locked**
+Next: [taxi and takeoff](#takeoff)
+
+# Engine does not start? {nostart}
+- **Mixture** fully **back**? Forward is off.
+- **Fuel master valve** forward? **Fuel selector** at BOTH?
+- **Magnetos** at BOTH right after the right click?
+- Did the wheel spin long enough, until 8 on the ammeter?
+- **Primer:** 6 strokes used?
+- **Battery** and the starting switch on?
+The manual's start list is for a warm engine. In cold weather it may need more time.
+
+# Taxi, takeoff and climb {takeoff}
+1. **Tail wheel: UNLOCKED for taxi**
+1. **Air pressure over 40, parking brake off**
+1. **Turn a little left and right** || The nose hides the view.
+1. **Warm the engine** || See the [numbers to keep](#power).
+## At the runway
+1. **Carburettor heat: off. Mixture: RICH**
+1. **Elevator trim: 3 to 5 degrees nose down** || Heavy: 10 degrees.
+1. **Rudder trim: 3 degrees right**
+1. **Flaps: 15**
+1. **Oil shutter and cowl flaps: OPEN**
+1. **Tail wheel: straight, then locked** || Locking here is my own advice.
+## Takeoff
+1. **Throttle up smoothly: 9 / 2100**
+1. **Right rudder to stay straight**
+1. **48 kt: lift off**
+1. **Stay low until 65 kt**
+1. **Above 150 ft: power 8.5 / 1850**
+1. **Flaps up little by little, all up by 75 kt**
+1. **Climb at 76 to 81 kt**
+Without flaps, lift off later and speed up to 75 kt. Flaps make the takeoff run about 35% shorter.
+
+# Descent and landing {landing}
+## On the way down
+1. **Power: 5.2 / 1500, about 97 kt**
+1. **Keep the engine warm** || Cylinder heads over 120 C, oil over 50 C.
+1. **Carburettor heat: on if colder than -15 C**
+1. **Fuel selector: BOTH**
+1. **Parking brake off, brake pressure 0**
+1. **Air pressure: over 40**
+## Final
+1. **Below 75 kt: flaps 15** || More flaps for a short field.
+1. **Throttle: below 5**
+1. **Propeller: forward**
+1. **Landing lights: on**
+## Landing
+1. **Close to the ground: raise the nose, throttle idle**
+1. **Three wheels together, or main wheels first**
+1. **Yoke back, small rudder movements to stay straight**
+1. **Brake gently** || Hard braking can put the nose down.
+Not working out? [Go around](#goaround)
+
+# Go-around and problems {goaround}
+## Go-around
+My own steps, using the takeoff numbers.
+1. **Throttle: 9 / 2100**
+1. **Push a little** || The nose wants to rise.
+1. **65 kt, then climb**
+1. **Above 150 ft: flaps up in small steps, all up by 75 kt**
+## Engine stops
+1. **Choose a field in front of you**
+1. **Keep the speed, nose down** || Official glide speed: not found.
+1. **Fuel: closed. Magnetos: OFF**
+1. **Flaps 30 or 40 before touching down**
+1. **Touch down: 43-46 kt with flaps 40, 43-49 kt with flaps 30**
+At night or in cloud, when you see no field: the guide quotes an old pilot's handbook. Pull the yoke fully back and keep the wings level. The aeroplane then sinks slowly at about 22 kt (40 km/h), like a parachute.
+## Engine fire
+1. **Fuel master valve: closed**
+1. **Fuel selector: closed**
+1. **Magnetos and power inverter: off**
+1. **Cowl flaps: closed**
+1. **FIRE button: press**
+
+# Shutdown {shutdown}
+1. **Clear of the runway: tail wheel unlocked**
+1. **Flaps: 0. Landing lights and pitot heat: off**
+1. **Oil shutter and cowl flaps: OPEN**
+1. **Park, set the brake**
+1. **Radios: off**
+1. **700 to 800 RPM until the cylinder heads are below 120 C**
+1. **Electrical switches: off**
+1. **1700 RPM for a few seconds, then 800**
+1. **Fuel master valve: back (closed)** || The engine stops by itself.
+1. **Throttle: closed. Magnetos: OFF**
+1. **Below 100 C: oil shutter and cowl flaps closed**
+1. **Air system valve: closed. Battery: off**
+
+# Yoke set-up {yoke}
+- **Pitch trim and rudder trim**
+- **Flaps one step**
+- **Three levers:** throttle, propeller, mixture
+- **Mixture:** check the direction. Full RICH on your lever must move the cockpit lever **back**.
+- **Brakes:** pedals, or one button
+- **Tail wheel lock**
+- **Rudder:** pedals or a twist grip help a lot in this aeroplane
+There is no autopilot in the manual.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Left click, then right click starts the engine
+- [ ] Your mixture lever moves the right way
+- [ ] Flap buttons work, and F5 to F8 keys too
+- [ ] Flap speed limit on a cockpit sign: ____
+- [ ] Glide speed that works well, engine off: ____
+- [ ] GPS appears with the GPS switch
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Almost everything:** the official An-2 user guide for Microsoft Flight Simulator, version 2, by ATSimulations (2023). Written for the 2020 version, so details may have changed.
+- **Forced landing flaps and speeds:** the real An-2 flight manual, as quoted in an official Russian accident report (aircraft RA-33623).
+## Where sources differ
+The guide gives a stall speed of 50 km/h. The same guide says the wing slats open at about 64 km/h and that it can sink under control at about 40 km/h. I used 50.
+## My own additions
+The go-around steps, taxi and landing technique, the start problem list, tail wheel lock at takeoff and the yoke set-up.
+## Not confirmed
+- Flap speed limit and glide speed: not found.
+- Landing speed: the guide gives only "below 140 km/h" for final.
+- Cold weather start: the guide has only the warm engine list.
+- The simulator's own checklist is locked, so I could not compare it.

@@ -1,0 +1,171 @@
+title: Junkers Ju 52
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-ju52
+short: Ju 52
+
+# Basics {basics}
+@speeds
+Lift-off | 110 km/h (59 kt)
+Best climb | 140-160 km/h (76-86 kt)
+Cruise | 180 km/h (97 kt)
+**Approach, at least** | **126 km/h (68 kt)**
+Approach, wind or gusts | 136-146 km/h (73-79 kt)
+Touchdown | 106 km/h (57 kt)
+One engine failed | 140-160 km/h (76-86 kt)
+@end
+## Limits
+@speeds
+Maximum speed | 290 km/h (157 kt)
+Full throttle | 1 minute, 2,050 RPM
+Steep turns | not at 130 km/h
+**Flaps: maximum speed** | **not found**
+Landing gear | fixed, no limit
+Oil in / out, maximum | 80 C / 100 C
+Maximum weight | 23,149 lb
+@end
+The speed gauge of the 1939 cockpit is in km/h.
+
+# The aircraft and its versions {power}
+Three BMW 132 engines, a tailwheel and no nose wheel. Versions: 1939 cockpit, modern cockpit, floats and skis.
+- **Engine 1** left, **engine 2** middle, **engine 3** right.
+## Power
+@speeds
+Normal takeoff | throttles to the "Normalgas" stop
+Emergency takeoff | past the stop, 1 minute
+Cruise, low | 1,700 RPM
+Cruise above 3.5 km (11,500 ft) | 1,850 RPM
+Oil going in: lowest / best | 40 / 60 C
+@end
+Cruise is 185 km/h at 2 km height (6,600 ft), and 200 km/h at 4 km (13,100 ft). With 2,500 litres of fuel it flies about five and a half hours.
+## Distances at 10,000 kg (22,046 lb), no wind
+@table
+ | On the ground | Over 20 m (66 ft)
+Takeoff | 300 m | 580 m
+Landing, with brakes | 320 m | 600 m
+@end
+- Use fuel from both tanks evenly. Change tank if one gets low.
+- The fuel and oil gauges are outside, on the engines. Look at them before you start.
+
+# Unusual controls {panel}
+## One wheel for flaps and trim
+The big wheel beside the pilot's seat moves the flaps **or** the trim. A small lever (the clutch) chooses which.
+- Clutch to flaps: the wheel moves the flaps. You cannot trim alone.
+- Clutch to trim: the wheel trims. You cannot move the flaps.
+- Moving the flaps also moves the tail. Expect the nose to change, and watch the speed.
+## Normalgas lever
+A stop for the throttles on the middle console. With the stop on, you get normal takeoff power. With it off, you get full power.
+## Seitenruderentlastung
+This means rudder relief. It takes the load off your foot when one engine has failed.
+## Modern cockpit only
+- Propeller levers, modern radios, and electric and hand (wobble) fuel pumps. Engine 2 needs one of these pumps to start.
+## 1939 cockpit only
+- **Kurssteuerung:** an autopilot that only holds a heading. It does not hold height.
+- **Staurohr** in the small window: the pitot heat is off.
+- Two altimeters: 0-1,000 m and 0-10,000 m.
+
+# Cold start {start1}
+The manual gives no written start list. It tells you to use the **checklist in the simulator**. This page explains what you will be using. The order of the small steps is mine.
+## Before
+1. **Chocks and covers: removed** || Look around the aircraft.
+1. **Parking brake: set**
+1. **Fuel selector: on. Mixture: see the checklist** || Both are on the front of the middle console.
+1. **Battery: on** || Modern: electrical panel. 1939: on the middle console.
+1. **Throttles: slightly open**
+## Engines, in the order 3, 2, 1
+1. **Engine 3 (right) first**
+1. **Modern: engine master on, Safety Starter on** || Pull the magneto knob to prime. Push the other knob to turn the engine.
+1. **1939: Starter Master on, magneto on, then the engine starter**
+1. **Engine 2 (middle)** || Modern: use the electric fuel pump or the wobble pump.
+1. **Engine 1 (left)**
+1. **Oil pressure: rising on each engine**
+1. **Wait for oil going in: 40 C or more**
+Stuck? Ctrl+E starts the engines for you.
+
+# Taxi and takeoff {takeoff}
+## Taxi
+- Steer with the rudder and the engines. More left power turns you right.
+- Go slowly when heavy. Do not spin around one locked wheel.
+- 1939 version: the brakes work with air pressure. Players report brakes that do not work after a cold start. Test them before you move far.
+## Before takeoff
+1. **Roll a little straight ahead** || This centres the tailwheel.
+1. **Flaps: 25 degrees** || Floats: 40 degrees.
+1. **Trim: set for your load**
+1. **Oil going in: at least 40 C**
+1. **Carburettor heat: on only if damp and below 0 C**
+## Takeoff
+1. **Throttles: smoothly to the Normalgas stop**
+1. **Keep straight with rudder and engine power**
+1. **Let the tail rise**
+1. **110 km/h (59 kt): lift off** || Players say it leaves the ground very early in the simulator.
+1. **Climb at 140-160 km/h (76-86 kt)**
+1. **At a safe height: flaps to 10 degrees** || The aircraft sinks a little. This is normal.
+1. **Reduce to cruise power and trim**
+
+# Landing {landing}
+1. **Slow down early**
+1. **Flaps: 25 degrees** || Floats: 40 degrees.
+1. **Trim again** || The flaps change the balance.
+1. **Final: 126 km/h (68 kt) or more** || In gusts, or if you must turn, 136-146 km/h.
+1. **Watch the speed gauge, not the nose** || With flaps, the nose is 4-6 degrees lower than before. If you hold the old nose position, you can stall.
+1. **Close the throttles and hold it off**
+1. **Touch down on all three wheels together** || The manual warns that other landings damage the tailwheel.
+1. **Roll out without brakes if you can**
+1. **Flaps: up after touchdown**
+The manual's short landing uses an approach of about 110 km/h (59 kt), but this leaves almost no spare speed.
+
+# Go-around and engine failure {goaround}
+## Go-around
+This list is my own; the manual has none.
+1. **All throttles: forward**
+1. **Hold the nose down until the speed is 140 km/h (76 kt)**
+1. **Climb, then move the flaps to 10 degrees at a safe height**
+## One engine fails
+The other two can keep you flying.
+1. **Failed engine: throttle closed, fuel and ignition off**
+1. **Other two: full throttle**
+1. **Rudder relief: on**
+1. **Flaps: 10 degrees**
+1. **Speed: 140-160 km/h (76-86 kt)**
+1. **No steep turns**
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Throttles: idle for a short time** || Lets the engines cool.
+1. **Mixture: off. Propellers stop**
+1. **Magnetos: off**
+1. **Lights and radios: off**
+1. **Fuel: off**
+1. **Battery: off**
+The manual has no shutdown list. This is the general order. The simulator's checklist goes first.
+
+# Yoke set-up {yoke}
+- **Throttle:** one lever for all three is enough for flying. Three levers help on the ground.
+- **Elevator trim and flaps:** the cockpit wheel does only one at a time. If a button does nothing, check the clutch lever.
+- **Brakes, left and right**
+- **Rudder pedals or twist:** very important. It is a tailwheel aircraft.
+- Players report that the trim wheel turns the "wrong" way. Test it before takeoff.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The simulator's checklist starts all three engines
+- [ ] Flaps move with your button
+- [ ] Trim moves the right way
+- [ ] Brakes work after a cold start (1939)
+- [ ] Lifts off near 110 km/h
+- [ ] Steady at 126 km/h with flaps 25
+- [ ] Flap speed colour on the outside speed gauge: ____ km/h
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Almost everything:** the simulator's own Ju 52/3m manual, from the Aircraft Manuals page on flightsimulator.com.
+- **Player reports:** the official forum thread for the 2024 version, and a simflight.com review.
+- **The aircraft was updated for 2024 on 30 September 2026.** The manual is older, so details may have changed.
+## Where sources differ
+- Lift-off: 110 km/h in the procedure, 120 km/h in the data table. I used 110.
+- Start order: the manual says 3, 2, 1. An Aerofly tutorial for another simulator starts the middle engine first. I used the manual.
+- The review says takeoff RPM reaches 2,050-2,100.
+## My own additions
+The approach speed is the manual's landing speed (106) plus its smallest margin (20). In wind, the margin is 30-40. Knots are converted from km/h. Also the order of start steps, the go-around, the shutdown, and the yoke page.
+## Not confirmed
+- Maximum flap speed and stall speed.
+- Exact cold start steps and mixture position.

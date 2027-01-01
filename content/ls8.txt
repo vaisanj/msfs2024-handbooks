@@ -1,0 +1,178 @@
+title: DG Aviation LS8-18
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-ls8
+short: LS8-18
+
+# Basics {basics}
+@speeds
+Winch, recommended minimum | 49 kt (54 with water)
+Tow plane, minimum | 54 kt (65 with water)
+Least sink, no water | about 43-44 kt
+Best glide | 51-57 kt
+**Approach, minimum** | **49 kt (54 with water)**
+In rain | add 5 kt
+@end
+## Limits
+@speeds
+**Winch: maximum** | **76 kt**
+**Tow plane: maximum** | **103 kt**
+Rough air, full control movement | 103 kt
+**Landing gear: maximum** | **151 kt**
+Air brakes: maximum | 151 kt
+Never exceed, up to 6,500 ft | 151 kt
+Stall, 18 m wing, no water | about 36 kt
+Stall, full water | about 43 kt
+Maximum weight | 1,157 lb
+@end
+Real-aircraft figures. There are no flaps.
+
+# Know the aircraft {power}
+The LS8-18 is a single-seat racing glider with no engine. The wing is 18 metres long.
+## How it behaves
+- It is very clean. With the nose a little low, speed rises fast.
+- It floats a long way near the ground. Hold the right approach speed.
+- The air brakes are strong. Opened at high speed, they can be pulled out suddenly.
+- They retract fully only below 119 kt.
+## Never exceed falls with height
+@table
+Height | Maximum speed
+up to 6,500 ft | 151 kt
+9,800 ft | 144 kt
+13,100 ft | 137 kt
+19,700 ft | 122 kt
+26,200 ft | 109 kt
+32,800 ft | 97 kt
+39,400 ft | 84 kt
+@end
+## Water
+Water in the wings makes the glider heavier. It glides faster, but climbs worse. The real wings hold up to 419 lb. A small tank in the tail keeps the balance.
+- Little or no lift: fly without water.
+- Let it out before landing. All of it takes about 3 minutes. Leave the valves open.
+- Let it out before it can freeze: at +5 C (41 F) at the latest.
+I did not confirm which water controls work in the simulator.
+
+# Cockpit {panel}
+@table
+Control | Place | How it works
+Landing gear | right side | forward = up, back = down
+Air brakes | lever | pull to open. Push fully forward to lock
+Release | knob | lets the cable go
+Trim | near the stick | nose up or down
+Water | lever | forward = open
+@end
+The gear handle positions come from the real manual. It gives no place for the release in the parts I used, so turn on the cockpit tooltips and point.
+
+# Before the flight {start1}
+There is nothing to start. Do these checks on the runway.
+1. **Choose winch or tow plane before the flight** || Choose a runway, not a parking stand.
+1. **Move the controls: free and correct**
+1. **Water: none for the first flights**
+1. **Altimeter: set**
+1. **Air brakes: closed and locked**
+1. **Trim: slightly nose heavy** || For both kinds of launch.
+1. **Release: try it, if the simulator allows**
+1. **Canopy: closed and locked**
+1. **Think: what will I do if the cable breaks?**
+
+# Launch {takeoff}
+First read [the two launches](#s-launch).
+## Winch
+1. **Wings level. Hold the yoke ready to go forward**
+1. **Ease forward during the change into the climb** || The real manual asks for a clear forward push here.
+1. **In the climb: 49 to 76 kt** || With water, not below 54.
+1. **Release, then gear up** || Not before: the winch hook is on the gear.
+## Tow plane
+1. **Stay level and low until he climbs**
+1. **On tow: 54 to 103 kt** || With water, not below 65.
+1. **Gear up during or after the tow** || The nose hook is used here.
+1. **Release**
+## Crosswind shown by the maker
+- Winch: 16 kt
+- Tow plane: 11 kt
+
+# In the air {cruise}
+@table
+Task | Speed, no water
+Circle in a thermal | about 45-50 kt
+Least sink | about 43-44 kt
+Fly farthest in calm air | 51-57 kt
+Go through sinking air | faster
+@end
+At its best, the real LS8-18 sinks about 100 ft per minute. Its best glide is about 1:48.
+## With full water
+- Least sink: about 51 kt.
+- Best glide: about 59 kt.
+Trim again after each change of speed. Then the yoke needs no force.
+More: [stay up](#s-stay).
+
+# Approach and landing {landing}
+1. **Water: out** || In good time, about 3 minutes.
+1. **Gear: down and locked** || Handle on the right, back.
+1. **Trim for 54 kt** || This is a little above the minimum.
+1. **Air brakes: try them, then set what you need**
+1. **Final: 49 kt or more, also with full air brakes** || With water 54. In rain add 5, and with air brakes open in rain add 11.
+1. **Strong wind: fly faster**
+1. **Level off low, then hold it until it lands**
+1. **Hold the wings level until it stops**
+More: [circuit and landing](#s-land).
+
+# Too low, or the cable breaks {goaround}
+A glider cannot go around.
+## Cable breaks
+1. **Push forward at once** || Until the speed is in the green range.
+1. **Then choose: land ahead, or a short circuit**
+1. **Press the release** || Part of the cable may still hang there.
+## You will not reach the field
+1. **Air brakes closed**
+1. **Best glide speed: 51-57 kt** || Not slower.
+1. **Choose a flat field early. Land into the wind, gear down**
+## Spin
+1. **Full rudder against the turn**
+1. **Yoke forward gently, until the turning stops**
+1. **Rudder to the centre, then pull out softly**
+
+# After landing {shutdown}
+1. **Stay straight until it stops. One wing goes down**
+1. **Air brakes: closed**
+1. **Water valves: closed, if you used water**
+1. **Radio and instruments: off**
+1. **Battery: off**
+
+# Yoke set-up {yoke}
+## Most important
+- **Air brakes (spoilers):** put them on the throttle lever. Forward must be closed. Test this on the ground.
+- **Tow release:** a button you can reach without looking. Search for "tow" and "release" in the control options.
+- **Trim:** nose up and nose down.
+- **Landing gear**
+- **Wheel brake**
+- **Look left and right:** you need this in every turn.
+## Good to know
+- Use the rudder with each turn. Long wings turn badly without it. Keep the thread on the window straight.
+- The real aircraft has a stick. Use small yoke movements, and a softer control curve if it feels nervous.
+- If nothing happens at launch, check that no button holds the release or the brake.
+@include soaring-launch.txt
+@include soaring.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Winch and tow plane can both be chosen
+- [ ] The release button works
+- [ ] Spoiler lever: forward is closed
+- [ ] Nose goes up or down when the air brakes open
+- [ ] Gear handle: right side, forward is up
+- [ ] Water tanks and water lever work
+- [ ] Speed gauge shows: kt or km/h
+- [ ] Stall speed without water near 36 kt: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Nearly all numbers:** the maker's LS 8-18 Flight Manual by DG Flugzeugbau.
+- **Least sink and glide ratio:** read by eye from the curve in the same manual. Small errors are possible.
+- **Choice of launch in the simulator:** a guide by Fly Away Simulation.
+- No official Microsoft manual for this glider was found.
+## Where sources differ
+- A glider instructor wrote on the official forum that the nose rises too much in the simulator when the air brakes open. He wrote about the DG-1001E, and said that the other standard glider has the same kind of fault. Correct it with the yoke.
+## My own additions
+- The three gliding pages, the speeds for circling, the approach speed of 54 kt, the shutdown and the yoke page are general practice.
+## Not confirmed
+- How the weight, water and speeds are set in the simulator. Places of the release, trim and switches.

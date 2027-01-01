@@ -1,0 +1,150 @@
+title: JMB VL-3
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-vl3
+short: VL-3
+tags: flaps, gear, thrprop, stick
+var.glide: not found; stay above 65 kt
+
+# Basics {basics}
+@speeds
+Lift the nose | 60 kt
+Steepest climb | 65 kt
+Best climb rate | 82 kt
+**Final, full flaps** | **60 kt**
+Touchdown | 55 kt
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **65 kt**
+**Landing gear down: maximum** | **81 kt**
+Full control movement | 103 kt
+Smooth air only above | 150 kt
+Never exceed | 183 kt
+Stall, flaps up | 60 kt
+Stall, landing | 52 kt
+Maximum weight | 1,500 lb
+@end
+Real aircraft with the Rotax 915 engine.
+
+# The aircraft, power and fuel {power}
+A small, smooth and very fast two-seat aircraft. The wheels fold away. It slows down poorly, so plan every descent early.
+@speeds
+Engine (915 version) | Rotax 915iS, 142 hp
+Climb power seen in flight | 40 inches, 5,500 RPM
+Empty weight | 862 lb
+Fuel | 37 US gal
+Flaps | 15, 33, 55 degrees
+Takeoff and landing roll | about 600 ft
+@end
+- Real VL-3s are sold with several Rotax engines: 912, 914 and 915. **Which one the simulator has was not confirmed.** With a smaller engine, expect less climb and speed.
+- Throttle lever, and a blue lever for the propeller.
+- There is a rescue parachute with a red handle on the centre console.
+
+# Where things are {panel}
+From flight reports on the real aircraft:
+- **Landing gear switch:** has guards against wrong movement. The lights are to its left: green for down, red for up.
+- **Warning sound** if you lower the flaps while the wheels are up
+- **Throttle** and **blue propeller lever:** together on the throttle stand
+- **Parachute:** red handle, right side of the centre console
+- **Screens:** two Garmin G3X Touch displays
+- Separate Trig radio and transponder in the simulator, as listed by players
+## Flap lever
+First notch 15 for takeoff and approach, then 33, then 55 degrees.
+
+# Cold start {start1}
+The engine start is short: power, both ignitions, throttle idle, start button. The other steps are general. The checklist in the simulator's tablet (EFB) decides.
+1. **Brakes: set**
+1. **Landing gear switch: down**
+1. **Fuel valve: open** || Check that both tanks have fuel.
+1. **Propeller lever: fine (fully forward)**
+1. **Master switch: on**
+1. **Both ignitions: on**
+1. **Throttle: idle**
+1. **Look around: propeller clear**
+1. **Start button: press until it runs**
+1. **Oil pressure: rising**
+1. **Radio and screens: on. Altimeter: set**
+1. **Warm up gently** || Wait for green engine gauges.
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi and checks before takeoff {taxi}
+The nose wheel turns with the pedals, so steering is easy.
+1. **Brakes: off. Taxi slowly**
+## At the runway, brakes on
+1. **Controls: free and correct**
+1. **Ignitions: try each one, then both**
+1. **Propeller: fine. Fuel pump, if fitted: on**
+1. **Flaps: 15**
+1. **Trim: takeoff position**
+1. **Engine gauges: green**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full**
+1. **60 kt: lift the nose gently**
+1. **Climbing and no runway left: gear up** || Must be done before 81 kt. It takes about 4 seconds.
+1. **Flaps: up before 65 kt** || Hold the nose up a little. The speed rises quickly.
+1. **Climb at 82 kt**
+> This is the busy moment: flaps limit 65 kt, then gear limit 81 kt. Use less power if it goes too fast.
+
+# Descent and landing {landing}
+1. **Start down early** || Throttle back first. Keep below 150 kt unless the air is smooth.
+1. **Altimeter: set. Fuel: check**
+1. **Level off and wait until below 81 kt: gear down** || Look for green lights.
+1. **Below 65 kt: flaps 15, then 33, then 55**
+1. **Propeller: fine**
+1. **Final: 60 kt** || The full flaps make very much drag. Keep some power on.
+1. **Check again: gear down**
+1. **Close the throttle just above the runway. Touch down at about 55 kt**
+For long runways, flaps 33 are enough.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Propeller: fine**
+1. **Flaps: to 15**
+1. **Climbing: gear up**
+1. **Flaps: up. Climb at 82 kt**
+@include sport-engfail.txt
+1. **Gear: down when you are sure to reach a hard, flat place**
+The parachute is the last choice if you lose control or there is no place to land.
+
+# Shutdown {shutdown}
+1. **Brakes: set. Flaps: up**
+1. **Throttle: idle** || Let the turbo engine cool for a short time.
+1. **Radio and screens: off**
+1. **Both ignitions: off** || The engine stops.
+1. **Lights and master switch: off**
+1. **Fuel valve: closed if you leave the aircraft**
+Never move the gear switch on the ground.
+
+@include sport-yoke.txt
+@include g3x.txt
+
+# Please check in the simulator {check}
+- [ ] Which engine: 912, 914 or 915?
+- [ ] Flap limit on the sign in the cockpit: 65 kt?
+- [ ] Career warning above 40 kt with flaps, as players reported?
+- [ ] Propeller lever: does the automatic setting work?
+- [ ] Gear lights and warning sound
+- [ ] Is there an autopilot? Some players could turn one on in the G3X.
+- [ ] Pressure knob works
+- [ ] Start order in the tablet: same as in this book?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, weight, fuel, engine start, gear time:** AOPA Pilot, "Eurovision", January 2022. The speed table is for the 915 version. The flight was in a 914 version.
+- **Flap positions, gear switch:** VL-3 report on planeandpilotmag.com.
+- **Flap sign of 65 kt, avionics, simulator problems:** player posts on the official forum.
+- **Screen pages:** Garmin G3X Touch Pilot's Guide, 190-02472-00 revision G.
+## Where sources differ
+- **Flap limit:** 67 kt in the magazine, 65 kt on the sign in the simulator. The lower is used.
+- **Never exceed:** 183 kt (AOPA) and 220 kt (Plane & Pilot). The lower is used.
+- **Landing stall:** 52 kt (AOPA) and 42 kt (Plane & Pilot). The higher is used.
+## My own additions
+- Order of the steps around the engine start, checking gear twice.
+@include sport-add.txt
+## Not confirmed
+- The engine in the simulator and its limits, best glide, crosswind limit, gear-up speed, autopilot.

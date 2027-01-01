@@ -1,0 +1,224 @@
+title: Boom XB-1
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-xb1
+short: XB-1
+
+# Basics {basics}
+@speeds
+Afterburners back to minimum | 120 kt
+Lift the nose (VR), full weight | 150 kt, to 10 degrees
+Best climb | 225 kt
+Below 10,000 ft | 250 kt
+**Final** | **170-180 kt**
+Touchdown | over 160 kt
+Landing nose angle (AOA) | about 12 degrees
+@end
+## Limits
+@speeds
+**Flaps** | **none**
+**Gear up: below** | **225 kt**
+**Gear down: maximum** | **not found**
+AOA: never more than | 18 degrees
+Highest speed flown | Mach 1.18
+Never above | Mach 1.4
+Maximum height | 40,000 ft
+Engine heat: start / flight | 925 / 678 C
+@end
+AOA is the angle between the wing and the air.
+
+# The aeroplane and its fuel {power}
+@speeds
+Maximum takeoff weight | 17,400 lb
+Maximum without fuel | 12,200 lb
+Empty | 12,000 lb
+Fuel for a full-weight takeoff | 5,200 lb
+Takeoff run | about 4,000 ft
+@end
+One seat, three small jet engines, and **nothing to help you**: no autopilot, no automatic throttle, no flaps, no air brakes and no lights. Fly it by day in clear weather.
+It burns fuel very fast. Stay near the airport. Long flights need many stops.
+## Load the fuel by hand
+If you type only 5,200 lb, the fuel spreads evenly, which is wrong. On the tablet: More Apps, Flight Planner, Configure. Click each tank.
+@speeds
+Bottom (BTM) | 585 lb
+Aft | 524 lb
+Mid | 1,915 lb
+Main | 2,097 lb
+Forward (FWD) | 77 lb
+@end
+The fuel also balances the aeroplane. Leave **FUEL TRANSFER** at AUTO in flight.
+
+# Cold start 1: prepare {start1}
+## Outside
+1. **Covers, plugs and chocks: off** || Click on each.
+1. **Ground power and air cart: needed for the start**
+## Inside
+1. **Throttles: OFF. Gear handle: DOWN**
+1. **Cabin: DEPRESSURIZE. Air flow: off. Air temperature: AUTO**
+1. **GEN: on. Antiskid: AUTO**
+1. **FUEL TRANSFER: off. BACKUP HYD PUMP: off**
+1. **Yaw, roll, pitch and ARI switches: off**
+1. **Yaw, roll and Q-FEEL knobs: AUTO**
+## Power
+1. **External power: connect**
+1. **Battery: on**
+1. **AVIONICS: LDG BUS, then ON**
+1. **MFD: engine page**
+1. **BINGO: set** || The fuel number that tells you to go home.
+1. **Lights test. Engine fire lights: push, push again**
+1. **BACKUP HYD PUMP: AUTO, check 2,850-3,150, then ON**
+1. **FUEL SUPPLY PRI and SEC: check**
+1. **Canopy: down and locked**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+Order: left, centre, right.
+## Left engine
+1. **LEFT ENGINE START: push**
+1. **RPM above 14%: left throttle to IDLE** || The engine cannot light below 14%.
+1. **Hydraulic pressure: about 3,000 within 30 seconds**
+1. **External power: off. Voltage: 28**
+1. **Left throttle: 62%**
+1. **Move the controls fully**
+1. **BACKUP HYD PUMP: AUTO, check, then off**
+1. **Battery: on. Left throttle: IDLE**
+## Centre, then right
+1. **START: push**
+1. **RPM above 14%: throttle to IDLE**
+1. **Watch temperature and oil pressure**
+1. **After the right engine: BACKUP HYD PUMP to AUTO**
+Will not light? Check that the air cart is there and RPM is over 14%.
+Next: [before taxi](#start3)
+
+# Cold start 3: before taxi {start3}
+1. **External power: off**
+1. **Cabin: PRESSURIZE. Air flow: RAM**
+1. **Yaw, roll, pitch and ARI switches: ON** || They calm the aeroplane.
+1. **LIMITER, ROLL RATIO and Q-FEEL: AUTO**
+1. **MFD: roll ratio shows HI, pitch Q-feel shows LO**
+1. **Trim: roll 0, yaw 0, pitch 12 up** || The boxes turn green.
+1. **FUEL TRANSFER: try FWD, BTM, AFT, MID, then AUTO**
+1. **Canopy: closed**
+1. **Test steering and brakes**
+1. **Transponder: set**
+Trim outside the green box gives a NO TAKEOFF warning.
+Next: [takeoff](#takeoff)
+
+# Takeoff and climb {takeoff}
+First flights: **do not use the afterburners**. There is enough power without them, and things happen very fast.
+> Afterburners work only after you assign the afterburner toggle in the controls menu.
+1. **Warnings: none. Trim: green**
+1. **Hold the brakes**
+1. **Each engine: up to full dry power, back to idle** || "Dry" means without afterburner. The cockpit calls it MIL.
+1. **All throttles: 85%**
+1. **Brakes off, throttles up** || Full dry power, or afterburner.
+1. **120 kt: afterburners to minimum**
+1. **150 kt: lift the nose smoothly to 10 degrees**
+1. **Climbing, below 225 kt: gear UP** || Be quick.
+1. **Air flow: on**
+1. **Pull power back: 250 kt below 10,000 ft**
+## In the air
+- Hold height and heading yourself, all the time.
+- Start turns early. It rolls fast but turns wide.
+- The roll can feel jumpy. This is normal for this aeroplane.
+- Look at **BINGO** and your distance from home often.
+
+# Flying home and landing {landing}
+## On the way down
+1. **Altimeter: set**
+1. **ILS frequency: active on the right screen**
+1. **MFD: press ILS** || The ILS sign turns blue.
+1. **Slow down early** || There are no air brakes.
+## Approach
+1. **Gear DOWN early** || Then the camera works.
+1. **MFD: press FLV** || The nose is high and hides the runway. The camera in the nose gear shows it.
+1. **Yaw, roll, pitch and ARI: on. Antiskid: AUTO**
+1. **170 to 180 kt, nose about 10 degrees up**
+1. **AOA about 12 degrees, never 18**
+1. **Keep the path mark on the runway**
+## Landing
+1. **Touch down at just over 160 kt**
+1. **Throttles: IDLE**
+1. **Lower the nose slowly** || The camera picture then changes to a ground view.
+1. **Brake smoothly** || The drag chute is not simulated. Use a long runway.
+The checklist says: about 160 kt, plus 6 kt for each 1,000 lb. It does not say 1,000 lb of what. I think it means fuel.
+
+# Go-around and problems {goaround}
+## Go-around
+My own steps. Nothing in the manual.
+1. **Throttles: full dry power**
+1. **Hold the nose, let the speed grow**
+1. **Climbing, below 225 kt: gear UP**
+1. **Check fuel. Is there enough for another try?**
+## Engine stops in the air
+1. **Its throttle: OFF for 10 seconds**
+1. **Go below 25,000 ft**
+1. **RPM 17 to 22%** || Speed turns the engine.
+1. **ENGINE START: push. Throttle: IDLE**
+1. **Wait at least 30 seconds**
+It does not start? Throttle OFF and land soon.
+## Engine fire light
+1. **Press the fire light**
+1. **Its throttle: IDLE, then OFF**
+1. **Press EXT 1** || Lift the cover.
+1. **Light still on after 30 seconds: EXT 2**
+Glide speed with no engines: not found.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **Air flow: off. Cabin: DEPRESSURIZE**
+1. **Yaw, roll, pitch and ARI: off**
+1. **Trim: 0**
+## At the stand
+1. **Chocks: on**
+1. **FUEL TRANSFER: off**
+1. **Throttles: OFF**
+1. **BACKUP HYD PUMP: off**
+1. **Canopy: open**
+1. **AVIONICS: off**
+1. **Battery: off**
+
+# Follow a route {route}
+Two screens help you. The **left** one (IFD550) shows a line bar. The **right** one (IFD540) shows the map.
+1. **Load the flight plan before you start**
+1. **Left screen: keep the line in the middle** || Its lower arrow turns yellow when you are off the line.
+1. **Right screen: look for the next turn**
+1. **Begin sharp turns early** || Above all when the turn is more than 70 degrees.
+1. **Keep all height and speed limits yourself**
+Radio 1 and altimeter pressure are on the left screen. The ILS frequency is on the right.
+## Good practice
+Fly circuits first: take off, turn back beside the runway, and land. Only then try to go faster than sound.
+
+# Yoke set-up {yoke}
+The real aeroplane has a stick. A yoke works, but use very small movements.
+- **Afterburner toggle:** you must assign it
+- **Throttles:** one lever for all three
+- **Pitch trim:** may not work on a normal key. The manual says yaw and pitch trim need the aeroplane's own controls. Use the cockpit switch if so.
+- **Gear up / down**
+- **Wheel brakes and rudder pedals**
+No buttons needed for flaps, autopilot or lights.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Left, centre and right engine start with these pages
+- [ ] Trim: does your yoke's trim switch work?
+- [ ] Afterburner works after assigning the toggle
+- [ ] ILS bars on the PFD move
+- [ ] FLV camera works only with the gear down
+- [ ] Gear speed limit on a cockpit sign: ____ kt
+- [ ] A final speed that feels safe: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Everything:** the official XB-1 manual, version 1.0, for Microsoft Flight Simulator 2024, by FlightFX (December 2025), with its checklists and warning list.
+## Where sources differ
+All from the same manual:
+- **Final speed:** 170-180 kt in the data table, 170-175 in the landing chapter. I used the table.
+- **RPM for starting:** 14% in the text, 12% in the checklist. I used 14%.
+- **Afterburner at takeoff:** used in the checklist, but the text tells new pilots not to.
+## My own additions
+The go-around, the order of fuel checks and the yoke set-up.
+- **Engine heat:** 925 C is the limit in the screen chapter, above all for the start. The warning list acts at 678 C for more than 10 seconds. I show both.
+## Not confirmed
+- Gear down speed limit: not found.
+- Glide speed: not found.
+- The ILS pointer was not finished when the manual was written.

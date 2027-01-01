@@ -1,0 +1,123 @@
+title: Zlin Shock Ultra
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-shockultra
+short: Shock Ultra
+tags: tail, flaps, choke, thr, stick
+var.glide: not found; stay well above stall speed
+
+# Basics {basics}
+@speeds
+Lift off | not found
+Climb | not found
+Cruise | 76 kt (140 km/h)
+Fastest level speed | 92 kt (170 km/h)
+**Approach** | **not found; try about 40 kt**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **not found**
+Landing gear | fixed, no limit
+Never exceed, with slats | 100 kt (185 km/h)
+Stall, full flaps and slats | 27 kt (50 km/h)
+Crosswind | 13 kt (25 km/h)
+Maximum weight | 1,322 lb
+@end
+From the maker's website. 40 kt is my own cautious figure.
+
+# The aircraft, power and fuel {power}
+A very light bush plane with a tail wheel, two seats and big wing flaps. It needs only a very short strip.
+@speeds
+Engine | Rotax 912 ULS, 100 hp
+Empty weight | from 750 lb
+Fuel, standard tanks | 68 litres (18 US gal)
+Fuel, optional tanks | 110 litres (29 US gal)
+Fuel use at 75% power | 22 litres (5.8 US gal) an hour
+Takeoff roll, full weight | under 262 ft
+Landing roll, full weight | under 229 ft
+Climb | up to 1,000 ft/min
+Ceiling | above 13,123 ft
+G limits | +6 / -3
+@end
+- One throttle lever, and a choke for cold starts. No mixture lever.
+- **Slats** on the front of the wing keep it flying at very low speed.
+- With one person and power on, the maker says it can fly as slowly as 16 kt (30 km/h). Do not try this near the ground.
+
+# Cold start {start1}
+No start list for this aircraft was found. This order suits the Rotax 912 engine. The checklist in the simulator's tablet (EFB) decides.
+1. **Parking brake: set**
+1. **Fuel valves: open** || Check for fuel in both tanks.
+1. **Cold engine: choke on, throttle closed** || Warm engine: choke off.
+1. **Master switch: on**
+1. **Ignitions: both on**
+1. **Look around: propeller clear**
+1. **Starter: no more than 10 seconds**
+1. **Oil pressure: rising within 10 seconds** || If not, stop the engine.
+1. **Choke: slowly off**
+1. **Radio: on. Altimeter: set**
+1. **Warm up at 2,000-2,500 RPM until the oil is at 50 C**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Takeoff and climb {takeoff}
+## Before takeoff
+1. **Controls: free and correct**
+1. **Ignitions: try each one, then both**
+1. **Choke: off. Fuel: open. Trim: takeoff position**
+1. **Flaps: first or second notch**
+## Takeoff
+1. **Throttle: smoothly to full**
+1. **Hold light back pressure. It lifts off very early**
+1. **Stay low until at least 45 kt, then climb** || My own cautious figure.
+1. **Flaps: up in steps at a safe height**
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel: check both sides**
+1. **Slow down before using flaps** || The flap limit was not found. Use the white arc.
+1. **Flaps: in steps**
+1. **Final: about 40 kt with full flaps** || Well above the 27 kt stall. Slower only after practice.
+1. **Keep a little power until you are just above the ground** || With big flaps it sinks fast when the throttle closes.
+1. **Three-point landing. Stick fully back**
+In wind above 13 kt from the side, choose another runway.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Push the nose down to hold speed**
+1. **Flaps: up in small steps**
+1. **Climb above 45 kt**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Radio and lights: off**
+1. **Throttle: idle** || Let the engine cool.
+1. **Ignitions: off** || The engine stops.
+1. **Master switch: off**
+1. **Fuel valves: closed**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] End of the white arc (flap limit): ____
+- [ ] Speed display: km/h, mph or knots?
+- [ ] Is there a choke?
+- [ ] Slats: fixed or moving?
+- [ ] Lift-off speed you see: ____
+- [ ] Is 40 kt a good final speed?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, weights, fuel, distances, G, crosswind:** Zlin Aviation website, Shock Ultra page. Changed from km/h.
+- **Start numbers** (10 seconds, warming up): manual of another aircraft with a Rotax 912, the CTSL.
+- **Equipment in the simulator:** player list on the official forum: round gauges, Trig radio, MVP-50 engine display.
+## Where sources differ
+- **Stall:** 27 kt on the maker's page. A Plane & Pilot article gives 16-21 kt (18 and 24 mph). The higher is used, because it is safer.
+## My own additions
+- The start order, 40 kt on final, and 45 kt before climbing.
+@include sport-add.txt
+## Not confirmed
+- **Flap speed limit**, lift-off, climb, approach and glide speeds, engine limits, the official start list.

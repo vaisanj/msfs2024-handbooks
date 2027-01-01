@@ -1,0 +1,229 @@
+title: Boeing 787-10 Dreamliner
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-b78710
+short: 787-10
+tags: b787
+var.apon: Above 50 ft
+var.landflap: FLAPS 30
+var.autobrake: 3
+
+# Basics {basics}
+@speeds
+V1, lift the nose (VR), V2 | from the [CDU](#g-perf)
+Typical V2, 463,000 lb | 164 kt (flaps 5)
+Autopilot on | above 50 ft
+Climb power set | 1,500 ft
+Below 10,000 ft | 250 kt
+Approach, flaps 5 | 220 kt
+**Final** | **VREF + 5**
+VREF at 396,800 lb | 146 kt (flaps 30)
+@end
+## Limits
+@speeds
+**Flaps 1 / 5** | **260 / 240 kt**
+**Flaps 10 / 15** | **230 / 225 kt**
+**Flaps 17 / 18 / 20** | **220 / 215 / 210 kt**
+**Flaps 25 / 30** | **190 / 180 kt**
+**Landing gear** | **270 kt**
+Maximum | 350 kt / Mach 0.90
+Maximum take-off weight | 557,000 lb
+Maximum landing weight | 425,000 lb
+@end
+Speeds change with weight.
+
+# Speeds by weight {power}
+These tables are the simulator's own, read from its flight computer. Use them to check the CDU.
+## Take-off, full power, dry, near sea level
+@table
+Weight, lb | Flaps 5: V1 / VR / V2 | Flaps 15
+551,000 | 166 / 172 / 177 | 158 / 163 / 169
+507,000 | 159 / 165 / 171 | 152 / 157 / 163
+463,000 | 151 / 157 / 164 | 144 / 149 / 156
+419,000 | 142 / 148 / 156 | 135 / 141 / 150
+375,000 | 132 / 139 / 148 | 127 / 133 / 142
+331,000 | 122 / 130 / 140 | 118 / 122 / 134
+@end
+## Landing speed, VREF, sea level
+@table
+Weight, lb | Flaps 25 | Flaps 30
+440,925 | 157 | 152
+418,879 | 155 | 150
+396,832 | 150 | 146
+374,786 | 146 | 141
+352,740 | 141 | 137
+330,694 | 137 | 132
+308,647 | 132 | 128
+@end
+## Engine gauges
+Power is shown as **TPR**, in percent. The green mark is the chosen power.
+
+# Cold start 1: power on {start1}
+Start at a gate and do the walkaround.
+## Overhead panel
+1. **BATTERY: on**
+1. **Hydraulic C1 and C2 pumps: off**
+1. **FWD EXT PWR, left and right: on** || Only if available.
+1. **IRS left and right: on**
+1. **Yaw damper, flight director and door power: on**
+1. **EMER LIGHTS: ARMED**
+1. **NAV lights: on**
+1. **PACKS: AUTO. TRIM AIR and RECIRC fans: on**
+## Lower panel
+1. **Parking brake: set**
+1. **FUEL CONTROL, both: CUTOFF**
+1. **Load fuel and payload in the tablet (EFB)**
+Next: [fill in the computer](#start2)
+
+# Cold start 2: computer and APU {start2}
+1. **Position and route** || See [route](#g-fpl).
+1. **Weights, power, speeds** || See [take-off page](#g-perf).
+1. **Speed window: V2. Heading and height: set**
+1. **Altimeters: local pressure**
+## Start the small engine (APU)
+1. **Fuel pumps, left and right, FWD and AFT: on** || CENTER pumps only with fuel in the centre tank.
+1. **APU: START, then let go**
+1. **When it runs: APU GEN left and right on**
+The 787 starts its big engines with electric power. There is no bleed air step.
+## The aircraft's own checklists
+The 787 shows an **electronic checklist** on a lower screen: preflight, before start, before taxi, before take-off, after take-off, descent, approach, landing, shutdown, secure. Some lines tick themselves.
+Next: [start the engines](#start3)
+
+# Cold start 3: two engines {start3}
+## Before
+1. **SEAT BELTS: on**
+1. **EXT PWR: off**
+1. **Window heat: on**
+1. **BEACON: on**
+1. **Push back** || Parking brake off first.
+## Start: right engine first
+1. **Right FUEL CONTROL: RUN**
+1. **Right START switch: START** || Watch N2 rise. AUTOSTART changes to RUNNING.
+1. **Then the same for the left engine**
+## After
+1. **Hydraulics: left and right PRIMARY on, C1 and C2 AUTO, DEMAND pumps AUTO**
+1. **Generators L1, L2, R1, R2: on**
+1. **APU: off**
+1. **Transponder: set**
+1. **Flaps and trim: as on the take-off page**
+1. **Messages on the screen: read them**
+Next: [take-off](#takeoff)
+
+# If an engine will not start {nostart}
+- **APU generators** on? The starters are electric.
+- **Fuel pumps** on?
+- **FUEL CONTROL** in RUN before you turn START?
+- **Hardware throttles:** pull them fully back.
+- **Mixture or fuel buttons** on your yoke can move FUEL CONTROL. Remove them.
+
+# Taxi and take-off {takeoff}
+1. **Taxi lights on. Test the brakes**
+1. **Controls: move fully and check**
+1. **Anti-ice: AUTO or as needed**
+## At the runway
+1. **V1, VR, V2: on the speed tape**
+1. **Speed window: V2. Height: set**
+1. **Transponder: TA/RA**
+1. **Autobrake: RTO** || It brakes hard if you stop the take-off.
+1. **Flaps and trim: as planned**
+1. **Landing and strobe lights: on**
+1. **LNAV and VNAV: white. A/T ARM left and right: on**
+## Go
+1. **Throttles: about 30% TPR, wait** || Let both settle.
+1. **Push towards the green mark, press TO/GA** || Before 50 kt.
+1. **80 kt: HOLD appears** || Normal.
+1. **VR: raise the nose smoothly**
+1. **Climbing: gear UP**
+1. **Above 50 ft: autopilot may go on**
+1. **Flaps up in steps** || At the marks on the speed tape.
+1. **1,500 ft: climb power sets itself**
+1. **Autobrake: OFF**
+1. **10,000 ft: landing lights off, then above 250 kt**
+1. **Transition height: altimeter to STD** || The number turns amber to remind you.
+
+# Descent and landing {landing}
+## Before going down
+1. **Landing page and minimums** || See [ILS](#g-ils).
+1. **Autobrake: 3**
+1. **About 10 miles before T/D: lower height in the window**
+1. **SEAT BELTS: on**
+## Approach
+1. **10,000 ft: landing lights on, 250 kt or less**
+1. **Local altimeter setting**
+1. **220 kt: flaps 1, then 5**
+1. **APP: arm** || When heading towards the final course.
+1. **LOC green: flaps 15, slow down**
+1. **Glide slope caught: gear DOWN, flaps 30** || Or 25.
+1. **Speed: VREF + 5**
+1. **Speed brake: ARMED**
+## Landing
+1. **Autopilot off, autothrottle off** || Or let it [land by itself](#g-ils).
+1. **Near the ground: throttles idle, small flare**
+1. **Wheels down: reverse**
+1. **60 kt: reverse to idle**
+1. **Hold the brakes** || This releases the autobrake.
+Not stable? [Go around](#goaround)
+
+# Go-around {goaround}
+1. **TO/GA: press** || The throttles move up.
+1. **Raise the nose to the guidance bars**
+1. **Flaps: one or two steps up** || Exact setting not found in my sources. Stay above the amber on the speed tape.
+1. **Climbing: gear UP**
+1. **LNAV, or HDG SEL**
+1. **Flaps up in steps** || At the marks on the speed tape.
+1. **Height window: missed approach height**
+## An engine fails on take-off
+1. **Before V1: throttles idle, stop** || RTO braking helps.
+1. **After V1: continue** || Rudder keeps it straight.
+1. **Hold V2, gear UP, climb straight**
+
+# After landing and shutdown {shutdown}
+## Clear of the runway
+1. **Landing and strobe lights: off**
+1. **Autobrake: OFF**
+1. **Flaps: UP. Speed brake: DOWN**
+1. **Autopilot, A/T ARM, flight directors: off**
+1. **APU: START**
+## At the gate
+1. **Parking brake: set**
+1. **Both FUEL CONTROL: CUTOFF**
+1. **BEACON: off**
+1. **Hydraulic pumps: off. Fuel pumps: off**
+1. **External power: on, then APU off** || If you stay with power on.
+## Leave it cold
+1. **IRS: off. EMER LIGHTS: off. PACKS: off**
+1. **APU: off**
+1. **BATTERY: off**
+
+# Yoke set-up {yoke}
+- **Pitch trim**
+- **Autopilot disconnect**
+- **TO/GA** - the event "Auto throttle to GA"
+- **Autothrottle disconnect**
+- **Gear, flaps one step, speed brake**
+- **Reverse thrust**
+- **Throttle:** one lever for both engines is easiest.
+
+@include boeingfmc.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Flap limits on the speed tape match [Basics](#basics)
+- [ ] Maximum weights in the tablet: ____ lb
+- [ ] Engines start with APU power only
+- [ ] Flap setting shown after TO/GA in the air
+- [ ] Autoland shows LAND 3
+- [ ] Shutdown order works
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Steps, computer pages, approach:** the official "B787-10 Tutorial Flight" for Microsoft Flight Simulator. It was written for the 2020 version, so some details may have changed.
+- **Speed tables, flap and gear limits, weights, electronic checklist:** the simulator's own 787-10 flight computer files, installed on the computer.
+## Where sources differ
+- **Maximum take-off weight:** one place in the files says 557,000 lb, another 560,000 lb. I show the lower one.
+- **Flap limits:** the file itself carries a note from its makers: check that these are right for the -10.
+- **Top speed:** 350 kt is the main limit. The files also hold 360 kt as an upper indicated value.
+## My own additions
+The no-start list, the go-around and engine failure steps, the "500 ft" rule, the 30 degree advice, the 250 kt rule below 10,000 ft, the order of the last shutdown steps and the yoke set-up.
+## Not confirmed
+- Flap setting for a go-around: not found.
+- Real 787-10 limits from a certified document: not found.

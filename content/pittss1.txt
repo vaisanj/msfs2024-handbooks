@@ -1,0 +1,144 @@
+title: Aviat Pitts Special S1S
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-pittss1
+short: Pitts S1S
+tags: tail, mix, thrmix, stick
+var.glide: not found; about 74 kt (85 mph) is a safe start
+
+# Basics {basics}
+@speeds
+Lift off | 61 kt (70 mph)
+Climb | 87 kt (100 mph)
+Cruise | 122 kt (140 mph)
+Start of loops | 139 kt (160 mph)
+Downwind | 87 kt (100 mph)
+Base | 78 kt (90 mph)
+**Final** | **74 kt (85 mph)**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps** | **none fitted**
+Landing gear | fixed, no limit
+Full control movement | 134 kt (154 mph)
+Never exceed | 176 kt (203 mph)
+Stall | 52 kt (60 mph)
+Stall, upside down | 56 kt (64 mph)
+Engine speed: maximum | 2,700 RPM
+Maximum weight | 1,150 lb
+@end
+Speeds: one flight report. Limits: FAA data sheet.
+
+# The aircraft, power and fuel {power}
+A very small one-seat biplane for aerobatics. It is quick, loud, and hard to see out of on the ground.
+@speeds
+Engine | Lycoming IO-360, 180-200 hp
+Empty weight | 720 lb
+Fuel | about 19-20 US gal
+Cruise engine speed | 2,500 RPM
+Climb | about 2,500 ft/min
+Takeoff roll | about 600 ft
+@end
+- Throttle and mixture only. The propeller is fixed.
+- There is no electric fuel pump. A hand pump is the reserve if the engine pump fails.
+- No flaps. There is no starter trick: it starts like other small Lycoming engines.
+- Keep fuel use in mind: the tank is small, and full power uses much fuel.
+
+# Cold start {start1}
+No start list for this aircraft was found. The order is the usual one for a fuel-injected Lycoming. The checklist in the simulator's tablet (EFB) decides.
+1. **Brakes: hold or set**
+1. **Fuel valve: on**
+1. **Throttle: open a little**
+1. **Mixture: fully back**
+1. **Master switch: on**
+1. **Cold engine only: mixture forward, a few strokes of the hand fuel pump, mixture back**
+1. **Look around: propeller clear**
+1. **Ignition on, starter**
+1. **When it fires: mixture smoothly forward**
+1. **Throttle: about 1,000 RPM. Oil pressure: rising**
+1. **Radio: on. Altimeter: set**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Checks before takeoff {taxi}
+> You cannot see straight ahead on the ground. Weave all the time. The tailwheel jerks if you press one brake hard.
+1. **Controls: free and correct**
+1. **Magnetos: try each one, then both**
+1. **Alternate air: try it, then back to normal** || A second way for air to reach the engine.
+1. **Mixture: forward. Fuel: on**
+1. **Trim: takeoff position. Canopy: locked**
+1. **Oil temperature and pressure: green**
+
+# Takeoff and climb {takeoff}
+1. **Stick: centre. Look at both edges of the runway**
+1. **Throttle: steadily to full, with right pedal**
+1. **The tail comes up by itself at about 26 kt**
+1. **Hold it a little tail-low. 61 kt: it lifts off**
+1. **Let the speed rise to 87 kt, then climb**
+1. **Cruise: 2,500 RPM, about 122 kt**
+Use tiny control movements. It reacts at once.
+
+# First aerobatics {aero}
+Fly high above the ground.
+- **Loops and half loops:** start at 139 kt (160 mph) with full throttle. Pull about 3 G.
+- **Rolls:** stick to the side and keep the nose on a point with the pedals.
+- **Upside down:** push the stick forward a little to stay level.
+- **Stall:** it drops suddenly. Ease the stick forward and it flies again at once.
+- **Spin:** throttle closed, full pedal against the turn, stick forward. The report needed less than two turns.
+Never pass 176 kt (203 mph). Above 134 kt (154 mph) use only small movements. The G limits were not found.
+
+# Landing {landing}
+1. **Mixture: forward. Altimeter: set**
+1. **Downwind: 87 kt (100 mph)**
+1. **Base: 78 kt (90 mph). Reduce power**
+1. **Final: 74 kt (85 mph), on a curve** || The curve lets you see the runway. Straighten just before the ground.
+1. **Look at both runway edges. Ease the stick slowly back**
+1. **Touch down on all three wheels, stick fully back**
+1. **Below about 26 kt it jumps left and right: short taps on the pedals, not the brakes**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to full, with right pedal**
+1. **Hold the nose down until 87 kt, then climb**
+@include sport-engfail.txt
+Engine fuel pump failed? Work the hand pump. It comes down steeply without power, so stay close to your landing place.
+
+# Shutdown {shutdown}
+1. **Clear of the runway, stopped**
+1. **Radio: off**
+1. **Throttle: idle**
+1. **Mixture: fully back** || The engine stops.
+1. **Ignition: off. Master switch: off**
+1. **Fuel valve: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] Speed display: mph or knots?
+- [ ] Red line on the display: 203 mph?
+- [ ] Is there a hand fuel pump you can move?
+- [ ] Lifts off near 61 kt
+- [ ] Lands well from 74 kt
+- [ ] G meter limits: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All flying speeds, stall, circuit, aerobatics, hand pump, checks:** AOPA Pilot, "Affordable aerobat", January 2012. It describes one single-seat Pitts S-1 with a fixed propeller. The flown aircraft may differ from the simulator's.
+- **Speed limits, engine speed limit:** FAA type certificate data sheet A8SO, revision 21, model S-1S.
+- **Engine, fuel 19 US gal:** Wikipedia, Pitts Special, S-1S table.
+- **Weights, 180 hp:** aero-web.org, Pitts S-1S. Wikipedia gives nearly the same empty weight.
+Speeds were changed from mph.
+## Where sources differ
+- **Stall:** 52 kt (flight) and 50 kt (Wikipedia). The higher is used.
+- **Fuel:** 20 US gal (AOPA) and 19 (Wikipedia).
+- **Top level speed:** 136 kt (Wikipedia, Plane & Pilot) and 154 kt (aero-web.org). It depends on the propeller, so it is not on the Basics page.
+- Figures for the S-1T (+6 / -4.67 G) are in another article. It is a different version with a propeller lever, so they are not used here.
+## My own additions
+- The start order and 74 kt as a start for the glide.
+@include sport-add.txt
+## Not confirmed
+- G limits, best glide, crosswind limit, the official start list.

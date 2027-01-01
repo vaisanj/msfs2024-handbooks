@@ -1,0 +1,206 @@
+title: Beechcraft King Air C90 GTX
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c90gtx
+short: C90 GTX
+
+# Basics {basics}
+@speeds
+Lift the nose, 9,650 lb | 97 kt
+Climb to 10,000 ft | 150 kt
+Climb, one engine failed | 107 kt
+**Final approach** | **100 kt**
+Go-around | 95 kt
+Best glide, all up | 125 kt
+@end
+## Limits
+@speeds
+**Flaps approach: maximum** | **178 kt**
+**Flaps down: maximum** | **137 kt**
+**Gear down: maximum** | **156 kt**
+**Gear up: move it below** | **129 kt**
+Full control movement | 169 kt
+Rough air | 161 kt
+Maximum speed | 208 kt
+Smallest safe speed, one engine | 90 kt
+Temperature (ITT) | 805 C
+Maximum takeoff weight | 10,485 lb
+@end
+
+# Takeoff speeds and engine {power}
+@table
+Weight, lb | Lift the nose | At 50 ft
+9,650 | 97 kt | 106 kt
+9,500 | 96 kt | 105 kt
+9,000 | 95 kt | 104 kt
+8,500 | 94 kt | 103 kt
+8,000 | 92 kt | 102 kt
+@end
+## Climb speeds
+@table
+Up to | Speed
+10,000 ft | 150 kt
+20,000 ft | 130 kt
+25,000 ft | 120 kt
+30,000 ft | 110 kt
+@end
+Steepest climb: 101 kt. Fastest climb: 111 kt.
+## Engine
+@speeds
+ITT, takeoff to cruise | 805 C
+ITT during start | 1,090 C, 2 sec
+Engine speed N1 | 101.5%
+Propeller | 1,900 RPM
+Usable fuel | 384 US gal
+Maximum height | 30,000 ft
+@end
+> Torque can go past the red line in this aircraft. Full lever is too much. **Move the power levers only to the first red line you reach.**
+
+# Cold start 1: cockpit {start1}
+1. **Outside: remove covers and all chocks** || Look again from the outside view. Chocks can be invisible.
+1. **Parking brake: set**
+1. **Power levers: IDLE. Propeller levers: forward**
+1. **Condition levers: FUEL CUT OFF**
+1. **Gear handle: DOWN**
+1. **Battery: ON. Generators: OFF**
+1. **Gear: three green lights**
+1. **Fuel panel: boost pumps ON**
+1. **Fuel panel: all other switches ON or AUTO** || Otherwise an engine can stop in flight.
+1. **Beacon: on**
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+## First engine
+1. **Start switch: UP, ON** || Down turns the engine without ignition.
+1. **N1 about 15%: condition lever to LOW IDLE**
+1. **ITT rises within 10 seconds** || At most 1,090 C for 2 seconds.
+1. **N1 above 50% and steady: start switch OFF**
+1. **Generator: ON**
+## Second engine
+1. **The same steps**
+## After
+1. **Avionics master: ON**
+1. **Radios, lights, altimeter: set**
+1. **FMS: set the start position first, then the plan** || See [the screens](#screens).
+1. **Trims: takeoff position**
+
+# If an engine will not start {nostart}
+- **Turns but no heat:** boost pump on? Covers off? Start switch up, not down?
+- **Nothing:** battery on? Weak battery: use ground power.
+- **Only one engine starts:** put its generator on, wait a minute, then try the other.
+- **Last way:** Ctrl + E starts both engines for you.
+- **Will not move:** chocks. Look from outside and click in front of the wheels on the walk-around.
+- **An engine stops in flight:** boost pumps and crossfeed. Put every fuel switch at ON or AUTO.
+
+# Taxi, takeoff and climb {takeoff}
+1. **Flaps: UP** || Or approach on a short runway.
+1. **Propeller levers: fully forward**
+1. **Autofeather: ARM. Ignition: ARM**
+1. **Lights and pitot heat: on** || The pitot warning light may work the wrong way round.
+## Go
+1. **Power: smoothly to the red line, not past it**
+1. **Keep straight with the right rudder**
+1. **97 kt: lift the nose**
+1. **Climbing: gear UP, before 129 kt**
+1. **Flaps up if used**
+1. **Yaw damper: on**
+1. **Climb at 150 kt** || Less higher up, see [the table](#power).
+## Cruise
+1. **Propellers back a little, then torque and ITT below red**
+The simulator's C90 is about 20-40 kt slower than the real one and burns up to twice the fuel. **Take plenty of fuel.**
+
+# The screens {screens}
+Collins Pro Line 21. You type on the small FMS keyboard between the seats.
+## Flight plan
+1. **FMS: open the INIT page**
+1. **Accept the GPS position** || Do this first, or the plan does not load.
+1. **Load the plan, or type it**
+1. **Press EXEC**
+1. **Map: check the line**
+## Autopilot
+Choose one mode for direction and one for height.
+1. **Set the target height**
+1. **HDG, or NAV for the plan**
+1. **Autopilot on**
+1. **FLC or VS to climb or descend**
+1. **For an ILS: set the frequency, choose LOC, then press APPR**
+The names in use show at the top of the flight display. Button places are not confirmed.
+
+# Descent and landing {landing}
+1. **Plan: 3 miles for each 1,000 ft**
+1. **Below 178 kt: flaps approach**
+1. **Below 156 kt: gear DOWN** || The green lights can only be seen from some angles.
+1. **Slow to about 120 kt**
+1. **Autopilot and yaw damper: off**
+1. **Below 137 kt: flaps down**
+1. **Propeller levers: fully forward**
+1. **Final: 100 kt**
+1. **Over the runway: power slowly to idle** || It drops if you cut it early.
+1. **Main wheels first**
+1. **Reverse if needed, then brakes**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power: to the red line. Propellers forward**
+1. **Nose up, 95 kt or more**
+1. **Flaps: approach**
+1. **Climbing: gear UP**
+1. **Above 110 kt: flaps UP**
+## One engine fails after takeoff
+1. **Rudder to stay straight**
+1. **Good engine: power to the red line**
+1. **Gear: UP. Flaps: UP**
+1. **Dead engine, propeller lever: FEATHER**
+1. **Its condition lever: FUEL CUT OFF**
+1. **Climb at 107 kt** || 100 kt for the steepest climb.
+> Never below 90 kt with one engine at power.
+## Both engines dead
+Gear and flaps up, propellers feathered, glide at 125 kt.
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Avionics master: OFF**
+1. **Power levers: IDLE for a minute**
+1. **Propeller levers: FEATHER**
+1. **Condition levers: FUEL CUT OFF** || Must be done before the battery is off.
+1. **Boost pumps: OFF**
+1. **Generators: OFF. Lights: off**
+1. **Battery: OFF**
+
+# Yoke set-up {yoke}
+- **Elevator and rudder trim**
+- **Flaps up and down. Gear up and down**
+- **Autopilot disconnect**
+- **Levers:** power, propeller, condition
+- **Reverse:** a separate button, or the low end of the lever
+Players report condition levers that moved by themselves and stopped an engine. Check that nothing else is bound to them.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 and 2 exactly
+- [ ] N1 about 15% when you add fuel
+- [ ] Boost pumps are still needed for the start
+- [ ] Lifts off well at 97 kt, flaps up
+- [ ] 100 kt is right on final
+- [ ] Colour marks on the speed gauge: flaps and gear ____
+- [ ] INIT page and EXEC key work as described
+- [ ] Fuel use per hour: ____ lb
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds:** Aerofly wiki, King Air C90 GTX. It is written for another simulator, with real-world style figures.
+- **Engine limits, height:** EASA type certificate data sheet EASA.IM.A.503 issue 9, C90GTi, the same model as the GTx.
+- **Weight and fuel:** AOPA, King Air C90GTx page.
+- **Start, fuel panel, FMS, faults:** the official simulator forum, players' posts, some from 2024 and 2025. Updates may have fixed some faults.
+## Where sources differ
+I used the lower limit each time.
+- **Maximum speed:** 208 kt (wiki), 226 (certificate).
+- **Flaps down:** 137 or 140 kt.
+- **Gear down:** 156 or 182 kt. **Gear up:** 129 or 164 kt.
+- **Takeoff weight:** 10,100 lb in the certificate, 10,485 with the GTx changes.
+## My own additions
+Cockpit and shutdown order, 120 kt before final, go-around steps, generator between starts, general autopilot page, yoke set-up.
+## Not confirmed
+- The simulator's own checklist text: not found.
+- Speeds above 9,650 lb, and the speeds with flaps at approach for takeoff: not found.
+- Torque limit in numbers: not found.

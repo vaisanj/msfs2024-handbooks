@@ -1,0 +1,84 @@
+title: Airbus Beluga XL
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-belugaxl
+short: Beluga XL
+tags: a33x
+var.taxi: 30 kt, and 10 kt in sharp turns
+var.std: Pull the pressure knob.
+
+# Basics {basics}
+@speeds
+V1, VR, V2 | from the [tablet](#m-perf)
+Example at 356,000 lb | 156 / 160 / 161 kt
+Flaps 1 after takeoff | at F (example 143)
+Flaps 0 | at S (example 168)
+Below 10,000 ft | 250 kt
+**Final** | **VAPP, from the [MCDU](#m-perf)**
+@end
+## Limits
+@speeds
+**Flaps 1: maximum** | **240 kt**
+**Flaps 1+F: maximum** | **215 kt**
+**Flaps 2: maximum** | **196 kt**
+**Flaps 3: maximum** | **186 kt**
+**Flaps FULL: maximum** | **180 kt**
+**Gear: move or down** | **250 kt / Mach 0.55**
+Maximum speed | not found
+Maximum height | 35,200 ft
+@end
+Stay below the red mark on the speed tape.
+
+# Weights and wind {power}
+@speeds
+Maximum takeoff weight | 500,449 lb
+Maximum landing weight | 412,260 lb
+Maximum without fuel | 392,418 lb
+Empty, ready to fly | 281,089 lb
+Fuel | 161,598 lb
+Cargo | 111,333 lb
+Crosswind, takeoff and landing | 27 kt
+Maximum tailwind | 10 kt
+Wind for the cargo door | 40 kt
+Highest airport | 7,000 ft
+@end
+## Automatic landing
+@speeds
+Headwind / crosswind / tailwind | 35 / 20 / 10 kt
+Highest airport | 7,000 ft
+Glide path | 2.5 to 3.25 degrees
+@end
+## Speed example
+At 161,400 kg (355,826 lb), flaps 1+F: V1 156, VR 160, V2 161, F 143, S 168, green dot 204 kt. A landing example in the manual shows VAPP 131 kt, weight not given.
+
+# Loading the cargo {cargo}
+The Beluga XL is an A330 with a huge cargo hall above the cockpit. Under the skin it flies like an A330.
+1. **Engines off, parking brake on**
+1. **EFB: open the front cargo door** || Wait until it is **fully** open.
+1. **EFB, cargo page: choose the cargo and load it**
+1. **Close the door**
+1. **Copy the new ZFW into the MCDU** || See [weights](#m-perf).
+Example: two A320 body sections weigh 6,300 kg and give a ZFW of 133,800 kg (294,978 lb).
+The big body catches side wind. The crosswind limit is lower than for the A330.
+
+@include airbus-proc.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine 1 then engine 2 starts with pages 1 to 3
+- [ ] Red mark on the speed tape, low down: ____ kt
+- [ ] Cargo loads only with the front door fully open
+- [ ] Trim sets itself after you enter the numbers
+- [ ] CL, FLX and TOGA click in with your throttle
+- [ ] VAPP at your usual landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Procedures, MCDU, FCU, cargo, weights and limits:** the official Beluga XL manual for Microsoft Flight Simulator, by iniBuilds (November 2024).
+- **Cross-checked:** European type certificate EASA.A.004, issue 70, model A330-743L. It agrees on weights and highest airport, and gives the maximum height.
+## My own additions
+The notes on flying by hand, the steps for an engine failure, the yoke set-up, the start problem list and some step order.
+## Not confirmed
+- The simulator's own checklist is locked, so I could not compare it.
+- Maximum speed: not found in any source I opened.
+- VAPP by weight: one example only.
+- Glide speed with both engines out: not found.

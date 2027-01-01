@@ -1,0 +1,158 @@
+title: Airbus Helicopters H125
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-h125
+short: H125
+tags: tailrotor
+var.pedal: right
+var.climb: 65 kt
+var.auto: 65 kt
+var.rrpm: 375-405 RPM, engine on
+
+# Basics {basics}
+@speeds
+**Best climb, sea level** | **65 kt**
+Best climb, higher | less 1 kt per 1,000 ft
+Approach speed | not found
+**Engine failed (autorotation)** | **65 kt**
+Hydraulics failed | below 110 kt
+Tail rotor control failed | 70 kt
+Pedal when you add power | right
+@end
+## Limits
+@speeds
+**Never exceed, sea level** | **155 kt**
+**Never exceed, engine off** | **125 kt**
+Both fall by | 3 kt per 1,000 ft
+**Rotor, engine on** | **375-405 RPM**
+**Rotor, engine off** | **320-430 RPM**
+Low rotor horn | below 360 RPM
+High rotor horn | above 410 RPM
+Maximum weight | 4,960 lb
+@end
+Colder than -30 C: never exceed is 10 kt lower.
+
+# Power, fuel, weight {power}
+@speeds
+Maximum weight | 4,960 lb
+With a later change | 5,225 lb
+Fuel | 142.7 US gal
+Low fuel light | 15.8 US gal, about 15 min
+Maximum height | 23,000 ft
+Wind for rotor start, any side | 40 kt
+Wind for rotor start, from ahead | 50 kt
+@end
+One gauge, the **FLI**, shows the limit you reach first. Keep it out of the red.
+The fuel figures come from study cards, not from the handbook.
+## The rotor turns the other way
+Most American helicopters need left pedal with power. The H125 needs **right pedal**.
+
+# Cold start 1: prepare {start1}
+These steps come from unofficial study cards for the B3 model. Use the simulator's checklist beside them.
+1. **Collective: down and locked**
+1. **Rotor brake lever: fully forward** || Released.
+1. **Fuel shut-off lever: forward** || Open.
+1. **Twist grip: idle**
+1. **Hydraulic cut-off switch: ON**
+1. **Starting selector: OFF**
+1. **BAT: ON** || More than 22 volts.
+1. **Test buttons: W/LT, FIRE, SERVO**
+Next: [engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **GOV light: out**
+1. **FUEL P: ON**
+1. **Anti-collision light: ON**
+1. **Wait 30 seconds**
+1. **Starting selector: ON** || The computer starts the engine.
+1. **Rotor turns by Ng 25%** || Ng is the first turbine speed.
+1. **Ng 67% or more: warning lights go out**
+1. **FUEL P: OFF**
+1. **Twist grip: FLIGHT**
+1. **HORN: ON** || The sound stops above 360 RPM.
+1. **Collective: unlock before take-off**
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **Starter limits:** 30 seconds on, 60 seconds off, two times. After a third try wait 30 minutes.
+- **Collective stuck:** it is locked down.
+- **Screens dark by day:** players say the day/night knob above the screens can start in the night position.
+- **Rotor still at Ng 25%:** selector OFF. Rotor brake released?
+- Try **Ctrl+E**, the simulator's automatic start.
+
+# Take-off and climb {takeoff}
+1. **Twist grip FLIGHT, rotor in the green**
+1. **Collective up slowly, right pedal**
+1. **Hover at 3 to 5 ft, read the FLI**
+1. **Cyclic gently forward**
+1. **Climb at 65 kt**
+1. **Set the power out of the yellow**
+Never exceed falls with height. At 5,000 ft it is 140 kt.
+
+# Descent and landing {landing}
+No approach speed was found. 65 kt is my own suggestion: it is the best climb speed, so you can always climb away.
+1. **Lower the collective to descend**
+1. **Turn into the wind, slow to about 65 kt**
+1. **Slow down steadily**
+1. **Below 30 kt: less than 300 ft/min**
+1. **Hover at 3 to 5 ft, right pedal ready**
+1. **Lower the collective slowly to the ground**
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up. Right pedal**
+1. **Nose slightly down until 65 kt**
+1. **Climb at 65 kt**
+## Engine failure
+1. **Collective: down. Left pedal**
+1. **Speed: 65 kt. Rotor: 320-430 RPM**
+1. **About 70 ft: start to slow down**
+1. **20-25 ft: level, then pull the collective**
+Restart only above 1,000 ft: selector OFF, then ON.
+## Hydraulics failed
+Below 110 kt, gentle turns (30 degrees at most). Controls are heavy.
+## Tail rotor control failed
+70 kt, then a running landing. Do not go around below 20 kt.
+
+# Shutdown {shutdown}
+1. **Cyclic: centre. Collective: down and locked**
+1. **Twist grip: idle for 30 seconds**
+1. **PITOT, HORN, lights, avionics, GENE: OFF**
+1. **Starting selector: OFF**
+1. **Rotor slow: rotor brake**
+1. **Battery: OFF**
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Look left, right and reset view**
+- **Rotor brake**
+- **Rotor trim** (players say the trim commands may do nothing)
+## Levers
+- Main lever: collective. Second lever: helicopter throttle, if you have one. It stays at FLIGHT.
+## Watch out
+- Set the hardware throttle to idle before a cold start.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Button names on the centre panel match
+- [ ] The start works with pages 1 and 2
+- [ ] Right pedal is needed when power rises
+- [ ] The horn sounds below 360 RPM
+- [ ] A comfortable approach speed
+- [ ] Is there a transponder? Players did not find one
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Never exceed, rotor ranges, weight, height:** EASA type certificate data sheet R.008, issue 19, AS350 B3 with Arriel 2D engine, which is the H125.
+- **Climb and autorotation speed, start, shutdown, emergencies, fuel:** unofficial study cards on brainscape.com. Some are for an older engine version.
+- **Rotor direction:** an Airbus safety notice (3297-S-00) lists the AS350 B3 with a clockwise rotor. I saw it only in a search result; the document would not open.
+- **Simulator behaviour:** player posts on the official forum.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article.
+## My own additions
+65 kt for the approach, the rotor brake at shutdown, using Ctrl+E, the button list and the hardware advice.
+## Not confirmed
+- The start from the real H125 handbook.
+- Approach speed, torque in percent, and temperature limits.

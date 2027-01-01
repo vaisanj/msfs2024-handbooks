@@ -1,0 +1,196 @@
+title: Saab 340B
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-saab340
+short: Saab 340B
+
+# Basics {basics}
+@speeds
+Takeoff speeds | not found
+Fastest level flight, one player | 188 kt at 8,000 ft
+Approach speed | not found
+@end
+## Limits
+@speeds
+**Flaps 7 and 15: maximum** | **175 kt**
+**Flaps 20: maximum** | **165 kt**
+**Flaps 35: maximum** | **140 kt**
+**Gear down: maximum** | **200 kt**
+**Gear up: move it below** | **150 kt**
+Rough air / full control | 190 / 180 kt
+Maximum speed, to 16,000 ft | 250 kt
+Smallest safe, one engine, landing | 106 kt
+Takeoff torque | 100%
+Torque, emergency only | 107%
+Maximum takeoff weight | 28,500 lb
+Maximum landing weight | 28,000 lb
+Maximum height | 25,000 ft
+@end
+Limits: student cards, not official. [Missing speeds](#power)
+
+# Finding the speeds {power}
+Takeoff and approach speeds were not found, and **I will not guess.** Look here, and write them down:
+1. **Tablet (EFB): checklist and performance pages**
+1. **Speed gauge: the red line is the maximum**
+
+1. **Simulator aircraft page: stall speed and cruise speed**
+## My figures
+@table
+Item | Write here
+Lift the nose | ______ kt
+Climb | ______ kt
+Final approach, flaps 20 | ______ kt
+Final approach, flaps 35 | ______ kt
+@end
+> A usual rule: final approach speed is 1.3 times the stall speed with landing flaps.
+> With flaps 20 or 35, stay above 106 kt until you are sure of landing. Below that, one engine at full power can turn you over.
+## Weights and engines
+@speeds
+Temperature (ITT), takeoff, 5 minutes | 917 C
+Temperature during start | 965 C
+Maximum speed at 25,000 ft | 210 kt
+Engines | 2 x CT7-9B, 1,750 hp
+Fuel | 5,690 lb
+Maximum takeoff, by version | 28,500-30,000 lb
+@end
+
+# Know this first {know}
+- **Gust lock:** a lever in front of the power levers. When it is on, the yoke does not move. The checklist forgets it before the start. **Turn it off first.**
+- **Condition levers** set propeller speed and fuel. They are hard to bind: use the mouse. They stop at fixed points.
+- **Beta:** pulling the power levers below flight idle. Only on the ground. Beta lights show it. Good for slow taxi.
+- **It climbs slowly.** Players struggle above 13,000-18,000 ft. Plan a lower cruise.
+- **Strange start of a flight:** batteries already on, left engine already running, wipers moving. Known faults. Set every switch yourself.
+
+# Cold start 1: cockpit {start1}
+1. **Outside: remove the engine covers and chocks**
+1. **Parking brake: set**
+1. **Gust lock: OFF** || In front of the power levers.
+1. **Check that the yoke moves**
+1. **Batteries: ON**
+1. **Power levers: ground idle**
+1. **Condition levers: fuel off**
+1. **Ignition: NORMAL, cover closed** || Both engines.
+1. **Fuel pumps and quantity: check**
+1. **Beacon: on**
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+Only three things are confirmed by players: the condition lever at START, the ignition at NORMAL, and the start selector.
+1. **Right condition lever: START** || With the mouse.
+1. **Start selector: R**
+1. **Temperature rises within 20 seconds** || Limit 965 C.
+1. **Engine speed and oil pressure: rising**
+1. **Steady: generator ON**
+1. **Left engine: the same, selector L**
+1. **Condition levers: forward for taxi and takeoff**
+1. **Avionics, lights, altimeter: set**
+Starter: 70 seconds at most. Two tries with 3 minutes between, then wait 25 minutes.
+## It does not start
+- Engine covers still on?
+- Condition lever really at START, not at fuel off?
+- Ignition at NORMAL?
+- Use the checklist on the tablet with its eye button. It shows each switch.
+
+# Taxi and takeoff {takeoff}
+1. **Taxi: power levers a little below flight idle** || Beta. Slow and quiet on the brakes.
+1. **Flaps: takeoff setting from the tablet**
+1. **Trims: takeoff position. Lights: on**
+1. **Gust lock: OFF. Move the yoke fully once**
+1. **Condition levers: fully forward**
+## Go
+1. **Power: smoothly to 100% torque**
+1. **Keep straight with the rudder**
+1. **Your lift-off speed: lift the nose slowly**
+1. **Climbing: gear UP, below 150 kt**
+1. **Safe height and faster: flaps UP**
+1. **Yaw damper: on**
+1. **Condition levers: back, about 1,180-1,300 RPM** || Players' figures.
+1. **Climb. Keep torque and temperature below red**
+> 107% torque is only for the other engine when one has failed.
+
+# The screens and FMS {screens}
+Older Honeywell screens with a **Universal UNS-1** FMS between the seats.
+- **Left screen, top:** attitude and speed. **Below:** compass and route.
+- **FMS:** type the flight plan on its keyboard. The plan from the simulator's planner is easier.
+- Players report that the route line and VORs sometimes do not show. The ILS does work.
+## Autopilot
+1. **Trim by hand first**
+1. **Autopilot and yaw damper: on**
+1. **HDG for a direction, NAV for the route**
+1. **VS or IAS to climb or descend**
+1. **ALT to hold the height**
+1. **Off below 200 ft after takeoff, 500 ft in cruise, 50 ft on an ILS**
+1. **APR for an ILS**
+Mode names are the usual ones for this family; compare with the panel. Always watch the speed in a climb.
+
+# Descent and landing {landing}
+1. **Start down early: 3 miles for each 1,000 ft**
+1. **Below 200 kt: gear DOWN, three green**
+1. **Below 175 kt: flaps 7, then 15**
+1. **Below 165 kt: flaps 20**
+1. **Below 140 kt: flaps 35, if you want them**
+1. **Condition levers: fully forward**
+1. **Autopilot and yaw damper: off**
+1. **Final: your approach speed, a little power on**
+1. **Near the ground: small movements** || It likes to float or to sink suddenly.
+1. **Main wheels first. Power levers to ground idle**
+1. **Reverse if needed, brakes**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+No steps were found. This is general practice.
+## Go-around
+1. **Power: 100% torque. Condition levers forward**
+1. **Nose up, hold the approach speed or more**
+1. **Flaps: one step up**
+1. **Climbing: gear UP**
+1. **Faster: flaps UP**
+## One engine fails
+1. **Rudder to stay straight**
+1. **Good engine: 100%, 107% if you need it**
+1. **Gear: UP when climbing**
+1. **Dead engine: condition lever to feather, then fuel off**
+1. **No turns towards the dead engine when slow**
+1. **Land at the nearest long runway**
+
+# Shutdown {shutdown}
+Usual order; only the gust lock step was read in a source.
+1. **Parking brake: set. Flaps: up**
+1. **Power levers: ground idle for a minute**
+1. **Condition levers: feather, then fuel off**
+1. **Lights and avionics: off**
+1. **Generators: off. Batteries: off**
+1. **Gust lock: ON**
+
+# Yoke set-up {yoke}
+- **Elevator trim and rudder trim**
+- **Flaps up and down. Gear up and down**
+- **Autopilot disconnect**
+- **Lever:** power
+- **Condition levers:** mouse, or buttons for propeller speed up and down
+- **Reverse:** a separate button
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Gust lock is in front of the power levers
+- [ ] Names of the condition lever positions: ____
+- [ ] Starter selector works as described
+- [ ] Lift-off speed: ____ with flaps ____
+- [ ] Flap plate says 175, 165, 140 kt? Gear 200 and 150?
+- [ ] Red line at 250 kt?
+- [ ] Final speed: ____ with flaps ____
+- [ ] Propeller RPM in climb: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Engines, torque, fuel, weights, height:** UK type certificate data sheet UK.TC.A.00163, Saab 340B.
+- **Flap, gear and other speed limits, temperatures, starter times, autopilot heights:** student learning cards for the SF340B on Brainscape. A secondary source, not official.
+- **Start, gust lock, condition levers, climb, faults:** the official simulator forum, players' posts from 2024 to 2026.
+- **FMS type:** the simulator's own instrument files.
+## Where sources differ
+- **Propeller speed in climb:** one player says about 1,180 RPM after takeoff, another flew his cruise at 1,300.
+- **Weights:** they depend on the version. I used the lowest.
+## My own additions
+Cockpit order, taxi, landing, go-around, engine failure and shutdown order, autopilot page, rule of 1.3, yoke set-up. They are general practice for this kind of aircraft, not Saab procedures.
+## Not confirmed
+- All takeoff, climb, approach and stall speeds: not found.
+- Exact start and shutdown steps: not found.

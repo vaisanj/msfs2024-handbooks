@@ -1,0 +1,154 @@
+title: Hughes H-4 Hercules
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-h4
+short: H-4 Hercules
+
+# Basics {basics}
+@speeds
+**Flaps for takeoff** | **15 degrees**
+Flaps down during the run | about 95 mph (83 kt)
+Takeoff engine speed | 2,200 RPM
+Speed on its only flight | 135 mph (117 kt)
+Height on its only flight | 70 ft
+Planned cruise, never tested | 250 mph (217 kt)
+Landing speed | not found: [measure it](#ownspeeds)
+@end
+## Limits
+@speeds
+**Flap and top speed limits** | **not found**
+Engine, maximum | 2,700 RPM, 3,000 hp
+Engine, normal | 2,550 RPM, 2,500 hp
+Design weight | 400,000 lb
+Wing span | 320 ft
+**Wheels, brakes** | **none**
+@end
+It flew once, for 26 seconds. So nobody knows its real numbers.
+
+# Know the aircraft {panel}
+The biggest flying boat ever built. It is made of wood. The nickname is "Spruce Goose", but most of the wood is birch. Howard Hughes flew it on 2 November 1947 in the harbour near Long Beach. It was the only flight.
+Eight engines. In the simulator **four throttles control eight engines**, two engines for each throttle. Players complain about it.
+## What to expect
+- Oil temperature and some other gauges show zero. Many switches do nothing. It is a simple model.
+- It is very slow to react. Plan everything early.
+- **Fly it nearly empty.** In 2024 a player loaded about half of the cargo. It did not go faster than about 40 knots.
+- Watch the manifold pressure. A player wrote that too much power with a heavy load can destroy the engines.
+- An update in early 2026 repaired the outside views.
+
+# Where to start {place}
+Start **on the water**, at a seaplane base, not in the air.
+> In 2022 players who started in the air crashed at each water landing. The simulator said "crashed into water". A start on the water cured it.
+Good places: New York and Boston have water starts. In MSFS 2024 you can start on any water.
+Choose calm weather and 3 miles or more of free water.
+
+# Cold start {start1}
+No official checklist was found. This is the normal order.
+1. **Battery: on**
+1. **Fuel valves: open. Fuel pumps: on**
+1. **Mixtures: rich. Propellers: fully forward**
+1. **Throttles: open a little**
+1. **Magnetos: on**
+1. **Starters: one engine after the other**
+1. **Oil pressure: must rise**
+1. **Generators: on. Radios: on**
+The boat starts to move with the first engine. Have free water ahead.
+If you do not find a switch: Ctrl+E is normally the automatic start for all engines.
+
+# It will not start {nostart}
+- Mixture or throttle levers on your desk: are they in the same place as in the cockpit?
+- Fuel valves open? Is there fuel in the tablet's weight page?
+- Many switches are only for show. Move the mouse over them. No tooltip means no function.
+- Use Ctrl+E. In this aircraft you lose nothing.
+
+@include boats.txt
+
+# Steering on the water {taxi}
+1. **At low speed the rudder does nothing**
+1. **Turn right: more power on the left outer engines**
+1. **Turn left: more power on the right outer engines**
+1. **Then back to idle at once** || It is heavy and keeps turning.
+1. **With more speed the rudder begins to work**
+Move the outer throttles with the mouse if your levers move all engines together.
+
+# Takeoff {takeoff}
+1. **Into the wind. Free water ahead**
+1. **Flaps: up for the first part** || Hughes lowered them at about 95 mph. You can also set them before the run.
+1. **Yoke: back. Throttles: slowly forward, 2,200 RPM**
+1. **The nose comes up, then goes down again: yoke to the middle**
+1. **Rudder: straight**
+1. **About 95 mph: flaps 15 degrees**
+1. **It lifts off almost by itself** || The water noise stops.
+1. **Stay low until the speed is above 120 mph** || My estimate.
+1. **Climb very gently. Flaps up slowly**
+
+# Flying {cruise}
+1. **Engines: 2,550 RPM or less**
+1. **Small movements, then wait**
+1. **Turns: 15 degrees of bank or less**
+1. **Trim often**
+1. **Look at all engine gauges now and then**
+Hughes flew only 70 ft above the water. There the air under the wing helps to carry the aircraft. Higher up it needs more power.
+
+# Landing {landing}
+Land on water, into the wind. Use power until you touch.
+1. **Long, flat approach: start 5 miles before**
+1. **Throttles back early** || It loses speed quickly without power.
+1. **Flaps: 15 degrees**
+1. **Keep 1.3 times your stall speed** || See [the speed page](#ownspeeds).
+1. **Near the water: go down with only 50 to 100 ft per minute**
+1. **Full flaps: only in the last seconds** || Too early means a stall.
+1. **Nose a little up. Touch softly, still with some power**
+1. **Throttles closed**
+1. **Yoke back while it slows down**
+If each good landing still ends as a crash, a start on the water or switching off crash damage helped other players.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **All throttles forward, slowly**
+1. **Hold it level close to the water until it gets faster**
+1. **Flaps back to 15 degrees, then climb**
+## One or two engines stop
+1. **Straight with the rudder**
+1. **More power on the others**
+1. **Keep the speed. Land ahead on the water**
+## All engines stop
+1. **Nose down. Keep the speed**
+1. **Land straight ahead on water**
+
+# Shutdown {shutdown}
+1. **Throttles: idle. Let it slow down**
+1. **Mixtures: off**
+1. **Magnetos, fuel pumps, generators: off**
+1. **Battery: off**
+
+@include ownspeeds.txt
+
+# Yoke set-up {yoke}
+- **Four throttles** if you have them. One lever for all also works.
+- **Rudder pedals**
+- **Flaps on two buttons, trim on two buttons**
+- **Outside view on a button.** It helps you to judge the height over the water.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: mph or knots?
+- [ ] How the engines start: ____
+- [ ] Flap positions: ____
+- [ ] Lift-off at ____ with ____ lb
+- [ ] Stall at ____ and ____ with flaps
+- [ ] Water landing after a start on the water
+- [ ] Flying with half cargo: possible now?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **95 mph, 2,200 RPM, 135 mph, engines, weight:** This Day in Aviation, with Hughes' own words.
+- **Flaps 15 degrees, landing with power:** Today I Found Out, story of the flight.
+- **70 ft, 26 seconds, planned cruise:** Wikipedia.
+- **Steering with the outer engines, zero gauges, loses speed quickly:** Stormbirds flight report, 2023.
+- **Cargo, four throttles, landing crash, flaps late, 2026 update:** official forum.
+## Where sources differ
+- RPM for the end of the flight: Hughes said that he went back to 1,200.
+- Players disagree about water landings with damage on. Some do it every time.
+## My own additions
+- Start order, 120 mph, 15 degrees of bank, 3 miles of water, go-around and engine failure, and the yoke page.
+## Not confirmed
+- All limits, stall, approach and glide speed. All switch names.

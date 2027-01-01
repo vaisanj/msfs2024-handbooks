@@ -1,0 +1,85 @@
+# G3X Touch: the screen {x-screens}
+One touch screen shows the flight instruments (PFD), the map and engine gauges (MFD), side by side or full screen. The simulator's version may not have every function below.
+## Knobs, as set at the factory
+@table
+Knob | Large outer ring | Small inner knob
+First | altitude bug | heading bug
+Second | altimeter pressure | course
+@end
+On the large screen, this is the normal setting. It can be changed in PFD Setup.
+## Buttons on the frame
+- **Direct-to** (D with an arrow): fly straight to a place
+- **NRST:** nearest airports
+- **MENU:** once for this page's menu, twice for the main menu
+- **BACK:** previous screen. Hold it to change between full and split screen
+## Altimeter
+Turn the pressure ring, or touch the pressure below the altimeter. On the ground, **Set For Field** uses the airport's height.
+Engine gauges: green is normal, yellow is caution, red is a limit.
+Tasks: [radios](#x-com) - [direct-to and flight plan](#x-fpl) - [approach](#x-app)
+[g3xap] Autopilot: [see here](#x-ap)
+
+# G3X Touch: radios {x-com}
+This works when the radio is connected to the screen. Some aircraft have a separate radio; then use its own knobs.
+## Voice radio
+1. **Touch STBY beside the COM frequency, on the bar at the top**
+1. **Type the frequency, then Enter** || It is now waiting as standby.
+1. **Touch the active COM frequency** || Standby and active change places.
+For nearby frequencies: touch STBY, then **Find**, then **Nearest Airports**.
+## Transponder
+1. **Touch the transponder box on the bar**
+1. **Type the four digits, then Enter**
+It changes by itself between GND on the ground and ALT in the air.
+
+# G3X Touch: direct-to and flight plan {x-fpl}
+## Fly direct to an airport
+1. **Press the Direct-to button**
+1. **Touch the name field**
+1. **Type the code, then Enter**
+1. **Touch Activate**
+To cancel: Direct-to again, then **Resume Flight Plan**.
+## Add a place to the flight plan
+1. **Open the flight plan page**
+1. **Touch the line where the new place belongs**
+1. **Insert Before or Insert After**
+1. **Type the code, then Enter**
+## Start a saved plan
+1. **MENU twice, then Flight Plan List**
+1. **Touch the plan, then Activate, then Yes**
+## Fly one leg now
+Touch the leg, then **Activate Leg**, then **Yes**.
+[extnav] > With a separate Garmin navigator, touch **FPL Source** on the flight plan page to choose the screen's own plan (Internal) or the navigator's plan (External).
+
+# G3X Touch: approach {x-app}
+1. **Open the flight plan page, press MENU**
+1. **Select Approach**
+1. **Choose the approach from the list**
+1. **Load Approach, or Activate Approach to fly it now**
+The screen's own GPS gives only the final part of an approach. Garmin allows its use only for visual flying.
+## Choose what the compass needle follows
+Touch the compass, then **CDI Source**. This appears only when there is more than one source.
+
+[g3xap] # G3X Touch: autopilot {x-ap}
+[g3xap] Some aircraft have the keys on a small panel (GMC 507). Without that panel, touch the autopilot status box on the PFD: the same keys appear on the screen.
+[g3xap] @table
+[g3xap] Key | What it does
+[g3xap] AP | autopilot on or off
+[g3xap] HDG | follow the heading bug
+[g3xap] TRK | follow a track over the ground
+[g3xap] NAV | follow the flight plan or radio needle
+[g3xap] APR | fly the approach
+[g3xap] ALT | hold this altitude
+[g3xap] VS | climb or descend at a set rate
+[g3xap] IAS | climb or descend at a set speed
+[g3xap] VNV | follow the planned descent
+[g3xap] LVL | wings level, no climb or descent
+[g3xap] FD | guidance bars only
+[g3xap] @end
+[g3xap] ## Use
+[g3xap] 1. **Trim, and fly steadily by hand**
+[g3xap] 1. **Turn HDG knob to your heading, ALT SEL knob to your altitude**
+[g3xap] 1. **Press AP, then HDG**
+[g3xap] 1. **Press VS or IAS** || Set the value with the NOSE UP / NOSE DN wheel. Add power yourself to climb.
+[g3xap] 1. **Press NAV to follow the plan**
+[g3xap] ## Off
+[g3xap] Press the red disconnect button on the stick, or AP. Press once more to stop the sound.
+[g3xap] > The autopilot does not move the throttle. Watch your speed.

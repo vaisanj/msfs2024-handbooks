@@ -1,0 +1,39 @@
+# Autopilot: KAP 140 {k-ap}
+A small panel in the radio stack. It has one direction mode and one height mode. It does **not** control engine power.
+@table
+Button | What it does
+AP | on and off; hold it for a moment
+HDG | follow the heading bug
+NAV | follow GPS or VOR on the first course needle
+APR | fly an approach, with the ILS descent
+REV | approach on the back side of an ILS
+ALT | hold this height
+UP / DN | climb rate, 100 ft/min for each press
+Knob | choose the target height
+ARM | stop at the target height, on or off
+BARO | autopilot pressure setting
+@end
+When you press AP, it keeps the wings level (ROL) and holds the present climb rate (VS).
+## Limits
+- Use between **{{kapmin}} and {{kapmax}} kt**.
+- Off for takeoff and landing. Off below **800 ft**, or **200 ft** on an approach.
+
+# KAP 140: how to use it {k-use}
+## Climb
+1. **Turn the knob to the target height** || ARM appears when the autopilot is on.
+1. **Trim. Hold AP until it comes on**
+1. **Set the heading bug, then press HDG**
+1. **UP / DN: choose a modest climb, for example 500**
+> Watch the speed. The autopilot holds the climb rate even when the aircraft becomes too slow, and can stall it.
+## Navigation
+1. **Heading bug: turn it to the course** || The autopilot needs this in NAV and APR.
+1. **Press NAV**
+## Descend
+1. **New lower height with the knob**
+1. **DN until -500. Reduce power**
+## ILS
+1. **Correct frequency active, needle set to the radio (VLOC)**
+1. **Heading bug on the final course. Press APR**
+1. **Keep your height until the descent needle is caught**
+1. **By 200 ft: off, and land by hand**
+Turn it off with the red yoke button or AP. Hold the yoke first.

@@ -1,0 +1,203 @@
+title: Pilatus PC-12 NGX
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-pc12
+short: PC-12
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps 15 / 30 | 82 / 76 kt
+Climb | 160 kt
+**Final, flaps 40 / 30** | **85 / 89 kt**
+**Best glide, all up** | **119 kt**
+@end
+## Limits
+@speeds
+**Flaps 15: maximum** | **165 kt**
+**Flaps 30 and 40: maximum** | **130 kt**
+**Gear, moving: maximum** | **180 kt**
+Gear down: maximum | 240 kt
+Maximum speed | 240 kt
+Rough air, 10,450 / 7,055 lb | 166 / 136 kt
+Temperature (ITT) takeoff | 850 C
+Temperature (ITT) climb / cruise | 825 / 820 C
+Maximum takeoff weight | 10,450 lb
+Maximum landing weight | 9,921 lb
+Maximum height | 30,000 ft
+@end
+If the tablet gives other speeds for your weight, use those.
+
+# Weights and engine {power}
+@speeds
+Maximum on the ramp | 10,494 lb
+Maximum takeoff weight | 10,450 lb
+Maximum landing weight | 9,921 lb
+Maximum without fuel | 9,039 lb
+Usable fuel | 402 US gal
+Engine power | 1,200 hp
+Propeller speed | 1,700 RPM
+Torque, maximum | 44.8 PSI
+Torque, cruise | 40.6 PSI
+ITT during start | 1,000 C, 5 sec
+@end
+## One lever
+The NGX has **one power lever**. A computer (FADEC) controls the engine and the propeller. There is no mixture, propeller or condition lever.
+The computer does not hold your speed. You do that with the lever, or with the autothrottle.
+## Rough air speed falls with weight
+@table
+Weight, lb | Maximum
+10,450 | 166 kt
+9,921 | 161 kt
+9,039 | 154 kt
+7,055 | 136 kt
+@end
+
+# Cold start 1: power on {start1}
+1. **Parking brake: set**
+1. **Power lever: idle**
+1. **Avionics master: on**
+1. **Standby power: on**
+1. **EPS: TEST, then ON** || EPS is the emergency battery.
+1. **Battery switches: on**
+1. **Screens: wait until they are ready**
+1. **Landing gear: down, three green**
+1. **Fuel: check quantity**
+Next: [engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Navigation lights and beacon: on**
+1. **Messages on the screen (CAS): read them**
+1. **Engine master switch: RUN** || Left of the Starter button. Without this nothing happens.
+1. **Starter button: push once** || The propeller turns only after a few seconds.
+1. **Watch ITT** || 1,000 C for 5 seconds at most.
+1. **Oil pressure: rises. Engine speed (Ng) steady, about 64%**
+1. **Generator: on**
+1. **Flight plan, radios, altimeter: set**
+1. **Tablet: calculate the takeoff. Note flaps, trim and speeds**
+The computer stops a bad start by itself. To stop it yourself, push the Starter button again.
+## It does not start
+- Engine master really at RUN?
+- Battery switches and standby power on?
+- Power lever at idle?
+- Some players started only at the second try. Switch all off, and do the list again slowly.
+## It starts but does not move
+Remove the chocks outside. Parking brake off.
+
+# Taxi, takeoff and climb {takeoff}
+1. **Flaps: as the tablet says** || 15 or 30.
+1. **Trim: as the tablet says**
+1. **Controls: free**
+1. **INERT SEP: on** || Keeps stones and ice out of the engine.
+1. **Landing light and strobe: on**
+## Go
+1. **Power: smoothly to takeoff** || Torque 44.8 PSI and ITT 850 C at most.
+1. **Keep straight with the right rudder**
+1. **Tablet's VR, or 82 kt: lift the nose**
+1. **Climbing: gear UP, below 180 kt**
+1. **Yaw damper: on. INERT SEP: off**
+1. **100 kt or more: flaps UP** || Before 165 kt with 15, 130 kt with 30.
+1. **Climb at about 160 kt, ITT below 825 C**
+1. **Landing lights: off**
+## Cruise
+1. **Torque 40.6 PSI or ITT 820 C** || Whichever comes first.
+
+# The screens {screens}
+The PC-12 has a Honeywell system, not Garmin. The right way to use it:
+- **Two big screens in the middle and sides** show speed, map and engine.
+- **Touch controller**, between the seats: type radio frequencies and waypoints here.
+- **SWAP** changes standby and active frequency.
+- **FPLN** opens the flight plan. **Direct-To** goes straight to a point.
+- **Insert** and **Delete** change the plan. Look for **Activate** after each change.
+- **CAS** is the list of warnings. Red: act now. Amber: soon.
+## Easiest way to a flight plan
+Make the plan in the simulator's planner before the flight, then check it on the map. An approach on the map is not always active: look at its name on the flight display.
+> I have only checked these names in the simulator's files. Where each button sits is not confirmed.
+
+# Autopilot {autopilot}
+Players report problems with this autopilot. Be gentle with it.
+1. **Climb by hand to 1,000 ft or more and trim**
+1. **Autopilot on, then HDG or NAV**
+1. **Choose VS, 1,000-1,500 ft per minute** || First the mode,
+1. **Then set the target height** || then the height. In the other order it may not stop there.
+1. **When speed is near your climb speed: FLC** || It holds speed by moving the nose.
+1. **Close to the height: watch that it levels off**
+## Autothrottle
+- **Speed source: MAN, 160-180 kt in a climb.** With FMS it aims for 140 kt and pulls the nose up hard.
+- It may hunt up and down. If so, switch it off and use the lever.
+> If it pitches wildly: disconnect at once, fly by hand, trim, and begin again.
+
+# Descent and landing {landing}
+1. **Tablet: calculate the landing. Note the speed**
+1. **Start down early** || 3 miles for each 1,000 ft.
+1. **INERT SEP: on**
+1. **Below 180 kt: gear down, three green**
+1. **Below 165 kt: flaps 15**
+1. **Below 130 kt: flaps 30, then 40**
+1. **Landing lights: on**
+1. **Autopilot and yaw damper: off**
+1. **Final: the tablet's speed, or 85 kt with flaps 40** || 89 with 30, 99 with 15, 120 without flaps.
+1. **Over the runway: power slowly to idle**
+1. **Main wheels first. Reverse if needed**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+No steps were found for the NGX. This is general practice.
+## Go-around
+1. **Power: smoothly to takeoff. Right rudder**
+1. **Stop the descent, hold the approach speed or more**
+1. **Flaps: 15**
+1. **Climbing: gear UP**
+1. **100 kt or more: flaps UP**
+## Engine stops
+1. **Nose down at once. Keep speed**
+1. **Gear and flaps up. Glide at 119 kt** || 110 kt when light, 9,040 lb.
+1. **Turn to the nearest runway or field**
+1. **High enough: engine master off, then RUN, Starter**
+1. **Sure of reaching it: flaps and gear down**
+1. **Before you touch: engine master off**
+The glide speed is for a feathered propeller.
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Flaps: UP**
+1. **Outside lights: off. De-ice: all off**
+1. **Power lever: idle for a minute**
+1. **Engine master: off**
+1. **Generator: off**
+1. **Battery switches: off**
+1. **EPS: off**
+
+# Yoke set-up {yoke}
+- **Elevator trim and rudder trim**
+- **Flaps up and down. Gear up and down**
+- **Autopilot disconnect**
+- **Autothrottle on and off**
+- **One lever only:** power. Remove the propeller and mixture bindings.
+- **Reverse:** a separate button, or the low end of the lever. Test it when parked.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine starts when following pages 1 and 2 exactly
+- [ ] Engine master is left of the Starter button
+- [ ] Tablet speeds: VR ____ and final ____ at weight ____
+- [ ] Flap positions: 15, 30, 40
+- [ ] Autopilot stops at the set height
+- [ ] Autothrottle has MAN and FMS
+- [ ] Names and places of the flight plan buttons
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Starting, before and after takeoff, landing, shutdown:** the simulator's own PC-12 checklist.
+- **Speed, weight and engine limits:** EASA type certificate data sheet EASA.A.089 issue 11, PC-12/47E from serial number 2001. Corrected speeds (KCAS); the gauge may differ by a few knots.
+- **Automatic start, 64.5% Ng:** Pilatus temporary revision 31 to the PC-12/47E handbook, July 2025.
+- **Lift-off, approach, glide and flaps-up speeds:** flightchecklist.app, PC-12 quick reference for the simulator. A secondary source, it does not say where each speed comes from. Its limits agree with the EASA sheet.
+- **One power lever, tablet speeds:** Fly Away Simulation, "How do I fly the Pilatus PC-12 in MSFS 2024?"
+- **Autopilot, autothrottle, start trouble, 160-180 kt climb:** the official simulator forum, players' posts.
+- **Screen names:** the simulator's own Epic 2 instrument files.
+## Where sources differ
+- **Older PC-12 speeds** (learning cards on Brainscape): lift-off 79, final 84, glide 114 kt at 9,921 lb. Close, but not for the NGX.
+- **Climb speed:** the same quick reference gives 130 kt for the fastest climb. FMS uses 140 kt; a player who flies the real one climbs at 160-180. I used 160.
+## My own additions
+Descent rule, order of flaps, engine failure and go-around steps, a minute at idle before shutdown, climb rates, yoke set-up.
+## Not confirmed
+- Lift-off, approach and glide speeds from an official Pilatus book: not found.
+- Autopilot limits: not found.

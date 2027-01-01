@@ -1,0 +1,122 @@
+title: Aviat Pitts Special S2S
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-pittss2
+short: Pitts S2S
+tags: tail, mix, thrpropmix, stick
+var.glide: not found; about 85 kt is a safe start
+
+# Basics {basics}
+@speeds
+Lift off | not found
+Climb | not found
+**Approach** | **not found; try about 85 kt**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps** | **none fitted**
+Landing gear | fixed, no limit
+Full control movement | 134 kt (154 mph)
+Never exceed | 176 kt (203 mph)
+Stall | 58 kt
+Maximum weight | 1,575 lb
+Maximum for aerobatics | 1,500 lb
+@end
+85 kt is used by an expert in the S-2A, a near relative. Little is published about the S-2S.
+
+# The aircraft, power and fuel {power}
+A one-seat aerobatic biplane. It is the larger Pitts with the front seat removed and a strong six-cylinder engine.
+@speeds
+Engine | Lycoming AEIO-540, 260 hp
+Propeller | 2 blades, Hartzell
+Empty weight | 1,100 lb
+Usable fuel | 210 lb (35 US gal)
+Service ceiling | 20,000 ft
+@end
+- Throttle, propeller and mixture levers.
+- No flaps.
+- In the simulator, players list round gauges, a KX 165 radio and an MVP-50 engine display.
+
+# Cold start {start1}
+No start list for this aircraft was found. The order is the usual one for a fuel-injected Lycoming. The checklist in the simulator's tablet (EFB) decides.
+1. **Brakes: hold or set**
+1. **Fuel valve: on**
+1. **Throttle: open a little**
+1. **Propeller: fully forward**
+1. **Mixture: fully back**
+1. **Master switch: on**
+1. **Cold engine only: fuel pump on, mixture forward for a few seconds, then back. Pump off**
+1. **Look around: propeller clear**
+1. **Ignition on, starter**
+1. **When it fires: mixture smoothly forward**
+1. **Throttle: about 1,000 RPM. Oil pressure: rising**
+1. **Radio: on. Altimeter: set**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Takeoff and climb {takeoff}
+## Before takeoff
+1. **Controls: free and correct. Canopy: locked**
+1. **Magnetos: try each one, then both**
+1. **Propeller and mixture: forward. Trim: set**
+## Takeoff
+1. **Throttle: steadily to full, with right pedal** || Very strong pull. Take several seconds.
+1. **Hold it a little tail-low and let it lift off by itself**
+1. **Stay low until about 90 kt, then climb** || My own cautious figure.
+1. **Throttle and propeller back a little for the climb**
+## Aerobatics
+Fly high above the ground. Begin gently. Never pass 176 kt (203 mph). Above 134 kt (154 mph) use only small movements. The G limits were not found.
+
+# Landing {landing}
+1. **Mixture and propeller: forward**
+1. **Near the runway: slow down step by step**
+1. **Final: about 85 kt, on a curve** || From the S-2A. Slow down only when it feels easy, and never below 75 kt before the flare.
+1. **Straighten just before the ground. Look at both runway edges**
+1. **Throttle: idle. Stick slowly back: three-point landing**
+1. **Keep straight with quick, small pedal taps until you stop**
+The S-2A stalls at 56 kt and the S-2S at 58 kt, so the S-2A figure fits better than that of the smaller S-1 (74 kt).
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to full, with right pedal**
+1. **Gain speed first, then climb**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Clear of the runway, stopped**
+1. **Radio: off**
+1. **Throttle: idle**
+1. **Mixture: fully back** || The engine stops.
+1. **Ignition: off. Master switch: off**
+1. **Fuel valve: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] Red line on the speed display: 203 mph?
+- [ ] Lift-off speed you see: ____
+- [ ] Speed for the best climb: ____
+- [ ] Is 85 kt a good final speed, or too fast?
+- [ ] Electric fuel pump fitted?
+- [ ] Speed display: mph or knots?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speed limits, weights:** FAA type certificate data sheet A8SO, revision 21, model S-2S.
+- **Other numbers for the S-2S:** all-aero.com, Pitts S-2 page, S-2S table. This is an enthusiast website, not a handbook.
+- **Approach 83-85 kt in an S-2A** (two seats, Budd Davisson): Plane & Pilot, "It's the Pitts".
+- **Comparison with the S-1:** AOPA Pilot, "Affordable aerobat", January 2012.
+- **Equipment in the simulator:** player list on the official forum.
+## Where sources differ
+- **Top speed:** all-aero.com gives 185 kt. The data sheet limit, 176 kt, is used.
+- **Engine:** the website's text says 285 hp, and its table says 260 hp. Wikipedia also gives 260 hp, so 260 is used.
+## My own additions
+- The start order, using the S-2A approach speed, 75 kt as the lowest speed (1.3 times the stall), 90 kt before climbing, and the aerobatics advice.
+@include sport-add.txt
+## Not confirmed
+- Nearly all flying speeds: lift off, climb, approach, glide. G limits. The official start list.
+Numbers exist for the two-seat S-2B and S-2C, but those are other versions.

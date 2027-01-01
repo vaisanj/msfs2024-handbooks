@@ -1,0 +1,189 @@
+title: Diamond DA40 TDI
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-da40tdi
+short: Diamond DA40 TDI
+tags: flaps, ap, thr, stick
+var.kapmin: 70
+var.kapmax: 165
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps T/O | 59 kt
+Climb, flaps T/O | 66 kt
+Normal climb, flaps up | 73 kt
+**Approach, full flaps (LDG)** | **71 kt**
+Go-around, flaps T/O | 66 kt
+Best glide, engine failed | 73 kt
+@end
+## Limits
+@speeds
+**Flaps T/O: maximum** | **108 kt**
+**Flaps LDG: maximum** | **91 kt**
+Landing gear | fixed, no limit
+Full control movement | 108 kt
+Smooth air only above | 129 kt
+Never exceed | 178 kt
+Stall, flaps up | 52 kt
+Stall, flaps LDG | 49 kt
+@end
+Indicated airspeed, 2,535 lb. Real-aircraft figures (DA 40 D).
+
+# Lighter aircraft {light}
+Use the slower speeds when you fly light.
+@table
+Speed | 1,874 lb | 2,205 lb | 2,535 lb
+Lift the nose | 49 kt | 55 kt | 59 kt
+Climb, flaps T/O | 54 kt | 60 kt | 66 kt
+Climb, flaps up; glide | 60 kt | 68 kt | 73 kt
+Final, flaps LDG | 58 kt | 63 kt | 71 kt
+@end
+
+# Power and fuel {power}
+An older relative of the DA40 NG, with a 135 hp diesel engine that burns jet fuel or diesel. **One lever only.** Computers (ECU A and ECU B) control the propeller and the fuel mixture. No mixture, no propeller lever, no magnetos.
+@speeds
+Takeoff | 2,300 RPM, load 90-100%
+Recommended cruise | 70% load
+Oil pressure limits | 1.2-6.5 bar
+Oil temperature, maximum | 140 C
+Coolant, maximum | 105 C
+Gearbox, maximum | 120 C
+Usable fuel, standard tanks | 2 x 14 US gal
+Usable fuel, long-range tanks | 2 x 19.5 US gal
+Maximum weight | 2,535 lb
+Crosswind shown in testing | 20 kt
+@end
+## Fuel transfer
+The engine uses only the **main tank (left)**. Fuel in the **auxiliary tank (right)** must be pumped over.
+1. **Fuel transfer switch: ON** || About 1 gallon each minute. It stops by itself when the main tank is full.
+1. **Fuel transfer switch: OFF when done**
+Keep the difference between the tanks under 9 gal.
+
+# Cold start 1: power on {start1}
+Start at a parking stand, not on the runway. This aircraft has a key with three positions: OFF, ON, START. The key is the ELECTRIC MASTER.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Doors and canopy: closed**
+1. **Parking brake: set**
+1. **Power lever: IDLE**
+1. **Alternate air and alternate static: closed**
+1. **Emergency fuel valve: NORMAL** || Leave it there.
+1. **ECU SWAP switch: AUTOMATIC**
+1. **AVIONIC MASTER: off. ENGINE MASTER: off**
+1. **Key (ELECTRIC MASTER): ON**
+1. **Warning lights: look, then press the acknowledge button**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Strobe light: on**
+1. **Power lever: IDLE**
+1. **ENGINE MASTER: on**
+1. **Wait until the GLOW light goes out**
+1. **Look around: propeller clear**
+1. **Key: START, release when it runs** || Up to 10 seconds, then wait 20 seconds.
+1. **Oil pressure: out of the red within 3 seconds** || If not, ENGINE MASTER off.
+1. **Idle for 2 minutes** || About 890 RPM.
+1. **Then 1,400 RPM until oil and coolant are green**
+1. **AVIONIC MASTER: on**
+1. **Altimeter: set. Direction gyro: set to the compass** || This gyro drifts. Check it every 15 minutes.
+1. **Radios: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+## This aircraft
+- ENGINE MASTER on? ECU SWAP at AUTOMATIC?
+- Did you wait until GLOW went out?
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+## At the runway, parking brake set
+1. **Canopy and rear door: locked** || DOOR light off.
+1. **Flaps: T/O. Trim: T/O**
+1. **Controls: free and correct**
+1. **Power: MAX for 10 seconds** || 2,240-2,300 RPM and 90-100% load. Then IDLE.
+1. **ECU TEST: press and hold** || ECU lights blink and RPM goes up and down, two times. Release when the lights are out. Players report that this test does nothing in the simulator.
+1. **ECU SWAP: ECU B, then AUTOMATIC** || The engine keeps running.
+1. **Fuel transfer: OFF**
+1. **Autopilot: off. Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Power lever: MAX**
+1. **59 kt: lift the nose** || Slower when light: see [lighter aircraft](#light).
+1. **Climb at 66 kt with flaps T/O**
+1. **At a safe height: flaps up**
+1. **Climb at 73 kt** || The engine may stay at MAX.
+1. **Level: 70% load**
+1. **Trim**
+Oil or coolant in yellow? Climb 5 kt faster with 10% less power.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Direction gyro: check**
+1. **Power: reduce** || Above 5,000 ft keep at least 30%. A cold diesel can stop at idle.
+1. **Fuel: enough in the main (left) tank**
+## Approach
+1. **Below 108 kt: flaps T/O**
+1. **Below 91 kt: flaps LDG**
+1. **Final: 71 kt** || Lighter: 58-63 kt, see [lighter aircraft](#light). Too fast makes it float for a long time.
+1. **Autopilot: off before landing**
+1. **Power: IDLE. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power: MAX**
+1. **66 kt**
+1. **Flaps: T/O**
+1. **At a safe height: 73 kt, flaps up**
+## Engine problem just after takeoff
+1. **Nose down at once: 72 kt with flaps T/O**
+1. **Power MAX. ECU SWAP: ECU B**
+1. **Still no power: land ahead. Do not turn back**
+## Engine problem higher up
+1. **73 kt, flaps up** || About 1.5 miles for each 1,000 ft while the propeller turns.
+1. **ECU SWAP: ECU B**
+1. **Fuel in the main tank? Transfer pump on**
+1. **Restart: below 6,000 ft is best** || The real limit is 6,000 to 8,000 ft, depending on the engine.
+## Landing without power
+73 kt flaps up, 72 kt flaps T/O, 71 kt flaps LDG.
+
+# Shutdown {shutdown}
+1. **Flaps: up. Parking brake: set**
+1. **Power: IDLE for 2 minutes** || Cools the turbocharger.
+1. **AVIONIC MASTER: off**
+1. **Lights and equipment: off**
+1. **ENGINE MASTER: off** || The engine stops.
+1. **Key: OFF**
+
+@include sport-yoke.txt
+
+# Radios and autopilot {radios}
+This version has round dials, not the big screens of the DA40 NG. Which GPS and radios the simulator fits was not confirmed. If you see two Garmin screens with large and small knobs, this short help works:
+1. **Direct-to key, type the airport with the right knobs, ENT, ENT**
+1. **CDI key: GPS for the map line, VLOC for a radio beacon or ILS**
+1. **COM: left knobs change the standby frequency, arrows key makes it active**
+The next two pages are only useful if the simulator fits the KAP 140 autopilot, as in many real aircraft.
+
+@include kap140.txt
+
+# Please check in the simulator {check}
+I could not test these. Players reported these faults: the voltage gauge shows 0, the ECU test does nothing, the direction gyro drifts.
+- [ ] Engine starts when following the cold start pages
+- [ ] GLOW light appears and goes out
+- [ ] ECU TEST: does anything happen?
+- [ ] Speed gauge: white ends at 91, green at 129, red at 178
+- [ ] Lifts off well at 59 kt with flaps T/O
+- [ ] Fuel transfer moves fuel from right to left
+- [ ] Which radios, GPS and autopilot are fitted? ____
+- [ ] Key positions: OFF, ON, START
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All speeds, limits, start steps and checks:** Diamond DA 40 D flight manual 6.01.05-E, revision 5, 2008. DA 40 D is the official name of the DA40 TDI.
+- **Key positions, fuel difference:** club checklist for a real DA 40 D (OY-CHP).
+- **Round dials and simulator faults:** player posts on the official forum.
+## Where sources differ
+- **Maximum RPM:** 2,500 for the first engine type, 2,300 for the second. Both take off at about 2,300.
+## My own additions
+- KAP 140 pages: modes from the Cessna 172S supplement, speed limits from the Diamond manual.
+- Gyro check every 15 minutes, "land ahead" wording, fuel advice after an engine problem, button list, and the short GPS help (from general knowledge).
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Which radios, GPS and autopilot the simulator has. Exact places of the switches.

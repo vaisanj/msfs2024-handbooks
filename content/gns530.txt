@@ -1,0 +1,58 @@
+# GPS: the GNS 530 {n-screens}
+The large Garmin screen in the centre panel. **Left side: radios. Right side: GPS.**
+@table
+Control | What it does
+Large left knob | whole number of the standby frequency
+Small left knob | decimals; press it to move between COM and VLOC
+COM arrows key | swap active and standby voice frequency
+VLOC arrows key | swap active and standby navigation frequency
+CDI | needle follows GPS or VLOC (the radio)
+OBS | hold one waypoint and fly a chosen course to it
+Direct-to key | fly straight to a place
+FPL | flight plan
+PROC | departures, arrivals, approaches
+RNG | zoom the map
+Large right knob | change page group, or move the cursor
+Small right knob | change page or letter; press it for the cursor
+CLR | cancel; hold for the main navigation page
+@end
+VLOC means VOR or ILS. Tasks: [radios](#n-com) - [direct-to](#n-dto) - [flight plan](#n-fpl) - [approach](#n-ils)
+
+# GPS: radios {n-com}
+## Voice radio
+1. **Large and small left knobs: set the frequency** || You are changing the standby one.
+1. **Press the COM arrows key** || It becomes active.
+## Navigation radio (VOR or ILS)
+1. **Press the small left knob** || The cursor moves to the VLOC window.
+1. **Set the frequency with the same two knobs**
+1. **Press the VLOC arrows key**
+1. **CDI key until VLOC shows** || Now the needle follows the radio.
+> Without any knob movement for 30 seconds, the cursor goes back to COM.
+
+# GPS: fly direct to a place {n-dto}
+1. **Press the direct-to key**
+1. **Small right knob: first letter**
+1. **Large right knob: one step right. Repeat** || Until the whole name is there, for example EHGG.
+1. **ENT** || "Activate?" is highlighted.
+1. **ENT again**
+1. **CDI key until GPS shows**
+1. **Fly the line**
+
+# GPS: flight plan {n-fpl}
+A plan from the simulator's map may already be loaded. Press FPL to look first.
+1. **FPL key**
+1. **Small right knob: the Flight Plan Catalog page**
+1. **MENU, choose Create New Flight Plan?, ENT**
+1. **Enter each waypoint with the right knobs, then ENT** || Start with the departure airport, end with the destination.
+1. **MENU, choose Activate Flight Plan?, ENT**
+1. **CDI key until GPS shows**
+
+# GPS: an approach {n-ils}
+The destination must be in the flight plan or the direct-to.
+1. **PROC key**
+1. **Select Approach?, ENT** || Large right knob to move, ENT to accept.
+1. **Choose the approach, then the starting point** || "Vectors" means you find your own way to the final line.
+1. **Load?** keeps it for later. **Activate?** starts it now.
+1. **For an ILS: put its frequency in the active VLOC window**
+1. **Near the final line: check that VLOC shows above the CDI key** || It may switch by itself. If not, press CDI.
+1. **Go-around: fly the aircraft first, GPS later**

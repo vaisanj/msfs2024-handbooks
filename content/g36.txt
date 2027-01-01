@@ -1,0 +1,217 @@
+title: Beechcraft Bonanza G36
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-g36
+short: Bonanza G36
+tags: keysframe, flaps, gear, ap, pump, mix, thrpropmix
+var.glide: 110 kt, propeller lever fully back
+var.apmin: 80
+var.apmax: 190
+var.climb: about 110
+var.climbpower: full throttle, 2,500 RPM
+var.gapower: Full throttle, 80 kt, flaps up, gear up
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps up | 73 kt
+Climb after takeoff | 84 kt
+Best climb rate | 100 kt
+Normal climb | 110 kt
+**Approach, full flaps** | **79 kt**
+Approach, flaps up | 90 kt
+Go-around | 80 kt
+Best glide, engine failed | 110 kt
+@end
+## Limits
+@speeds
+**Gear down: maximum** | **154 kt**
+**Flaps APPROACH: maximum** | **154 kt**
+**Flaps DOWN: maximum** | **124 kt**
+Rough air | 141 kt
+Smooth air only above | 167 kt
+Never exceed | 205 kt
+Lowest speed, green / white range | 68 / 61 kt
+Crosswind shown in testing | 17 kt
+@end
+Indicated airspeed, 3,650 lb. Real-aircraft figures.
+
+# Power and fuel {power}
+One 300 hp engine, retractable gear, three engine levers.
+@speeds
+Takeoff | full throttle, 2,700 RPM
+Cruise climb | full throttle, 2,500 RPM
+Oil pressure limits | 10-100 psi
+Oil temperature for takeoff | 24 C or more
+Oil temperature, maximum | 116 C
+Cylinder temperature, maximum | 238 C
+Usable fuel | 74 US gal
+Fuel for takeoff | 13 gal or more each side
+Maximum weight, takeoff and landing | 3,650 lb
+@end
+## Cruise at standard temperature, 25 inches, 2,500 RPM
+@table
+Height | Speed shown | True speed | Fuel per hour
+2,000 ft | 167 kt | 170 kt | 16.9 gal
+4,000 ft | 167 kt | 175 kt | 17.4 gal
+@end
+These figures are for a slightly rich mixture.
+## Mixture (red lever)
+- Takeoff and climb: set the fuel flow at the **blue-green (cyan) mark** on the fuel flow gauge.
+- Cruise: lean with the exhaust temperature (EGT) page.
+- Going down: make it richer step by step.
+## Fuel tanks
+One tank feeds the engine at a time: left or right. Change tanks in flight to keep the sides equal. With the autopilot on, the difference must stay under 15 gal.
+
+# Cold start 1: power on {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Parking brake: set**
+1. **Lights and equipment switches: off**
+1. **Landing gear handle: down**
+1. **Throttle: closed. Propeller: fully forward. Mixture: fully forward**
+1. **Fuel selector: the fuller tank**
+1. **Flaps: up. Cowl flaps: open** || Cooling doors under the engine. The lever is on the centre pedestal.
+1. **BAT 1 and BAT 2: on. ALT 1 and ALT 2: on** || Only the left screen comes on. It shows engine gauges too. This is normal before the avionics switch.
+1. **Beacon light: on**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+## Cold engine
+1. **Throttle: fully open. Propeller: forward. Mixture: forward**
+1. **Aux fuel pump: HI** || Watch the fuel flow.
+1. **When the fuel flow stops rising: pump OFF**
+1. **Throttle: close, then open about 1/2 inch**
+1. **Look around: propeller clear**
+1. **Key: START, release when it runs** || No longer than 30 seconds in any 4 minutes.
+1. **Throttle: 1,000-1,200 RPM**
+1. **Oil pressure: rising** || If it is still red after 30 seconds, stop the engine.
+## Warm engine
+1. **Mixture: fully back**
+1. **Aux fuel pump: HI for 30 to 60 seconds, then OFF** || Cool fuel pushes the vapour out.
+1. **Then do the cold engine steps**
+Next: [after start](#start3) - Problem? [Will not start](#nostart)
+
+# Cold start 3: after start {start3}
+1. **Avionics master: on** || The right screen comes on.
+1. **Right screen: press ENT** || If it waits at the start page.
+1. **Autopilot self-test: wait** || A tone sounds when it is finished.
+1. **Charging: amps positive, no red or yellow messages**
+1. **Altimeters: set**
+1. **Flight plan and radios** || See [flight plan](#g-fpl) and [radios](#g-com).
+Next: [taxi and checks](#taxi)
+
+# If it will not start {nostart}
+## Propeller does not turn
+- BAT 1 and BAT 2 on?
+- Battery flat? Turn off avionics and lights, then try again.
+- Is a switch on your hardware holding the key at OFF?
+## Flooded (too much fuel)
+1. **Mixture: fully back. Aux pump: off**
+1. **Throttle: about half open**
+1. **Key: START**
+1. **When it fires: throttle back, mixture forward**
+## Turns, but does not fire
+- Fuel in the selected tank?
+- Too little fuel pumped in: repeat the aux pump step.
+## Last resort
+Ctrl+E is normally the simulator's automatic engine start.
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+## At the runway, parking brake set
+1. **Controls: free and correct**
+1. **Throttle: 1,700 RPM**
+1. **Propeller lever: back and forward** || Let RPM fall by 200-300, then fully forward.
+1. **Key: R, BOTH, L, BOTH** || Each drop 150 RPM or less, no more than 50 between them.
+1. **Throttle: back to idle range**
+1. **Trim: 3 degrees nose up** || 6 degrees with only the front seats used.
+1. **Aux fuel pump: OFF**
+1. **Flaps: up** || APPROACH is also allowed.
+1. **Fuel selector: fuller tank**
+1. **Autopilot and yaw damper: off**
+1. **Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: full. Propeller: forward** || 2,700 RPM.
+1. **Mixture: fuel flow at the cyan mark**
+1. **73 kt: lift the nose** || 67 kt with flaps APPROACH.
+1. **Climbing: gear up**
+1. **84 kt until clear of obstacles** || 77 kt with flaps APPROACH.
+1. **Flaps: up, if used**
+1. **Climb at 100-110 kt**
+1. **Propeller: 2,500 RPM for a quieter climb at 110 kt**
+1. **Mixture: follow the cyan mark down as you climb**
+1. **Level: cowl flaps closed, power 2,500 RPM, lean the mixture**
+1. **Trim**
+Yaw damper on after takeoff if you want it. [Autopilot](#g-ap): the real handbook allows it from 400 ft; the chapter in this book uses a safer 800 ft.
+
+# Descent and landing {landing}
+1. **Altimeter: set**
+1. **Reduce power early** || This aircraft is slippery and gains speed quickly.
+1. **Mixture: richer step by step**
+1. **Fuel: fuller tank**
+## Approach
+1. **Below 154 kt: gear down** || Three green lights.
+1. **Below 154 kt: flaps APPROACH**
+1. **Propeller: forward. Mixture: forward**
+1. **Below 124 kt: flaps DOWN**
+1. **Final: 79 kt** || With flaps up, 90 kt.
+1. **Autopilot and yaw damper: off by 200 ft**
+1. **Gear: check down again**
+1. **Throttle: idle near the runway. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Propeller: forward**
+1. **80 kt**
+1. **Flaps: up**
+1. **Gear: up. Cowl flaps: open**
+1. **Then climb at 100 kt**
+## Gear does not come down
+1. **Slow below 154 kt**
+1. **LANDING GEAR MOTOR circuit breaker: pull**
+1. **Gear handle: down**
+1. **Hand crank behind the seats: about 50 turns, anticlockwise** || May not be possible in the simulator.
+## Glide
+Gear and flaps up, propeller lever back, 110 kt: about 1.7 miles for each 1,000 ft. Just after takeoff, keep at least 85 kt. Landing without power: 85 kt.
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Flaps: up. Parking brake: set**
+1. **Avionics master: off**
+1. **Lights and equipment: off**
+1. **Throttle: 1,000 RPM**
+1. **Mixture: fully back** || The engine stops.
+1. **Key: OFF**
+1. **BAT 1, BAT 2, ALT 1, ALT 2: off**
+1. **Beacon: off**
+
+@include sport-yoke.txt
+
+@include g1000.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engine starts when following the cold start pages
+- [ ] BAT 1 / BAT 2 and ALT 1 / ALT 2 switches exist
+- [ ] Is there a cyan mark on the fuel flow gauge?
+- [ ] Flap positions: UP, APPROACH, DOWN
+- [ ] Speed tape: white ends at 124, green at 167, red at 205
+- [ ] Lifts off well at 73 kt with flaps up
+- [ ] Stable final at 79 kt with full flaps
+- [ ] Autopilot buttons are on the right screen's frame
+- [ ] Hand crank for the gear: does it work?
+- [ ] Cowl flap lever on the centre pedestal: does it move?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All speeds, limits, start steps, checks, cruise figures, autopilot limits, autopilot key position:** Beechcraft Bonanza G36 handbook and flight manual, 36-590002-71.
+- **G1000 chapters:** shared text from Garmin guides.
+## Where sources differ
+- Real autopilot minimum after takeoff is 400 ft. The shared chapter says 800 ft, which is safer.
+## My own additions
+- "Gains speed quickly", cleaning up before 100 kt, light order, button list, general advice if it will not start, and hints about hardware.
+## Not confirmed
+- That the simulator uses exactly these speeds, and that every switch can be moved.
+- Stall speeds: only the colour ranges (61 and 68 kt) were used.
+- Whether the simulator has the standard G1000 or the newer NXi.

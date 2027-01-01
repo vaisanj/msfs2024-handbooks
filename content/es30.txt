@@ -1,0 +1,196 @@
+title: Heart Aerospace ES-30
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-es30
+short: ES-30
+var.apmin: 135
+var.apmax: 240
+var.aplow: A player lost the autopilot below 135 kt. No official limits were found.
+var.climb: 180 kt
+var.climbpower: the climb power you have set
+var.gapower: All four levers to full power
+
+# Basics {basics}
+@speeds
+Decision speed V1 | 95 kt
+Rotate | 100 kt (heavy: up to 130)
+After takeoff | 110-120 kt
+Climb | 180 kt
+Cruise | 175-195 kt
+**Final approach, full flaps** | **110 kt**
+Touch the runway | 105 kt
+@end
+## Limits
+@speeds
+**Flaps 1: use below** | **160 kt**
+**Flaps 2: use below** | **140 kt**
+**Flaps full: use below** | **120 kt**
+**Landing gear** | **not found: use below 160 kt**
+**Top speed** | **stay below 240 kt**
+**Batteries: always keep** | **30% high voltage**
+@end
+All speeds come from players. There is no official list.
+
+# Warning {warn}
+The real ES-30 never went into service. In 2026 the company changed its plans to a larger aircraft. So nobody has a real handbook, and the simulator aircraft has faults. Players fail career missions with it. Fly it first in free flight.
+The biggest danger: **empty batteries**. Then the screens go dark, the two inner engines stop, and the gear and flaps do not move.
+
+# Know the aircraft {power}
+30 passengers, four propellers, two kinds of engines.
+@table
+Engine | Kind | Needs
+1 and 4, outside | turboprop | fuel
+2 and 3, inside | electric motor | high-voltage batteries
+@end
+## Two battery systems
+- **High voltage (HV):** six batteries, HV1 to HV6. For the electric motors, and for **gear and flaps**.
+- **Low voltage (LV):** for screens, radios and autopilot. The hydraulic pumps empty it.
+- **The engines do not charge the batteries in flight.** They only get emptier.
+## The green zone
+Beside the power levers there is a scale with a green zone. The top of the green zone is the best cruise power with all four engines: about 190 kt. For takeoff players use 75 on the scale or full power.
+
+# Battery plan {battery}
+This is the most important page. The plan comes from players.
+1. **Before takeoff: full batteries** || Check in the tablet.
+1. **Leave HV3 and HV6 OFF. They are your reserve** || Use them for approach and go-around.
+1. **Takeoff and climb with the other batteries**
+1. **Gear and flaps up: hydraulic pumps 1 and 2 OFF** || Saves the low-voltage battery.
+1. **Cruise: electric motors to very low power, about 0.1 MW** || The outer engines do the work.
+1. **Approach: HV3 and HV6 ON. Hydraulic pumps ON**
+1. **Only then: flaps and gear**
+## How long does it last?
+- All four engines in cruise: one pair of batteries about 27 minutes.
+- Only the electric motors: about 18 minutes.
+- Keep first flights below 45 minutes and 100 nautical miles.
+## In free flight: a trick
+Tablet, aircraft page, weight and balance, batteries: move the slider to 100%, then load immediately. The batteries are full again. It does not work in career mode.
+
+# Cold start {start1}
+The checklist in the tablet has the switch names. Players say that it has gaps. This is the idea:
+1. **Outside: engine covers, chocks and pins off** || With covers on, the engines do not start.
+1. **Parking brake: set**
+1. **Power levers: idle, not in reverse**
+1. **Low-voltage batteries: ON**
+1. **External power: ON, if available**
+1. **High-voltage batteries: ON, without HV3 and HV6**
+1. **Hydraulic pumps 1 and 2: ON**
+1. **Start electric motors 2 and 3**
+1. **Fuel levers of engines 1 and 4: on. Start them one by one** || The fuel levers are to the right of the power levers.
+1. **Screens: no red messages**
+1. **External power: OFF**
+1. **Flight plan: on the touch controllers** || See [flight plan](#g-fpl).
+Easier: start on the runway with the engines running, or press Ctrl+E.
+
+# It will not start {nostart}
+- **Outer engines:** covers still on? Fuel levers on? Fuel in the tanks?
+- **Inner motors:** HV batteries on, and not empty?
+- **Dark screens:** LV batteries empty. Connect external power.
+- **It rolls backwards, or flips over:** a power lever is in reverse. Check your hardware levers. Put them in idle.
+- **Mission stops at once in career mode:** known fault. Touch nothing and try again.
+
+# Taxi and checks {taxi}
+1. **Brake off. Use little power**
+1. **Long wait? Motors 2 and 3 to idle**
+1. **Flaps: 2**
+1. **Trim: takeoff position, if the screen shows it**
+1. **Hydraulic pumps: ON. HV batteries: ON, two in reserve**
+1. **Height and heading for the autopilot: set**
+> Do not trust the takeoff data page. It belongs to another aircraft.
+
+# Takeoff {takeoff}
+Use a long runway, 6,000 ft or more.
+1. **All four power levers: full, or 75 on the scale**
+1. **Straight with the pedals**
+1. **100 kt: pull gently** || Heavy: it may need up to 130.
+1. **Climbing: gear up at once** || With the gear down it hardly gets faster.
+1. **400 ft: lower the nose a little**
+1. **140 kt: flaps 1. 160 kt: flaps up**
+1. **Hydraulic pumps 1 and 2: OFF**
+1. **180 kt, about 1,500 ft per minute**
+In a strong crosswind it rolls badly on the ground. Choose another runway.
+
+# Cruise {cruise}
+1. **Height: 10,000 to 18,000 ft**
+1. **Outer engines: 80 to 90% power**
+1. **Motors 2 and 3: about 0.1 MW** || Full idle lets their propellers turn like a windmill and brake.
+1. **Speed: 175 to 195 kt**
+1. **Every 10 minutes: look at HV, LV and fuel**
+1. **Never above 240 kt** || At 250 the speed warning comes and the simulator ends the flight.
+
+# Going down {descent}
+1. **Start: height to lose, divided by 300, in nautical miles** || 10,000 ft: 33 miles.
+1. **Power back. 1,500 ft per minute**
+1. **Hold 200 to 230 kt**
+1. **Below 10,000 ft: 200 kt**
+1. **10 miles before the airport: HV3 and HV6 ON, hydraulic pumps ON**
+1. **Motors 2 and 3: running again**
+
+# Approach and landing {landing}
+1. **HV more than 0%? Hydraulic pumps ON?**
+1. **Below 160 kt: flaps 1**
+1. **Below 150 kt: gear DOWN. Look from outside if the lights are not clear**
+1. **Below 140 kt: flaps 2. Look: did they really move?**
+1. **Below 120 kt: flaps full**
+1. **Final: 110 kt**
+1. **Autopilot: OFF early**
+1. **Over the runway: power slowly to idle**
+1. **Touch at about 105 kt. Brake softly**
+## After landing
+1. **Flaps up. Motors 2 and 3: idle**
+
+# Go-around and failures {goaround}
+## Go-around
+1. **All four levers: full power**
+1. **Nose up. 110 kt or more**
+1. **Flaps 2. Climbing: gear up**
+1. **140 kt: flaps 1. 160 kt: flaps up**
+## Gear or flaps do not move
+1. **HV batteries: all ON**
+1. **Hydraulic pumps 1 and 2: ON**
+1. **Wait, then move the lever again**
+1. **Free flight: fill the batteries in the tablet**
+## Motors 2 and 3 stop
+Normal when the HV batteries are empty. Outer engines to high power. Go to the nearest long runway. Without flaps use about 130 kt. This number is my estimate.
+## Screens go dark
+External power switch ON: players say that it works even in the air. Fly by the view outside and the speed display of the simulator.
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Power levers: idle**
+1. **Fuel levers of engines 1 and 4: cut off**
+1. **Motors 2 and 3: off**
+1. **Hydraulic pumps, HV batteries: off**
+1. **Lights, then LV batteries: off**
+
+@include g3000.txt
+
+# Yoke set-up {yoke}
+- **Two levers are best:** one for engines 1 and 4, one for engines 2 and 3. So you can save the batteries.
+- **No reverse on the levers** until you know them well.
+- **Flaps, gear, trim, autopilot off:** on buttons.
+- **Rudder pedals with brakes**
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] HV3 and HV6 off: everything still works
+- [ ] Gear and flaps move with two HV batteries
+- [ ] LV battery lasts ____ minutes
+- [ ] Lift-off at ____ kt with full load
+- [ ] Autopilot stays on below 135 kt: yes / no
+- [ ] Flight plan is followed in NAV
+- [ ] Stall with flaps: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Takeoff, flap, climb, descent and landing speeds:** a player's flight guide in the official forum, December 2024. Other players did not fully trust it.
+- **Battery plan, green zone, cruise speeds, 18 and 27 minutes:** several players, May to August 2026.
+- **250 kt, gear, hydraulic pumps, covers, tablet trick, faults:** bug reports in the official forum, 2024 to 2026.
+- **Touch screens:** the shared pages in this book were written for the Garmin G3000. A player's fault report shows that this aircraft uses pages from a Cessna 700, a similar system. Some buttons can be different.
+## Where sources differ
+- Rotate: 100 kt in the guide, 130 kt from a player with a video course.
+- Electric motors in cruise: idle and feather, or 0.1 MW. Players also say that feathering does not work with the HV batteries on.
+- Low-voltage battery: 30 to 45 minutes in old reports, no problem in some reports of 2026, 15 minutes in another.
+- The guide says "hybrid mode". Other players found no such switch.
+## My own additions
+- Limits of 240 kt and 160 kt for the gear, 6,000 ft runway, 130 kt without flaps, start order, and the times for first flights.
+## Not confirmed
+- Everything. No official handbook, limit list or complete checklist was found.

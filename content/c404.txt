@@ -1,0 +1,218 @@
+title: Cessna 404 Titan
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c404
+short: Cessna 404 Titan
+tags: flaps, gear, ap, thrpropmix
+
+# Basics {basics}
+@speeds
+Lift off, flaps T.O. & APPR | 91 kt
+Best climb rate, flaps up | 108 kt
+Normal climb | 115-140 kt
+**Approach, full flaps (LAND)** | **91 kt**
+Go-around | 91 kt
+**One engine (blue line)** | **109 kt**
+**One engine: never below** | **78 kt**
+Glide, no engines | 120 kt
+@end
+## Limits
+@speeds
+**Gear: maximum** | **182 kt**
+**Flaps T.O. & APPR: maximum** | **182 kt**
+**Flaps LAND: maximum** | **152 kt**
+Full control movement | 160 kt
+Smooth air only above | 212 kt
+Never exceed | 241 kt
+Stall, flaps up / LAND | 83 / 70 kt
+Crosswind, tested | 20 kt
+@end
+Indicated airspeed, 8,400 lb. Real-aircraft figures.
+
+# Power and fuel {power}
+Two 375 hp engines with turbochargers. They drive the propellers through gears, so the RPM numbers are low.
+@speeds
+Takeoff and hard climb | 40 in, 2,235 RPM
+Normal climb, highest cruise | 33.5 in, 1,900 RPM
+Cruise | 17-33.5 in, 1,600-1,900 RPM
+**Do not stay between** | **1,900 and 2,185 RPM**
+Oil pressure, normal | 30-60 psi
+Oil temperature, normal | 75-240 F
+Cylinder temperature, maximum | 460 F
+Usable fuel | 340 US gal
+Maximum weight, takeoff | 8,400 lb
+Maximum weight, landing | 8,100 lb
+@end
+"In" is manifold pressure, in inches. You set it with the throttles.
+## Use the throttles slowly
+Never push past 40 inches. Above 16,000 ft the limit is lower: 37.5 in at 18,000 ft, 35 in at 20,000 ft.
+## Fuel flow (one engine)
+Takeoff: white range, 255-275 lb an hour. Normal climb: blue triangle, 143 lb an hour. Lean further in cruise.
+## Fuel tanks
+Left engine on LEFT MAIN, right engine on RIGHT MAIN. Crossfeed is only for a failed engine.
+
+# Cold start 1: power on {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Control locks: remove. Doors: closed**
+1. **Parking brake: set**
+1. **Fuel selectors: LEFT MAIN and RIGHT MAIN**
+1. **Landing gear switch: down**
+1. **Mixtures: forward. Propellers: forward**
+1. **Throttles: open about 1 inch**
+1. **All switches: off. AVIONICS BUS: off**
+1. **Auxiliary fuel pumps: OFF**
+1. **Battery and both alternators: on**
+1. **Gear lights: three green**
+1. **Beacon light: on**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+Left engine first.
+1. **Look around: propeller clear**
+1. **Magneto switches: on**
+1. **Starter button: press** || Start to turn first, then prime.
+1. **Primer switch: LEFT for the left engine, RIGHT for the right** || Cold engine: hold for 5 to 10 seconds.
+1. **When it fires: release both**
+1. **Auxiliary fuel pump: LOW**
+1. **Throttle: 750-900 RPM**
+1. **Oil pressure: 10 psi or more within 30 seconds** || If not, mixture back to stop it.
+1. **The same for the other engine**
+1. **AVIONICS BUS: on. Altimeters: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+# If it will not start {nostart}
+## Propeller does not turn
+- Battery on? Battery flat after many attempts?
+- After 30 seconds of turning, let the starter cool for 5 minutes.
+## Black smoke, weak firing (too much fuel)
+1. **Primer off. Mixture fully back. Throttle half open**
+1. **Starter button: press**
+1. **When it fires: mixture forward, throttle back**
+## Turns, but does not fire
+- Fuel selector on its main tank, fuel in the tank?
+- Prime for 5 to 10 seconds while it turns.
+## Last resort
+Ctrl+E is normally the simulator's automatic engine start.
+
+# Taxi and checks before takeoff {taxi}
+1. **Flaps: LAND, then T.O. & APPR** || Tests the flaps.
+1. **Parking brake: off. Test the brakes**
+1. **Below 1,000 RPM while the oil is cold**
+## At the runway, parking brake set
+1. **Throttles: 1,500 RPM**
+1. **Magnetos: try each one** || Each drop 100 RPM or less, no more than 50 between them.
+1. **Propellers: back and forward** || Not below 1,000 RPM.
+1. **Throttles: 900 RPM**
+1. **Oil temperature: green before full power**
+1. **Trims: takeoff range. Flaps: T.O. & APPR**
+1. **Fuel: LEFT MAIN and RIGHT MAIN**
+1. **Auxiliary fuel pumps: ON**
+1. **Controls: free and correct**
+1. **Autopilot: off. Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Throttles: slowly to 40 inches. Propellers: 2,235 RPM**
+1. **Fuel flow: white range**
+1. **91 kt: lift off** || 102 kt if flaps are up.
+1. **Climbing: gear up**
+1. **Flaps: up**
+1. **108 kt until you are at a safe height**
+1. **Climb power: 33.5 inches, then 1,900 RPM** || Throttles first, then propellers.
+1. **Mixtures: fuel flow at the blue triangle**
+1. **Climb at 115-140 kt**
+1. **Level: cruise power. After 5 minutes, lean and set the pumps to LOW**
+1. **Trim**
+
+# Descent and landing {landing}
+1. **Altimeter: set**
+1. **Reduce power slowly, go down at about 500 ft/min** || Turbocharged engines do not like fast cooling.
+1. **Mixtures: richer step by step**
+## Approach
+1. **Fuel: LEFT MAIN and RIGHT MAIN. Auxiliary pumps: ON**
+1. **Below 182 kt: flaps T.O. & APPR**
+1. **Below 182 kt: gear down** || Three green lights, red light off.
+1. **Mixtures and propellers: forward**
+1. **Below 152 kt: flaps LAND**
+1. **Final: 91 kt with a little power**
+1. **Autopilot: off before landing**
+1. **Over the runway: throttles slowly to idle** || Cutting the power at once gives a hard landing.
+1. **Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around {goaround}
+1. **Propellers: 2,235 RPM. Throttles: as much as needed, up to 40 inches**
+1. **91 kt**
+1. **Flaps: T.O. & APPR**
+1. **Climbing: gear up**
+1. **Clear of obstacles: flaps up**
+## Gear does not come down
+1. **Slow to 130 kt or less. Gear switch: down**
+1. **LDG GEAR HYD circuit breaker: pull**
+1. **Emergency gear T-handle: pull** || The gear cannot go up again.
+1. **No green lights? Swing the nose left and right**
+
+# One engine fails {oneengine}
+## On the runway, below 91 kt
+Close both throttles and brake.
+## After lift-off
+1. **Keep straight with rudder. Speed first** || Below 78 kt you can lose control. Then reduce power and lower the nose.
+1. **Good engine: mixture, propeller and throttle forward, 40 inches**
+1. **Gear: up**
+1. **Failed engine: throttle closed, mixture back, propeller to feather** || Feather means fully back: the blades turn edge-on.
+1. **Bank a little to the good engine**
+1. **102 kt with flaps T.O. & APPR**
+1. **Flaps: up, then 109 kt (blue line)**
+1. **Failed engine: fuel selector, pump, magnetos and alternator OFF**
+## Landing on one engine
+Keep 109 kt and some extra height. Gear down when you can glide to the runway. Flaps LAND and a lower speed only when you are sure to land. Do not go around after flaps LAND.
+## Both engines
+Gear and flaps up, both propellers to feather, 120 kt. About 109 kt when light (7,000 lb).
+
+# Shutdown {shutdown}
+1. **Flaps: up. Auxiliary pumps: LOW after landing**
+1. **Parking brake: set**
+1. **AVIONICS BUS: off. Lights: off**
+1. **Auxiliary fuel pumps: OFF** || Before the engines stop.
+1. **Throttles: idle** || My advice: wait a few minutes so that the turbochargers cool.
+1. **Mixtures: fully back** || The engines stop.
+1. **Battery and alternators: off**
+1. **Magneto switches: off**
+
+@include sport-yoke.txt
+Without a pair of levers, one throttle, one propeller and one mixture lever can move both engines together.
+
+@include gns530.txt
+
+# Autopilot {autopilot}
+Players report that the autopilot has a **master switch low on the centre pedestal**. Nothing works until it is on. The model and its speed limits were not confirmed, so use these general steps:
+1. **Trim the aircraft in level flight or a steady climb**
+1. **Autopilot master: on. Then AP**
+1. **Heading bug first, then HDG**
+1. **GPS line: CDI on GPS, then NAV**
+1. **ALT to hold the height**
+It does not control engine power. Off for takeoff and landing.
+> Players also report that there is no separate distance (DME) display. Use the GPS distance.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engines start when following the cold start pages
+- [ ] Primer switch: LEFT and RIGHT
+- [ ] Manifold pressure stays at 40 inches or less at full throttle
+- [ ] Flap positions: UP, T.O. & APPR, LAND
+- [ ] Speed gauge: white ends at 152, green at 212, red at 241, blue mark at 109
+- [ ] Lifts off well at 91 kt
+- [ ] Autopilot master switch: where is it?
+- [ ] Autopilot lowest and highest speed: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All speeds, limits, start steps, checks and emergency steps:** Cessna 404 Titan information manual, 1976 edition with changes to 1997. A scan shared by a player on the official forum, read by computer, so a small reading error is possible.
+- **GPS, autopilot switch, no DME:** player posts on the official forum.
+## Where sources differ
+- A Flight Safety Foundation article also gives 109 kt (one engine), but 85 kt for the clean stall instead of 83.
+## My own additions
+- Turbocharger cooling time, autopilot steps, "throttles first, then propellers", lever advice.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Cruise speed and fuel use: the performance pages were not read, so they are left out.
+- Autopilot model.

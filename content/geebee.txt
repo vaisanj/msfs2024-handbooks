@@ -1,0 +1,156 @@
+title: Gee Bee R-2 and Model Z
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-geebee
+short: Gee Bee
+
+# Basics {basics}
+## R-2
+@speeds
+Tail up, then hold down until | 120 mph (104 kt)
+Cruise | 230 mph (200 kt)
+**Approach** | **140-145 mph (122-126 kt)**
+**Touchdown** | **120 mph (104 kt)**
+@end
+## Model Z
+@speeds
+Cruise | 230 mph (200 kt)
+Approach, my estimate | 120-125 mph (104-109 kt)
+Touchdown, my estimate | about 100 mph (87 kt)
+@end
+## Limits
+@speeds
+**Flaps, both** | **none reported**
+Landing gear | fixed, no limit
+**R-2: roll control reverses** | **110 mph (96 kt)**
+R-2: stall | 95-100 mph (83-87 kt)
+Z: stall | about 20 mph lower
+Top speed, both | 270 mph (235 kt)
+@end
+
+# Two racing aircraft {power}
+Built for air races in 1931 and 1932: the biggest engine in the smallest body. Short, heavy in front, and very sensitive.
+## Power
+Typical settings for the Wasp Junior engine, used by an experienced player in the R-2:
+@table
+ | Manifold pressure | RPM
+Takeoff, engine limit | 36.5 inches | 2,300
+Takeoff, his choice | 30 inches | -
+Climb | 29-30.5 inches | 2,000-2,100
+Cruise | 24-26.5 inches | 1,800-2,000
+@end
+## Dangers
+- **Roll control reverses.** In the real R-2, below 110 mph, the ailerons work the wrong way, and the aircraft can roll over in an instant. I do not know if the simulator copies this.
+- **Pulling too hard.** The nose reacts very strongly to the yoke. Use tiny movements.
+- **High speed.** A player broke the Z in a dive at 250 kt. The owner of a real Z found a problem with shaking (flutter) above 240 mph (209 kt).
+
+# Controls and trim {panel}
+- **Propeller lever:** sets engine RPM. Forward for takeoff and landing.
+- **Mixture:** rich for takeoff and landing, leaner in cruise.
+- **Grey wheel low in front of the seat:** this is the **pitch** trim. It is easy to think it is rudder trim.
+## Trim numbers from one player
+@table
+When | Trim
+Takeoff | about 60
+Level flight | about 20
+Landing | about 28
+@end
+He found that the aircraft starts with the trim at 20, and that 60 makes the takeoff easier. The number shown depends on your hardware panel.
+## Seeing forward
+On the ground you see only sky. Use the edges of the runway on both sides: keep the same amount of grass left and right.
+
+# Cold start {start1}
+No start list was found outside the simulator. **Use the simulator's checklist.** This is the general order for this kind of engine.
+1. **Parking brake: set**
+1. **Fuel: on. Battery: on**
+1. **Mixture: rich. Propeller: forward**
+1. **Throttle: slightly open**
+1. **Prime: a few strokes if cold**
+1. **Propeller clear: magnetos BOTH, starter on**
+1. **Oil pressure: must rise**
+1. **Warm up at low power** || With full power on cold oil, a real engine is damaged.
+Stuck? Ctrl+E starts it for you.
+## Before taxi
+1. **Throttle movement: very small.** The aircraft is light and the engine is strong.
+1. **Taxi slowly, swinging left and right to see**
+
+# Takeoff {takeoff}
+Use a long, wide runway and no crosswind for your first try.
+1. **Line up exactly, roll straight a little** || The tailwheel must be straight.
+1. **Trim: set for takeoff. Propeller: forward. Mixture: rich**
+1. **Yoke: back at first** || The tailwheel helps you steer.
+1. **Throttle: slowly to about 30 inches**
+1. **Rudder: quick, small corrections** || Strong pull to the left.
+1. **About 50 kt (58 mph): let the tail come up** || Now you can see.
+1. **Hold it on the ground** || It wants to fly before it is safe.
+1. **R-2: 120 mph (104 kt), lift off gently**
+1. **Z: about 105 mph (91 kt)** || My own estimate.
+1. **Do not use much roll close to the ground**
+1. **Let the speed rise, then climb and reduce power**
+
+# Landing {landing}
+1. **Long runway. Start slowing early**
+1. **Propeller: forward. Mixture: rich**
+1. **Fly a curved approach** || You see the runway beside the nose. Straight ahead, the nose hides it.
+1. **R-2: hold 140-145 mph (122-126 kt)** || With some power on.
+1. **Roll level before the runway edge**
+1. **R-2: wheels touch at 120 mph (104 kt)** || Main wheels first, tail high. Never a three-point landing.
+1. **Push gently to keep the tail up** || You can see and steer while it is up.
+1. **Brake while the tail is up** || Carefully. Too much tips it on its nose.
+1. **80-100 mph (70-87 kt): the tail comes down by itself**
+1. **Yoke back. Keep it straight until it stops**
+For the **Z**, do the same about 20 mph slower.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Decide early, while you are above 120 mph (104 kt)**
+1. **Throttle: smoothly forward** || Sudden power can roll a short, strong aircraft over.
+1. **Rudder: keep it straight**
+1. **Hold level until 145 mph, then climb**
+## Engine failure
+1. **Nose down at once** || It is a poor glider.
+1. **R-2: keep 145 mph (126 kt) until the last moment**
+1. **Land ahead. No tight turns**
+The manual procedures were not found. These steps are my own.
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Throttle: idle for a short time**
+1. **Mixture: fully lean** || The engine stops.
+1. **Magnetos: off**
+1. **Battery and lights: off. Fuel: off**
+General order. The simulator's checklist goes first.
+
+# Yoke set-up {yoke}
+- **Make the controls less sensitive.** In the control options, set a curve that is soft around the middle for pitch and roll. This helps more than anything else here.
+- **Rudder pedals:** very useful.
+- **Throttle, propeller, mixture**
+- **Pitch trim**
+- **Brakes, left and right**
+- No flap or gear lever is needed.
+@include ownspeeds.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Speed gauge in mph or knots
+- [ ] Stall, R-2: ____ Z: ____
+- [ ] Is there a tailwheel lock?
+- [ ] Are there flaps in the R-2?
+- [ ] Does roll control reverse below 110 mph?
+- [ ] Good trim for takeoff: ____
+- [ ] Cold start works with the simulator's checklist
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **R-2 speeds and technique:** Delmar Benjamin, who flew the modern R-2 for over 1,000 hours, in an AVweb interview. Also the owner's page at fantasyofflight.com, and historynet.com.
+- **Simulator stall, power settings, 140 mph approach:** an experienced player on sim-outhouse.org. He measured 95-100 mph for the R-2.
+- **Trim numbers, tail up at 50 kt, dive:** players on the official forum.
+- **Model Z cruise and top speed:** Museum of Flight.
+## Where sources differ
+- **Yoke at the start:** Benjamin pushes it forward from the beginning. Simulator players hold it back first. I used the players' way.
+- **R-2 stall:** 95 or 100 mph.
+- **Z landing:** one article says about 80 mph on its first flight in 1931.
+- The original R-2 got flaps in 1933. A player says the simulator's aircraft have none.
+## My own additions
+All Model Z takeoff and landing speeds: the R-2 numbers minus 15-20 mph, because the player found a stall about 20 mph lower. Also the start, shutdown, go-around and engine failure steps, and the control curve.
+## Not confirmed
+- No manual for this aircraft was found. Maximum safe speed, and the exact Z speeds, are missing.

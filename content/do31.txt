@@ -1,0 +1,178 @@
+title: Dornier Do 31
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-do31
+short: Do 31
+
+# Basics {basics}
+@speeds
+**Runway take-off: lift the nose** | **160-165 kt**
+Short take-off: lift engines up at | 50 kt
+Lift engines off above | 170 kt
+Cruise | 240 kt
+**Runway landing** | **160 kt**
+Vertical landing, 5 miles out | 180-215 kt
+Vertical landing, 3 miles out | 150-160 kt
+Vertical landing, 1 mile out | 400 ft high
+@end
+## Limits
+@speeds
+Maximum speed | 350 kt
+**Landing gear up** | **at 165 kt, climbing**
+Gear and flap limits | not found
+**Sink rate at touchdown** | **below 200 ft/min**
+Maximum weight | 49,604 lb
+Maximum height | 35,100 ft
+@end
+Ten jet engines. The co-pilot computer helps you.
+
+# The ten engines {power}
+- **2 main engines** (Pegasus) under the wing. Their nozzles turn: back for flying, down for lifting.
+- **8 lift engines** in two pods at the wing tips. Only for take-off and landing.
+## Throttles
+@table
+Lever | Controls
+Throttle 1 and 2 | main engines
+Throttle 3 | all lift engines
+@end
+## The computer co-pilot
+It controls the nozzles and helps you to balance. **It must be ON, or the lift engines will not start.** The switch is on the front panel, with a green light.
+Three help switches are at the back of the centre console. Use only one at a time:
+- **Boundary:** you fly, it only corrects big mistakes.
+- **STOVL assist:** for a short take-off and a vertical landing.
+- **Hover assist:** the most help. Start with this one.
+It switches off by itself when all are true: above 160 kt, above 250 ft, gear up, main throttles above 50%.
+@speeds
+Fuel | 1,922 US gal
+Range | 970 nautical miles
+@end
+
+# Cold start 1: main engines {start1}
+1. **Parking brake: set. All throttles: idle**
+1. **Battery: ON. Beacon: ON**
+1. **Engine start cover: OPEN**
+1. **ENG 1 master switch: ON**
+1. **ENG 1 ignition: ON**
+1. **ENG 1 starter: ON**
+1. **N2 above 18%: ENG 1 master fuel switch ON**
+1. **Gas temperature above 300 C: starter OFF**
+1. **ENG 2: the same steps**
+1. **Generators 1 to 4: ON**
+1. **Engine start cover: CLOSED**
+For a normal runway flight you are ready. See [runway flight](#runway).
+For a vertical flight: [lift engines](#start2)
+
+# Cold start 2: lift engines {start2}
+1. **Main engines running, throttles idle**
+1. **Co-pilot vertical engine control: ON** || Green light on.
+1. **Throttle 3: to the START position**
+1. **Left and right lift engine fuel pumps: ON**
+1. **Wait: gauges for engines 3 to 10 in the green** || This takes about 45 seconds.
+1. **Choose a help switch: Hover assist**
+Next: [take-off](#takeoff)
+## If they do not start
+- Is the green light on? Are both main engines running?
+- Throttle 3 must be its own axis, not together with 1 and 2.
+
+# Vertical and short take-off {takeoff}
+## Straight up, Hover assist on
+1. **Parking brake: set. Main throttles: idle**
+1. **Throttle 3: slowly up until it lifts** || The nose sits about 7 degrees up. This is normal.
+1. **Small stick movements only**
+1. **Climbing: gear UP**
+1. **Main throttles: slowly up** || It moves forward.
+1. **Speed rises: throttle 3 slowly down**
+1. **Above 170 kt: throttle 3 closed**
+## Short runway, STOVL assist on
+1. **Brake set, main throttles 80%**
+1. **Release the brake**
+1. **50 kt: throttle 3 slowly up** || Until you climb 300-600 ft/min.
+1. **Main throttles: 100%, watch the temperature**
+1. **100 kt: start to reduce throttle 3**
+1. **Above 165 kt: gear UP. Above 170: throttle 3 closed**
+
+# Runway flight {runway}
+Much easier. Do this first.
+## Take-off
+1. **Flaps as needed. Main throttles: full**
+1. **160-165 kt: lift the nose**
+1. **Climbing, above 165 kt: gear UP, flaps UP**
+## Cruise
+240 kt. Trim often.
+## Autopilot
+It needs: co-pilot modes off, above 170 kt, above 1,000 ft, wings nearly level.
+1. **Flight director: ON**
+1. **Damper, roll, pitch, yaw switches: all four ON**
+1. **Press Autopilot Master (Z)**
+It holds bank and pitch until you choose heading, altitude or radio on the same panel, at the back of the centre console.
+
+# Landing {landing}
+## On a runway (easier)
+1. **Gear DOWN, flaps as needed**
+1. **Hold 160 kt to the runway**
+1. **Throttles idle, touch down, brake gently**
+## Vertical
+1. **Before 5 miles: co-pilot vertical landing assist ON**
+1. **5 miles: 180-215 kt, gear DOWN, vertical engine control ON** || Flaps move by themselves.
+1. **3 miles: 150-160 kt. Main throttles idle**
+1. **Hold the descent with throttle 3**
+1. **1 mile: 400 ft high. Stick back to slow down**
+1. **Almost stopped: hold the height with throttle 3**
+1. **Sink below 200 ft/min to the ground**
+1. **Throttle 3: idle. Vertical engine control: OFF**
+Watch the gauges: nose angle and vertical speed. Keep the sink below 500 ft/min while slow.
+
+# Go-around {goaround}
+No procedure was found. These are my own steps.
+## From a runway approach
+1. **Main throttles: full**
+1. **Hold 160 kt or more, then climb**
+1. **Climbing: gear UP, flaps UP**
+## From a vertical approach
+1. **Throttle 3: up, stop the sink**
+1. **Main throttles: up, nose gently down**
+1. **Climbing: gear UP**
+1. **Above 170 kt: throttle 3 closed**
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Throttles: idle**
+1. **Left and right lift engine fuel pumps: OFF**
+1. **Engine start cover: OPEN**
+1. **ENG 2: master fuel OFF, ignition OFF, master OFF**
+1. **ENG 1: the same**
+1. **Engine start cover: CLOSED**
+1. **Beacon and lights: OFF**
+1. **Generators: OFF. Battery: OFF**
+
+# Yoke set-up {yoke}
+## Bind these
+- **Throttle 1 axis and Throttle 2 axis:** the same lever
+- **Throttle 3 axis:** a second lever, alone
+- Remove the general throttle command.
+- **Trim up and down**, **gear**, **flaps**
+## Help
+Options, Assistance, Piloting: **auto trim**. The makers advise it for new pilots of this aircraft.
+## Advanced mode
+You can control the nozzles yourself with the propeller axes 1 to 4. All help is then off. Leave this for later.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Throttle 3 moves only the lift engines
+- [ ] The start works with pages 1 and 2
+- [ ] Hover assist keeps it steady
+- [ ] Rudder works (a player says it does not)
+- [ ] The autopilot switches on
+- [ ] Gear and flap speed limits, if the cockpit shows them
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Nearly everything:** iniBuilds Do 31 manual 1.0.13 and Quick Reference Card 1.0.3, from the official Aircraft Manuals page. They were written for the 2020 simulator; the 2024 aircraft may differ a little.
+- **Number and type of engines:** the official Local Legend 15 page.
+- **45 seconds for the lift engines, rudder problem:** player posts.
+## Where sources differ
+The card cruises at 240 kt, the data list says 303 kt true speed. I use 240 as the gauge speed.
+## My own additions
+The go-around steps, trying runway flights first, and the order of some small steps.
+## Not confirmed
+- Gear and flap limits, stall speed.
+- Engine temperature limits: stay in the green.

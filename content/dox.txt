@@ -1,0 +1,172 @@
+title: Dornier Do X
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-dox
+short: Do X
+
+# Basics {basics}
+@speeds
+Takeoff run | 25-67 seconds
+Lift-off speed | not found
+Climb | not found
+Cruise | 177 km/h (96 kt)
+**Approach** | **not found**
+Touchdown | not found
+@end
+## Limits
+@speeds
+Top speed | 241 km/h (130 kt)
+Never exceed | not found
+Landing gear | none, water only
+Usual height | 1,600 ft
+Highest, without passengers | 10,500 ft
+Oil temperature warning | 98 C
+Tugboat: wind | less than 10 kt
+Maximum weight | not confirmed
+@end
+Takeoff is given in seconds, as in the real aircraft. [Measure the missing speeds](#ownspeeds).
+
+# A ship that flies {power}
+Twelve Curtiss engines of 610 horsepower each, in six pairs. In each pair one pulls and one pushes. The crew was 10 to 14 people.
+## How the work is divided
+- **The pilots** have two throttle levers each. Left lever: engines 1-6. Right lever: engines 7-12.
+- **The engineer's room** has one throttle and one clutch for every engine.
+- **Coupled** (locked clutch): the pilots control the engine.
+- **Uncoupled:** only the engineer's own lever controls it. Use this for a failed engine.
+## Lights in the cockpit, one for each engine
+- **Amber:** its RPM is below the limit.
+- **Red:** it is not running.
+## Reading the gauges
+- **Speed:** km/h. 200 is 108 kt.
+- **Height:** 0-500 m and 0-3,000 m. 500 m is 1,640 ft.
+- **Climb:** metres per second. 1 is about 200 ft per minute.
+Pilots must think far ahead. Everything happens slowly and needs a lot of space.
+
+# Rooms and unusual controls {panel}
+## Cockpit
+- **Large wheels:** elevator and rudder trim.
+- **Water rudder wheel:** for steering on the water. A player found that it helps little.
+- **Notausschalter:** emergency switch. It stops all engines and cuts the electricity. Do not touch it.
+## Navigation room
+- **Master battery**, doors, lights and the ship's bugle.
+## Engine room
+- Generators, main fuel valves, mixture, and the start panels: left for engines 1-6, right for 7-12.
+## Radio room
+- **Avionics master.** Switch it on for radios, VOR and ADF.
+## LOTSE panel: anchor and tugboat
+- **Anchor:** switch on, light on.
+- **Tugboat:** only with all engines off and wind below 10 kt. Switch it on, then set its speed and direction with the two knobs.
+## German labels
+@table
+Word | Meaning
+Anlassen | Start
+Betrieb | Running
+Aus | Off
+@end
+
+# Starting: the easy way {start1}
+1. **Anchor: on if you need to stay in place**
+1. **Master battery: on** || Navigation room. I added this step; the manual does not list it here.
+1. **Generators 1 and 2: on** || Engine room.
+1. **Main fuel valves 1 to 12: on**
+1. **Mixture, both sides: full open**
+1. **Engine Autostart switch: hold at START for 3 seconds** || Engine room. All twelve engines start.
+1. **Wait. Cockpit lights: no red**
+1. **All clutches: locked** || Now the cockpit throttles work.
+1. **Anchor: off before you move**
+Tugboat: finish using it before you start any engine.
+
+# Starting by hand {start2}
+Do this for each engine, 1 to 12. Two people did this job on every engine in real life.
+## Once, before engine 1
+1. **Generators 1 and 2: on. Auxiliary generators 1 and 2: on**
+1. **Main fuel valve and mixture for the engine: open**
+## For each engine
+1. **Ignition cover: open. Ignition lever: ANLASSEN**
+1. **Engine selector: the engine's number** || Left selector for 1-3, right selector for 4-6. On the other side: 7-9 and 10-12.
+1. **Fuel nebulizer: on** || This primes the engine.
+1. **Compressed air: open** || Use the lever on the same side as the selector.
+1. **Its magneto: on**
+1. **Manual starter: hold 3 seconds**
+## After engine 12
+1. **All ignition levers: BETRIEB. Covers: closed**
+1. **Compressed air, nebulizers and selectors: off**
+1. **Auxiliary generators: off**
+The text and a note in the manual differ about the clutches. See [Sources](#sources).
+
+# Takeoff from the water {takeoff}
+The real aircraft sometimes failed to lift off and had to try again. You need a long, open piece of water.
+1. **Turn into the wind** || Much space: several miles.
+1. **Trim: set. Water ahead: clear**
+1. **Yoke back. Both throttles: smoothly to full**
+1. **Start your clock** || It should fly after 25 to 67 seconds.
+1. **Nose comes down by itself: yoke to neutral** || The hull now skims on the water.
+1. **Let it lift off by itself** || Pull only a little.
+1. **Stay low until the speed rises, then climb gently**
+1. **Cruise low: about 1,600 ft (500 m)**
+1. **Power back. Oil below 98 C**
+No lift-off after about 70 seconds? Throttles to idle. Use less fuel and try again.
+General help: [on the water](#water).
+
+# Landing on the water {landing}
+1. **Choose a long piece of calm water, into the wind**
+1. **Start down early** || It takes a long time to slow down.
+1. **Trim for a slow, steady speed** || 1.3 x your measured stall speed.
+1. **Last 100 ft: descend very slowly, some power on**
+1. **Nose a little up. Let the back of the hull touch first**
+1. **Throttles: slowly to idle**
+1. **Yoke back as it settles in the water**
+1. **Engines off, then the tugboat or the anchor**
+Flap controls are not mentioned anywhere in the manual.
+
+# Go-around and engine failure {goaround}
+## Go-around
+General advice: throttles to full early, hold it level, and climb only when the speed has risen.
+## An engine fails
+One of twelve is a small problem.
+1. **Cockpit lights: which number is red?**
+1. **Engine room: unlock its clutch** || The other engines still follow the cockpit.
+1. **Its throttle: idle. Its fuel valve: off**
+1. **Continue, a little slower**
+
+# Shutdown {shutdown}
+1. **Throttles: idle**
+1. **Mixture: closed, both sides**
+1. **Magnetos: off. Main fuel valves: off**
+1. **Radios and lights: off**
+1. **Generators, then master battery: off**
+1. **Anchor: on**
+This is the general order. The simulator's checklist goes first.
+
+# Yoke set-up {yoke}
+- **Throttle:** set your lever to the plain **THROTTLE AXIS**. The manual shows this setting. It moves all engines.
+- **Elevator and rudder trim**
+- **Rudder**
+- No gear, no brakes.
+- Save camera views of the engine room and navigation room.
+- There is no walk-around outside, because the aircraft is always on water.
+@include boats.txt
+@include ownspeeds.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Autostart switch starts all twelve
+- [ ] Seconds to lift-off: ____
+- [ ] Lift-off speed: ____ km/h
+- [ ] Good approach speed: ____ km/h
+- [ ] Coloured ranges on the outside speed gauge: ____
+- [ ] Clutches locked or unlocked for starting?
+- [ ] Are there flaps?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Almost everything:** the simulator's own Do X manual (2023), from flightsimulator.com. It contains no lift-off, approach or landing speeds.
+- **Tugboat, water rudder, no walk-around:** players on the official forum.
+- The aircraft was rebuilt for 2024 on 30 September 2026, with new water handling. The manual is older.
+## Where sources differ
+- **Clutches for the start:** one page says they must be locked. Another says to start engines unlocked, so that one bad engine can be separated. Try locked first.
+- **Top speed:** 241 km/h in the manual, 211 km/h on all-aero.com for the first version with other engines.
+- **Auxiliary generators:** since December 2025 they work as extra engine generators.
+## My own additions
+Water technique, landing steps, go-around, shutdown, and the 70 seconds rule.
+## Not confirmed
+- All flying speeds below cruise, and the maximum weight.

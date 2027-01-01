@@ -1,0 +1,154 @@
+title: Extra 330LT
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-extra330
+short: Extra 330LT
+tags: tail, pump, mix, thrpropmix, stick
+var.glide: not found; about 96 kt is a safe start
+
+# Basics {basics}
+@speeds
+Lift off | 65 kt
+Steepest climb | 87 kt
+Best climb rate | 96 kt
+Cruise climb | 120 kt
+Downwind / base | 100 / 90 kt
+**Final** | **80 kt**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps** | **none fitted**
+Landing gear | fixed, no limit
+Full control, aerobatic weight | 160 kt
+Full control, heavy | 143 kt
+Never exceed | 220 kt
+Stall, 1,808 lb | 60 kt
+Stall, 2,095 lb | 65 kt
+Aerobatics, one person | +10 / -10 G
+Maximum weight | 2,095 lb
+@end
+Real aircraft figures. The pilot sits in the back.
+
+# The aircraft, power and fuel {power}
+A fast two-seat aerobatic aircraft, with a wing that also suits long trips.
+@speeds
+Engine | Lycoming AEIO-580, 315 hp
+Maximum engine speed | 2,700 RPM
+Cruise setting | 25 inches, 2,500 RPM
+Speed at that setting | 180 kt
+Usable fuel | 55.2 US gal
+Of that, aerobatic tank | 17.7 US gal
+Oil | 9-16 quarts
+Maximum height | 10,000 ft
+@end
+## Weight and G limits
+@table
+Use | Maximum weight | G limit
+Aerobatics, one person | 1,808 lb | +10 / -10
+Aerobatics, two people | 1,918 lb | +8 / -8
+Gentle aerobatics | 2,095 lb | +6 / -6
+Travel | 2,095 lb | +6 / -3
+@end
+**For aerobatics, use only the centre (aerobatic) tank.** Keep the wing tanks empty.
+
+# Cold start {start1}
+No start list for this aircraft was found. The order is the usual one for a fuel-injected Lycoming. The checklist in the simulator's tablet (EFB) decides.
+1. **Parking brake: set**
+1. **Fuel selector: a tank with fuel**
+1. **Throttle: open a little**
+1. **Propeller: fully forward**
+1. **Mixture: fully back**
+1. **Master and alternator: on**
+1. **Cold engine only: electric pump on, mixture forward for a few seconds, then back. Pump off**
+1. **Look around: propeller clear**
+1. **Ignition on, starter**
+1. **When it fires: mixture smoothly forward**
+1. **Throttle: about 1,000 RPM. Oil pressure: rising**
+1. **Avionics: on. Altimeter: set**
+Next: [on the ground](#tail) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Checks before takeoff {taxi}
+The long nose hides everything in front. Weave while you taxi.
+1. **Controls: free and correct**
+1. **Magnetos: try each one, then both**
+1. **Propeller: back and forward once**
+1. **Propeller and mixture: forward**
+1. **Fuel: enough, correct tank. Pump: on**
+1. **Trim: takeoff position**
+1. **Canopy: closed and locked**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: to full over a few seconds** || Use right pedal at once. This engine is very strong.
+1. **Lift the tail a little and hold that position**
+1. **65 kt: it lifts off** || After about 500 ft of runway.
+1. **Climb at 96-120 kt**
+1. **Cruise: 25 inches, 2,500 RPM, then lean the mixture**
+At 120 kt the climb is more than 2,000 ft/min.
+
+# First aerobatics {aero}
+High above the ground, one person, aerobatic tank, mixture forward.
+@speeds
+Above this speed: no full control movement | 160 kt
+Stall warning sound | about 67 kt
+Stall seen in a test flight | 58 kt
+@end
+- **Roll:** nose a little up, then the stick to one side. Full rolls take about 2 seconds or less.
+- **Loop:** the speed at the top should still be well above the stall. In a test flight it was 120 kt at the top.
+- **Going straight down with power, it reaches 220 kt very soon.** Close the throttle.
+- Stalled or spinning: throttle closed, stick centre, full pedal against the turn, then ease out of the dive.
+
+# Landing {landing}
+1. **Altimeter: set. Mixture and propeller: forward. Pump: on**
+1. **Downwind: 100 kt**
+1. **Base: 90 kt**
+1. **Final: 80 kt, in a gentle curve** || A curve keeps the runway in view, because the nose hides it.
+1. **Keep a very little power until close to the ground**
+1. **Throttle: idle. Stick slowly fully back: three-point landing**
+1. **Stay on the pedals until you stop**
+There are no flaps. A slip (pedal one way, stick the other) helps if you are too high.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: smoothly to full, with right pedal**
+1. **Climb at 87-96 kt**
+@include sport-engfail.txt
+
+# Shutdown {shutdown}
+1. **Parking brake: set**
+1. **Avionics and electric pump: off**
+1. **Throttle: idle**
+1. **Mixture: fully back** || The engine stops.
+1. **Ignition: off**
+1. **Alternator and master: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] Fuel selector positions: centre and wing?
+- [ ] Screen: Garmin G3X with buttons; radio GNS 430
+- [ ] Does it have a parking brake?
+- [ ] Lifts off at 65 kt, lands well from 80 kt
+- [ ] Red line at 220 kt
+- [ ] Is there an autopilot?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Limits, weights, G, engine, fuel, oil:** European type certificate data sheet EASA.A.362, EA 300/LT section.
+- **Stall speeds, never exceed:** extraaircraft.com, 330LT page.
+- **Lift off, climb, cruise, circuit, stall feeling:** AOPA Pilot, "Speed demon", 2010, flown in a 330LT.
+- **Climb speeds 87 and 96 kt:** Plane & Pilot, Extra 330LT table.
+- **Avionics in the simulator:** player lists on the official forum.
+## Where sources differ
+- **Never exceed:** 220 kt (maker) and 221 kt on the display (data sheet). 220 is used.
+- **Full control movement:** 158 kt (maker) and 160 kt (data sheet).
+- **Stall:** the maker's 60 kt, and 58 kt in the test flight.
+## My own additions
+- The start order, the aerobatics tips and spin recovery steps, the slip, 96 kt as a start for the glide.
+@include sport-add.txt
+## Not confirmed
+- Best glide, crosswind limit, tank names, autopilot, the official start order.

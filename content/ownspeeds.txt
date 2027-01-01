@@ -1,0 +1,15 @@
+# Find a missing speed yourself {ownspeeds}
+Some speeds for this aircraft were not found in any source. You can measure them in the simulator. This is my own general advice.
+1. **Load the aircraft as you plan to fly it**
+1. **Climb to at least 3,000 ft above the ground**
+1. **Power back to idle, hold your height** || Pull slowly. The speed falls.
+1. **Note the speed when the nose drops or the aircraft sinks** || This is the stall speed.
+1. **Recover: nose down, then power**
+1. **Repeat with landing flaps, if it has flaps**
+## Then calculate
+- **Final approach:** stall speed x 1.3.
+- **Lift-off:** about stall speed x 1.1 to 1.2, with takeoff flaps.
+## Example
+Stall at 100 on the gauge: final approach 130, lift-off 110 to 120.
+## Colours
+Look at the speed gauge in the outside view. It can show coloured ranges for the aircraft.

@@ -1,0 +1,177 @@
+title: Hot Air Balloon and FlyDoo
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-balloon
+short: Hot Air Balloon / FlyDoo
+
+# Basics {basics}
+@speeds
+Normal air inside | 90-100 C hotter than outside
+**Hottest air inside** | **120 C (250 F)**
+Climb for beginners | 300 ft per minute
+Go down for beginners | 300 ft per minute
+**Last 200 ft** | **100 ft per minute or less**
+Wind for first flights | less than 5 kt
+@end
+## Limits
+@speeds
+Gas time, balloon | about 30 minutes for each two bottles
+**Steering, balloon** | **none: only the wind**
+**Steering, FlyDoo** | **small engine**
+**Brakes** | **none. The tether rope is the parking brake key**
+Highest weight, height, wind | not found
+@end
+Climb, descent and wind numbers are my own safe values.
+
+# Balloon or FlyDoo? {which}
+@table
+Point | Hot Air Balloon | FlyDoo
+Burners | two, each with main and whisper | main and whisper
+Engine | none | small motor with propeller
+Direction | the wind decides | you can push and turn
+Checklist | yes | yes
+Good for | calm trips | landing where you want
+@end
+Both fly with hot air. More heat: up. Less heat: down.
+
+# How it works {panel}
+- **Main burner (blast valve):** loud and strong. Use it in short bursts of 2 to 4 seconds.
+- **Whisper burner:** quiet and weaker. Good near animals and houses. Here good for small corrections.
+- **Vent cord (parachute valve):** opens the top. Hot air goes out and you sink fast.
+- **Instruments:** one shows height and climb speed. The other shows the temperature of the air inside.
+## The golden rule
+The balloon answers **late**, after 5 to 10 seconds. Burn a little, wait, look. Do not burn until it climbs. Then it is already too much.
+## Wind
+You move with the wind, so you feel no wind in the basket. At different heights the wind blows in different directions. Change your height to change your direction. Look at the map: where do you drift?
+
+# Before the flight: the tether {tether}
+Without this, the balloon pulls the basket over the ground, and you get "crashed". Many players had this.
+1. **Options, Assistance: moored basket ON** || Moored means tied to the ground.
+1. **Weather: wind less than 5 kt**
+1. **Choose a large open field or an airport**
+1. **Start the flight**
+1. **The key for the rope: "Toggle parking brakes"** || The same key ties and releases.
+Still a crash at the start? Begin the flight in the air. Some players always do this.
+
+# Start: fill the balloon {start1}
+1. **Rope: connected**
+1. **Gas bottles: valves open**
+1. **Pilot flame: on, if the checklist shows it**
+1. **Main burner: short bursts** || The envelope stands up slowly. Envelope means the big bag.
+1. **Use one burner, then the other** || Do not use both for a long time.
+1. **Envelope stands straight: small bursts to hold it**
+1. **Temperature: watch it. Never above 120 C**
+## FlyDoo: also
+1. **Master switch: on**
+1. **Propeller: unfold** || Key "Engine Fold/Unfold", or the handle on the frame above the engine.
+1. **Push throttle: zero**
+
+# Takeoff {takeoff}
+1. **Look: no trees, houses or wires in the wind direction**
+1. **Bursts until the rope is tight and the basket gets light**
+1. **Rope: release (parking brake key)**
+1. **One more burst at once** || After the release you may sink again.
+1. **Climb at about 300 ft per minute**
+1. **Stop burning early, before your height is reached**
+
+# Flying {cruise}
+## Stay level
+1. **Look at the climb speed**
+1. **It goes to zero: one short burst**
+1. **Wait 10 seconds**
+1. **Sinking: one burst. Climbing: nothing**
+You will burn every 20 to 40 seconds.
+## Change direction
+1. **Look at the drift on the map**
+1. **Go 500 ft up or down. Look again**
+1. **Stay at the height with the best direction**
+## Gas
+In the big balloon two bottles are used first. After about 30 minutes they are empty. **The other bottles need the cross-flow valve.** It is above the pilot, between the two burners. Turn it with the mouse. Plan to land with some gas left.
+
+# FlyDoo: the engine {flydoo}
+The motor pushes you slowly. It does not lift you. You still need the burner.
+1. **Engine unfolded, master switch on**
+1. **Push throttle: a little**
+1. **Engine direction: turn the handle**
+1. **Wait for the turn. Then bring the handle back**
+1. **Land against the wind with the motor: you touch very slowly**
+## Keys
+Controls list, at the very bottom: a FlyDoo group.
+- **Engine Direction Set:** on a slider or twist axis.
+- **Push Throttle Set:** on your throttle lever.
+- **Main Blast Valve** and **Whisper Valve:** two buttons.
+- **Parachute Valve:** one button.
+- **Engine Fold/Unfold, Master Switch, Emergency Stop**
+> The direction axis is strange: its zero is at one end, not in the middle. A player used these values: sensitivity 1 and 1, neutral 0, dead zone 0, extremity dead zone -0.82.
+In July 2026 one player reported that the FlyDoo closes the simulator at each start.
+
+# Landing {landing}
+1. **Choose a big field in front of you, 2 miles before**
+1. **No wires, trees or water**
+1. **Stop burning. The balloon cools and sinks**
+1. **Hold 300 ft per minute with short bursts**
+1. **200 ft: slow down to 100 ft per minute** || Burn early. It answers late.
+1. **Just above the grass: one short burst, then nothing**
+1. **On the ground: pull the vent cord and hold it**
+1. **The basket slides, and may fall on its side. This is normal**
+1. **Rope: connect (parking brake key)**
+> The vent is stronger here than in real life, says a real balloon pilot. In the air use only very short pulls. One player pulled too long and fell several thousand feet. Burning hard saved him.
+
+# Problems and emergencies {goaround}
+## Landing place is bad
+1. **Long burst with the main burner**
+1. **Wait. Climb over the obstacle**
+1. **Choose the next field**
+Begin early. At 50 ft in front of trees it is too late.
+## Falling fast
+1. **Release the vent cord**
+1. **Both main burners: on, until the fall stops**
+1. **Then burners off at once** || Or you shoot up again.
+## Climbing and it does not stop
+1. **Burners off. Wait**
+1. **Vent: pull one second, wait, look**
+## Burner gives no flame
+Bottles empty: cross-flow valve. Pilot flame on? Gas valves open?
+## Strange picture
+If you burn without a pause, the bag becomes much too hot and the simulator goes crazy. Stop and let it cool.
+
+# Shutdown {shutdown}
+1. **Vent: open until the bag is flat**
+1. **Burners: off. Pilot flame: off**
+1. **Gas bottles: closed**
+1. **FlyDoo: throttle zero, master switch off**
+
+# Yoke set-up {yoke}
+You need only a few buttons. No pedals, no yoke.
+- **Burner 1 main, burner 2 main:** two buttons that you can hold. Look under Tools, Burners.
+- **Whisper burners:** one or two buttons.
+- **Vent:** Tools, Vents. An axis lets you open it a little.
+- **Toggle parking brakes:** the rope.
+- **Views left, right and down**
+Choose "set" or "hold" commands, not "toggle", if the burner goes on and off quickly.
+One player's axis for the burner direction was forgotten after each flight.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Moored basket option: where? ____
+- [ ] Rope releases with the parking brake key
+- [ ] Cross-flow valve works
+- [ ] Gas lasts ____ minutes
+- [ ] Temperature in level flight: ____
+- [ ] Temperature gauge: C or F?
+- [ ] FlyDoo starts without a crash of the simulator
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Burners, instruments, vent, falling, landing in a field:** a player's long report in the official forum, November 2024.
+- **Gas, cross-flow valve, rope key, moored basket:** other players, 2024 to 2026.
+- **Temperatures:** a tutorial post in the forum, 2024.
+- **Vent too strong:** a real balloon pilot in the forum, 2025.
+- **FlyDoo keys and axis values:** players, 2025 and 2026.
+- No official manual was found.
+## Where sources differ
+- Rope key: one player says left Ctrl and Space. Others say the parking brake key. It depends on your key settings.
+- Gas: one player flew on with empty bottles, others lost the flame.
+## My own additions
+- All climb and descent numbers, burst times, the wind limit, height steps, and the landing method.
+## Not confirmed
+- Weight, height and wind limits. Number of burners and seats in the FlyDoo. Exact switch names.

@@ -1,0 +1,160 @@
+title: Cessna 188 AGTruck
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c188
+short: Cessna 188 AGTruck
+tags: flaps, pump, mix, thrpropmix, tail
+var.glide: 74 kt (85 mph)
+
+# Basics {basics}
+@speeds
+Lift-off | not found
+First climb, flaps 0-10 | 74-83 kt
+Climb on the way, flaps up | 78-87 kt
+Working speed | 74-105 kt
+**Final approach** | **not found**
+Glide, engine failed | 74 kt
+@end
+## Limits
+@speeds
+**Flaps 5: maximum** | **105 kt**
+**Flaps 10-20: maximum** | **95 kt**
+Landing gear | fixed, no limit
+Full control movement, 3,300 lb | 103 kt
+Full control movement, 2,300 lb | 85 kt
+Smooth air only above | 126 kt
+Never exceed | 158 kt
+Stall speeds | not found
+@end
+**Few good sources. Read [this page](#sources) first.** Changed from mph.
+
+# About this aircraft {about}
+A farm aircraft with one seat. It carries liquid in a large tank, the **hopper**, and sprays it on fields. It has a tailwheel and a 300 hp engine with a propeller lever.
+The speed gauge of the real aircraft is in **miles per hour**:
+@table
+What | Knots | mph
+First climb | 74-83 | 85-95
+Glide | 74 | 85
+Flaps 10-20, maximum | 95 | 109
+Never exceed | 158 | 182
+@end
+## Weight changes everything
+A full hopper makes the aircraft slow, heavy and weak in the climb. Fly the first time with an **empty hopper**.
+
+# Power {power}
+@speeds
+Takeoff, 5 minutes at most | full throttle, 2,850 RPM
+After that, highest | 2,700 RPM
+Climb on the way | 25 in, 2,550 RPM
+@end
+"In" is manifold pressure, in inches. You set it with the throttle.
+Throttle first when you reduce power, then the propeller lever. Propeller first when you add power.
+
+# Cold start {start1}
+No start list for the AGTruck was found. This list comes from the **Cessna 185F**, which has the same type of engine (IO-520-D).
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Brakes: set**
+1. **Fuel: on**
+1. **Master switch: on**
+1. **Mixture: fully forward (rich)**
+1. **Propeller: fully forward**
+1. **Throttle: closed**
+1. **Auxiliary fuel pump: on**
+1. **Throttle: open until fuel flow is 8-10 gal/h, then close** || This is the priming.
+1. **Auxiliary fuel pump: off**
+1. **Look around: propeller clear**
+1. **Ignition: START. Open the throttle slowly**
+1. **Engine runs: release the key. Throttle: idle**
+1. **Oil pressure: rising within 30 seconds** || If not, stop the engine.
+1. **Altimeter: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+
+# Taxi and checks before takeoff {taxi}
+1. **Brakes: off. Taxi slowly** || See [tailwheel handling](#tail).
+## At the runway, brakes held
+The RPM check is from the Cessna 185F.
+1. **Throttle: 1,700 RPM**
+1. **Magnetos: R, BOTH, L, BOTH** || Each drop 150 RPM or less.
+1. **Propeller lever: back and forward**
+1. **Throttle: idle**
+1. **Trim: takeoff. Controls: free and correct**
+1. **Flaps: 0 to 10**
+1. **Mixture: rich. Propeller: fully forward**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full, 2,850 RPM**
+1. **Keep straight with the pedals**
+1. **Raise the tailwheel, then let it fly off** || Lift-off speed: not found.
+1. **Climb at 74-83 kt until clear of obstacles**
+1. **Flaps: up**
+1. **Propeller: 2,700 RPM**
+1. **On the way: 78-87 kt, 25 inches, 2,550 RPM**
+1. **Trim**
+
+# Working over a field {work}
+General advice, not from a manual for this aircraft.
+1. **First look at the field from above** || Trees, wires, wind.
+1. **Stay in the working speed: 74-105 kt** || With a heavy load, never near the low end.
+1. **End of the run: spray off, then climb, then turn**
+1. **Turn gently and keep your speed** || Slow, steep turns near the ground are the great danger of this work.
+1. **Engine trouble: drop the load** || The aircraft climbs and glides better without it.
+Where the spray and drop levers are in the simulator: not found. Search for "hopper" or "spray" in the control settings.
+
+# Descent and landing {landing}
+1. **Altimeter: set. Mixture: rich**
+1. **Propeller: fully forward**
+1. **Below 105 kt: flaps 5. Below 95 kt: flaps 10 to 20**
+1. **Final: about 74 kt, a little less when the hopper is empty** || My own choice. This is the glide speed for 3,800 lb. No official number was found.
+1. **Throttle: idle. Hold off, touch down on three wheels**
+1. **Yoke: fully back. Keep straight with the pedals**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+General steps, not from a manual for this aircraft.
+1. **Propeller: forward. Throttle: full**
+1. **Speed: 74-83 kt**
+1. **Climbing: flaps up in steps**
+@include sport-engfail.txt
+Drop the hopper load if you can.
+
+@include sport-tail.txt
+
+# Shutdown {shutdown}
+From the Cessna 185F.
+1. **Flaps: up. Brakes: set**
+1. **Radios and lights: off**
+1. **Throttle: idle. Mixture: fully back** || The engine stops.
+1. **Ignition: OFF**
+1. **Master switch: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+This book has more gaps than the others. Please fill in:
+- [ ] Lifts off at: ____
+- [ ] Good final approach speed: ____
+- [ ] Stall speed, flaps up and down: ____
+- [ ] Speed gauge: knots or mph? Red line at ____
+- [ ] White arc ends at ____
+- [ ] Flap positions: ____
+- [ ] Engine starts when following the cold start page
+- [ ] Auxiliary fuel pump switch: is there one?
+- [ ] Spray lever and drop lever: where?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+**This is the weakest book of the series.** The real manual could not be opened.
+- **Speed limits, glide, takeoff power:** data sheet for an older simulator version of the AgTruck (Dovetail Games). It writes "KIAS MPH" beside its numbers. I read them as mph, because other Cessna 188 data also give about 181-182 mph as the highest speed.
+- **Climb and working speeds, takeoff steps, 2,700 RPM:** short quotes from the real 1979 and 1980 manuals, seen only in search results.
+- **Start, RPM check, oil time, shutdown:** owner's manual of the Cessna 185F with the same type of engine.
+## Where sources differ
+- **Continuous engine speed:** the data sheet says 2,000 RPM, the real manuals 2,700. I used 2,700.
+## My own additions
+- Final approach at 74 kt, the go-around, and the whole page about working over a field.
+## Not confirmed
+- Lift-off, approach and stall speeds.
+- Everything about the hopper in the simulator.
+- Fuel amount, cruise speed and fuel use.

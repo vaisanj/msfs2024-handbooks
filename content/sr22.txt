@@ -1,0 +1,252 @@
+title: Cirrus SR22
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-sr22
+short: Cirrus SR22
+tags: flaps, ap, pump, mix, thrmix, stick
+var.glide: 92 kt
+
+# Basics {basics}
+@speeds
+Lift the nose, flaps 50% | 73-76 kt
+Climb over obstacles, flaps 50% | 84 kt
+Best climb rate (sea level) | 108 kt
+Normal climb | 110-120 kt
+Approach, flaps 50% | 85-90 kt
+**Approach, flaps 100%** | **80-85 kt**
+Go-around, flaps 50% | 80-85 kt
+Best glide, engine failed | 92 kt
+@end
+## Limits
+@speeds
+**Flaps 50%: maximum** | **150 kt**
+**Flaps 100%: maximum** | **110 kt**
+**Parachute: tested up to** | **140 kt**
+Landing gear | fixed, no limit
+Rough air | 140 kt
+Smooth air only above | 176 kt
+Never exceed | 205 kt
+Stall, flaps up / 100% | 74 / 64 kt
+@end
+Indicated airspeed, 3,600 lb. Real-aircraft figures.
+
+# Power and fuel {power}
+One 310 hp engine. The **power lever** moves the throttle and the propeller together, so there is no propeller lever. The **mixture** lever is red.
+@speeds
+Takeoff | full, about 2,700 RPM
+Maximum engine speed | 2,700 RPM
+Oil pressure limits | 10-100 psi
+Oil temperature for takeoff | 24 C or more
+Oil temperature, maximum | 116 C
+Usable fuel | 92 US gal
+Largest left-right fuel difference | 10 US gal
+Crosswind shown in testing | 21 kt
+@end
+## Cruise at standard temperature, 2,500 RPM
+@table
+Height | Power | True speed | Fuel per hour
+2,000 ft | 76% | 170 kt | 18.0 gal
+4,000 ft | 78% | 175 kt | 18.5 gal
+6,000 ft | 76% | 177 kt | 18.1 gal
+@end
+## Full-power fuel flow
+Use the mixture to keep the fuel flow at the **top of the green arc** on the fuel flow gauge: about 27 gal/h at sea level, 23.6 at 4,000 ft, 20.5 at 8,000 ft.
+## Fuel
+Left or right tank, never both. Switch the **fuel pump to BOOST** before changing tanks.
+
+# Cold start 1: power on {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Parking brake: set**
+1. **Parachute handle on the ceiling: safety pin removed**
+1. **Fuel selector: fuller tank** || Centre, below the levers.
+1. **Avionics switch: off. Alternators: off**
+1. **BAT switches (1 and 2): on** || Left screen comes on.
+1. **Strobe lights: on**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Mixture: fully forward**
+1. **Power lever: fully forward**
+1. **Fuel pump: hold at PRIME for 2 seconds, then BOOST** || A warm engine needs no PRIME.
+1. **Power lever: back, then open 1/4 inch**
+1. **Look around: propeller clear**
+1. **Key: START, release when it runs** || Up to 10 seconds, then wait 20 seconds.
+1. **Power lever: 1,000 RPM**
+1. **Oil pressure: rising within 30 seconds** || If not, stop the engine.
+1. **ALT switches (1 and 2): on**
+1. **Avionics switch: on** || Right screen and radios.
+1. **Flaps: up. Fuel selector: change tank once** || This tests both tanks.
+1. **Altimeters: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+# If it will not start {nostart}
+## Propeller does not turn
+- BAT switches on?
+- Battery flat? Turn off avionics and lights, then try again.
+- Is a switch on your hardware holding the key at OFF?
+## Black smoke, or too much fuel
+1. **Fuel pump: off**
+1. **Mixture: fully back. Power lever: fully forward**
+1. **Key: START**
+1. **When it fires: power lever back, mixture slowly forward**
+## Turns, but does not fire
+- Too little fuel, mostly in cold weather: PRIME again.
+- Fuel in the selected tank?
+## Last resort
+Ctrl+E is normally the simulator's automatic engine start.
+
+# Taxi and checks before takeoff {taxi}
+The nose wheel is not connected to the pedals. **Steer with the brakes** at low speed, and with the rudder when faster.
+1. **Parking brake: off. Taxi at about 1,000 RPM**
+## At the runway, brakes held
+1. **Doors: closed**
+1. **Fuel selector: fuller tank. Fuel pump: BOOST**
+1. **Flaps: 50%**
+1. **Power lever: 1,700 RPM**
+1. **Key: R, BOTH, L, BOTH** || Each drop 150 RPM or less, no more than 75 between them.
+1. **Power lever: 1,000 RPM**
+1. **Controls: free and correct. Trim: takeoff**
+1. **Mixture: forward below 7,500 ft**
+1. **Transponder and flight plan: set**
+1. **Autopilot: off**
+
+# Takeoff and climb {takeoff}
+1. **Brakes off, power lever: fully forward** || About 2,700 RPM. Keep straight with right rudder.
+1. **73-76 kt: lift the nose gently**
+1. **Climb at 84 kt if there are obstacles**
+1. **90 kt: flaps up**
+1. **Climb at 110-120 kt**
+1. **Mixture: fuel flow at the top of the green arc**
+1. **Level: power back, fuel pump off, lean the mixture** || The real handbook advises leaving the pump at BOOST for 30 minutes after a climb.
+1. **Trim with the switch on the stick**
+
+# Descent and landing {landing}
+1. **Altimeter: set. Landing light: on**
+1. **Reduce power early** || It gains speed easily.
+1. **Mixture: richer step by step**
+## Approach
+1. **Fuel: fuller tank. Fuel pump: BOOST. Mixture: forward**
+1. **Below 150 kt: flaps 50%, then 85-90 kt**
+1. **Below 110 kt: flaps 100%**
+1. **Final: 80-85 kt** || Short runway: 79 kt.
+1. **Autopilot: off by 200 ft**
+1. **Power: idle as you touch down. Main wheels first** || Raise the nose only a little.
+1. **Brake gently**
+Not working out? [Go around](#goaround)
+
+# Go-around, engine failure, parachute {goaround}
+## Go-around
+1. **Autopilot: off. Power lever: fully forward**
+1. **Flaps: 50%**
+1. **80-85 kt until clear of obstacles**
+1. **Flaps: up, then climb faster**
+## Parachute (CAPS)
+This aircraft has a parachute for the whole aircraft. The real handbook calls it the safest choice in most cases when the engine fails between 500 and 2,000 ft above the ground.
+1. **Speed: 140 kt or less**
+1. **Cover on the ceiling: remove**
+1. **Handle: pull straight down**
+1. **Mixture back, fuel selector off, switches off**
+## Engine fails just after takeoff, below 500 ft
+Nose down, land ahead. Without power: 90 kt flaps up, 85 kt flaps 50%, 80 kt flaps 100%.
+## Engine fails higher up
+1. **92 kt** || About 14 miles from 10,000 ft.
+1. **Fuel selector: other tank. Fuel pump: BOOST**
+1. **Alternate air: on. Key: BOTH**
+1. **No restart: parachute, or a field**
+
+# Shutdown {shutdown}
+1. **Flaps: up. Fuel pump: off**
+1. **Parking brake: set**
+1. **Power lever: idle**
+1. **Avionics switch: off**
+1. **Mixture: fully back** || The engine stops.
+1. **All switches: off. Key: OFF**
+1. **ALT and BAT switches: off**
+
+@include sport-yoke.txt
+The side stick is short. The stick's own trim switch is the most useful thing to copy to a button.
+
+# Screens: Garmin Perspective {screens}
+This is a G1000 with a keypad. Left screen: flying. Right screen: map and engine.
+@table
+Control | Where | What it does
+COM knob | screen frame | voice radio; press for COM1 / COM2
+NAV knob | screen frame | navigation radio; press for NAV1 / NAV2
+BARO knob | screen frame | altimeter pressure
+Softkeys | under the screens | names appear above them
+Keypad | centre, below the screens | type letters and numbers
+FMS knob | keypad | move and change
+Small stick | keypad | map zoom and pointer
+@end
+## Frequency
+1. **COM knob: large for whole numbers, small for decimals**
+1. **Double-arrow key: make it active**
+## Transponder
+XPDR on the keypad, then type the code.
+
+# Direct-to and flight plan {gps}
+A plan from the simulator's map may already be loaded.
+## Direct-to
+1. **Direct-to key (D with an arrow)**
+1. **Type the airport, for example EHGG**
+1. **ENT, then ENT again**
+1. **CDI softkey, left screen: GPS**
+## Flight plan
+1. **FPL key**
+1. **Press the FMS knob** || The cursor appears.
+1. **Type each place, then ENT** || Start with the departure airport.
+1. **Press the FMS knob to finish**
+## Approach
+1. **PROC key, choose the approach, ENT**
+1. **Load it, or activate it**
+1. **ILS: check the frequency is active in NAV1. CDI: LOC**
+
+# Autopilot {autopilot}
+The panel is below the keypad. Choose one direction key and one height key. Green on the left screen means active, white means waiting.
+@table
+Key | What it does
+AP | on or off
+HDG | follow the heading bug
+NAV | follow GPS or radio
+APR | fly an approach, with descent
+ALT | hold this height
+VS | climb or descend at a set rate
+IAS | climb or descend at a set speed
+UP / DN wheel | change the rate or speed
+LVL | emergency key: wings level, no climb
+@end
+## Climb
+1. **Set the target height first**
+1. **Trim, press AP, then HDG or NAV**
+1. **Press IAS at about 115 kt. Keep full power**
+It levels off by itself. Then set cruise power.
+## Descend
+Set the lower height, press VS, turn the wheel to -500, reduce power.
+## Off
+Red button on the stick. Hold the stick first.
+> It does not control engine power. My own rule: not below 800 ft after takeoff, and off by 200 ft on approach. The real limits were not found.
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engine starts when following the cold start pages
+- [ ] Two BAT and two ALT switches
+- [ ] Fuel pump switch: PRIME and BOOST
+- [ ] Nose wheel steers only with brakes
+- [ ] Speed tape: white ends at 110, green at 176, red at 205
+- [ ] Stable final at 80-85 kt with flaps 100%
+- [ ] Parachute handle works, and the pin is removed
+- [ ] Keypad and autopilot panel are as described
+- [ ] Lowest height and speeds the autopilot accepts: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, start steps, checks, cruise figures, parachute:** Cirrus SR22 handbook for serials 4433 and later, 310 hp, 3,600 lb.
+- **Screens, keypad, autopilot keys:** Garmin guide for the Cirrus SR2x with Perspective, 190-00820-12.
+- **Steering with the brakes:** player posts on the official forum.
+## Where sources differ
+- Older SR22 models weigh 3,400 lb and have other speeds. The simulator's model year was not confirmed. I used the newer one.
+## My own additions
+- 115 kt in IAS mode, the 800 ft and 200 ft autopilot rule, right rudder, "reduce power early", turning avionics off before the mixture, button hints.
+## Not confirmed
+- Which SR22 generation the simulator has, and that it uses exactly these speeds.
+- Autopilot limits. Exact position of each switch.

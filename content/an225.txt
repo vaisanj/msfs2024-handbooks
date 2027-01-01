@@ -1,0 +1,249 @@
+title: Antonov An-225
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-an225
+short: An-225
+
+# Basics {basics}
+@speeds
+V1, VR, V2 | not found, see [speeds](#power)
+Flaps 35 to 25 | 178 kt (330 km/h)
+Flaps 25 to 15 | 205 kt (380 km/h)
+Flaps 15 to 2 | 218 kt (405 km/h)
+Flaps 2 to 0 | 237 kt (440 km/h)
+**Final, 771,600 lb** | **130 kt (240 km/h)**
+**Final, 992,100 lb** | **140 kt (259 km/h)**
+**Final, 1,212,500 lb** | **150 kt (277 km/h)**
+@end
+## Limits
+@speeds
+**Flaps 2: maximum** | **250 kt (463 km/h)**
+**Flaps 15: maximum** | **225 kt (416 km/h)**
+**Flaps 25: maximum** | **215 kt (398 km/h)**
+**Flaps 35: maximum** | **200 kt (370 km/h)**
+**Gear: maximum** | **not found**
+Maximum speed and height | not found
+@end
+The cockpit shows km/h and metres.
+
+# Weights and units {power}
+@speeds
+Maximum takeoff weight | 1,410,958 lb
+Maximum landing weight | 1,212,542 lb
+Maximum without fuel | 1,198,212 lb
+Empty, ready to fly | 628,317 lb
+Fuel | 661,386 lb
+Cargo | 562,178 lb
+Crosswind shown in testing | 28 kt
+Maximum tailwind | 10 kt
+@end
+## Landing speed by weight
+@table
+Weight, lb | kt | km/h
+551,150 | 125 | 232
+771,600 | 130 | 240
+992,100 | 140 | 259
+1,212,500 | 150 | 277
+@end
+## Units in this cockpit
+- **Speed:** km/h. 100 kt = 185 km/h.
+- **Height:** metres. 1,000 ft = 305 m. 3,000 ft = 914 m. 10,000 ft = 3,048 m.
+- **Climb:** metres per second. 5 m/s is about 1,000 ft per minute.
+## Takeoff speed
+The manual gives no number. It says to lift the nose at the speed marked on your speed dial. Look for the mark, and for a takeoff page on the tablet.
+
+# Cold start 1: power on {start1}
+The crew was six people. You will move between the pilot, engineer and navigator seats. Use the camera views.
+## Electrical panel (engineer)
+1. **Parking brake: set**
+1. **BAT 1 to 5: AUTO, up**
+1. **Ground power: on, if you asked for it**
+## APU 1, then APU 2
+The two APUs are small engines for power and air.
+1. **APU FUEL HEATER: off**
+1. **APU FIRE LOOP: on**
+1. **APU MASTER: on**
+1. **APU START: hold for 1 second**
+1. **Do the same for APU 2**
+1. **APU BLEED: on. APU GEN 1 and 2: on**
+1. **Ground power: off**
+1. **RECTIFIER 1 to 4: on**
+1. **TRANSFORMER RECTIFIER 1 to 4: on**
+Next: [radios and cargo](#start2)
+
+# Cold start 2: instruments {start2}
+1. **Navigator panel: INSTRUMENT and NAVI master switches all on**
+1. **Left overhead: HSI, RADIO ALT, ADI, CPT ASI, VSI TCAS: on** || Power for your instruments.
+1. **Right overhead: the same switches on**
+1. **NAV 1, NAV 2, COM: on. AIR DATA COMPUTER 1 to 3: on**
+1. **NAV lights: on**
+1. **Engineer: fuel pumps on** || The manual shows the pattern in a picture.
+1. **HYD ENG pumps 1 to 6: lift guards, off**
+## Load
+1. **Tablet, Ground: open the main cargo door** || Engines must be off. The nose lifts and the aeroplane kneels.
+1. **Tablet, Payload: choose cargo and passengers**
+1. **Fuel: in the simulator menu**
+1. **Close all doors, send the trucks away**
+## Route
+Load the flight plan in the Garmin GPS. It works like a GNS 530.
+Next: [start the engines](#start3)
+
+# Cold start 3: engines {start3}
+The order is 1, 6, 2, 5, 3, 4. The automatic start does this.
+1. **BEACON: on**
+1. **Engineer: STARTING PANEL open**
+1. **ENG START MODE, all six: RICH, up**
+1. **Fuel cut-off switches: lift guards, all on** || The manual also calls them MIXTURE RATIO.
+1. **HYD CTR pumps: on, wait for the green bar, then off**
+1. **FADEC switches: all on**
+1. **FUEL HEAT: up**
+1. **AUTO START: press**
+1. **START: hold for 3 seconds**
+1. **After each engine: its HYD pump on**
+1. **STARTING PANEL: close**
+1. **ENG GEN 1 to 4: on**
+## After start
+1. **APU 1 and 2: STOP. Then fire loops, masters and bleed off**
+1. **Flaps: 2**
+1. **Ground spoilers: ARM, top position**
+1. **Reverse select: up**
+1. **Controls free, trims in the middle**
+1. **Nose wheel steering: both switches on**
+1. **TAXI and LOGO lights: on**
+Next: [takeoff](#takeoff)
+
+# Takeoff and climb {takeoff}
+## On the runway
+1. **STROBE: 100%**
+1. **Parking brake: set**
+1. **All engines: 70% N1, thrust lock on**
+1. **Wait 2 minutes** || The engines warm up.
+1. **With 1 minute left: flaps 35**
+1. **Both overheads: DME and WINDOW HEAT on**
+1. **Fuselage and wing lights: on**
+## Takeoff
+1. **Brakes: release**
+1. **Thrust levers: TOGA** || 120 on the left gauge.
+1. **Marked speed: lift the nose slowly**
+1. **33 ft (10 m): gear up** || See the box below.
+1. **Reverse select: down**
+1. **164 ft (50 m): taxi, wing and fuselage lights off**
+1. **1,000 ft: let the speed grow slowly**
+1. **Flaps up in steps** || 178, 205, 218 and 237 kt. See [Basics](#basics).
+1. **Flaps 0: power to 112%**
+1. **Autopilot as you like** || See [autopilot](#ap).
+> **Gear lever:** open the small catch, move the lever UP. When the gear is in, put the lever in the middle and close the catch.
+
+# Descent and landing {landing}
+Plan early. This aeroplane is heavy and slow to change.
+1. **ILS frequency in NAV 1, minimum height set**
+1. **Altimeter: local pressure**
+1. **5 NM before the ILS: slow down**
+1. **Below 250 kt: flaps 2**
+1. **Below 225 kt: flaps 15**
+1. **Engine idle switches: LOW**
+1. **Gear down** || Open the catch, lever DOWN, wait, lever to the middle, close the catch.
+1. **Reverse select: up**
+1. **Fuselage, wing and taxi lights: on**
+1. **Below 215 kt: flaps 25**
+1. **Below 200 kt: flaps 35**
+1. **Slow to the speed for your weight** || See the [table](#power).
+1. **APU heaters: both on**
+## Landing
+1. **Autopilot and automatic thrust: OFF** || There is no automatic landing.
+1. **Idle close to the ground, raise the nose slightly**
+1. **Reverse, check all green**
+1. **Brakes by foot**
+1. **Spoilers did not open? Set 60 degrees**
+1. **70 kt (130 km/h): reverse off**
+1. **Idle switches: HIGH**
+
+# Go-around and problems {goaround}
+The simulator manual has no page for this. These are my own general steps.
+## Go-around
+1. **Thrust: TOGA**
+1. **Nose up gently, stop going down**
+1. **Flaps: 35 to 25**
+1. **Climbing: gear up**
+1. **Flaps up in steps at the speeds in [Basics](#basics)**
+Decide early. The engines and the aeroplane need time.
+## One engine fails
+With six engines you still have five. Keep straight with the rudder, keep the speed, and land soon.
+Official engine failure speeds and glide speed: not found.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **Landing lights: in and off. WINDOW HEAT and DME: off**
+1. **Reverse select: down. Flaps: 0**
+1. **APU 1 and 2: start, generators on**
+## At the stand
+1. **Parking brake: set**
+1. **Lights: off, except NAV and BEACON**
+1. **Navigator master switches: off**
+1. **Engine and wing anti-ice: off**
+1. **HYD ENG pumps 1 to 6: off**
+1. **Check that one APU generator works**
+1. **Engine generators off: 3, 2, 4, 1**
+1. **Engineer: all fuel switches to CUTOFF** || The engines stop.
+1. **Both overhead panels: switches off**
+1. **NAV and BEACON: off**
+1. **RECTIFIERS and TRANSFORMER RECTIFIERS: off**
+1. **BAT 1 to 5: off**
+
+# Autopilot {ap}
+It is old and basic. For pilots who know Airbus or Boeing: it will not help you as much.
+## Switch on
+1. **Centre console: AP power bus on**
+1. **ER button: autopilot on**
+1. **AT button: automatic thrust** || Its guarded master switch must be on.
+1. **Speed window: set the speed in km/h**
+## Turn
+1. **Mode knob: COURSE 1**
+1. **Console heading knob: set the heading**
+1. **PC button: turn**
+To follow the GPS route: mode knob **NAV**, then **PC**. **HORIZ** makes the wings level.
+## Climb and descend
+- **Best way:** the pitch wheel on the console. Back is up, forward is down.
+- **HIGH:** stay at this height.
+- **VEL:** hold the speed you have now while climbing. Do not raise the speed number with it on. The nose will jump.
+- **MAX:** the same with Mach, above Mach 0.70.
+## ILS
+1. **COURSE 1: turn toward the runway line, wait until the wings are level**
+1. **Mode knob: APPROACH**
+1. **PC: waits for the runway line**
+1. **On the line: VRTCL, waits for the glide path**
+1. **Autopilot off before landing**
+
+# Yoke set-up {yoke}
+This aeroplane has a real yoke.
+- **Pitch trim**
+- **Autopilot disconnect**
+- **Gear up / down**
+- **Flaps one step** - 0, 2, 15, 25, 35
+- **Spoilers**
+- **Throttle:** one lever for all six engines
+- **Reverse**
+- **Views:** captain, engineer, navigator and overhead. You need them often.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Takeoff speed on the tablet or speed dial, and weight: ____
+- [ ] AUTO START starts all six engines
+- [ ] Which fuel pumps are on in the manual's picture
+- [ ] Gear lever works with the catch steps
+- [ ] Gear speed limit on a cockpit sign: ____
+- [ ] Flaps 35 is right for takeoff
+- [ ] ILS works with PC, then VRTCL
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Everything about the aeroplane:** the official An-225 manual, version 2, for Microsoft Flight Simulator, by iniBuilds (April 2023). Written for the 2020 version, so details may have changed.
+- Only one aeroplane was ever finished, and I found no public flight manual.
+## Where sources differ
+The manual tells you to open the "lower" gear catch for gear down and close the "upper" one. I wrote only "the catch".
+## My own additions
+The go-around, engine failure advice, unit conversions, flare step and yoke set-up. Real crews normally had six people, which is general knowledge, not from the manual.
+## Not confirmed
+- V1, VR and V2: no numbers in the manual.
+- Gear speed limit, maximum speed and maximum height: not found.
+- Glide speed: not found.
+- The simulator's own checklist is locked, so I could not compare it.

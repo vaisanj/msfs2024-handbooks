@@ -1,0 +1,188 @@
+title: Pipistrel Taurus M
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-taurus
+short: Taurus M
+
+# Basics {basics}
+@speeds
+Lift-off, flaps +9 | 38-42 kt
+Best climb | 54 kt
+Least sink, engine in | 48-51 kt
+Best glide, engine in | 58-62 kt
+**Approach** | **48-51 kt**
+@end
+## Limits
+@speeds
+**Flaps +9: maximum** | **70 kt**
+**Flaps +18: maximum** | **60 kt**
+**Landing gear: maximum** | **86 kt**
+Air brakes: maximum | 86 kt
+Move the engine in or out: maximum | 55 kt
+Tow plane / winch: maximum | 58 kt / not found
+Rough air, full control movement | 88 kt
+Never exceed | 121 kt
+Stall, flaps up / full flaps | 41 / 34 kt
+@end
+Maximum weight 1,042 lb.
+
+# Know the aircraft {power}
+The Taurus M is a light glider with two seats side by side. A small engine with a propeller comes up out of the body behind you. After the climb it goes back inside.
+## What is unusual
+- **The engine is high.** Full power pushes the nose down. On the ground hold the yoke fully back, or the nose can tip.
+- **Idle is high.** The engine can stop below 2,500 RPM.
+- **It does not like to cruise with the engine.** Climb, stop the engine, glide, and climb again.
+- **Steer with the rudder pedals.** They turn the tail wheel.
+## Flaps
+@table
+Use | Flaps
+Takeoff, circuit, approach | +9 (T)
+Short landing only | +18 (L)
+Slow turns | +5
+Normal glide | 0
+Fast, above 80 kt | -5
+@end
+## Fuel
+Two tanks, 7.9 US gallons each. Each has its own valve.
+
+# Weight first {weight}
+In February 2026 a player reported that the standard load makes the glider climb into a stall by itself. Check this before every flight.
+1. **Open the tablet: Aircraft, then Flight performance, then Mass and Balance**
+1. **Look at the centre of gravity** || 48% with a red point is wrong.
+1. **Give the copilot some weight** || 130 lb gave 28%, and then it flew well.
+1. **Press the button that loads the aircraft**
+Less flap also helps if the nose stays too high.
+
+# Cockpit {panel}
+Names from the simulator manual.
+- **Panel:** engine system key, ignition switch, propeller switch (up and down), starter button, primer button, magnetos switch.
+- **Panel:** variometer switch, LX gliding computer, radio, transponder, solar power switch.
+- **Throttle lever** with a throttle lock.
+- **One lever for air brakes and parking brake**
+- **Levers:** landing gear, flaps, trim.
+- **Fuel valves:** one left, one right.
+- **Tow release handle**
+
+# Engine start on the ground {start1}
+You may appear on the runway with a running engine. Players could not start at a parking stand with everything off.
+1. **Parking brake: pull the brake lever in the cockpit** || Players report that the key for the parking brake does nothing.
+1. **Canopy closed, controls free**
+1. **Fuel valves: both open**
+1. **System key: on**
+1. **Propeller switch: UP** || Wait until it is fully up. A green light shows this.
+1. **Ignition switch: on. Magnetos: both**
+1. **Cold engine: press the primer a few times**
+1. **Throttle: a little open**
+1. **Yoke: fully back**
+1. **Starter button: press until it runs**
+1. **Throttle: no more than 3,500 RPM until warm, never below 2,700**
+## Test
+1. **3,500 RPM: test both magnetos** || No more than 250 RPM drop.
+1. **Yoke fully back, full power for a moment: RPM steady**
+
+# It will not start {nostart}
+- Propeller fully up? The starter does nothing before that.
+- Ignition on, and system key on?
+- Both fuel valves open?
+- Primer used? In the simulator it is a right-click on the button.
+- A lever or switch on your hardware may move the cockpit switch back.
+
+# Takeoff and climb {takeoff}
+1. **Taxi very slowly, about 5 kt** || Left and right brakes cannot work alone.
+1. **Flaps: +9. Trim: neutral**
+1. **Air brakes: in and locked**
+1. **Yoke: fully back. Line up. Add full power slowly**
+1. **Ease the yoke forward a little as the speed grows** || The tail wheel comes off.
+1. **38 to 42 kt: pull gently**
+1. **Climb at about 54 kt**
+1. **Above 165 ft and at 55 kt: flaps 0, gear up**
+1. **Trim. Watch the engine temperature** || Too hot: less power and a little faster.
+Highest crosswind: 15 kt.
+## Tow plane
+The simulator has a tow release handle. The engine must be stopped and inside. Maximum 58 kt by the maker's web page, so the tow plane must be very slow. No winch speed was found.
+See [the two launches](#s-launch).
+
+# Engine in, and glide {glide}
+You can lose 300 ft while you do this.
+1. **Throttle: idle**
+1. **Slow to 43 kt, flaps +5**
+1. **Slower still, about 40 kt**
+1. **Ignition switch: off** || The engine stops.
+1. **Propeller switch: DOWN** || The propeller turns until it stands straight. Then it goes in by itself.
+1. **It keeps turning? Change the speed a little** || In the real aircraft 46 to 51 kt turns it slowly into place.
+1. **Flaps 0. Trim for 50 to 60 kt**
+Some players could not get the engine in, also on the ground. A control on their hardware may hold the throttle or ignition. Check this first.
+## Engine out again
+1. **Be high, near a landing field**
+1. **Flaps +9, 50 kt or less**
+1. **System key on, propeller switch UP, wait for green**
+1. **Ignition on, throttle a little open, starter**
+1. **Warm up below 3,000 RPM at 43 kt, then add power**
+
+# Approach and landing {landing}
+Land like a glider, with the engine inside.
+1. **Beside the runway, 500 to 700 ft: 55 kt, gear down**
+1. **Flaps +9, then 48 to 51 kt**
+1. **Final: air brakes as needed** || Strong wind: a little faster.
+1. **Flaps +18 only for a very short field** || Then move the ailerons only half way.
+1. **Level off. Touch down at 40 to 42 kt, all three wheels together**
+1. **Yoke: fully back**
+1. **Keep the air brakes open until you stop** || Closing them early can lift you again.
+More: [circuit and landing](#s-land).
+
+# Too low, or the engine stops {goaround}
+The maker does not allow a landing followed at once by a new takeoff. Gliding with the engine inside, you have one try.
+## Engine stops after takeoff
+1. **Nose down at once** || The engine up high brakes you.
+1. **Land straight ahead, system key off**
+## With the engine out but stopped
+It sinks about twice as fast: 270 ft per minute, not 140. Get the engine in, or choose a near field.
+## Cable breaks on tow
+1. **Nose down, 50 kt**
+1. **Press the release. Land ahead if low**
+
+# Shutdown {shutdown}
+1. **Parking brake: pull the lever**
+1. **Idle for one minute**
+1. **Ignition switch: off**
+1. **Propeller switch: DOWN, if you want**
+1. **Radio, variometer, solar switch: off**
+1. **System key: off**
+1. **Fuel valves: close**
+
+# Yoke set-up {yoke}
+- **Throttle lever:** engine.
+- **Second lever:** air brakes (spoilers). Forward must be closed. Test this on the ground.
+- **Flaps, gear, trim:** buttons.
+- **Tow release:** a button, only if you use a tow plane.
+- Use the rudder with each turn.
+- Use small yoke movements. The real aircraft has a stick.
+@include soaring-launch.txt
+@include soaring.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Centre of gravity near 28% before the flight
+- [ ] Engine goes in with ignition off and slow speed
+- [ ] Parking brake lever works by mouse
+- [ ] Primer: right-click
+- [ ] Engine stops if RPM falls below about 2,500
+- [ ] Tow plane can be chosen for this aircraft
+- [ ] Winch can be chosen: speed used ____
+- [ ] Highest flap speeds on the gauge (white range)
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Simulator manual of the Taurus M, version 3 (Got Friends, on the official site):** main speeds, weight, fuel, flaps, control names.
+- **Real Pipistrel Taurus 503 flight manual:** limits, engine, takeoff, landing, flap use.
+- **Pipistrel web page:** least sink speed and tow speed.
+- **Official forum:** weight problem, parking brake, engine going in. One answer came from the developer.
+## Where sources differ
+- Best glide: simulator manual 58 kt, real manual 62. Least sink: real manual 48, web page 51.
+- Air brakes: 86 kt in the limits table, 122 kt in another table and on the web page. I used the lower one.
+- Tow: 58 kt on the web page, 80 kt in the manual. I used the lower one.
+- Full flap limit: 60 kt in the manual, 70 kt on the web page for "flaps down".
+- Landing flaps: the real manual uses +9 for a normal landing.
+## My own additions
+- The gliding pages, the yoke page, the cable break steps and parts of the "will not start" page are general practice.
+## Not confirmed
+- Winch speeds. Exact places of the switches. If the simulator needs the exact speeds for moving the engine.

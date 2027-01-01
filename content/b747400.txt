@@ -1,0 +1,246 @@
+title: Boeing 747-400 Global Supertanker and LCF Dreamlifter
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-b747400
+short: 747-400
+tags: b747, b744
+var.apon: Above 250 ft
+var.landflap: FLAPS 30
+var.autobrake: 3
+
+# Basics {basics}
+@speeds
+V1, lift the nose (VR), V2 | from the [CDU](#g-perf)
+Example V2 in the tutorial | 161 kt
+Autopilot on | above 250 ft
+Climb power set | 1,500 ft
+Below 10,000 ft | 250 kt
+Approach, flaps 5 | 220 kt
+Approach, flaps 20 | 180 kt
+**Final** | **VREF + 5**
+@end
+## Limits
+@speeds
+**Flaps 1 / 5** | **280 / 260 kt**
+**Flaps 10 / 20** | **240 / 230 kt**
+**Flaps 25 / 30** | **205 / 180 kt**
+**Landing gear, moving** | **270 kt**
+**Landing gear, down** | **320 kt**
+Maximum | 365 kt / Mach 0.92
+Maximum height | 45,000 ft
+@end
+Standard 747-400 limits. See [Sources](#sources).
+
+# Two special aircraft {variants}
+@table
+ | Global Supertanker | LCF Dreamlifter
+Job | drops water on fires | carries 787 parts
+APU (small engine) | yes | **no**
+Power at the gate | APU or external | external only
+Air to start engines | APU | ground air cart
+Fuel tank in the tail | not checked | none
+Power gauge | see the screen | EPR
+@end
+**LCF:** always park where the simulator offers external power. Without it you cannot start.
+The cockpit, the computer and the flying are the same in both.
+## Weights
+For a normal 747-400 the maximum is 875,000 lb for take-off and 630,000 lb for landing. I found no certified numbers for these two special aircraft. Use the limits in the tablet (EFB).
+
+# Speeds: how to get them {power}
+The speeds depend on weight, so there is no single number.
+1. **Load fuel and cargo first** || In the tablet.
+1. **Fill in PERF INIT and the take-off page** || See [take-off page](#g-perf).
+1. **Press the keys beside V1, VR and V2**
+1. **Before landing: APPROACH page** || It shows VREF for the weight you have now.
+In the simulator's own tutorial flight V2 is **161 kt** with flaps 10.
+## On the speed tape
+Green marks show the speed for each flap setting. Stay above the mark for the flaps you have.
+
+# Cold start 1: power on {start1}
+Start at a gate. In the walkaround remove covers and chocks.
+## Overhead panel
+1. **BATTERY: on**
+1. **STANDBY POWER: AUTO**
+1. **Hydraulic DEMAND pumps: all OFF**
+1. **EXT PWR 1 and 2: on** || LCF: you need this.
+1. **IRS selectors, all three: NAV**
+1. **EMER LIGHTS: guard closed**
+1. **Wipers: off. Yaw dampers: on**
+1. **NAV and LOGO lights: on**
+## Lower panel
+1. **Parking brake: set**
+1. **Load fuel and cargo in the tablet (EFB)**
+1. **Position, route, weights and speeds** || See [computer](#g-fpl).
+1. **Speed window: V2. Heading and height: set**
+Next: [air and power](#start2)
+
+# Cold start 2: air for the engines {start2}
+1. **Main tank fuel pumps: on** || Centre pumps only with fuel in that tank.
+1. **Isolation valves: open**
+1. **PACKS: off** || All air goes to the starters.
+## Supertanker: use the APU
+1. **APU: START, then let go**
+1. **When AVAIL shows: APU GEN 1 and 2 on**
+1. **APU BLEED: on**
+1. **EXT PWR: off**
+## Dreamlifter: use the air cart
+1. **CDU: INIT REF, INDEX, then SETTINGS** || Or start from MENU.
+1. **Choose Request Ground Air**
+1. **Wait until air pressure shows**
+1. **Keep EXT PWR on until an engine gives power**
+Next: [start the engines](#start3)
+
+# Cold start 3: four engines {start3}
+1. **SEAT BELTS: on**
+1. **BEACON: BOTH**
+1. **Hydraulic DEMAND pump 4: AUX. Pumps 1, 2, 3: AUTO**
+## Start: order 4, 3, 2, 1
+1. **START 4: pull** || Watch N2 rise.
+1. **FUEL CONTROL 4: RUN**
+1. **Wait until steady** || N2 display changes to RUNNING.
+1. **Then the same for 3, 2 and 1** || Two may start together.
+## After
+1. **All DEMAND pumps: AUTO**
+1. **PACKS: NORM**
+1. **Supertanker: APU off. LCF: EXT PWR off, air cart away**
+1. **Flaps and trim: as on the take-off page**
+1. **Messages on the screen: RECALL, read them**
+Next: [take-off](#takeoff)
+
+# If an engine will not start {nostart}
+- **Engine covers** still on?
+- **No air?** Supertanker: APU BLEED and isolation valves. LCF: ask for ground air again.
+- **PACKS** still on?
+- **Fuel pumps** off for that tank?
+- **Hardware throttles:** pull them fully back.
+
+# Taxi and take-off {takeoff}
+1. **Parking brake off. Test the brakes early**
+1. **Controls: move fully and check**
+## At the runway
+1. **V1, VR, V2: on the speed tape**
+1. **Speed window: V2. Height: set**
+1. **Transponder: TA/RA**
+1. **Speed brake: DOWN. Autobrake: RTO**
+1. **Flaps and trim: as planned**
+1. **Inboard landing lights and strobes: on**
+1. **LNAV and VNAV: white. A/T ARM: on**
+## Go
+1. **Throttles: about 70% N1, wait** || LCF shows power as EPR. Let all four settle.
+1. **Press TO/GA** || Before 50 kt.
+1. **80 kt: HOLD appears** || Normal.
+1. **VR: raise the nose smoothly**
+1. **Climbing: gear UP**
+1. **Above 250 ft: autopilot may go on**
+1. **Flaps up in steps** || At the marks on the speed tape.
+1. **Gear lever: OFF** || After the wheels are up.
+1. **1,500 ft: climb power sets itself**
+1. **10,000 ft: landing lights off, then above 250 kt**
+1. **Transition height: altimeter to STD**
+
+# Descent and landing {landing}
+## Before going down
+1. **Landing page and minimums** || See [ILS](#g-ils).
+1. **Autobrake: 3**
+1. **About 10 miles before T/D: lower height in the window**
+1. **SEAT BELTS: on**
+## Approach
+1. **10,000 ft: landing lights on, 250 kt or less**
+1. **Local altimeter setting**
+1. **220 kt: flaps 1, then 5**
+1. **180 kt: flaps 10**
+1. **APP: arm** || When heading towards the final course.
+1. **Glide slope near: gear DOWN, flaps 20**
+1. **Flaps 30** || Or 25.
+1. **Speed: VREF + 5**
+1. **Speed brake: ARMED**
+## Landing
+1. **Autopilot off, autothrottle off** || Or let it [land by itself](#g-ils).
+1. **Near the ground: throttles idle, small flare**
+1. **Wheels down: reverse**
+1. **60 kt: reverse to idle**
+1. **Hold the brakes** || This releases the autobrake.
+Not stable? [Go around](#goaround)
+
+# Go-around {goaround}
+1. **TO/GA: press** || The throttles move up.
+1. **Flaps: 20**
+1. **Raise the nose to the guidance bars**
+1. **Climbing: gear UP**
+1. **Above 400 ft: LNAV**
+1. **Flaps up in steps** || At the marks on the speed tape.
+1. **Gear lever: OFF**
+1. **Height window: missed approach height**
+After you have used reverse, do not go around. Stop.
+## An engine fails on take-off
+1. **Before V1: throttles idle, stop**
+1. **After V1: continue** || Rudder keeps it straight. Three engines are enough.
+1. **Hold V2, gear UP, climb straight**
+
+# Supertanker: drop water {drop}
+1. **Load the tank in the tablet (EFB)** || On the weight page. It changes your speeds.
+1. **Engines running, then open the Liquid Drop Panel** || Shift + 8 shows it. Shift + 8 again goes back.
+1. **Choose the coverage level** || How thick the line is. It begins at CL1.
+1. **Tank system: left, right or both**
+1. **Choose when it stops (drop termination)** || Empty, when 1/2, 1/4 or 1/8 is left in the tanks, or after some seconds.
+1. **Fly low and straight over the line**
+1. **Press Yoke Enable on the panel: the drop starts** || The button turns green. Press it again to stop.
+1. **Climb away** || The aircraft gets lighter and the nose may rise. Trim.
+**In trouble:** the Emergency Drop switch at the back of the centre pedestal lets everything go.
+Speed and height for a drop: **not found**.
+
+# After landing and shutdown {shutdown}
+## Clear of the runway
+1. **Strobe and landing lights: off**
+1. **Supertanker: APU START**
+1. **Speed brake: DOWN. Flaps: UP**
+1. **Autobrake: OFF. Transponder: STBY**
+## At the gate
+1. **Parking brake: set**
+1. **Power: APU GEN, or EXT PWR** || LCF: EXT PWR only. Connect it before you stop the engines.
+1. **DEMAND pumps 1, 2, 3: OFF. Pump 4: AUX**
+1. **All FUEL CONTROL: CUTOFF**
+1. **SEAT BELTS: off. Fuel pumps: off. Anti-ice: off**
+1. **BEACON: off. Flight directors: off**
+1. **DEMAND pump 4: OFF**
+## Leave it cold
+1. **IRS: off. EMER LIGHTS: off. PACKS: off**
+1. **APU or EXT PWR: off**
+1. **STANDBY POWER: off. BATTERY: off**
+
+# Yoke set-up {yoke}
+- **Pitch trim**
+- **Autopilot OFF** - a separate key from autopilot ON. Press twice to silence the warning.
+- **TO/GA** - the event "Auto throttle to GA"
+- **Autothrottle disconnect**
+- **Gear, flaps one step, speed brake**
+- **Reverse thrust**
+- **Throttle:** one lever for all four engines is easiest.
+
+@include boeingfmc.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Flap limits on the speed tape match [Basics](#basics)
+- [ ] Maximum weights in the tablet, Supertanker: ____ lb
+- [ ] Maximum weights in the tablet, LCF: ____ lb
+- [ ] LCF: the air cart starts all four engines
+- [ ] Order at the start switch: START first or FUEL CONTROL first
+- [ ] VREF at a normal landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Steps, computer pages, water drop, air cart:** the two official "Tutorial Flight, Instructions and Reference" manuals for the Supertanker and the Dreamlifter in Microsoft Flight Simulator.
+- **Top speed 365 kt / Mach 0.92:** FAA type certificate A20WE, 747-400.
+- **Flap limits, normal weights, 250 ft autopilot height, 45,000 ft:** the iFly 747-400 manual. It is a guide for another simulator product.
+- **Landing gear 270 and 320 kt:** two sets of airline study cards for the 747-400.
+## Where sources differ
+- **Flaps 5 limit:** the tutorial says 240 kt, the iFly manual 260 kt. Use 240 to be safe.
+- **Autopilot:** the tutorial allows it above 50 ft, the iFly manual above 250 ft. I show 250.
+- **Take-off power before TO/GA:** the tutorial flight says about 30% N1, the reference part says about 70%. I show 70.
+- **Engine start:** the tutorial flight sets FUEL CONTROL first and starts 4, 1, 2, 3. The reference part starts 4, 3, 2, 1. Both should work.
+## My own additions
+The no-start list, the engine failure steps, the advice about trim after a drop, the "500 ft" rule, the 30 degree advice, the 250 kt rule below 10,000 ft and the yoke set-up.
+## Not confirmed
+- Any limit that is special for the Supertanker or the LCF. The real LCF may be slower.
+- Speed tables: not found.
+- Speed and height for a water drop: not found.

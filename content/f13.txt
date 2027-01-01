@@ -1,0 +1,139 @@
+title: Junkers F 13
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-f13
+short: F 13
+
+# Basics {basics}
+@speeds
+Lift-off | not found
+Climb | not found
+Cruise | about 95 kt (176 km/h)
+Around the airfield | about 100 kt (185 km/h)
+**Final approach** | **not found**
+Stall | not found
+@end
+## Limits
+@speeds
+Never exceed | not found
+Flaps | not found
+Landing gear | fixed, no limit
+Maximum weight | 4,410 lb
+Fuel used in cruise | about 21 US gal per hour
+Range | about 350 miles
+Takeoff run | about 600 ft
+@end
+Figures of the real modern replica. Read the missing speeds from the clipboard in the cockpit, or [measure them](#ownspeeds).
+
+# Know the aircraft {power}
+The F 13 of 1919 was the first all-metal airliner. Many engines were used. The simulator has the engine of the modern replica: a Pratt & Whitney Wasp Junior R-985 with nine cylinders and about 450 horsepower.
+## What is special
+- **Low wing and corrugated metal.** It has a lot of drag. It slows quickly when you close the throttle.
+- **Tailwheel.** The nose blocks your view on the ground. It can swing around if you are not quick with the rudder.
+- **Much more power than in 1919.** Expect a strong pull to one side at takeoff. Add power slowly.
+- **Versions:** wheels, floats and skis.
+## The clipboard
+The aircraft has a clipboard with its speeds. Trust these numbers before any others. Players reported in 2024 that it was missing on floats and skis.
+
+# Controls of the period {panel}
+- **Throttle:** engine power.
+- **Mixture:** how much fuel goes with the air. Rich for start, takeoff and landing. Leaner up high. Fully lean stops the engine.
+- **Magnetos:** two separate ignition systems. Use BOTH in flight. OFF stops the sparks.
+- **Carburettor heat:** use it if the engine loses power in damp, cold air.
+- **Trim:** takes the load off the yoke.
+I could not confirm where each control is, or if this version has a propeller lever. Turn on the cockpit tooltips, then point at a control to read its name.
+
+# Cold start {start1}
+No start list for this aircraft was found outside the simulator. **Use the checklist in the simulator.** This general order for an R-985 type engine shows you what to expect.
+1. **Parking brake or chocks: set**
+1. **Fuel: on**
+1. **Battery: on**
+1. **Mixture: rich**
+1. **Throttle: slightly open**
+1. **Prime: a few strokes if the engine is cold**
+1. **Look around: propeller clear**
+1. **Magnetos: BOTH. Starter: on**
+1. **Engine runs: oil pressure must rise**
+1. **Warm up at low power**
+## It will not start
+- Is the mixture lever on your hardware fully forward?
+- Fuel really on?
+- An update in January 2024 corrected a fault that stopped cold starts. Check that your version is up to date.
+- Ctrl+E starts it for you.
+
+# Taxi and takeoff {takeoff}
+## Taxi
+1. **Yoke back** || Keeps the tail on the ground.
+1. **Go slowly, and swing left and right** || This lets you see past the nose.
+## Takeoff
+1. **Line up into the wind**
+1. **Trim: set. Mixture: rich**
+1. **Throttle: open over about four seconds**
+1. **Rudder: small, quick corrections**
+1. **Let the tail come up** || Now you can see ahead.
+1. **Let it fly off gently** || Do not pull hard. In the real replica's first public flight the run was about 600 ft.
+1. **Stay low and level for a moment, then climb**
+1. **Reduce power for the climb and trim**
+## Floats
+**On floats:** turn into the wind, yoke back, full power. When the floats skim on the water, ease the yoke to neutral and let it lift off by itself. This is my own general advice.
+
+# Landing {landing}
+1. **Slow down early, mixture rich**
+1. **Fly the circuit at up to about 100 kt** || The replica did this on its first public flight.
+1. **Final: 1.3 x the stall speed** || Use the clipboard, or [measure it](#ownspeeds).
+1. **Keep a little power on** || The speed falls quickly without it.
+1. **Close to the ground: throttle closed, hold the nose up**
+1. **Touch down gently, yoke back**
+1. **Stay quick on the rudder until it stops**
+
+# Go-around and engine failure {goaround}
+General advice. No procedure for this type was found.
+## Go-around
+1. **Throttle: forward smoothly** || Be ready with the rudder.
+1. **Hold it level until the speed rises**
+1. **Climb gently and trim**
+## Engine failure
+1. **Nose down at once** || Drag is high, so speed falls fast.
+1. **Land ahead, into the wind, with small turns**
+1. **Time left? Fuel on, mixture rich, magnetos BOTH**
+
+# Shutdown {shutdown}
+1. **Parking brake or chocks: set**
+1. **Throttle: idle for a short time**
+1. **Mixture: fully lean** || The engine stops.
+1. **Magnetos: off**
+1. **Lights and battery: off**
+1. **Fuel: off**
+This is the general order. The simulator's checklist goes first.
+
+# Yoke set-up {yoke}
+- **Rudder:** the most important control here.
+- **Throttle and mixture levers**
+- **Elevator trim**
+- **Brakes, left and right**
+- **Look up and to the side:** to see past the nose on the ground.
+@include ownspeeds.txt
+
+# Please check in the simulator {check}
+I could not test these. Please copy the numbers from the clipboard.
+- [ ] Takeoff speed: ____
+- [ ] Climb speed: ____
+- [ ] Approach speed: ____
+- [ ] Stall speed: ____
+- [ ] Never exceed: ____
+- [ ] Speed gauge in km/h, mph or knots?
+- [ ] Is there a propeller lever? Are there flaps?
+- [ ] Cold start works with the simulator's checklist
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Engine and history:** the F 13 page on flightsimulator.com.
+- **Cruise, range, fuel use, weight:** AOPA news, July 2015. These were the makers' expected numbers before the first flight.
+- **Takeoff run and circuit speed:** EAA news on the first public flight, September 2016.
+- **Simulator faults and clipboard:** update notes and posts on the official forum.
+- The aircraft was updated for 2024 on 30 September 2026.
+## Where sources differ
+- A website with calculated figures gives a stall of 84 km/h and a landing speed of 89 km/h. Those are for a 1920s aircraft that is lighter and has a much smaller engine, so I did not use them.
+## My own additions
+All procedures in this book are general advice for a tailwheel aircraft with this kind of engine.
+## Not confirmed
+- No manual for this aircraft was found on the official manuals page. All flying speeds, limits, flaps, and switch positions are missing.

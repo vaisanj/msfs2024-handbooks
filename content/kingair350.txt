@@ -1,0 +1,203 @@
+title: Beechcraft King Air 350i
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-kingair350
+short: King Air 350i
+
+# Basics {basics}
+@speeds
+Lift the nose, light / heavy | 99 / 105 kt
+Climb, one engine failed | 125 kt
+Climb to 10,000 ft | 170 kt
+Climb to 20,000 / 30,000 ft | 150 / 130 kt
+**Approach** | **125 kt**
+**Final, light aircraft** | **110-112 kt**
+@end
+## Limits
+@speeds
+**Flaps approach: maximum** | **202 kt**
+**Flaps down: maximum** | **158 kt**
+**Gear down: maximum** | **184 kt**
+**Gear up: move it below** | **166 kt**
+Full control movement | 184 kt
+Rough air | 170 kt
+Maximum speed, to 21,000 ft | 263 kt
+Smallest safe speed, one engine | 94 kt
+Temperature (ITT) takeoff | 820 C
+Maximum takeoff weight | 15,000 lb
+Maximum height | 35,000 ft
+@end
+
+# Weights and engine {power}
+@speeds
+Maximum on the ramp | 15,100 lb
+Maximum takeoff and landing | 15,000 lb
+Maximum without fuel | 12,500 lb
+Main tanks, each side | 190 US gal
+Extra tanks, each side | 79.5 US gal
+@end
+@table
+Phase | ITT | Propeller
+Start | 1,000 C, few sec | -
+Takeoff | 820 C | 1,700 RPM
+Climb | 785 C | less, if you like
+Cruise | 800 C | less, if you like
+Reverse, 1 minute | 760 C | -
+@end
+Torque 100% is the other limit. Stop at the first one you reach. Engine speed N1: 104% at most.
+## Useful power settings
+- **40% torque, clean:** about 160 kt, level.
+- **40% torque, gear down, flaps approach:** about 120 kt on the way down.
+- **85% torque** is enough for takeoff with a light aircraft.
+> The simulator shows a wrong gauge: EGT instead of ITT, with very low numbers. Use the torque gauge, and the other gauges as a guide only.
+
+# Cold start 1: cockpit {start1}
+The simulator's own checklist opens the switches for you with the eye symbol. Use it the first time. Exact steps from a real handbook were not found.
+1. **Parking brake: set**
+1. **Power levers: IDLE**
+1. **Propeller levers: forward**
+1. **Condition levers: FUEL CUT OFF**
+1. **Gear handle: DOWN**
+1. **Battery: ON**
+1. **Gear: three green lights**
+1. **Beacon: on**
+1. **Fuel: check quantity**
+Next: [engines](#start2)
+
+# Cold start 2: engines {start2}
+The switches are on the pilot's left lower panel: **IGNITION AND ENGINE START**. Up is ON. Down is STARTER ONLY.
+## Right engine first
+1. **Right start switch: up, ON**
+1. **N1 steady, above about 12%**
+1. **Right condition lever: LOW IDLE**
+1. **ITT rises within 10 seconds** || At most 1,000 C for a few seconds.
+1. **N1 50%: start switch to the middle, OFF**
+1. **Right generator: ON**
+## Left engine
+1. **The same steps**
+## After
+1. **Avionics master: ON**
+1. **Ice vanes: extended, for the ground**
+1. **Radios, lights, altimeter: set**
+No rise in heat in 10 seconds: condition lever CUT OFF, wait, then STARTER ONLY for a short time to blow out the fuel.
+
+# If an engine will not start {nostart}
+- **No sound:** battery on? Is the switch up, not in the middle?
+- **Turns only:** condition lever still at CUT OFF? Switch down instead of up?
+- **Second engine weak:** put the first generator on and wait a minute.
+- **Screens dark:** avionics master on?
+
+# Taxi, takeoff and climb {takeoff}
+1. **Flaps: approach**
+1. **Trims: takeoff position**
+1. **Propeller levers: fully forward**
+1. **Automatic ignition: ARM**
+1. **Autofeather: ARM, if fitted**
+1. **Lights, pitot heat: on**
+## Go
+1. **Power: smoothly to about 85% torque or more** || Never over 100%, nor the ITT limit.
+1. **99 kt light, 105 kt heavy: lift the nose**
+1. **Climbing: gear UP, before 166 kt**
+1. **125 kt: flaps UP**
+1. **Yaw damper: on** || Always above 5,000 ft.
+1. **Ice vanes: in, if the air is dry**
+1. **Climb at 170 kt**
+@table
+Up to | Climb speed
+10,000 ft | 170 kt
+15,000 ft | 160 kt
+20,000 ft | 150 kt
+25,000 ft | 140 kt
+30,000 ft | 130 kt
+@end
+
+# The screens {screens}
+The real 350i has Collins Pro Line Fusion. **The simulator shows a simple Garmin-like set instead**, so real manuals do not help.
+- **Flight plan:** make it in the simulator's planner before the flight. It is loaded for you.
+- **Engine gauges:** few and not exact.
+- **Autopilot:** choose one mode for direction (HDG or NAV) and one for height (ALT, VS or FLC).
+1. **Set the target height first**
+1. **Autopilot on**
+1. **HDG, or NAV for the plan**
+1. **FLC or VS to climb or descend**
+1. **Near an ILS: APR**
+Look at the top of the flight display to see which modes are active. This page is general; names may differ.
+
+# Descent and landing {landing}
+1. **Plan: 3 miles for each 1,000 ft**
+1. **Below 202 kt: flaps approach**
+1. **Below 184 kt: gear DOWN, three green**
+1. **Slow to 125 kt. About 40% torque**
+1. **Automatic ignition: ARM. Autopilot and yaw damper: off**
+1. **Below 158 kt: flaps down**
+1. **Propeller levers: fully forward**
+1. **Final: 110-112 kt light. Heavy: 120 kt or so**
+1. **Over the runway: power slowly to idle**
+1. **Main wheels first**
+1. **Reverse if needed, out of it by 40 kt**
+1. **Brakes**
+In ice: 140 kt or more until final.
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Power: takeoff. Propellers: forward**
+1. **Nose up, 100 kt or more**
+1. **Flaps: approach**
+1. **Climbing: gear UP**
+1. **125 kt: flaps UP**
+## One engine fails after takeoff
+1. **Rudder to stay straight**
+1. **Good engine: takeoff power**
+1. **Gear: UP**
+1. **Propeller of the dead engine: FEATHER**
+1. **Its condition lever: FUEL CUT OFF**
+1. **110 kt first, then flaps UP and 125 kt**
+> Never below 94 kt with one engine at power.
+## One engine fails before you lift off
+1. **Power IDLE, brakes, stop on the runway**
+
+# Shutdown {shutdown}
+This is the usual order. Exact steps were not found.
+1. **Parking brake: set**
+1. **Avionics master: OFF**
+1. **Power levers: IDLE for a minute**
+1. **Propeller levers: FEATHER**
+1. **Condition levers: FUEL CUT OFF**
+1. **Generators: OFF**
+1. **Lights: off**
+1. **Battery: OFF**
+
+# Yoke set-up {yoke}
+- **Elevator and rudder trim**
+- **Flaps up and down. Gear up and down**
+- **Autopilot disconnect**
+- **Levers:** power, propeller, condition
+- **Reverse:** a separate button, or the low end of the lever
+In this aircraft low idle and high idle may be the same.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 and 2 exactly
+- [ ] N1 when you add fuel: ____ %
+- [ ] Switch names match the text
+- [ ] Which engine gauges you see: torque, N1, EGT or ITT
+- [ ] Lifts off well at 99-105 kt
+- [ ] 110-120 kt is right on final
+- [ ] Autofeather and ice vane switches work
+- [ ] Autopilot mode names
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speed and engine limits, fuel:** EASA type certificate data sheet EASA.IM.A.277 issue 22, B300.
+- **Light takeoff and landing speeds, 785 and 800 C, flap and gear use:** Twin and Turbine magazine, January 2017, a flight in the 350i.
+- **Heavy takeoff speed 105 kt:** King Air Magazine, "Using Big Numbers", for a 350 with other engines on a hot day.
+- **Climb table, start switch, 40% torque, 94 kt, one-engine rules:** an unofficial King Air 350 study guide. Parts of it describe another model.
+- **Screens and gauges:** the official simulator forum and release notes.
+## Where sources differ
+- **Lift-off:** the study guide gives 94-95 kt, which looks like another model. I used the two magazines.
+- **Start temperature limit:** 2 seconds in the certificate, 5 in the guide.
+## My own additions
+12% N1 before fuel (usual for these engines), cockpit and shutdown order, heavy final speed of about 120 kt, go-around steps, screen advice, yoke set-up.
+## Not confirmed
+- The simulator's own start and shutdown steps, and N1 for fuel: not found.
+- Landing speeds by weight, stall speeds and best glide: not found.

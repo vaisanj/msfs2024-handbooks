@@ -1,0 +1,175 @@
+title: Robinson R66
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-r66
+short: R66
+tags: tailrotor, twoblade
+var.pedal: left
+var.climb: 60 kt
+var.auto: 60-70 kt
+var.rrpm: 99-101%, engine on
+
+# Basics {basics}
+@speeds
+Take-off and climb | 60 kt
+Cruise, maximum advised | 110 kt
+**Approach** | **60 kt**
+Rough air | 60-70 kt
+**Engine failed (autorotation)** | **60-70 kt**
+Longest glide | 90 kt, rotor 90%
+Pedal when you add power | left
+@end
+## Limits
+@speeds
+**Never exceed** | **140 kt**
+Smooth air only | 110-140 kt
+Never exceed, engine off | 100 kt
+Doors off | 100 kt
+**Rotor, engine on** | **99-101%**
+**Rotor, engine off** | **88-106%**
+Torque, 5 minutes | 100%
+Torque, continuous | 83%
+@end
+Never push the nose down quickly.
+
+# Power, fuel, weight {power}
+@speeds
+Torque, continuous | 83%
+Torque, 5 minutes | 100%
+MGT, continuous | 706 C
+MGT, 5 minutes | 782 C
+MGT during start | 927 C, 10 sec above 782
+N1 maximum | 105%
+Oil pressure maximum | 130 psi
+Maximum weight | 2,700 lb
+Minimum weight | 1,400 lb
+Usable fuel | 73.6 US gal
+Maximum height (density altitude) | 14,000 ft
+@end
+MGT is the gas temperature. N1 is the speed of the first part of the turbine.
+The engine anti-ice goes on at 4 C or colder in cloud, rain or mist.
+
+# Cold start 1: prepare {start1}
+The pilot sits on the right.
+1. **Fuel valve: ON**
+1. **Cyclic and collective friction: as you like**
+1. **Collective: fully down**
+1. **Rotor brake: released**
+1. **Avionics and generator switches: OFF**
+1. **HYD switch: ON**
+1. **Battery: ON. Strobe: ON**
+1. **Igniter key: Enable**
+1. **Fuel cutoff: pulled out (OFF)**
+1. **Throttle: closed**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+1. **Start button: push and release**
+1. **Wait for N1 at 15% or more, still rising** || MGT must be below 150 C.
+1. **Fuel cutoff: push in (ON)** || The engine should light within 3 seconds.
+1. **Watch MGT** || Stay under the start limit.
+1. **Rotor turning by 25% N1**
+1. **N1 steady at 65-67%**
+1. **Generator: ON**
+1. **Avionics: ON**
+Next: [before take-off](#start3)
+
+# Cold start 3: after start {start3}
+1. **Idle for 1 minute**
+1. **Hydraulics and controls: check**
+1. **Throttle: slowly fully open** || Torque below 50%. Be ready with left pedal.
+1. **Rotor: 100%**
+1. **Low rotor warning: check** || The horn sounds below 95%.
+1. **Gauges: green. Doors: closed**
+Next: [take-off](#takeoff)
+
+# Problems starting {nostart}
+- **No light within 3 seconds:** pull the fuel cutoff OFF. Wait 10 seconds, then switch the igniter off.
+- **MGT rises towards the limit:** pull the fuel cutoff OFF.
+- **Rotor not turning at 25% N1:** stop the start. Is the rotor brake off?
+- **Starter limits:** 40 seconds to reach idle. Wait 1 minute between tries. After 3 tries wait 30 minutes.
+- Still stuck? Try **Ctrl+E**, the simulator's automatic start.
+
+# Take-off and climb {takeoff}
+1. **Throttle fully open, rotor 99-101%**
+1. **Collective up slowly, left pedal**
+1. **Hover at 3 to 5 ft, check the gauges**
+1. **Cyclic gently forward**
+1. **Climb at 60 kt** || Torque 100% for 5 minutes at most, then 83%.
+## Cruise
+1. **Up to 110 kt** || Faster only in smooth air.
+1. **Rough air: 60-70 kt**
+New to helicopters? Read [the controls](#h-controls) first.
+
+# Descent and landing {landing}
+1. **Lower the collective to descend** || Never push the nose down to descend.
+1. **Turn into the wind, slow to 60 kt**
+1. **Come down gently**
+1. **Below 30 kt: less than 300 ft/min**
+1. **Hover at 3 to 5 ft**
+1. **Lower the collective slowly to the ground**
+1. **Collective fully down**
+More detail: [approach and landing](#h-landing).
+
+# Go-around and emergencies {goaround}
+## Go around
+1. **Collective: up to take-off power. Left pedal**
+1. **Nose slightly down until 60 kt**
+1. **Climb at 60 kt**
+## Engine failure
+The nose swings left.
+1. **Collective: down. Right pedal**
+1. **Speed: about 70 kt**
+1. **Rotor: 95-106%**
+1. **About 40 ft: aft cyclic, slow down**
+1. **About 8 ft: level, then pull the collective**
+Failure below 8 ft: right pedal, stay level, pull the collective as it sinks.
+## Tail rotor failure
+The nose swings right. Close the throttle and autorotate at 70 kt or more.
+## Low rotor horn
+Collective down, throttle open.
+
+# Shutdown {shutdown}
+1. **Collective: down, friction on**
+1. **Throttle: closed**
+1. **Cyclic and pedals: centre, friction on**
+1. **Idle for 2 minutes**
+1. **Fuel cutoff: pull OFF, watch MGT**
+1. **Wait 1 minute, then apply the rotor brake**
+1. **Avionics, generator, battery, igniter: OFF**
+Do not slow the rotor by pulling the collective.
+
+# Yoke set-up {yoke}
+## Worth assigning to buttons
+- **Cyclic (rotor) trim**, if the simulator offers it for this aircraft
+- **Look left, right and reset view**
+- **Rotor brake**
+- **Start button**
+## Levers
+- Main lever: collective. Second lever: helicopter throttle. After the start the throttle stays fully open.
+## Watch out
+- Set the hardware throttle closed before a cold start.
+
+@include helicopter.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] The start works with pages 1 to 3
+- [ ] Every switch has the name used here
+- [ ] Left pedal is needed when power rises
+- [ ] Red line on the speed gauge at 140 (a newer handbook may differ)
+- [ ] The low rotor horn sounds below 95%
+- [ ] Hover is steady at about 100% rotor speed
+- [ ] The collective lever moves the right way
+- [ ] Anything missing or hard to read
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, start, shutdown, emergencies:** Robinson R66 Pilot's Operating Handbook, a copy with pages dated 2013 to 2016.
+- **Helicopter chapter:** FAA Helicopter Flying Handbook, chapters 5, 9, 10 and 11, and a flyawaysimulation.com article on hovering.
+- **Simulator bindings:** player posts on the official forum and iniBuilds simulator manuals.
+## My own additions
+Using Ctrl+E, the button list, the hardware advice, the hover practice tips, and the order of some small steps.
+## Not confirmed
+- That the simulator aircraft uses exactly these speeds and switch names.
+- The never-exceed speed at each height: the real one falls with height; the table was not readable.
+- Trim and governor switches in the simulator.

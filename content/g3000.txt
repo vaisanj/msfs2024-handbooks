@@ -1,0 +1,100 @@
+# Touchscreens: the idea {g-screens}
+The big screens only show things. You enter everything on the small **touch controllers** below them.
+- **PFD:** speed, attitude, altitude, compass.
+- **MFD:** map, engine gauges, charts.
+- **Touch controller:** three sets of pages: **PFD**, **MFD** and **NAV/COM**. Each has its own Home page.
+## Finding your way
+1. **Pick PFD, MFD or NAV/COM**
+1. **Touch a button on its Home page**
+1. **Back** goes one step back. **Home** returns to the start.
+Letters and numbers: use the on-screen keypad, then **Enter**. The knobs on the controller also work.
+Tasks: [flight plan](#g-fpl) - [direct-to](#g-dto) - [radios](#g-com) - [autopilot](#g-ap) - [approach](#g-ils)
+
+# Touchscreens: radios, code, altimeter {g-com}
+## Talk to air traffic control
+1. **NAV/COM Home: touch COM1 STBY**
+1. **Type the frequency, then Enter** || It goes to standby.
+1. **Touch XFER** || Swaps standby and active.
+To look one up: NAV/COM Home, **Find**, then Nearest, Dest or Flight Plan.
+## Transponder code
+1. **NAV/COM Home: touch the transponder code**
+1. **Type the four digits, then Enter**
+7000 is the usual visual-flight code in Europe, 1200 in the USA.
+## Altimeter
+1. **Turn the BARO knob** || Push it for standard pressure, 1013 / 29.92.
+1. **Set the standby altimeter to match**
+
+# Touchscreens: flight plan {g-fpl}
+1. **MFD Home: Flight Plan**
+1. **Check the origin** || Wrong or empty: touch Origin, or Add Origin, and type the airport.
+1. **Touch Origin, choose the runway** || Optional.
+1. **Add Destination: type the airport, Enter**
+1. **Add Enroute Waypoint: type it, Enter** || Repeat as needed, then Done.
+1. **Check the magenta line on the map**
+## Change it
+- **Add a point:** touch a waypoint, Insert Before or Insert After.
+- **Remove a point:** touch it, Remove Waypoint, OK.
+- **Arrival or approach:** touch the destination.
+A plan made on the simulator's planning map may already be loaded.
+
+# Touchscreens: direct-to {g-dto}
+1. **MFD Home: Direct To**
+1. **Choose or type the waypoint**
+1. **Touch Activate**
+1. **Press NAV on the autopilot panel** || If you want it to follow.
+## Nearest airport
+MFD Home, **Nearest**, **Airport**. Touch one, then the D-arrow button, then Activate.
+
+# Autopilot: the idea {g-ap}
+Choose one mode for **direction** and one for **height**. Look at the strip at the top of the PFD: **green is active, white is waiting**.
+@table
+Key | What it does
+AP | autopilot on or off
+YD | yaw damper
+FD | guidance bars only; you fly
+HDG | follow the heading bug
+NAV | follow the flight plan or VOR
+APR | fly an approach, including descent
+ALT | hold the present height
+VS | climb or descend at a set rate
+FLC | climb or descend at a set speed
+VNV | descend by the plan's heights
+@end
+## Limits in this aircraft
+- Use between **{{apmin}} and {{apmax}} kt**.
+- {{aplow}}
+> AP alone only holds the present pitch and keeps the wings level. Always choose modes too.
+
+# Autopilot: climb, cruise, descend {g-apuse}
+## After takeoff
+1. **Selected altitude: set the target height** || Always do this first.
+1. **Heading: match the present heading**
+1. **Trim, then press AP**
+1. **Press HDG, or NAV to follow the plan**
+1. **At {{climb}} press FLC** || It holds that speed. Keep {{climbpower}}.
+At the target height it changes to ALT by itself. Then set cruise power.
+## Descend
+1. **Selected altitude: new lower height**
+1. **Press VS and set the rate** || About 5 times your ground speed: at 300 kt use -1,500.
+1. **Reduce power** || Watch the speed.
+## Turn it off
+Autopilot disconnect button, or the AP key. Hold the controls first.
+> VS holds the climb rate even if speed is falling. In a climb, prefer FLC and watch the speed.
+
+# Flying an approach {g-ils}
+## Load it
+1. **MFD Home: PROC, then Approach**
+1. **Choose airport, approach and transition**
+1. **Minimums: type the height from the chart** || Optional.
+1. **Load, or Load & Activate** || Load keeps it for later.
+## Fly it
+1. **Set the height for the final approach and hold it** || Meet the glide path from below.
+1. **Steer with HDG, or NAV, to join the final course**
+1. **ILS: compass must show LOC. GPS: it must show FMS**
+1. **Press APR** || White means waiting, green means caught.
+1. **Slow down, gear and flaps** || See [Basics](#basics).
+1. **GS or GP turns green: adjust power to hold speed**
+1. **Autopilot off at the limit height, then land**
+## Missed approach
+1. **{{gapower}}, climb** || See [go-around](#goaround).
+1. **When climbing safely: set height, then AP with HDG or NAV**

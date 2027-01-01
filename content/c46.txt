@@ -1,0 +1,215 @@
+title: Curtiss C-46 Commando
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-c46
+short: C-46 Commando
+
+# Basics {basics}
+@speeds
+Lift off | about 96 mph (83 kt)
+Safe speed with one engine | 120 mph (104 kt)
+Climb | 130-140 mph (113-122 kt)
+Circuit | 128 mph (111 kt)
+**Final approach** | **109 mph (95 kt)**
+Over the runway edge | 100 mph (87 kt)
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **135 mph (117 kt)**
+**Landing gear: maximum** | **150 mph (130 kt)**
+Cowl flaps open: maximum | 165 mph (143 kt)
+Level flight | 240 mph (209 kt)
+Never exceed | 270 mph (235 kt)
+Takeoff power | 52 inches, 2,700 RPM
+Cylinder heads: maximum | 260 C
+Stall, flaps up / full | 89 / 76 mph
+@end
+Stall speeds: 40,000 lb, power off.
+
+# Know the aircraft {power}
+The C-46 is bigger and stronger than a DC-3. It has two engines of 2,000 horsepower. In the war it carried cargo over the Himalayas. It has a tail wheel and a very tall body. Wind pushes it around on the ground.
+In August 2026 it was rebuilt for Flight Simulator 2024. Older tips can be wrong now.
+## Power
+@table
+Use | Manifold pressure | RPM
+Takeoff | 52 inches | 2,700
+After takeoff | 41 inches | 2,400
+Climb | 35 inches | 2,300
+@end
+- **Mixture:** AUTO RICH for takeoff and landing, AUTO LEAN in cruise.
+- **Cowl flaps** cool the engines. Open on the ground. Closed in cruise when the cylinder heads are below 200 C.
+- **Superchargers:** LOW for everything in this book. Players report faults when they are used by hand.
+## Gauges
+@speeds
+Cylinder heads in climb, wanted | 232 C or less
+Oil in climb, normal / maximum | 70 / 90 C
+Hydraulic pressure, main | 1,050-1,350 psi
+Hydraulic pressure, booster | 750-1,050 psi
+@end
+
+# Fuel {fuel}
+Each engine has two big wheels beside the pilots: yellow for the left tanks, red for the right tanks. Right-click turns a wheel to FRONT, CENTER or REAR.
+- Takeoff: front tanks. Stay on them for the first 30 minutes.
+- Booster pumps: on for start, takeoff and landing.
+> Before the update, players lost the left engine because the fuel was taken only from one side. Some kept the booster pumps on for the whole flight. Look at the fuel in the tablet: does it fall on both sides?
+
+# Cockpit {panel}
+- **Overhead:** starters, battery, master ignition, magnetos, master avionics, lights, generators, inverters, COLD DARK START switch.
+- **Main panel:** flight instruments, engine gauges, hydraulic pressure, flap position, fire handles.
+- **Centre:** throttles, propeller and mixture levers, cowl flaps.
+- **Beside each pilot:** fuel wheels, wipers.
+- **Yokes** can be hidden with a click on the panel.
+## Gear and flap levers
+After each use put the gear lever back to **NEUTRAL**. But never taxi with it in NEUTRAL: on the ground it stays DOWN.
+
+# Cold start 1: before you begin {start1}
+You often start with a cold aircraft. The switch COLD DARK START overhead does the same, once per flight.
+> After that switch the engines may not start. It can close the two emergency fuel valves. A player found the cure: pull each fire handle a little, then push it in again.
+1. **Parking brake: on. Tail wheel: locked**
+1. **Gear handle: DOWN and latched. Flaps: up**
+1. **Superchargers: LOW. Carburettor heat: COLD**
+1. **All trim: neutral. Feather switches: NORMAL**
+1. **Mixtures: fully RICH. Propellers: fully forward**
+1. **Throttles: open a little. Cowl flaps: OPEN**
+1. **Fuel wheels: FRONT**
+1. **Gyro pilot, radios, heaters: OFF**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+One engine at a time.
+1. **Master ignition: ON. Batteries: ON**
+1. **Generators and inverters: ON**
+1. **Booster pumps: ON**
+1. **Magnetos: BOTH, if not already**
+1. **Starter (energise): ON**
+1. **After 2 seconds: MESH ON, with the starter still on**
+1. **After 5 to 8 seconds, or 15 blades: PRIMER ON** || The engine fires.
+1. **Idle: 800 to 1,000 RPM**
+1. **Oil pressure within 30 seconds** || If not, stop the engine.
+1. **The same for the other engine**
+1. **Booster pumps: OFF** || If an engine gets weak, switch them on again.
+The starter switch goes off by itself after about 45 seconds.
+Next: [taxi and checks](#taxi)
+
+# It will not start {nostart}
+- Fire handles: pull a little and push in again. See [cold start 1](#start1).
+- MESH only while the starter is ON.
+- Primer after the propeller has turned, not before.
+- Players had no start after "Restart". Go back to the main menu and load the flight again.
+- Mixture lever on your hardware at the back? Push it forward.
+- Ctrl+E starts it for you.
+
+# Taxi and checks {taxi}
+1. **Gear lever: DOWN. Tail wheel: unlocked. Brake: off**
+1. **Roll forward before you turn**
+1. **Steer with the throttles first, brakes second**
+1. **Straight, or in wind: tail wheel locked**
+## Run-up
+1. **Brake on. Tail wheel locked**
+1. **Warm first: cylinder heads 120 C, oil 40 C**
+1. **2,000 RPM: propellers back until 200 RPM less, then forward**
+1. **30 inches: test the magnetos** || No more than 100 RPM drop.
+## Before the runway
+1. **Booster pumps: on. Mixtures: AUTO RICH**
+1. **Propellers: forward. Cowl flaps: part open**
+1. **Trim: neutral** || After the 2026 update a player needed a little nose-up trim, about 1, and one step of flaps.
+1. **Lined up: tail wheel LOCKED. Gyros: free**
+@include sport-tail.txt
+
+# Takeoff {takeoff}
+1. **Throttles: smoothly forward. Look outside**
+1. **Until 50 to 60 mph the rudder is weak** || Steer with the throttles.
+1. **Then hold it straight with the rudder**
+1. **About 80 mph: let the tail come up**
+1. **About 96 mph: pull gently. Help with the trim**
+1. **In the air: touch the brakes, gear UP, then NEUTRAL**
+1. **Hold 120 to 125 mph up to 300 ft**
+1. **41 inches, then 2,400 RPM**
+1. **1,000 ft: 35 inches, 2,300 RPM, 130 to 140 mph**
+1. **Booster pumps: off at a safe height**
+
+# Cruise {cruise}
+1. **Climb 300 to 500 ft above your height, then come down slowly** || The old crews found that it flies faster this way.
+1. **Less power. Wait until the engines are cooler**
+1. **Cowl flaps: closed below 200 C. Mixtures: AUTO LEAN**
+1. **Trim**
+## Gyro pilot
+It holds direction and pitch only.
+1. **Trim first. Suction about 4 inches**
+1. **Match the cards and the lines. Hydraulic valve: ON. Gyro pilot: ON**
+1. **RUD knob turns. ELEV knob moves the nose**
+> Players report that the gyro pilot pushes the nose down in the C-46, and that the modern autopilot has faults. Be ready to switch it off.
+
+# Approach and landing {landing}
+1. **Propellers: 2,300 RPM. Below 150 mph: gear DOWN, then NEUTRAL**
+1. **Mixtures: AUTO RICH. Booster pumps: on**
+1. **Superchargers LOW. Gyro pilot OFF. Tail wheel LOCKED**
+1. **Circuit: 128 mph**
+1. **On final, below 135 mph: flaps half to full**
+1. **Final: 109 mph. Reduce power slowly, never suddenly**
+1. **Over the edge: 100 mph**
+1. **Begin to level off early. Power off at the end**
+1. **Main wheels first, tail low**
+1. **Below 50 mph the rudder does not work** || Use ailerons and throttles to stay straight.
+1. **Brake in short touches**
+## After landing
+1. **Flaps up. Cowl flaps OPEN. Propellers forward**
+1. **Booster pumps off. Trim neutral. Gear lever DOWN**
+1. **Below 10 mph: tail wheel unlocked**
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Full power. Gear: up at once**
+1. **Stay above 120 mph**
+1. **Flaps: up slowly. Trim**
+## One engine stops
+1. **Straight with the rudder. 120 mph** || Below about 104 mph you lose control.
+1. **Good engine: as much power as you need** || Full power for 15 minutes at most.
+1. **Dead engine: feather switch to FEATHER**
+1. **Its throttle closed, mixture IDLE CUT-OFF, fuel off**
+1. **Propeller stops: its ignition off**
+1. **Turn with no more than 30 degrees of bank, at 125 mph or more**
+1. **Landing: 127 mph in the circuit, gear late, part flaps when you are near**
+Going around with one engine is dangerous. Be a little high.
+
+# Shutdown {shutdown}
+1. **Parking brake: on. Tail wheel: locked**
+1. **Mixtures: IDLE CUT-OFF**
+1. **Engines stop: throttles fully open**
+1. **Ignition: OFF. Radios: OFF**
+1. **Fuel wheels: OFF**
+1. **Battery: OFF**
+1. **Gear handle: DOWN. Flap handle: UP**
+
+# Yoke set-up {yoke}
+- **Two throttle levers**, if you have them. They steer on the ground.
+- **Propeller and mixture levers.** A player's mixture lever worked, but the lever in the cockpit did not move.
+- **Rudder pedals with left and right brakes**
+- **Elevator trim:** you need it all the time.
+- **Tail wheel lock, gear, flaps**
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Speed gauge: mph or knots?
+- [ ] Engines start with this order
+- [ ] Fire handle trick after COLD DARK START
+- [ ] Fuel falls on both sides in flight
+- [ ] Engines keep running with booster pumps off
+- [ ] Trim needed for takeoff: ____
+- [ ] Gyro pilot holds height
+- [ ] Left throttle still works in the air
+- [ ] Gear lever: NEUTRAL works with your button
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **The simulator's own C-46 manual:** almost all speeds, limits, power, start, landing, shutdown. It is based on the wartime manual.
+- **US Army pilot training manual 50-16 for the C-46:** checked the same speeds.
+- **US manual AN 01-25LA-1, 1943:** order of the feathering steps.
+- **Official forum:** the August 2026 update, fire handle trick, fuel and autopilot faults, 2 seconds between starter and MESH.
+## Where sources differ
+- The simulator manual waits 4 to 8 seconds before the primer, in different places.
+- Real manual: stall with full flaps 76.5 mph. Simulator text also says "about 75".
+- The simulator manual was written before the 2026 update.
+## My own additions
+- The taildragger page, the yoke page and parts of the "will not start" page.
+## Not confirmed
+- If the update changed the speeds. How the modern GPS and autopilot work. Weight limits.

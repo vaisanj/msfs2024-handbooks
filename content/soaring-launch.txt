@@ -1,0 +1,21 @@
+# Gliding: the two launches {s-launch}
+Choose the launch in the simulator before the flight, and start on a runway. A parking stand gives no tow.
+## Winch
+A winch pulls you up on a long cable. It is fast, short and steep.
+1. **Wings level, air brakes closed and locked, trim set**
+1. **Let the speed build. Ease forward if the nose jumps up** || The pull of the cable lifts the nose.
+1. **Lift off and climb gently at first**
+1. **Above about 150 ft: ease back smoothly into the steep climb**
+1. **Keep the speed inside the winch limits** || See [Basics](#basics).
+1. **Near the top, lower the nose. Press the release** || Do not wait until the cable pulls you down.
+## Tow plane (aerotow)
+1. **Keep the wings level with small movements**
+1. **You lift off first. Stay low, just above the runway** || If you climb, you lift the tail of the tow plane. That is dangerous for him.
+1. **When he climbs, keep him at the same place in the window**
+1. **In turns, use the same bank as the tow plane**
+1. **At your height: release, see the rope go, then turn away**
+> Out of position and it gets worse? Release. Do not fight.
+## If the cable breaks
+1. **Nose down at once** || The steeper your climb, the more you must push.
+1. **Wait for the approach speed, then open the air brakes**
+1. **Low: land ahead. Higher: a short circuit**

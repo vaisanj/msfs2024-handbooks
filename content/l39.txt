@@ -1,0 +1,180 @@
+title: Aero Vodochody L-39 Albatros
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-l39
+short: L-39
+
+# Basics {basics}
+@speeds
+Leaves the ground | 97-103 kt (180-190)
+Gear up, from | 119 kt (220)
+Flaps up, from | 135 kt (250)
+Climb | 190 kt (350)
+Before landing, gear out | 162 kt (300)
+Flaps 25 and base turn | 151 kt (280)
+**Final, flaps 44** | **140 kt (260)**
+Over the runway edge | 124 kt (230)
+Touch down | 97 kt (180)
+@end
+## Limits
+@speeds
+**Landing gear: maximum** | **183 kt (340)**
+**Flaps: maximum** | **167 kt (310)**
+Lowest safe speed, clean | 108 kt (200)
+Maximum low down | 485 kt / Mach 0.80
+Maximum side wind | 19 kt
+Maximum weight | 10,360 lb
+@end
+For the L-39C. In brackets: km/h.
+
+# Know this first {power}
+The L-39 in this simulator is a **Reno air racer**. My numbers are for the normal **L-39C** trainer, because I found no manual for the racer. The racer may be lighter and faster.
+@speeds
+Maximum take-off weight | 10,360 lb (4,700 kg)
+Maximum landing weight | 9,920 lb (4,500 kg)
+Idle | 56% RPM
+Full power (take-off) | 20 minutes at most
+Heat at start and idle | 600 C at most
+Highest | 37,700 ft (11,500 m)
+Stall: clean | 97 kt (180)
+Stall: flaps 25 | 89 kt (165)
+Stall: flaps 44 | 78 kt (145)
+Inverted flight | 20 seconds at most
+@end
+## Know this
+- **One slow engine.** From idle it needs many seconds to give power. Keep the RPM up on final.
+- **Flaps:** 0, 25, 44 degrees. They go up by themselves at 167 kt (310).
+- **Air brakes** open by themselves near Mach 0.78.
+- **Gauges may be in km/h.** 100 km/h is 54 kt.
+
+# Cold start 1: power on {start1}
+This is the order for the normal L-39C. Compare it with the checklist in the simulator.
+1. **Parking brake: on. Canopy: closed**
+1. **Throttle: STOP, fully back**
+1. **Main panel: BATTERY on**
+1. **ENGINE switch: on** || The "don't start" light goes out.
+1. **Volts: 24 or more**
+1. **Gear handle: down, three green**
+1. **Flaps: up**
+Next: [start the engine](#start2)
+
+# Cold start 2: engine {start2}
+A small turbine turns the big engine.
+1. **TURBO button: press 1-2 seconds**
+1. **Wait about 25 seconds** || The TURBINE STARTER light comes on.
+1. **ENGINE button: press 1-2 seconds**
+1. **Wait 3-6 seconds, then throttle to IDLE**
+1. **After 15 seconds: 20% RPM or more**
+1. **Within 50 seconds: 56% RPM, steady** || Heat under 600 C. Oil pressure 2 or more.
+The small turbine stops by itself.
+## After
+1. **GENERATOR MAIN, then GENERATOR EMERGENCY: on**
+1. **Both 115 V INVERTERS: on**
+1. **Attitude and compass (AGD-GMK): on**
+1. **Radio (RDO) and navigation switches: on**
+1. **WING TANKS: on**
+1. **Canopy: closed and locked. Cabin pressure: on**
+1. **5 C or colder: pitot heat on, anti-ice AUTOMATIC**
+## If it will not start
+- TURBINE STARTER light on before you press ENGINE?
+- Throttle at STOP first, then to IDLE after 3-6 seconds?
+- Hardware throttle: it may not reach STOP. Use the mouse once.
+Next: [taxi and take-off](#takeoff)
+
+# Taxi and take-off {takeoff}
+1. **Flaps: 25**
+1. **Parking brake off**
+1. **Go slowly: 15 kt straight, 5 kt in turns** || In the real aircraft the front wheel turns freely. You steer with the brakes.
+## On the runway
+1. **Roll 10-15 m straight, then stop**
+1. **Trims: neutral**
+1. **Throttle: 90%, look at the gauges**
+1. **Throttle: full. Brakes off**
+1. **Straight with brakes, after 30 kt with the rudder**
+1. **81 kt: raise the nose wheel a little, hold it**
+1. **About 100 kt: it flies off**
+1. **50 ft and 119 kt: gear UP**
+1. **150 ft and 135 kt: flaps UP** || Before 167 kt.
+1. **300 ft: throttle 100%, climb at 190 kt**
+## Cruise and height
+Best speed for climbing far is 216 kt (400) at first.
+
+# Landing pattern {landing}
+Pattern height 2,000 ft (600 m).
+1. **Downwind: 190 kt, 90%**
+1. **Beside the runway: 80%, slow to 178 kt**
+1. **Gear DOWN, three green**
+1. **Hold 162 kt** || 90%.
+1. **Turn base. Then 85%, 151 kt, flaps 25** || Go down about 900 ft per minute.
+1. **Turn final at 151 kt, 30 degrees of bank, about 1,300 ft**
+1. **On final: flaps 44, 90%**
+1. **140 kt**
+1. **Near the runway: 124 kt**
+## Touchdown
+1. **About 30 ft: start to raise the nose**
+1. **Throttle back slowly**
+1. **Touch on the main wheels, about 97 kt**
+1. **Lower the nose, then brake** || Not above 103 kt.
+Not good? [Go around](#goaround)
+## Straight in, or ILS
+1. **8 miles out, 2,000 ft: 178 kt, gear DOWN**
+1. **151 kt: flaps 25**
+1. **About 3 miles, 1,000 ft: flaps 44**
+
+# Go-around and problems {goaround}
+## Go-around
+The steps are my own. Decide early: the engine is slow.
+1. **Throttle: full, wait for the power**
+1. **Nose level until the speed grows**
+1. **Climbing, 119 kt: gear UP**
+1. **135 kt: flaps UP**
+## Flaps do not come out
+Land with flaps up. Glide path speed 135-146 kt (250-270). Use a long runway.
+## Engine stops
+Glide with flaps 44 at 135-140 kt (250-260) when the field is sure. Best glide speed, clean: 162 kt (300).
+## Warning: low oil pressure
+Slow to 162 kt and land as soon as you can.
+
+# Shutdown {shutdown}
+1. **Off the runway: flaps UP**
+1. **Parking brake: on. Throttle: IDLE**
+1. **Cabin pressure lever: fully back**
+1. **Navigation, radio, inverters: off** || Keep BATTERY and ENGINE on.
+1. **Throttle: STOP**
+1. **Canopy: open**
+1. **RPM at zero: ENGINE and BATTERY off**
+
+# Flying at Reno {race}
+The racer belongs to the Reno air races in the simulator.
+- **First practise alone.** Learn the course before you race.
+- **Fly smoothly.** Pull hard and you lose speed.
+- **Watch the limit.** 485 kt or Mach 0.80 is for the trainer.
+- **Look up.** Keep other aircraft in sight.
+Race heights, speeds and rules: **not found**. This page is my own advice.
+
+# Yoke set-up {yoke}
+- **Pitch trim**
+- **Gear, flaps one step**
+- **Air brake**
+- **Left and right brake** - you steer with them
+- **Throttle:** one lever
+This aircraft has a stick. A yoke works, but use small movements.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Is the speed gauge in knots or km/h?
+- [ ] Does the racer have TURBO and ENGINE buttons?
+- [ ] Flap steps: 25 and 44?
+- [ ] Maximum weight in the tablet: ____ lb
+- [ ] Gear or flap speed on a placard: ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **All numbers and steps:** the L-39 flight manual for DCS World. That is **another simulator**. It describes the normal L-39C trainer.
+- **Which L-39 is in this simulator:** the names of the installed files, which call it the Reno L-39. I found no official manual for it.
+## Where sources differ
+- **Climb:** the manual uses 350 km/h after take-off and 400 km/h for a climb to great height.
+- **Take-off at high weight:** its table gives 211 km/h (114 kt) to lift off with outside loads. The racer carries none, so I use 180-190.
+## My own additions
+Knots, pounds and feet, calculated from the metric numbers and rounded. The go-around, the racing page, the no-start list and the yoke set-up.
+## Not confirmed
+- Every number for the Reno racer itself.

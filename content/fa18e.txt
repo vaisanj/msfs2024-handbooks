@@ -1,0 +1,214 @@
+title: Boeing FA-18E Super Hornet
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-fa18e
+short: F/A-18E
+
+# Basics {basics}
+@speeds
+Taxi | 10-12 kt
+Leaves the runway | about 135 kt
+Afterburner off | 300 kt
+Climb, cruise | 350 kt
+Before gear and flaps | 240 kt
+Add power again | near 160 kt
+**Final** | **yellow circle, not a number**
+Final, light, usual range | 125-145 kt
+Glide path to a ship | about 3.5 degrees
+@end
+## Limits
+@speeds
+**Flaps: maximum** | **not found**
+**Landing gear: maximum** | **not found**
+Maximum take-off weight | 66,000 lb
+Top speed, high | Mach 1.8 or more
+Highest | above 50,000 ft
+@end
+See [Landing](#landing) for the yellow circle.
+
+# Know this first {power}
+This book is about flying only. It has no weapons.
+- **Computers fly with you.** With gear up, let go of the stick and the nose stays where it is. You need little trim.
+- **With gear down and flaps HALF or FULL** the computers hold an **angle**, not a speed. Then the throttles move you up and down.
+- **Flaps:** AUTO for flying, HALF for take-off, HALF or FULL for landing.
+- **Afterburner:** the last part of the throttle. Huge power, huge fuel use. **MIL** means full power without it.
+- **Two engines**, 22,000 lb of thrust each.
+## Automatic throttle (ATC)
+1. **Fly the speed you want**
+1. **Press Shift + R** || The event "Arm auto throttle".
+1. **Press again to stop it**
+With flaps AUTO it holds your speed. With flaps HALF or FULL it holds the landing angle.
+
+# Cold start 1: power {start1}
+Start at a parking stand. The names are on the side panels.
+1. **Parking brake: set. Throttles: OFF, fully back**
+1. **Right panel: BATTERY on**
+1. **Both GEN switches: NORM**
+1. **Left panel: position and strobe lights on**
+1. **APU switch: ON**
+1. **Wait for the green READY light**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+## Right engine first
+1. **ENG CRANK: R**
+1. **25% RPM: right throttle to IDLE** || Look at the small engine screen, left of centre.
+1. **Wait for about 60% RPM**
+1. **BLEED AIR: NORM** || Right panel.
+## Left engine
+1. **ENG CRANK: L**
+1. **25% RPM: left throttle to IDLE**
+1. **Wait for about 60%**
+The APU stops by itself about a minute later.
+## After
+1. **Flaps: HALF**
+1. **T/O TRIM button: press** || On top of the rudder trim knob.
+1. **ANTI SKID: on**
+1. **Landing / taxi light: on**
+## If an engine will not start
+- **Freezing weather:** players report that the engines do not start at or below zero. Choose warmer weather, or start on the runway with engines running.
+- **READY light** green before you use ENG CRANK?
+- **Hardware throttle:** it may not reach OFF. Use the mouse once.
+Next: [screens](#screens)
+
+# Screens and the way to go {screens}
+## Side screens
+1. **Left screen: MENU, then HUD** || A copy of the glass in front of you.
+1. **Right screen: MENU, then HSI** || The compass with the route.
+More pages: fuel, engines, flight controls, and a checklist page with your **weight** and trim.
+## Radio beacon (TACAN)
+1. **Touch screen below: TCN box**
+1. **OFF: touch it to switch on**
+1. **Type the channel, like 87, then touch 1X** || It changes to 87X.
+1. **Right screen: TCN button** || The arrow and distance appear.
+Fly so that the arrow points to the top.
+## Autopilot
+On the touch screen: **AP**.
+@table
+Choice | What it does
+BALT | holds this height
+RALT | holds this height above the ground
+GTRK | holds this direction
+GSEL | follows the chosen heading
+ROLL | holds this bank
+CPL | follows the beacon or the route points
+@end
+It does not climb to a height that you dial in. Climb by hand, then press BALT.
+
+# Taxi and take-off {takeoff}
+1. **Parking brake off. A little power, then idle** || 10-12 kt.
+## On the runway
+1. **Flaps HALF, T/O TRIM pressed**
+1. **Hold the brakes, throttles to 80%**
+1. **Brakes off, throttles to full (MIL)**
+1. **Afterburner, if you want it**
+1. **About 135 kt: it leaves the ground** || Pull gently.
+1. **Climbing: gear UP**
+1. **Flaps: AUTO**
+1. **300 kt: afterburner off**
+1. **Climb at 350 kt**
+## Cruise
+1. **ATC (Shift + R) holds your speed**
+1. **BALT holds your height**
+Heavier than in this example? The take-off speed is higher.
+
+# Landing on a runway {landing}
+Practise the slow part first at 10,000 ft.
+## Slow down
+1. **Level, 240 kt or less. Throttles: idle**
+1. **Gear DOWN, three green**
+1. **Flaps: FULL**
+1. **Trim the nose up, little by little** || The flight path mark must stay on the horizon.
+1. **Near 160 kt: add power** || The engines need time.
+1. **Stop trimming at the yellow circle**
+## The light on the left of the glass
+- **Yellow circle:** right.
+- **Red arrow up:** too fast. Trim the nose up.
+- **Green arrow down:** too slow. Trim the nose down.
+The **E** mark in the glass says the same. Put the flight path mark in its middle.
+## Final
+1. **Stick left and right only. Throttles for up and down**
+1. **Runway start between the horizon and the 5 degree line** || That is a path of 2.5 to 3 degrees.
+1. **Small throttle moves, all the time**
+1. **Do not flare** || The wheels are strong. Close the throttles just above the ground.
+1. **Speed brake and brakes**
+Not good? [Go around](#goaround)
+
+# Landing on a ship {carrier}
+In MSFS 2024 the **carrier landing activity** has a ship with working wires. In free flight most ships are only scenery, and the hook will not catch.
+## Set up
+1. **Give the HOOK a button** || Search "tailhook" in the controls.
+1. **Little fuel, good weather, daylight**
+1. **Start 3 to 5 miles behind the ship**
+## Fly
+1. **Gear DOWN, flaps FULL, hook DOWN, speed brake in**
+1. **Trim to the yellow circle** || About 8 degrees of angle.
+1. **Line up with the angled deck, not the front of the ship**
+1. **Path about 3.5 degrees**
+1. **Ship has a light? Keep the ball between the green lights** || Ball high: a little less power. Ball low: more power at once.
+1. **Never flare. Fly into the deck**
+1. **Wheels touch: throttles to MIL at once** || Always, even if you think you caught a wire.
+1. **Stopped: throttles idle**
+## Missed all wires (a bolter)
+1. **Keep MIL power. Wings level**
+1. **Fly off the deck. Gear, flaps, hook stay down**
+1. **Climb and try again**
+## Starting from the ship
+Speeds and steps for the catapult: **not found**.
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttles: MIL** || Afterburner if you need it.
+1. **Hold the wings level. The nose rises by itself**
+1. **Climbing: gear UP**
+1. **Flaps: HALF, then AUTO when fast**
+## One engine fails
+These steps are my own. I found no public numbers.
+1. **Other throttle: MIL, then afterburner if needed**
+1. **Rudder: keep straight**
+1. **Climbing: gear UP**
+1. **Land on a long runway, flaps HALF**
+
+# Shutdown {shutdown}
+1. **Off the runway: flaps AUTO, speed brake in**
+1. **Parking brake: set**
+1. **BLEED AIR: OFF**
+1. **Both throttles: OFF**
+1. **ENG CRANK: middle**
+1. **Lights: off**
+1. **BATTERY: off**
+1. **Both GEN switches: OFF**
+
+# Yoke set-up {yoke}
+- **Pitch trim** - very important for landing
+- **Arm auto throttle**
+- **Gear, flaps one step**
+- **Hook** (tailhook)
+- **Speed brake**
+- **Afterburner:** learn where it begins on your throttle
+This aircraft has a stick. A yoke works for runway landings, but is hard on a ship.
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engines start when following pages 1 and 2
+- [ ] Do the engines start below 0 C now?
+- [ ] Throttles must be moved to IDLE at 25%, or it happens by itself
+- [ ] Angle on the yellow circle: ____ degrees
+- [ ] A speed warning with gear or flaps out: ____ kt
+- [ ] The carrier activity works, and the hook catches
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Start, take-off, TACAN, landing:** two guides by a player (Raynen) on the official Microsoft Flight Simulator forum, November 2021. They are for the 2020 version.
+- **Throttle at 25%, BLEED AIR, shutdown:** a tutorial by Simvol.
+- **Ship landings, ATC, 125-145 kt:** guides by Fly Away Simulation.
+- **Autopilot names, weight page:** the simulator's own files for the F/A-18.
+- **Weight, thrust, top speed, height:** the US Navy's public page on the Super Hornet.
+## Where sources differ
+- **Yellow circle angle:** 7.5 degrees in the forum guide, 8.1 in the other. Follow the light, not the number.
+- **Engine start:** one guide moves the throttle at 25%. Two players say the engine starts by itself. Try it.
+- **Close the throttles at landing?** The forum guide says yes, in this simulator only. On a ship: never.
+## My own additions
+One-engine steps, flaps during the go-around, the general words about the flight computers, the no-start list and the yoke set-up.
+## Not confirmed
+- **Gear and flap limit speeds:** not found in a public source. The real flight manual has restricted distribution, so I did not use it.
+- Stall speeds, glide speed and catapult steps: not found.

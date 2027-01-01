@@ -1,0 +1,140 @@
+title: Zlin Savage Cub
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-savagecub
+short: Savage Cub
+tags: tail, flaps, choke, thr, stick
+var.glide: not found; stay above 45 kt
+
+# Basics {basics}
+@speeds
+Lift off | not found
+Climb | about 50 kt (92 km/h)
+Cruise | 92 kt (170 km/h)
+Speed at full power | 90 kt (166 km/h)
+**Approach** | **not found; try about 45 kt**
+Best glide, engine failed | not found
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **49 kt (90 km/h)**
+Landing gear | fixed, no limit
+Full control movement | 71 kt (132 km/h)
+Rough air | 81 kt (150 km/h)
+Never exceed | 97 kt (179 km/h)
+Stall | 31-33 kt (58-62 km/h)
+Maximum weight | 1,235 lb
+@end
+Limits: German data sheet. 45 kt is my estimate, a little more than 1.3 times the stall speed.
+
+# The aircraft, power and fuel {power}
+A light two-seat bush plane in the style of the old Piper Cub, with a tail wheel.
+@speeds
+Engine | Rotax 912, 80 or 100 hp
+Empty weight | 635 lb
+Fuel | 64 litres (17 US gal)
+Climb | 940 ft/min
+Service ceiling | 14,400 ft
+@end
+- The flaps go down to 35 degrees.
+- Full power is 5,800 RPM. For longer use, no more than 5,500 RPM.
+- One throttle lever, and a choke for cold starts. No mixture lever.
+> **Fuel in the simulator:** players reported that only the right tank was used, and that both fuel valves had to be open for the start. The tubes that show the fuel level stayed empty. A later update worked on this. Check the amount in the tablet.
+
+# Reading the speed {panel}
+Players report that the speed display is in km/h.
+@table
+km/h | kt
+60 | 32
+83 | 45
+90 | 49
+100 | 54
+120 | 65
+170 | 92
+179 | 97
+@end
+The cockpit has simple round gauges, a small Trig radio and a transponder.
+
+# Cold start {start1}
+No start list for this aircraft was found. This order suits the Rotax 912 engine. The checklist in the simulator's tablet (EFB) decides.
+1. **Parking brake: set**
+1. **Fuel valves: both open**
+1. **Cold engine: choke on, throttle closed** || Warm engine: choke off.
+1. **Master switch: on**
+1. **Ignitions: both on**
+1. **Look around: propeller clear**
+1. **Starter: no more than 10 seconds**
+1. **Oil pressure: rising within 10 seconds** || If not, stop the engine.
+1. **Choke: slowly off**
+1. **Radio: on. Altimeter: set**
+1. **Warm up at 2,000-2,500 RPM until the oil is at 50 C**
+Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+@include sport-tail.txt
+
+# Takeoff and climb {takeoff}
+## Before takeoff
+1. **Controls: free and correct**
+1. **Ignitions: try each one, then both**
+1. **Choke: off. Both fuel valves: open. Trim: set**
+1. **Flaps: first notch**
+## Takeoff
+1. **Throttle: smoothly to full**
+1. **Let the tail rise. Hold light back pressure and it lifts off by itself**
+1. **Stay low until 45 kt (83 km/h), then climb gently**
+1. **Flaps: up at a safe height, before 49 kt (90 km/h)** || The flap limit is very low. Hold the nose up so that the speed does not run away.
+1. **Climb at about 50 kt (92 km/h)**
+
+# Descent and landing {landing}
+1. **Altimeter: set. Fuel: check**
+1. **Slow below 49 kt (90 km/h) before using flaps**
+1. **Final: about 45 kt (83 km/h)**
+1. **Throttle: idle near the ground**
+1. **Three-point landing. Stick fully back**
+1. **Stay on the pedals until you stop**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Throttle: full. Climb at 45-49 kt**
+1. **Flaps: up in steps, before 49 kt**
+@include sport-engfail.txt
+In the simulator, a stopped engine may mean that the right tank is empty.
+
+# Shutdown {shutdown}
+1. **Parking brake: set. Flaps: up**
+1. **Radio and lights: off**
+1. **Throttle: idle** || Let the engine cool.
+1. **Ignitions: off** || The engine stops.
+1. **Master switch: off**
+1. **Fuel valves: closed**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+- [ ] Start order in the tablet: same as in this book?
+- [ ] Both tanks used in flight?
+- [ ] Speed display in km/h?
+- [ ] White arc ends near 90 km/h? Red line near 179 or 205 km/h?
+- [ ] Is there a choke?
+- [ ] Lift-off speed you see: ____
+- [ ] Is 45 kt a good final speed?
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Flap limit, rough air, full control movement, never exceed, full-power speed, engine limits:** German type data sheet DAeC 61200, issue 11, 2021. It covers the Savage Cub with the Rotax 912 ULS at the lighter German weight, 450-472.5 kg (up to 1,042 lb).
+- **Climb speed 50 kt:** German data sheet DULV E688-07 for a one-off Savage with another 80 hp engine. Take it as a guide only.
+- **Cruise, weights, fuel, climb rate, ceiling:** Wikipedia, Zlin Savage. It uses printed aircraft directories.
+- **Stall 31 kt, 100 hp version:** all-aero.com, Zlin Savage page.
+- **Start numbers** (10 seconds, warming up): manual of another aircraft with a Rotax 912, the CTSL.
+- **Gauges and fuel problems:** player posts on the official forum.
+The real flight manual could not be read.
+## Where sources differ
+- **Never exceed:** 97 kt in the German data sheet, 111 kt on the websites for the heavier version. The lower is used.
+- **Fuel:** 64 litres (Wikipedia), 2 x 34 or 2 x 46 litres (data sheet).
+- **Stall:** 31 kt and 33 kt. **Engine:** 80 hp and 100 hp.
+## My own additions
+- The start order, and 45 kt on final and before climbing.
+@include sport-add.txt
+## Not confirmed
+- Whether the simulator uses the German limits. Lift-off, approach and glide speeds, crosswind limit, engine limits, which engine the simulator has.

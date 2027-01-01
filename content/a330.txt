@@ -1,0 +1,91 @@
+title: Airbus A330
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-a330
+short: A330
+tags: a33x
+var.taxi: 30 kt, and 10 kt in sharp turns
+var.std: Pull the pressure knob.
+
+# Basics {basics}
+For the -200, -300 and 300P2F.
+@speeds
+V1, VR, V2 | from the [tablet](#m-perf)
+Example, -300, 343,000 lb | 149 / 152 / 153 kt
+Flaps 1 / 0 after takeoff | at F / at S
+Below 10,000 ft | 250 kt
+**Final** | **VAPP, from the [MCDU](#m-perf)**
+@end
+## Limits
+@speeds
+**Flaps 1: maximum** | **240 kt**
+**Flaps 1+F: maximum** | **215 kt**
+**Flaps 2: maximum** | **196 kt**
+**Flaps 3: maximum** | **186 kt**
+**Flaps FULL: maximum** | **180 kt**
+**Gear: move or down** | **250 kt / Mach 0.55**
+Maximum speed | 330 kt / Mach 0.86
+Maximum height | 41,450 ft
+@end
+Flaps and slats only below 20,000 ft.
+
+# Weights and wind {power}
+@table
+In lb | -200 | -300
+Maximum takeoff | 507,063 | 513,676
+Maximum landing | 396,832 | 412,264
+Maximum without fuel | 370,376 | 385,808
+Empty, ready to fly | 255,736 | 266,759
+Fuel | 240,691 | 168,765
+@end
+300P2F weights: not found. Use the limits shown on the tablet.
+@speeds
+Crosswind, takeoff | 32 kt
+Crosswind shown, landing | 40 kt
+Maximum tailwind, -200 / -300 | 15 / 10 kt
+Highest airport | 12,500 ft
+Tyre speed | 204 kt
+@end
+## Automatic landing
+@speeds
+Headwind / crosswind / tailwind | 35 / 20 / 10 kt
+Highest airport | 9,200 ft
+Glide path | 2.5 to 3.25 degrees
+@end
+## Speed example
+At 155,700 kg (343,259 lb), flaps 1+F, 24 C: V1 149, VR 152, V2 153, F 140, S 165, green dot 200 kt. A landing example in the manual shows VAPP 126 kt, weight not given.
+
+# Which A330? {which}
+Flying is almost the same. The flap and gear limits are the same.
+- **-200:** shorter (191 ft), taller fin, and an extra tank in the middle. It flies farthest, about 8,150 NM.
+- **-300:** longer (208 ft 11 in), more passengers, less fuel.
+- **300P2F:** a -300 changed into a cargo aeroplane. No passenger cabin. Only the front two doors work, and there is a large cargo door on the main deck.
+## Two engine makers
+- **GE:** set power by **N1**.
+- **RR (Rolls-Royce):** set power by **EPR**, a pressure number. N1 and N3 are also on the engine screen. N2 is on the lower screen.
+You do not need to set numbers yourself. FLX, TOGA and CL work the same way in both.
+
+@include airbus-proc.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Engine 1 then engine 2 starts with pages 1 to 3
+- [ ] 300P2F maximum takeoff weight on the tablet: ____
+- [ ] Red mark on the speed tape, low down: 330 kt?
+- [ ] Trim sets itself after you enter the numbers
+- [ ] Pulling the pressure knob gives STD
+- [ ] CL, FLX and TOGA click in with your throttle
+- [ ] VAPP at your usual landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Procedures, MCDU, FCU, weights, limits and versions:** the official A330 manual for Microsoft Flight Simulator, by iniBuilds (November 2024). Its full example flight uses the -300 with Rolls-Royce engines.
+- **Maximum height:** European type certificate EASA.A.004, issue 70.
+- **Maximum speed:** A330 study cards made by airline pilots (Brainscape). This is a weak source. The same cards agree with the manual on every flap and gear limit.
+## My own additions
+The notes on flying by hand, the steps for an engine failure, the yoke set-up, the start problem list and some step order.
+## Not confirmed
+- The simulator's own checklist is locked, so I could not compare it.
+- 300P2F weights: not in the manual.
+- Maximum speed 330 kt / Mach 0.86: no official document opened.
+- VAPP by weight: one example only.
+- Glide speed with both engines out: not found.

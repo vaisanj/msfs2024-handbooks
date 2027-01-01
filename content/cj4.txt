@@ -1,0 +1,195 @@
+title: Cessna Citation CJ4
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-cj4
+short: CJ4
+
+# Basics {basics}
+@speeds
+V1, lift the nose (VR), V2 | from the [FMS](#g-perf)
+Flaps up after takeoff | V2 + 10 kt
+Climb | 240 kt, then Mach 0.64
+Below 10,000 ft | 250 kt
+Start of approach | 200 kt or less
+By final approach point | 160 kt or less
+**Final (VAPP)** | **VREF + 7, from the FMS**
+Ice conditions | 160 kt or more
+@end
+## Limits
+@speeds
+**Flaps 15: maximum** | **200 kt**
+**Flaps 35: maximum** | **160 kt**
+**Landing gear: maximum** | **200 kt**
+Maximum below 8,000 ft | 260 kt
+Maximum 8,000-28,000 ft | 305 kt
+Maximum above that | Mach 0.77
+Maximum height | 45,000 ft
+Full takeoff thrust (TO) | 5 minutes
+@end
+Indicated airspeed. VREF changes with weight.
+
+# Weights and engine {power}
+@speeds
+Maximum takeoff weight | 17,110 lb
+Maximum landing weight | 15,660 lb
+Maximum without fuel | 12,500 lb
+Empty, ready to fly (BOW) | 10,280 lb
+Fuel | 5,762 lb
+Crosswind shown in testing | 25 kt
+Maximum tailwind, landing | 10 kt
+N1 maximum | 104.4%
+@end
+## The throttles
+Computers control the engines. Push to a stop and they do the rest.
+- **TO:** takeoff, fully forward.
+- **CLB:** the whole climb.
+- **Cruise:** set it yourself. There is no cruise stop and no automatic thrust.
+There are no thrust reversers.
+
+# Cold start 1: power on {start1}
+Start at a parking stand and do the walkaround.
+## Outside
+1. **Remove covers and chocks**
+## Inside
+1. **BATTERY: on**
+1. **EMER LIGHTS: ARMED**
+1. **STBY FLT DISPLAY: on**
+1. **L and R GEN: on**
+1. **AVIONICS: DISPATCH** || Only the left MFD and left FMS come on. Saves the battery.
+1. **Parking brake: set**
+1. **Door: closed**
+1. **Beacon: on**
+1. **FMS: position, route and weights** || See [flight plan](#g-fpl).
+1. **CLIMATE CONTROL: OFF**
+Next: [start the engines](#start2)
+
+# Cold start 2: engines {start2}
+One engine at a time.
+1. **Throttles: IDLE**
+1. **ENGINE STARTER: push** || STARTER appears on the MFD.
+1. **At once: ENGINE RUN/STOP to RUN**
+1. **Watch** || IGN appears at 12% N2. Then ITT and N1 rise.
+1. **Wait until steady** || About 25% N1 and 600 C. IGN goes out.
+1. **Repeat for the other engine**
+N1 and N2 blank? Turn AVIONICS from DISPATCH to **ON**. A player reports this fixes it.
+Next: [after start](#start3)
+
+# Cold start 3: after start {start3}
+1. **AVIONICS: ON**
+1. **CLIMATE CONTROL: NORM**
+1. **PASS LIGHTS SAFETY: on**
+1. **Trims: set for takeoff**
+1. **Controls: free and correct**
+1. **Speed brakes: test, then 0%**
+1. **Flaps: 15**
+1. **Takeoff speeds: send to the PFD** || See [speeds](#g-perf).
+1. **Autopilot: on, then off** || Tests the disconnect.
+1. **Altimeters and landing elevation: set**
+1. **Messages: check**
+## If an engine will not start
+- **RUN/STOP already showing RUN?** An older report says it can begin that way. Press to STOP, then repeat the steps.
+- **Hardware throttle:** both levers fully at idle.
+- **Battery** on, covers removed.
+Next: [taxi and takeoff](#takeoff)
+
+# Taxi, takeoff and climb {takeoff}
+1. **Taxi light on, parking brake off, test the brakes**
+## At the runway
+1. **Flaps 15, speed brakes 0%, three trims set**
+1. **PITOT/STATIC HEAT: on**
+1. **TCAS: TA/RA** || On the TUN page. Turns the transponder on.
+1. **STROBE and LNDG lights: on**
+1. **Go-around (GA) button: push** || Bars show 10 degrees up. Cockpit button dead? Assign "Auto throttle to GA" to a key.
+1. **Yaw damper: off**
+## Takeoff
+1. **Throttles: TO** || Green marks on N1.
+1. **VR: lift the nose to 10 degrees**
+1. **Climbing: gear UP**
+1. **V2 + 10: flaps 0**
+1. **Yaw damper: on** || Not below 300 ft.
+1. **1,000 ft above the ground: throttles to CLB**
+1. **Speed up to 240 kt, FLC** || See [autopilot](#g-apuse).
+1. **Transition altitude: BARO knob, press for standard**
+## Cruise
+1. **Throttles: set the speed you want** || Stay under the red line.
+1. **Pressurization: check now and then**
+
+# Descent and landing {landing}
+## On the way down
+1. **Landing elevation: check. Altimeters: local setting**
+1. **Ice protection: as needed**
+1. **250 kt by 10,000 ft**
+1. **Landing speeds: send to the PFD** || See [speeds](#g-perf).
+## Approach
+1. **Below 200 kt: flaps 15**
+1. **Below 200 kt: gear DOWN, three green**
+1. **Below 160 kt: flaps 35**
+1. **Speed brakes: 0%**
+1. **Slow to VAPP**
+1. **Autopilot and yaw damper: off by 200 ft**
+## Landing
+1. **Over the runway edge: VREF, throttles to IDLE**
+1. **Raise the nose slightly, touch down**
+1. **Nose wheel down: brakes**
+1. **Ground spoilers: extend**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+1. **Press GA. Throttles: TO**
+1. **Nose: 7.5 degrees up**
+1. **Flaps: 15**
+1. **Climbing: gear UP**
+1. **VAPP + 10: flaps 0**
+1. **FLC 200 kt, throttles back to CLB**
+1. **Source back to FMS1, press NAV**
+## One engine fails on takeoff
+1. **Before V1: throttles IDLE, brakes, spoilers** || Stop.
+1. **After V1: keep going** || Rudder to stay straight.
+1. **Climb at V2, gear UP**
+1. **Later: flaps 0, then 140 kt** || 140 is VT, the one-engine climb speed.
+
+# Shutdown {shutdown}
+## Clear of the runway
+1. **Speed brakes 0%, flaps 0**
+1. **PITOT/STATIC HEAT: off. STROBE and LNDG: off**
+## At the stand
+The simulator's checklist stops before this point, so this order is my own.
+1. **Parking brake: set. Throttles: IDLE**
+1. **AVIONICS: off**
+1. **Both ENGINE RUN/STOP: STOP**
+1. **Lights: off**
+1. **EMER LIGHTS: off. STBY FLT DISPLAY: off**
+1. **BATTERY: off**
+
+# Yoke set-up {yoke}
+- **Pitch trim**
+- **Autopilot disconnect**
+- **Go-around:** use the event "Auto throttle to GA"
+- **Gear up / down**
+- **Flaps one step** - 0, 15, 35
+- **Speed brakes**
+- **Throttle:** one or two levers. Learn where CLB sits on your lever.
+
+@include pl21.txt
+
+# Please check in the simulator {check}
+I could not test these. Note what you see and the handbook will be corrected.
+- [ ] Both engines start when following pages 1 to 3
+- [ ] N1 and N2 show during start in DISPATCH
+- [ ] Go-around button works in the cockpit
+- [ ] SEND puts the speeds on the PFD
+- [ ] CLB stop works with your throttle
+- [ ] Shutdown order works
+- [ ] VREF at a normal landing weight: ____ kt
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Checklists:** the simulator's own CJ4 checklist, read from the installed files.
+- **Procedures, FMS, autopilot and most limits:** the official CJ4 Operator's Guide (v1) for Microsoft Flight Simulator. It was written for the 2020 version, so some details may have changed.
+- **Limits cross-checked:** European type certificate EASA.IM.A.078, issue 19. It agrees on all flap, gear and maximum speeds.
+- **Start problems:** player posts on the official forum and an older bug report.
+## My own additions
+The shutdown order at the stand, the engine failure steps (built from the guide's speed definitions) and the yoke set-up.
+## Not confirmed
+- Typical V1, VR, V2 and VREF values: only the FMS gives them.
+- Glide speed with both engines out: not found.

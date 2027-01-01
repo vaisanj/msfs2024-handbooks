@@ -1,0 +1,159 @@
+title: Piper PA-28-236 Dakota
+subtitle: Handbook for Microsoft Flight Simulator 2024
+id: msfs2024-pa28dakota
+short: Piper Dakota
+tags: flaps, pump, mix, thrpropmix
+var.glide: 85 kt
+
+# Basics {basics}
+@speeds
+Lift the nose | 60-65 kt
+Steepest climb | 73 kt
+Best climb rate | 85 kt
+Normal climb | 100 kt
+**Approach, full flaps** | **72 kt**
+Best glide, engine failed | 85 kt
+@end
+## Limits
+@speeds
+**Flaps, any position: maximum** | **102 kt**
+Landing gear | fixed, no limit
+Rough air / full control movement | 124 kt
+Smooth air only above | 137 kt
+Never exceed | 173 kt
+Stall, flaps up | 65 kt
+Stall, full flaps | 56 kt
+Crosswind shown in testing | 17 kt
+@end
+Indicated airspeed, 3,000 lb. Real-aircraft figures.
+
+# Power and fuel {power}
+A strong four-seat touring aircraft with a 235 hp engine, a propeller lever and a carburettor.
+@speeds
+Takeoff | full throttle, 2,400 RPM
+Highest normal cruise | 75% power
+Oil pressure, normal | 60-90 psi
+Oil temperature, normal | 75-245 F
+Usable fuel | 2 x 36 US gal
+Maximum weight, takeoff | 3,000 lb
+@end
+## Cruise at 65% power, 2,300 RPM
+@table
+Height | Manifold pressure | True speed
+4,000 ft | 21.0 in | 124 kt
+6,000 ft | 20.3 in | 130 kt
+8,000 ft | 19.9 in | 134 kt
+@end
+About 13 US gal an hour. Manifold pressure is set with the throttle.
+## Fuel tanks
+Left or right, never both. Change tanks in flight. **Turn the electric fuel pump on while you change.**
+## Carburettor heat
+The carburettor can collect ice on damp days. Signs: power falls or the engine runs rough. Then use full carburettor heat.
+
+# Cold start {start1}
+Start at a parking stand, not on the runway.
+1. **Outside: covers, chocks and tie-downs removed**
+1. **Parking brake: set**
+1. **Propeller lever: fully forward**
+1. **Carburettor heat: off**
+1. **Radios and equipment: off**
+1. **Fuel selector: fuller tank**
+1. **Flaps: up**
+1. **Master switch: on (battery and alternator)**
+1. **Electric fuel pump: on** || Fuel pressure rises.
+1. **Mixture: fully forward (rich)**
+1. **Throttle: open 1/4 inch** || Warm engine: 1/2 inch.
+1. **Look around: propeller clear**
+1. **Starter: engage, release when it runs** || Up to 30 seconds.
+1. **Does not fire? Primer 1 to 3 strokes, lock it, try again**
+1. **Throttle: 1,000-1,200 RPM**
+1. **Oil pressure: green within 30 seconds** || If not, mixture back.
+1. **Electric fuel pump: off, fuel pressure stays green**
+1. **Radios: on. Altimeter: set**
+Next: [taxi and checks](#taxi) - Problem? [Will not start](#nostart)
+
+@include sport-nostart.txt
+## Too much fuel
+Throttle fully open, fuel pump off, mixture fully back. Starter. When it fires: mixture forward, throttle back.
+
+# Taxi and checks before takeoff {taxi}
+1. **Parking brake: off. Test the brakes**
+## At the runway, parking brake set
+1. **Propeller: forward. Throttle: 2,000 RPM**
+1. **Magnetos: L, BOTH, R, BOTH** || Each drop 175 RPM or less, no more than 50 between them.
+1. **Carburettor heat: on, RPM falls, off**
+1. **Propeller lever: back and forward**
+1. **Throttle: idle check, then 1,000 RPM**
+1. **Fuel selector: fuller tank. Electric fuel pump: on**
+1. **Primer: locked. Mixture: rich**
+1. **Trim: takeoff. Flaps: up** || 25 degrees (second step) for a short or soft runway.
+1. **Controls: free and correct. Door: latched**
+1. **Parking brake: off**
+
+# Takeoff and climb {takeoff}
+1. **Throttle: smoothly to full. Propeller: forward**
+1. **60-65 kt: lift the nose** || 50-60 kt with flaps 25.
+1. **Climb at 85 kt** || 73 kt until clear of obstacles.
+1. **Flaps: up slowly, if used**
+1. **Safe height: climb at 100 kt**
+1. **Electric fuel pump: off** || Watch the fuel pressure.
+1. **Level: 2,300 RPM, about 21 inches, lean the mixture**
+1. **Trim**
+
+# Descent and landing {landing}
+1. **Altimeter: set**
+1. **Reduce power. Mixture: richer as you descend**
+1. **Carburettor heat: on if the air is damp**
+## Approach
+1. **Fuel selector: fuller tank. Electric fuel pump: on**
+1. **Mixture: rich. Propeller: forward**
+1. **Below 102 kt: flaps in steps (second step is 25, third is 40 degrees)**
+1. **Final: 72 kt with full flaps**
+1. **Throttle: idle near the runway. Main wheels first**
+Not working out? [Go around](#goaround)
+
+# Go-around and engine failure {goaround}
+## Go-around
+No go-around list was found in the pages I read. These are the usual steps:
+1. **Propeller: forward. Throttle: full. Carburettor heat: off**
+1. **Flaps: 25 at once**
+1. **Climb at 73 kt, then 85 kt**
+1. **Flaps: up in steps**
+@include sport-engfail.txt
+1. **Also try: the other tank, carburettor heat on, magnetos L, R, BOTH**
+Landing without power: glide at 85 kt, then 72 kt with full flaps.
+
+# Shutdown {shutdown}
+1. **Flaps: up. Electric fuel pump: off**
+1. **Parking brake: set**
+1. **Radios and lights: off**
+1. **Propeller: forward. Throttle: idle**
+1. **Mixture: fully back** || The engine stops.
+1. **Magnetos: OFF**
+1. **Master switch: off**
+
+@include sport-yoke.txt
+
+# Please check in the simulator {check}
+I could not test these.
+- [ ] Engine starts when following the cold start page
+- [ ] Primer works and locks
+- [ ] Fuel selector: left, right and off only
+- [ ] Flap positions: up and three steps, 25 is the second, 40 the third
+- [ ] Speed gauge: white ends at 102, green at 137, red at 173
+- [ ] Lifts off well at 60-65 kt with flaps up
+- [ ] Stable final at 72 kt with full flaps
+- [ ] Which radios, GPS and autopilot are fitted? ____
+
+# Sources {sources}
+For flight simulator use only. Do not use for real flying.
+- **Speeds, limits, start steps, checks, emergency steps:** Piper PA-28-236 Dakota flight manual, report VB-910. A scan read by computer, so a small reading error is possible.
+- **Cruise table, fuel use, starter time, oil time:** checklist of the Lausanne Aero Club for a real Dakota (HB-PMP).
+## Where sources differ
+- **Primer:** the manual says 1 to 3 strokes if it does not start; the club says 4 to 5 for a cold engine.
+- **Takeoff flaps:** the manual uses flaps up for a normal takeoff; the club uses 25 degrees.
+## My own additions
+- The go-around steps, and "about 21 inches" in the first cruise setting.
+## Not confirmed
+- That the simulator uses exactly these speeds.
+- Radios and autopilot: not confirmed, so there is no radio page.

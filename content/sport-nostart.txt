@@ -1,0 +1,17 @@
+# If it will not start {nostart}
+## Propeller does not turn
+- Main battery switch on?
+- Battery flat after many attempts? Turn off avionics and lights, then try again.
+- Is a switch on your hardware holding the ignition or battery off?
+## Turns, but does not fire
+- Fuel valve open, and fuel in the selected tank?
+[pump] - Electric fuel pump on?
+- Ignition (magnetos) on?
+[mix] - Mixture lever moved in as it fires?
+[choke] - Cold engine: choke on, throttle almost closed. Warm engine: choke off.
+- Covers, tie-downs and chocks removed? In this simulator these can stop a start.
+## Fires, then stops
+- Open the throttle a little more.
+- Check that no lever on your hardware is moving the cockpit lever back.
+## Last resort
+Ctrl+E is normally the simulator's automatic engine start.
